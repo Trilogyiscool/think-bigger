@@ -80,6 +80,7 @@ pre{margin:0;background:#000;border:3px solid #fff;padding:14px 16px;font:26px/1
 @media(max-width:760px){#title .scr,#play .scr{grid-template-columns:minmax(0,1fr)}.towers{height:150px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
+<script data-goatcounter="https://trilogy.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 <div class="cab">
@@ -226,6 +227,9 @@ const isRerun=n=>n>=DAYS;
 const practicePool=()=>[...P.map((p,k)=>p.practice?k:-1).filter(k=>k>=0),...DAILY.slice(0,5*Math.min(Math.max(0,today().ix),DAYS))];
 const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 
+// ---------- analytics (GoatCounter events) ----------
+function track(name){try{window.goatcounter&&window.goatcounter.count&&window.goatcounter.count({path:name,title:name,event:true})}catch(e){}}
+
 // ---------- sound ----------
 let ac=null,snd=true;
 function beep(f,dur=.08,type='square',at=0,vol=.06){if(!snd)return;try{ac=ac||new AudioContext();const t=ac.currentTime+at,o=ac.createOscillator(),g=ac.createGain();o.type=type;o.frequency.value=f;g.gain.setValueAtTime(vol,t);g.gain.exponentialRampToValueAtTime(.0001,t+dur);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+dur)}catch(e){}}
@@ -253,10 +257,11 @@ function startDaily(){
   log=saved&&saved.qs&&saved.qs+''===qs+''?saved.log.map(x=>({...x,p:P.findIndex(p=>p.q===x.q)})):[];
   i=log.length;
   if(i>=5)return end();
+  if(!i)track('daily-start');
   show('play');round();
 }
 function startPractice(){
-  mode='practice';const a=practicePool().sort(()=>Math.random()-.5);set=a.slice(0,5);log=[];i=0;show('play');round();
+  mode='practice';const a=practicePool().sort(()=>Math.random()-.5);set=a.slice(0,5);log=[];i=0;track('practice-start');show('play');round();
 }
 function hud(){
   $('hMode').textContent=mode==='daily'?`DAILY #${dayInfo.ix+1}`:'PRACTICE';
@@ -308,7 +313,7 @@ $('f').addEventListener('submit',e=>{
   reveal(p,v,ans);
 });
 $('skip').onclick=()=>reveal(P[set[i]],{name:'Skipped',measure:'',score:0,skip:1},'(skipped)');
-$('nx').onclick=()=>{sfx.click();if(++i<5)round();else end()};
+$('nx').onclick=()=>{sfx.click();if(++i<5)round();else{if(mode==='daily')track('daily-finish');end()}};
 
 let timer;
 function end(){
@@ -325,6 +330,7 @@ function end(){
   tick();timer=setInterval(tick,1000);
 }
 $('bCopy').onclick=async()=>{
+  track(mode==='daily'?'share':'share-practice');
   try{await navigator.clipboard.writeText($('share').textContent);$('bCopy').textContent='Copied!'}
   catch(e){getSelection().selectAllChildren($('share'));$('bCopy').textContent='Press Ctrl+C'}
   setTimeout(()=>$('bCopy').textContent='Copy result',2000);
