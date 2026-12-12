@@ -140,6 +140,7 @@ pre{margin:0;background:#000;border:3px solid #fff;padding:14px 16px;font:26px/1
     <div id="recap"></div>
     <pre id="share"></pre>
     <div class="row">
+      <button id="bShare" type="button" hidden>Share</button>
       <button id="bCopy" type="button">Copy result</button>
       <button id="bPrac2" type="button" class="b2">Practice</button>
       <button id="bMenu" type="button" class="b3">Menu</button>
@@ -208,7 +209,8 @@ function numScore(raw){
   if(L<6)sc=Math.max(1,Math.round(L/2));
   else if(L<=100)sc=Math.round(3+27*Math.log(L/6)/Math.log(100/6));
   else sc=Math.min(49,Math.round(30+15*(Math.log10(L)-2)/98));
-  return{name:L>1e6?'10^(10^'+Math.round(Math.log10(L))+')':'10^'+Math.round(L),measure:'your number',score:Math.max(1,sc)};
+  const name=s.match(/^\d{1,15}$/)?(+s).toLocaleString('en-US'):L>1e6?'10^(10^'+Math.round(Math.log10(L))+')':'10^'+Math.round(L);
+  return{name,measure:'your number',score:Math.max(1,sc)};
 }
 
 // ---------- daily ----------
@@ -227,7 +229,12 @@ const isRerun=n=>n>=DAYS;
 const practicePool=()=>[...P.map((p,k)=>p.practice?k:-1).filter(k=>k>=0),...DAILY.slice(0,5*Math.min(Math.max(0,today().ix),DAYS))];
 const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 
+const SITE='https://trilogyiscool.github.io/think-bigger/';
+
 // ---------- analytics (GoatCounter events) ----------
+const slug=t=>t.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,40);
+const missed=new Set();
+function trackMiss(q,ans){const k='miss/'+slug(q)+'/'+slug(ans);if(slug(ans)&&!missed.has(k)){missed.add(k);track(k)}}
 function track(name){try{window.goatcounter&&window.goatcounter.count&&window.goatcounter.count({path:name,title:name,event:true})}catch(e){}}
 
 // ---------- sound ----------
@@ -306,6 +313,7 @@ $('f').addEventListener('submit',e=>{
   const ans=$('a').value.trim();if(!ans)return;
   const p=P[set[i]],v=matchAnswer(p,ans);
   if(!v||v.rej){
+    if(!v)trackMiss(p.q,ans);
     $('msg').textContent=v?v.rej:'NOT IN THE LIST. TRY ANOTHER!';
     const f=$('f');f.classList.remove('shake');void f.offsetWidth;f.classList.add('shake');
     sfx.bad();$('a').select();return;
@@ -323,12 +331,17 @@ function end(){
   $('total').textContent=`${tot}/500`;
   $('blocks').textContent=log.map(x=>block(x.score)).join('');
   $('recap').innerHTML=log.map(x=>{const p=P[x.p];return `<div><p><span class="mint">${esc(p.q)}</span>: ${esc(x.ans)}</p><b>${x.score}</b><p class="dim">Top answer: ${esc(p.top.n)} (${esc(p.top.m)})</p></div>`}).join('');
-  const share=mode==='daily'?`Think Bigger [${fmtDate(dayInfo.d)}] ${tot}/500\n${log.map(x=>block(x.score)).join('')}`:`Think Bigger [practice] ${tot}/500\n${log.map(x=>block(x.score)).join('')}`;
+  const share=(mode==='daily'?`Think Bigger [${fmtDate(dayInfo.d)}] ${tot}/500`:`Think Bigger [practice] ${tot}/500`)+`\n${log.map(x=>block(x.score)).join('')}\n${SITE}`;
   $('share').textContent=share;
   clearInterval(timer);
   const tick=()=>{const n=new Date(),m=new Date(n.getFullYear(),n.getMonth(),n.getDate()+1),s=Math.max(0,Math.floor((m-n)/1000));$('next').textContent='NEXT DAILY IN '+[s/3600,s/60%60,s%60].map(x=>String(Math.floor(x)).padStart(2,'0')).join(':')};
   tick();timer=setInterval(tick,1000);
 }
+$('bShare').hidden=!navigator.share;
+$('bShare').onclick=async()=>{
+  track(mode==='daily'?'share':'share-practice');
+  try{await navigator.share({text:$('share').textContent})}catch(e){}
+};
 $('bCopy').onclick=async()=>{
   track(mode==='daily'?'share':'share-practice');
   try{await navigator.clipboard.writeText($('share').textContent);$('bCopy').textContent='Copied!'}

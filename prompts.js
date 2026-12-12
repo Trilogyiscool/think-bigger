@@ -29,8 +29,26 @@ practice:[
 60|Fusion reactor|~150 million °C|fusion reactor,tokamak,iter,fusion,nuclear fusion,stellarator
 *74|Supernova|~100 billion °C|supernova,exploding star,stellar explosion,hypernova
 78|Newborn neutron star|~1 trillion °C|neutron star,magnetar,pulsar
-*90|Quark-gluon plasma|~5 trillion °C|quark gluon plasma,qgp,lhc,large hadron collider,rhic,particle collider,heavy ion collision,quark soup
-*100|Planck temperature|1.4×10³² K|planck temperature,planck temp,big bang,absolute hot,the big bang`},
+*100|Quark-gluon plasma|~5 trillion °C (filled the early universe)|quark gluon plasma,qgp,lhc,large hadron collider,rhic,particle collider,heavy ion collision,quark soup,big bang,the big bang,early universe
+x|Not a thing|That's a temperature, not a thing! Name something that hot.|planck temperature,planck temp,absolute hot
+2|Hot water|~50 °C|hot spring
+3|Desert sand|~70 °C|desert,sahara,death valley,sand,hot sand,summer,a hot day,heatwave,the beach
+4|Cup of tea|~80 °C|hot chocolate,hot drink,cup of tea
+7|Frying pan|~250 °C|pan,microwave,hair straightener,straightener,curling iron,iron,clothes iron,venus,surface of venus,mercury
+9|Match flame|~1,000 °C|matchstick,cigarette
+17|Charcoal|~1,100 °C|charcoal,embers,coal,hot coals,kiln
+18|Molten glass|~1,500 °C|molten glass,glass furnace,blacksmith forge
+19|Molten iron|~1,540 °C|steel
+21|Rocket exhaust|~3,000 °C|rocket,rocket engine,rocket exhaust,space shuttle,saturn v,thermite
+22|Tungsten filament|~3,000 °C|tungsten,light bulb filament,filament,sunspot
+28|Plasma torch|~10,000+ °C|plasma torch,plasma,arc welder,electric arc
+33|Rigel|~12,000 °C|vega,star,stars
+48|Atomic bomb|tens of millions °C|atom bomb,hiroshima
+55|Black hole accretion disk|millions of °C|accretion disk,black hole,quasar
+60|ITER / tokamak|~150 million °C|jet tokamak,nif,national ignition facility
+100|Quark-gluon plasma (LHC)|~5 trillion °C|cern,start of the universe
+x|Not hot|That's spicy, not hot!|chili,chilli,carolina reaper,ghost pepper,jalapeno,pepper,curry,wasabi,hot sauce
+x|Fictional|Real things only!|hell,mustafar,dragon fire,dragon breath,phoenix`},
 {q:"A tall animal",u:"height",d:`
 *1|Mouse|~5 cm|mouse,rat,hamster,hamster,guinea pig,squirrel
 *3|House cat|~25 cm|cat,kitten,rabbit,bunny
@@ -53,7 +71,25 @@ practice:[
 *68|Giraffe|~5.5 m|giraffe
 76|Paraceratherium|~7 m to the head|paraceratherium,indricotherium
 *88|Brachiosaurus|~12 m|brachiosaurus,giraffatitan,brachiosaur,sauropod,long neck dinosaur,longneck
-*100|Sauroposeidon|~17 m|sauroposeidon`},
+*100|Sauroposeidon|~17 m|sauroposeidon
+2|Rabbit|~40 cm|chicken,duck
+3|Fox|~40 cm|raccoon,badger,penguin,emperor penguin,small dog,chihuahua
+5|Sheep|~1 m|labrador,great dane,lion,tiger,leopard,jaguar,cheetah,panther
+8|Chimpanzee|~1.3 m standing|flamingo,zebra,cow
+14|Hippo|~1.6 m|hippo,hippopotamus
+16|Rhino|~1.8 m|rhino,rhinoceros,okapi,zebu,irish elk
+17|Bison|~2 m|bison,buffalo,yak,ox,bull
+18|Shire horse|~2 m to the ears|donkey,mule,alpaca,baby giraffe
+28|Gigantopithecus|~3 m|gigantopithecus
+38|Iguanodon|~4 m|iguanodon,stegosaurus,triceratops,allosaurus,dinosaur
+42|Spinosaurus|~5 m at the hips|spinosaurus,giganotosaurus
+60|Diplodocus|~5 m+ with neck up|diplodocus
+75|Mamenchisaurus|~11 m with neck up|mamenchisaurus
+80|Brontosaurus|~9 m+ with neck up|brontosaurus,apatosaurus
+88|Giraffatitan|~13 m|argentinosaurus,patagotitan,titanosaur,dreadnoughtus
+92|Supersaurus|~13 m+|supersaurus,seismosaurus
+x|Not on land|Tall land animals only! Whales lie flat.|blue whale,whale,sperm whale,shark,megalodon,squid,octopus
+x|Fictional|Real animals only!|godzilla,king kong,dragon,kaiju,bigfoot,yeti`},
 {q:"A forest",u:"area",d:`
 2|Backyard woods|tiny|garden,backyard,woods,woodland,copse,grove,orchard
 *3|City park|<1 km²|park,city park,central park,hyde park
@@ -75,7 +111,22 @@ practice:[
 72|Canadian boreal forest|~3 million km²|canadian boreal,canadian forest,canada forest
 *85|Amazon rainforest|~5.5 million km²|amazon,amazon rainforest,amazonia,amazon jungle,rainforest,jungle
 *100|Taiga (boreal forest)|~17 million km²|taiga,boreal,boreal forest,siberian taiga,siberian forest,northern forest,snow forest
-x|Fictional|Real forests only. Try again.|hundred acre wood,fangorn,mirkwood,forbidden forest,enchanted forest`},
+x|Fictional|Real forests only. Try again.|hundred acre wood,fangorn,mirkwood,forbidden forest,enchanted forest
+1|Hedge|a few trees|hedge,tree,a tree,few trees
+5|Forest of Dean|~110 km²|forest of dean,thetford forest,kielder forest,kielder
+7|Hoia-Baciu Forest|~3 km²|hoia baciu,aokigahara,suicide forest
+9|Pando|~0.4 km² (one tree)|pando,trembling giant
+10|Sequoia National Park|~1,600 km²|sequoia national park,yosemite
+13|Hoh Rainforest|~95 km²|hoh rainforest,olympic forest,olympic national park
+14|Bavarian Forest|~6,000 km²|bavarian forest,ardennes,vosges
+18|Pine Barrens|~4,400 km²|pine barrens,new jersey pine barrens
+22|Tasmanian wilderness|~15,000 km²|tasmanian wilderness,tasmania
+26|Atlantic Forest|~1M km² originally|atlantic forest,mata atlantica
+35|Southeast Asian rainforest|~2M km² region|southeast asian rainforest,malaysian rainforest,indonesian rainforest
+60|Siberian taiga|~5M km²|siberia
+85|Amazon (whole basin)|~5.5M km²|amazon basin,the amazon,tropical rainforest
+x|Fictional|Real forests only!|endor,kashyyyk,lost woods
+x|Not a forest|That's not a forest!|kelp forest,seaweed`},
 {q:"A moon in the solar system",u:"diameter",f:v=>100*(v/5268)**1.3,d:`
 *12|Deimos|12 km|deimos
 22|Phobos|22 km|phobos
@@ -102,7 +153,14 @@ x|Fictional|Real forests only. Try again.|hundred acre wood,fangorn,mirkwood,for
 *4821|Callisto|4,821 km|callisto
 *5150|Titan|5,150 km|titan
 *5268|Ganymede|5,268 km|ganymede
-x|Planet|That's a planet. Name a moon!|earth,mars,jupiter,saturn,venus,mercury,uranus,neptune,pluto,sun`},
+x|Planet|That's a planet. Name a moon!|earth,mars,jupiter,saturn,venus,mercury,uranus,neptune,pluto,sun
+3474|The Moon|3,474 km|selene,the moon of earth
+1212|Charon|1,212 km|plutos moon
+2706|Triton|2,706 km|neptunes moon
+5150|Titan|5,150 km|saturns moon
+x|Not a moon|That's a dwarf planet!|ceres,eris,makemake,haumea
+x|Not in the solar system|Solar system moons only!|endor,pandora,moon of endor,kepler 1625b i
+x|Not a moon|That's a space station!|death star`},
 {q:"Something heavy",u:"mass",d:`
 *2|Person|~70 kg|person,human,me,man,woman,sumo wrestler
 3|Piano|~400 kg|piano,grand piano,fridge,cow
@@ -142,7 +200,42 @@ x|Planet|That's a planet. Name a moon!|earth,mars,jupiter,saturn,venus,mercury,u
 90|Local Group|~2–3 trillion Suns|local group
 93|Virgo Cluster|~10¹⁵ Suns|virgo cluster,galaxy cluster
 96|Laniakea Supercluster|~10¹⁷ Suns|laniakea,supercluster
-*100|Observable universe|~10⁵³ kg|universe,observable universe,the universe,cosmos,everything in the universe`},
+*100|Observable universe|~10⁵³ kg|universe,observable universe,the universe,cosmos,everything in the universe
+1|Brick|~3 kg|brick,bowling ball,rock,stone,dumbbell,kettlebell,anvil
+2|Fridge|~100 kg|refrigerator,washing machine,sofa,couch,bed
+3|Horse|~500 kg|horse,bear,polar bear,grizzly,lion,tiger,gorilla,motorbike,motorcycle
+4|Giraffe|~1.2 t|giraffe,minivan,pickup truck
+5|Rhino|~2.3 t|rhinoceros
+6|Mammoth|~7 t|mammoth,woolly mammoth,orca,killer whale
+7|Bus|~12 t|double decker,fire truck,cement mixer,dump truck,excavator,digger,bulldozer
+8|Brachiosaurus|~40 t|brachiosaurus,brontosaurus,diplodocus,apatosaurus,sauropod,dinosaur,whale shark,sperm whale
+9|Argentinosaurus|~70 t|argentinosaurus,patagotitan,titanosaur
+10|Locomotive|~100 t|locomotive,train engine,steam engine,crane
+15|ISS|~420 t|iss,international space station,space station
+20|Cruise ship|~200,000 t|icon of the seas,oasis of the seas,symphony of the seas,ocean liner,oil tanker,tanker,seawise giant,container ship
+23|Golden Gate Bridge|~800,000 t|golden gate bridge,bridge,tower bridge,london bridge
+25|Hoover Dam|~6.6 million t|hoover dam,dam,three gorges dam
+26|Great Wall of China|millions of t|great wall,great wall of china
+27|Mountain|~10¹³–10¹⁴ kg|mount kilimanjaro,kilimanjaro,k2,mont blanc,iceberg,glacier,ice shelf
+31|Chicxulub asteroid|~10¹⁵ kg|chicxulub,dinosaur asteroid,dinosaur killer,asteroid that killed the dinosaurs
+32|Atmosphere|~5×10¹⁸ kg|atmosphere,the air,air
+36|Oceans|~1.4×10²¹ kg|ocean,oceans,all the water,pacific,pacific ocean,the sea
+43|Titan|1.3×10²³ kg|titan,ganymede,callisto,io,europa,moons
+44|Mercury|3.3×10²³ kg|mercury
+47|Venus|4.9×10²⁴ kg|venus
+50|Uranus|8.7×10²⁵ kg|uranus,neptune
+57|Brown dwarf|~13–80 Jupiters|brown dwarf
+60|Red dwarf|~0.1–0.5 Suns|red dwarf,proxima centauri,proxima
+61|White dwarf|~0.6 Suns|white dwarf
+65|UY Scuti|~7–10 Suns|uy scuti,stephenson 2 18,vy canis majoris
+67|Rigel|~21 Suns|rigel,vega,polaris,antares
+83|Phoenix A|~100 billion Suns (est.)|phoenix a
+88|Andromeda|~1.5 trillion Suns|andromeda galaxy
+91|IC 1101|~100 trillion Suns|ic 1101,biggest galaxy,alcyoneus
+94|Great Attractor|~10¹⁶ Suns|great attractor
+98|Hercules–Corona Borealis Great Wall|biggest known structure|hercules corona borealis great wall,great wall galaxy,sloan great wall,cosmic web
+x|Fictional|Real things only!|mjolnir,thors hammer,death star,infinity gauntlet,your mom,yo mama,gargantua
+x|Not mass|Pick a physical object!|my homework,my problems,my heart,responsibility,guilt,a heavy heart`},
 {q:"Something fast",u:"speed",d:`
 1|Snail|~0.05 km/h|snail,sloth,turtle,tortoise,slug
 *3|Usain Bolt|~45 km/h|usain bolt,bolt,human,sprinter,runner,me
@@ -173,7 +266,37 @@ x|Planet|That's a planet. Name a moon!|earth,mars,jupiter,saturn,venus,mercury,u
 95|Neutrino|almost light speed|neutrino
 *97|Oh-My-God particle|99.99…% of light|oh my god particle,omg particle,cosmic ray
 *100|Light|~1.08 billion km/h|light,speed of light,photon,laser,lightspeed,light speed,gravitational wave,radio wave
-x|Not real|Real things only. Try again.|warp drive,warp speed,tachyon,hyperspace,the flash,flash,sonic,superman`},
+x|Not real|Real things only. Try again.|warp drive,warp speed,tachyon,hyperspace,the flash,flash,sonic,superman
+1|Turtle|~0.3 km/h|worm
+2|Walking person|~5 km/h|walking,person,running,jogging,chicken,mouse
+3|Bicycle|~25 km/h|bike,bicycle,rabbit,hare,squirrel,cat
+4|Horse|~70 km/h|ostrich,lion,pronghorn,antelope,gazelle
+5|Sailfish|~110 km/h|sailfish,marlin,swordfish,tiger shark
+7|Sports car|~250 km/h|porsche,tesla,mclaren,golden eagle,eagle,hawk
+9|Bugatti Chiron|~490 km/h|bugatti chiron,supercar,tgv,high speed rail,eurostar
+10|Shanghai maglev|~460 km/h|shanghai maglev,hyperloop,tornado,hurricane,wind,storm
+13|Jet plane|~900 km/h|aeroplane,boeing 747,747,jumbo jet,a380
+15|Sound|~1,235 km/h|sound barrier,mach 1,thrustssc,thrust ssc
+18|Fighter jet|~2,400 km/h|f22,f 15,f15,f 35,f35,eurofighter,mig 25,mig
+20|Rifle bullet|~3,000 km/h|sniper bullet,railgun
+30|Hypersonic missile|~mach 10|hypersonic missile,missile,ballistic missile,icbm
+40|Space shuttle|~28,000 km/h|shuttle,orbit,falcon 9,spacex,starship
+42|Moon rocket|~40,000 km/h|apollo 11,artemis,moon rocket,escape velocity
+45|Voyager 1|~61,000 km/h|voyager 2
+53|Juno|~265,000 km/h at Jupiter|juno,juno probe
+59|Solar wind|~1.4 million km/h|solar wind,cme,coronal mass ejection
+61|Comet near the Sun|~2 million km/h|halleys comet,sungrazing comet
+68|Galaxy cluster collision|~3,000 km/s|bullet cluster
+70|Star orbiting Sgr A*|~8,000 km/s|s2,s4716,star orbiting black hole
+75|Pulsar surface|~20% light speed|pulsar,neutron star
+90|Gamma-ray burst jet|99.99% light speed|gamma ray burst,grb
+95|Electron in a collider|99.9999999% light|electron
+96|Cosmic ray|near light speed|cosmic rays,muon
+x|Not a thing|That's space stretching, not a thing moving!|expansion of the universe,cosmic inflation,inflation,the universe expanding
+100|Gravitational wave|speed of light|gravitational waves,gravity,radio waves,radio,x rays,gamma rays
+x|Hypothetical|Real things only!|tachyons
+x|Fictional|Real things only!|quicksilver,millennium falcon,lightspeed travel,road runner,the speed of thought,thought
+x|Not a speed|That's not a speed!|time,internet,5g,wifi,my internet`},
 {q:"A big number",u:"size",num:1,d:`
 *3|A million|10⁶|million,one million,a million
 6|A billion|10⁹|billion
@@ -200,7 +323,28 @@ x|Not real|Real things only. Try again.|warp drive,warp speed,tachyon,hyperspace
 95|Loader's number|from a computer program|loader,loaders number
 98|BIG FOOT|first-order oodle theory|big foot,bigfoot
 *100|Rayo's number|Rayo(10¹⁰⁰)|rayo,rayos number
-x|Infinity|Infinity isn't a number here. Name a real one.|infinity,infinite,aleph,aleph null,aleph 0,omega,infinity plus one,infinity 1,absolute infinity`},
+x|Infinity|Infinity isn't a number here. Name a real one.|infinity,infinite,aleph,aleph null,aleph 0,omega,infinity plus one,infinity 1,absolute infinity
+1|A thousand|10³|a thousand,thousand,1000,one thousand,a hundred,hundred,100
+2|A hundred thousand|10⁵|hundred thousand,a hundred thousand
+4|Ten million|10⁷|ten million,10 million,a hundred million,hundred million
+7|Ten billion|10¹⁰|ten billion,a hundred billion,hundred billion,people on earth,world population
+10|Grains of sand on Earth|~10¹⁹|grains of sand,grains of sand on earth
+12|Stars in the universe|~10²²–10²⁴|stars in the sky
+16|Undecillion|10³⁶|undecillion,duodecillion,tredecillion,quattuordecillion
+17|Novemdecillion|10⁶⁰|novemdecillion,quindecillion,sexdecillion,septendecillion,octodecillion
+22|Eddington number|~10⁸⁰|particles in the universe
+32|Shannon number|~10¹²⁰ chess games|shannon number,chess games,possible chess games,chess positions
+33|Planck volumes in the universe|~10¹⁸⁵|planck volumes
+50|Googolduplex|10^10^googol|googolduplex
+52|Ackermann number A(4,4)|a tower of 2s|ackermann,ackermann function,ackermann number
+55|Busy beaver(6)|more than 10↑↑15|busy beaver,busy beaver 6,bb6
+60|Steinhaus mega|2 in a pentagon|mega,megiston,steinhaus mega
+90|Fish number|beats Graham's|fish number,fishs number
+96|Busy beaver(googol)|uncomputable|busy beaver googol
+100|Rayo(Rayo)|beyond words|rayo rayo,large number garden number
+1|TREE(2)|it's just 3!|tree 2
+1|Pi|3.14159…|pi,eulers number,euler's number,e,golden ratio,phi,tau,square root of 2,sqrt 2,i,imaginary number,seven,7,lucky number,42,69,420,one,1,two,three,ten,10
+x|Not a number|Name an actual number!|aleph one,a lot,lots,many,a big number,biggest number,the biggest number,number,numbers,beyond infinity,to infinity and beyond`},
 {q:"Something old",u:"age",d:`
 *2|A grandparent|~80 years|grandma,grandpa,grandparent,grandmother,grandfather,old person,old man,old lady,my nan
 3|Oldest person ever|122 years|jeanne calment,oldest person,oldest human
@@ -229,7 +373,40 @@ x|Infinity|Infinity isn't a number here. Name a real one.|infinity,infinite,alep
 90|Milky Way|~13.6 billion years|milky way,galaxy,our galaxy
 *91|Oldest stars|~13.5 billion years|oldest star,methuselah star,hd 140283
 97|Cosmic microwave background|~13.8 billion years|cmb,cosmic microwave background
-*100|The universe|13.8 billion years|universe,the universe,big bang,time,cosmos`},
+*100|The universe|13.8 billion years|universe,the universe,big bang,time,cosmos
+1|A dog|~15 years|oldest dog,old dog,dog,cat,my dog,my cat
+2|A parent|~45 years|parent,my parents,dad,mom,mum,my dad,my mom,my mum,teacher,my grandma,granny,my grandpa,queen elizabeth,the queen,old woman,centenarian
+3|Jonathan the tortoise|~190 years|jonathan,giant tortoise
+4|Ming the clam|507 years|ming the clam,ming,quahog,clam,ocean quahog
+5|Roman Empire|~2,000 years|romans,ancient rome,jesus,the bible,ancient greece,greeks
+6|Egyptian pyramids|~4,500 years|pyramids,egypt,ancient egypt,mummy,mummies,sphinx
+7|Writing|~5,200 years|writing,cuneiform,mesopotamia,sumer,sumerians
+8|Methuselah tree|~4,850 years|methuselah
+10|Farming|~12,000 years|farming,agriculture,jericho,ice age,last ice age
+13|Cave paintings|~45,000+ years|cave paintings,lascaux,cave art
+16|Use of fire|~1 million years|fire,use of fire
+17|Stone tools|~3.3 million years|stone tools,lucy,australopithecus,mammoth,mammoths,woolly mammoth
+22|Himalayas|~50 million years|himalayas,mount everest,everest,mountains,alps,rocky mountains,whales
+25|Crocodiles|~95 million years|crocodiles,crocodile,alligator
+27|Grass|~70 million years|grass
+28|Flowers|~130 million years|flowers,ants,bees
+29|Mammals|~200 million years|mammals,atlantic ocean,pangaea,turtles,turtle
+32|Spiders|~380 million years|spiders,amphibians
+33|Coelacanth|~400 million years|coelacanth,horseshoe crab,tuatara,lungfish,insects
+34|Fish|~500 million years|fish
+36|Sponges|~600 million years|sponges,sponge,animals
+53|Stromatolites|~3.5 billion years|stromatolites,fossil,oldest fossil
+56|Oldest rock|~4.0 billion years|acasta gneiss,rocks
+58|Jack Hills zircon|4.4 billion years|oceans,water,water on earth
+66|Solar system|4.57 billion years|jupiter,mars,venus,saturn,planets
+92|Oldest galaxies|~13.5 billion years|oldest galaxy,gn z11,jades gs z14 0,first galaxies,galaxies
+94|First stars|~13.6 billion years|first stars,population iii stars
+99|Hydrogen|~13.8 billion years|hydrogen,helium,atoms,protons,electrons
+100|The universe|13.8 billion years|the big bang
+x|Not real|Real things only!|yoda,gandalf,dumbledore,god,dracula,vampire,elves,the doctor,doctor who,highlander,your mom,your mother
+x|Nothing older|The universe is as old as it gets! Name a real thing.|before the big bang,before time,eternity,forever
+28|Jurassic dinosaurs|~150 million years|brontosaurus,apatosaurus,diplodocus,brachiosaurus,stegosaurus,allosaurus,archaeopteryx,jurassic
+27|Late Cretaceous dinosaurs|~70 million years|triceratops,velociraptor,spinosaurus,ankylosaurus,pterodactyl,pteranodon,mosasaurus,dinosaur bones,fossils`},
 {q:"A deep place on Earth",u:"depth",d:`
 1|Puddle|cm|puddle,bath,bathtub
 *2|Swimming pool|~3 m|pool,swimming pool,deep end
@@ -252,7 +429,32 @@ x|Infinity|Infinity isn't a number here. Name a real one.|infinity,infinite,alep
 *75|Earth's mantle|to ~2,900 km|mantle
 88|Outer core|to ~5,150 km|outer core
 *100|Centre of the Earth|~6,371 km|core,earth core,earths core,inner core,centre of the earth,center of the earth,middle of the earth
-x|Not on Earth|Places on Earth only!|black hole,space,hell,mariana trench on mars`},
+x|Not on Earth|Places on Earth only!|black hole,space,hell,mariana trench on mars
+1|Hole in the garden|~1 m|hole,pit,ditch,grave,six feet under,basement,cellar
+2|Deep end|~5 m|diving pool,pond
+3|Scuba dive|~40 m|scuba,scuba dive,snorkeling,nemo 33,y 40,subway,underground,tube,metro,tunnel,channel tunnel,bunker
+5|Dean's Blue Hole|~200 m|sinkhole,cenote
+6|Free-diving record|~250 m|free dive,freediving,herbert nitsch
+9|Lake Superior|~400 m|lake superior,crater lake,lake,lake tahoe,dead sea,dead sea shore,lowest point on land,death valley
+10|Submarine dive|~500 m|submarine,nuclear submarine,u boat
+11|Bingham Canyon Mine|~1,200 m|bingham canyon,bingham canyon mine,open pit mine,quarry,kimberley big hole,big hole
+13|Krubera Cave|~2,200 m|krubera cave,voronya,caves
+14|Copper Canyon|~1,900 m|copper canyon,colca canyon,cotahuasi,sperm whale dive,whale dive
+15|Bentley Subglacial Trench|−2,540 m|bentley trench,bentley subglacial trench,denman glacier
+22|Abyssal plain|~4,000–6,000 m|abyssal plain,abyssal zone,seabed,bottom of the sea
+24|Mponeng gold mine|~4 km|tautona,coal mine,deepest mine in the world
+25|Oil well|~6,000+ m|oil well,oil rig,deepwater horizon,fracking
+30|Hadal zone|6,000+ m|hadal zone
+34|Java Trench|~7,290 m|java trench,sunda trench,kuril trench,japan trench
+42|Kermadec Trench|~10,000 m|kermadec,kermadec trench,philippine trench
+45|Sirena Deep|~10,800 m|sirena deep
+46|Challenger Deep|~10,935 m|deepest point,deepest part of the ocean,deepest point on earth,bottom of the mariana trench
+54|Sakhalin oil well|~12.3 km|sakhalin,z 44 chayvo,al shaheen,deepest oil well
+62|Moho|~35 km|mohorovicic discontinuity,earths crust,the crust
+70|Asthenosphere|~100–400 km|asthenosphere,lithosphere,magma chamber,magma
+80|Lower mantle|~660–2,900 km|lower mantle
+x|Fictional|Real places only!|the underworld,journey to the center of the earth,hollow earth,moria,the upside down,bikini bottom,atlantis
+x|Not on Earth|Earth only!|mars,europa`},
 {q:"A long river",u:"length",f:v=>100*(v/6650)**1.3,d:`
 *6650|Nile|6,650 km|nile,river nile
 *6400|Amazon|~6,400 km|amazon,amazon river
@@ -290,7 +492,26 @@ x|Not on Earth|Places on Earth only!|black hole,space,hell,mariana trench on mar
 777|Seine|777 km|seine
 507|Hudson|507 km|hudson
 406|Tiber|406 km|tiber
-*346|Thames|346 km|thames`},
+*346|Thames|346 km|thames
+6300|Yangtze|6,300 km|changjiang
+5539|Yenisei|5,539 km|yenisei river
+4909|Mekong|4,909 km|mekong river
+4180|Niger|4,180 km|niger river
+3531|Volga|3,531 km|volga river
+3180|Indus|3,180 km|indus river
+3051|Rio Grande|3,051 km|rio grande river
+2850|Danube|2,850 km|danube river,the danube,blue danube
+2574|Zambezi|2,574 km|zambezi river
+2525|Ganges|2,525 km|ganges river
+2330|Colorado|2,330 km|colorado river,grand canyon river
+2000|Columbia|2,000 km|columbia river,snake river,ohio river,tennessee river,arkansas river
+1233|Rhine|1,233 km|rhine river
+1000|Elbe|~1,000 km|vistula,oder,ebro,tagus,douro,po,rhone,garonne
+354|Severn|354 km|river severn,shannon
+346|Thames|346 km|river thames,the thames
+5|Stream|a few km|stream,creek,brook
+x|Not a river|That's not a river!|amazon rainforest,gulf stream,ocean current,river song,river phoenix
+x|Fictional|Real rivers only!|river styx,styx,the river styx,anduin`},
 {q:"A big country",u:"area",f:v=>100*Math.sqrt(v/17.1),d:`
 *17.1|Russia|17.1M km²|russia,russian federation
 *9.98|Canada|9.98M km²|canada
@@ -337,7 +558,17 @@ x|Not on Earth|Places on Earth only!|black hole,space,hell,mariana trench on mar
 0.0007|Singapore|734 km²|singapore
 0.000002|Monaco|2 km²|monaco
 *0.00000044|Vatican City|0.44 km²|vatican,vatican city,holy see
-x|Not a country|That's not a country. Try again.|antarctica,africa,asia,europe,north america,south america,earth,world,soviet union,ussr,mongol empire,british empire`},
+x|Not a country|That's not a country. Try again.|antarctica,africa,asia,europe,north america,south america,earth,world,soviet union,ussr,mongol empire,british empire
+17.1|Russia|17.1M km²|russland
+9.6|China|9.6M km²|prc,peoples republic of china
+9.5|United States|9.5M km²|the us,the usa,the states
+1.29|Peru|1.29M km²|bolivia
+0.36|Germany|0.36M km²|deutschland
+0.1|South Korea|~0.1M km²|north korea,iceland,cuba
+0.04|Netherlands|~0.04M km²|holland
+0.00000044|Vatican City|0.44 km²|the vatican,smallest country
+x|Not a country|That's a continent!|oceania,the americas
+x|Not a country|Countries only!|the world,the moon,siberia,texas,alaska,california,eu,european union`},
 {q:"A tall building or structure",u:"height",f:v=>100*(v/828)**1.2,d:`
 *828|Burj Khalifa|828 m|burj khalifa,burj,khalifa,burj dubai
 *679|Merdeka 118|679 m|merdeka,merdeka 118
@@ -367,7 +598,17 @@ x|Not a country|That's not a country. Try again.|antarctica,africa,asia,europe,n
 20|Lighthouse|~20 m|lighthouse,windmill,church,castle
 *8|House|~8 m|house,home,bungalow,my house
 x|Not finished|Not built yet. Finished things only!|jeddah tower,kingdom tower
-x|Not a building|Built things only. Try again.|everest,mountain,tree,redwood,giraffe`},
+x|Not a building|Built things only. Try again.|everest,mountain,tree,redwood,giraffe
+5|House|~8 m|shed,tree house
+50|Tower block|~50 m|apartment,flats,block of flats,tower block,skyscraper,building,office building,cathedral
+146|Great Pyramid|146 m (original)|pyramid of giza
+452|Petronas Towers|452 m|petronas twin towers
+541|One World Trade Center|541 m|twin towers
+553|CN Tower|553 m|toronto tower
+601|Makkah Clock Tower|601 m|makkah clock tower,mecca clock tower
+629|KVLY-TV mast|629 m|kvly tv mast
+646|Warsaw Radio Mast (fell 1991)|646 m|warsaw radio mast
+x|Not built|Real built structures only!|tower of babel,barad dur,orthanc,avengers tower,stark tower,beanstalk,space elevator,minas tirith`},
 {q:"A high mountain on Earth",u:"height above sea level",f:v=>100*(v/8849)**1.5,d:`
 *8849|Mount Everest|8,849 m|everest,mount everest,mt everest,sagarmatha,chomolungma
 *8611|K2|8,611 m|k2,k 2,godwin austen
@@ -401,7 +642,14 @@ x|Not a building|Built things only. Try again.|everest,mountain,tree,redwood,gir
 *1345|Ben Nevis|1,345 m|ben nevis
 1085|Snowdon|1,085 m|snowdon,yr wyddfa
 x|Not on Earth|That's on Mars. Earth only!|olympus mons
-x|Not on Earth|Earth only!|maxwell montes,rheasilvia`},
+x|Not on Earth|Earth only!|maxwell montes,rheasilvia
+8611|K2|8,611 m|mount k2
+4884|Puncak Jaya|4,884 m|puncak jaya,carstensz pyramid
+3776|Mount Fuji|3,776 m|fujisan
+2228|Kosciuszko|2,228 m|mount kosciuszko
+1085|Snowdon|1,085 m|scafell pike
+x|Not on Earth|Earth only!|mons huygens
+x|Not one mountain|That's a whole range! Name one peak.|himalayas,the himalayas,alps,the alps,andes,rocky mountains,rockies`},
 {q:"Something tiny",u:"smallness",d:`
 1|Pebble|~1 cm|pebble,coin,pea,ladybug
 *2|Grain of sand|~1 mm|sand,grain of sand,grain of rice,rice,salt,grain of salt
@@ -414,14 +662,33 @@ x|Not on Earth|Earth only!|maxwell montes,rheasilvia`},
 30|Molecule|~0.3 nm|molecule,water molecule
 *35|Atom|~0.1 nm|atom,hydrogen atom
 *55|Atomic nucleus|~10⁻¹⁵ m|nucleus,atomic nucleus
-58|Proton|~0.84 fm|proton,neutron,hadron
-*70|Quark|<10⁻¹⁸ m|quark,up quark,down quark,top quark
-75|Electron|<10⁻²² m (point-like)|electron,lepton
-76|Neutrino|point-like, nearly massless|neutrino
-77|Photon|point-like, massless|photon
-90|String|~Planck length (theoretical)|string,superstring,string theory
-*100|Planck length|1.6×10⁻³⁵ m|planck length,planck scale,planck
-x|Not a thing|Name a real thing!|nothing,zero,0,a point,point,void,vacuum`},
+60|Proton|~0.84 fm|proton,neutron,hadron
+*88|Quark|<10⁻¹⁸ m (point-like)|quark,up quark,down quark,top quark
+*93|Electron|<10⁻²² m (point-like)|electron,lepton
+97|Neutrino|point-like, nearly massless|neutrino
+*100|Photon|point-like, massless|photon
+x|Hypothetical|Not proven to exist! Name a real thing.|string,superstring,string theory,preon,preons,graviton
+x|Not a thing|That's a length, not a thing! Name something that tiny.|planck length,planck scale,planck,planck time,planck volume,quantum foam
+x|Not a thing|Name a real thing!|nothing,zero,0,a point,point,void,vacuum
+1|Pea|~1 cm|marble,button,bean,seed
+2|Flea|~2 mm|louse,lice,poppy seed,sugar
+6|Speck of dust|~0.1 mm|dust particle,grain of pollen,fairyfly,smallest insect,ovum,human egg,paramecium
+12|Red blood cell|~8 µm|white blood cell,neuron,sperm cell
+13|Cell nucleus|~6 µm|nucleus of a cell,cell nucleus,chloroplast
+15|E. coli|~2 µm|germs,microbes,mitochondria,mitochondrion,mycoplasma
+22|COVID virus|~100 nm|covid 19,sars cov 2,influenza,hiv,virus particle
+24|Ribosome|~25 nm|ribosome,ribosomes
+25|Transistor|a few nm|transistor,microchip,chip,nanobot,nanoparticle,prion,protein,proteins,antibody
+28|Buckyball|~1 nm|buckyball,carbon nanotube,nanotube,graphene,nanometer
+32|Water molecule|~0.28 nm|h2o
+35|Hydrogen atom|~0.1 nm|hydrogen,helium atom,carbon atom,electron shell,orbital
+58|Neutron|~10⁻¹⁵ m|neutrons,nucleon
+88|Up quark|point-like|strange quark,charm quark,bottom quark
+92|Muon|point-like|muon,tau
+100|Gluon|point-like, massless|gluon,gluons
+90|Higgs boson|point-like|boson,higgs boson,higgs,w boson,z boson
+x|Not real|Real things only!|ant man,the borrowers,atom ant,smurf,tinkerbell,thumbelina
+x|Not a thing|Name a physical thing!|my brain,your brain,my patience,infinitely small`},
 {q:"A big animal",u:"mass",f:v=>100*(v/190)**0.35,d:`
 *0.00002|Mouse|~20 g|mouse,hamster,rat,gerbil
 0.004|Cat|~4 kg|cat,rabbit
@@ -452,7 +719,18 @@ x|Not a thing|Name a real thing!|nothing,zero,0,a point,point,void,vacuum`},
 *70|Argentinosaurus|~70 t|argentinosaurus,titanosaur,sauropod
 80|Bowhead whale|~80 t|bowhead,bowhead whale,right whale
 *190|Blue whale|up to ~190 t|blue whale
-x|Not real|Real animals only. Try again.|godzilla,kraken,dragon,king kong,leviathan,kaiju,mothra`},
+x|Not real|Real animals only. Try again.|godzilla,kraken,dragon,king kong,leviathan,kaiju,mothra
+0.000000001|Ant|~1 mg|ant,bee,fly,spider,insect,bug,beetle
+0.000003|Hummingbird|~3 g|hummingbird,bird,sparrow,robin
+0.002|Chicken|~2 kg|chicken,duck,pigeon,crow
+0.008|Fox|~8 kg|fox,raccoon,beaver,badger
+0.1|Deer|~100 kg|deer,pig,boar,panda,giant panda,emu
+0.9|Bison|~900 kg|bison,buffalo,yak
+1.5|Walrus|~1.5 t|walrus
+4|Elephant seal|~4 t|elephant seal,southern elephant seal
+5|Basking shark|~5 t|basking shark
+6|Stegosaurus|~5–7 t|stegosaurus,triceratops,ankylosaurus
+17|Apatosaurus|~15–20 t|apatosaurus`},
 {q:"A big star",u:"radius",f:v=>10+90*Math.log10(v)/Math.log10(2150),d:`
 *0.000017|Neutron star|~12 km wide|neutron star,pulsar,magnetar
 0.008|White dwarf|~Earth-sized|white dwarf
@@ -475,7 +753,16 @@ x|Not real|Real animals only. Try again.|godzilla,kraken,dragon,king kong,leviat
 *1420|VY Canis Majoris|~1,420 × Sun|vy canis majoris,vy cma
 1540|WOH G64|~1,540 × Sun|woh g64
 *2150|Stephenson 2-18|~2,150 × Sun|stephenson 2 18,st2 18,stephenson
-x|Not a star|That's not a star. Try again.|earth,jupiter,moon,black hole,galaxy,milky way`},
+x|Not a star|That's not a star. Try again.|earth,jupiter,moon,black hole,galaxy,milky way
+1.2|Alpha Centauri A|1.2 × Sun|alpha centauri a
+1.7|Sirius|1.7 × Sun|sirius a
+2.7|Vega|2.7 × Sun|altair
+200|Deneb|~200 × Sun|deneb
+2150|Stephenson 2-18|~2,150 × Sun|biggest star
+x|Not a star|That's a planet!|saturn,mars,venus,neptune,uranus,mercury
+x|Not a star|That's a galaxy!|andromeda
+x|Not a star|That's a black hole!|ton 618,sagittarius a,sgr a,m87
+x|Fictional|Real stars only!|death star,starkiller base,patrick star`},
 {q:"A body of water",u:"area",f:v=>100*(v/165)**0.35,d:`
 *165|Pacific Ocean|165M km²|pacific,pacific ocean
 *106|Atlantic Ocean|106M km²|atlantic,atlantic ocean
@@ -504,7 +791,16 @@ x|Not a star|That's not a star. Try again.|earth,jupiter,moon,black hole,galaxy,
 0.0315|Lake Baikal|31,500 km²|baikal,lake baikal
 0.0006|Dead Sea|~600 km²|dead sea
 *0.000056|Loch Ness|56 km²|loch ness,lake,loch
-0.0000000004|Swimming pool|~400 m²|pool,swimming pool,pond,puddle,bath`},
+0.0000000004|Swimming pool|~400 m²|pool,swimming pool,pond,puddle,bath
+165|Pacific Ocean|165M km²|the pacific
+106|Atlantic Ocean|106M km²|the atlantic
+3.5|South China Sea|3.5M km²|coral sea
+2.5|Mediterranean|2.5M km²|the med
+0.5|North Sea|~0.4–0.6M km²|persian gulf,gulf
+0.082|Lake Superior|82,000 km²|lake huron
+0.0006|Dead Sea|605 km²|sea of galilee,lake geneva,reservoir
+0.00000001|Swimming pool|~50 m²|bathtub
+x|Not on Earth|Earth only!|europa ocean,enceladus,titan seas,kraken mare`},
 {q:"Something bright",u:"light output",d:`
 *1|Candle|~1 candela|candle,match,lighter,firefly
 2|Torch|a few watts|torch,flashlight,phone light,phone
@@ -531,7 +827,31 @@ x|Not a star|That's not a star. Try again.|earth,jupiter,moon,black hole,galaxy,
 85|TON 618|~10¹⁴ Suns|ton 618,ton618
 88|J0529-4351|~5×10¹⁴ Suns (brightest quasar)|j0529,j0529 4351
 *100|Gamma-ray burst|~10²⁰ Suns, briefly|gamma ray burst,grb,grb 221009a,boat
-x|Not real|Real things only. Try again.|god,heaven,the light`}
+x|Not real|Real things only. Try again.|god,heaven,the light
+1|Match|~1 candle|glow stick,glow worm,fairy lights,christmas lights,phone screen,screen
+2|Phone flashlight|~50 lumens|phone flashlight,desk lamp
+4|Full Moon|brightest night object|moon,full moon,the moon,venus,jupiter,iss,international space station,mars
+5|Fireworks|bright bursts|fireworks,firework,sparkler,flare,magnesium,burning magnesium
+7|Welding arc|very bright|welding,welding arc,arc welder,laser,laser pointer
+9|Searchlight|~1 billion candela|bat signal,flood light,lighthouse beam
+12|Las Vegas Strip|seen from space|las vegas,vegas,times square,new york,city lights,city at night
+16|Fireball meteor|bright flash|meteor,fireball,shooting star,bolide,chelyabinsk meteor
+18|Lightning bolt|~1 billion watts|thunderstorm,thunder
+20|Hydrogen bomb flash|brighter than the Sun briefly|hydrogen bomb,trinity test
+25|NIF laser|500 trillion watts|nif,national ignition facility,most powerful laser,petawatt laser
+31|Alpha Centauri|~1.5 Suns|alpha centauri,proxima centauri,proxima,canopus,star,stars
+38|Arcturus|~170 Suns|arcturus,antares,aldebaran,capella
+40|Polaris|~2,500 Suns|polaris,north star,pole star
+45|UY Scuti|~340,000 Suns|uy scuti,vy canis majoris,stephenson 2 18
+48|Pistol Star|~1.6 million Suns|pistol star,wr 102
+57|Kilonova|~1,000× a nova|kilonova,nova,neutron star merger
+62|Andromeda|~tens of billions of Suns|andromeda,galaxies,whirlpool galaxy
+66|SN 2006gy|~50 billion Suns|sn 2006gy,sn 1006,sn 1987a,pair instability supernova
+70|Active galaxy|trillions of Suns|seyfert galaxy,m87,sagittarius a,black hole
+83|Fast radio burst|huge brief flash|fast radio burst,frb
+100|GRB 221009A (the BOAT)|brightest burst ever seen|brightest of all time,grb 080319b
+x|Fictional|Real things only!|lightsaber,the eye of sauron,the arkenstone,phial of galadriel
+x|Not bright|That's not light!|my future,genius,einstein,a smart person,clever,my brain`}
 ],
 daily:[
 {q:"Something cold",u:"temperature",d:`
@@ -545,10 +865,26 @@ daily:[
 45|Deep space|2.7 K|space,outer space,cosmic microwave background,cmb,deep space,vacuum of space
 *55|Boomerang Nebula|~1 K|boomerang nebula
 *70|Laser-cooled atoms|~microkelvin|laser cooling,laser cooled atoms,optical molasses
-*85|Bose–Einstein condensate|~nanokelvin|bose einstein condensate,bec,bose einstein
-88|Cold Atom Lab (ISS)|~100 nK|cold atom lab
-*100|Coldest lab record|38 picokelvin|coldest lab,38 picokelvin,picokelvin,matter wave lensing,coldest temperature ever
-x|Absolute zero|Absolute zero can't be reached! Name something real.|absolute zero,0 kelvin,zero kelvin,0k`},
+*100|Bose–Einstein condensate|billionths of a degree above absolute zero|bose einstein condensate,bec,bose einstein,cold atom lab,coldest thing,coldest atoms
+x|Not a thing|That's a temperature, not a thing! Name something that cold.|coldest lab,38 picokelvin,picokelvin,coldest temperature ever,coldest temperature,lowest temperature
+x|Absolute zero|Absolute zero can't be reached! Name something real.|absolute zero,0 kelvin,zero kelvin,0k
+1|Cold drink|~4 °C|cold drink,ice water,cold water,iced tea,winter,rain,hail
+4|Blizzard|~−20 °C|blizzard,snowstorm,the arctic,greenland,alaska,canada
+5|Everest summit|~−36 °C|mount everest,everest,summit of everest,k2
+6|Oymyakon|−67.7 °C|yakutsk,coldest town,coldest city
+8|Mars|~−60 °C average|mars,mars at night
+9|Vostok Station|−89.2 °C|vostok station,coldest place on earth
+14|Liquid oxygen|−183 °C|liquid oxygen,lox
+17|Neptune|~−214 °C|saturn,jupiter,titan
+24|Shadowed Moon crater|~−240 °C|moon,the moon,dark side of the moon,lunar crater,eris,kuiper belt,oort cloud
+30|Liquid hydrogen|−253 °C|liquid hydrogen
+38|MRI magnet|~−269 °C|superconductor,superconducting magnet,mri,mri machine,lhc magnets,lhc,james webb,jwst,webb telescope
+42|Superfluid helium|~−271 °C|superfluid,superfluid helium,helium 4
+45|Deep space|~−270 °C|vacuum
+62|Dilution refrigerator|~0.01 K|dilution refrigerator,quantum computer
+x|Impossible|Nothing can be colder than absolute zero! Try the closest thing.|below absolute zero,colder than absolute zero
+x|Not cold|That's not a temperature!|my ex,my exs heart,my heart,ice cold,the cold shoulder,cold war,a cold
+x|Fictional|Real things only!|hoth,elsa,frozen,winterfell,the wall,white walkers,mr freeze,sub zero,iceman`},
 {q:"A big city",u:"population",f:v=>100*(v/42)**0.5,d:`
 *42|Jakarta|~42 million (UN 2025)|jakarta
 37|Dhaka|~37 million|dhaka
@@ -588,7 +924,18 @@ x|Absolute zero|Absolute zero can't be reached! Name something real.|absolute ze
 *1|Small city|~1 million|city,small city
 *0.0008|Vatican City|~800 people|vatican,vatican city
 x|Not a city|That's a country! Name a city.|china,india,usa,japan,russia,brazil,indonesia
-x|Fictional|Real cities only!|gotham,metropolis,atlantis,el dorado,springfield,zion`},
+x|Fictional|Real cities only!|gotham,metropolis,atlantis,el dorado,springfield,zion
+37|Tokyo|~33–37 million|greater tokyo,tokyo yokohama
+22|São Paulo|~22 million|cdmx
+19|New York City|~19 million (metro)|big apple,manhattan,osaka
+18|Karachi|~18 million|chongqing
+11|Paris|~11 million|lima,bogota,tehran
+8.8|Chicago|~9 million (metro)|houston,dallas
+5|Sydney|~5 million|melbourne,barcelona
+1|Smaller city|~1 million|dublin,amsterdam,san francisco,edinburgh,glasgow,manchester,birmingham
+0.01|Town|~10,000|town,village,my town,my city,hometown
+x|Fictional|Real cities only!|coruscant,bikini bottom,minas tirith,wakanda
+x|Not a city|That's a country!|uk,england`},
 {q:"A big island",u:"area",f:v=>100*(v/2.166)**0.5,d:`
 *2.166|Greenland|2.17M km²|greenland
 *0.786|New Guinea|786,000 km²|new guinea,papua
@@ -619,7 +966,16 @@ x|Fictional|Real cities only!|gotham,metropolis,atlantis,el dorado,springfield,z
 *0.000059|Manhattan|59 km²|manhattan
 0.00000009|Alcatraz|0.09 km²|alcatraz
 x|Continent|That's a continent! Name an island.|australia,antarctica,africa,eurasia,europe,asia,america
-x|Fictional|Real islands only!|atlantis,skull island,jurassic park,isla nublar,neverland,themyscira`},
+x|Fictional|Real islands only!|atlantis,skull island,jurassic park,isla nublar,neverland,themyscira
+0.786|New Guinea|786,000 km²|papua new guinea
+0.217|Victoria Island|217,000 km²|ellesmere island
+0.110|Cuba|110,000 km²|luzon
+0.084|Ireland|84,000 km²|hokkaido,sakhalin
+0.068|Tasmania|68,000 km²|taiwan
+0.011|Hawaii (Big Island)|10,400 km²|cyprus,puerto rico,sardinia,corsica,crete
+0.0016|Isle of Man|572 km²|isle of wight,singapore,malta,bali
+0.0000001|Tiny island|a few m²|desert island,my island,rock
+x|Fictional|Real islands only!|treasure island,avalon,lost island`},
 {q:"A tall tree",u:"height",f:v=>100*(v/116)**1.5,d:`
 *116|Hyperion (coast redwood)|116 m|hyperion,coast redwood,redwood,tallest tree
 100.8|Centurion (mountain ash)|100.8 m|centurion,mountain ash,eucalyptus regnans,eucalyptus
@@ -638,7 +994,17 @@ x|Fictional|Real islands only!|atlantis,skull island,jurassic park,isla nublar,n
 3|Christmas tree|~2–3 m|christmas tree
 *0.3|Bonsai|~30 cm|bonsai
 x|Not a tree|Bamboo is a grass! Trees only.|bamboo
-x|Fictional|Real trees only!|world tree,yggdrasil,whomping willow,great deku tree,hometree,treebeard`},
+x|Fictional|Real trees only!|world tree,yggdrasil,whomping willow,great deku tree,hometree,treebeard
+100|Coast redwood|~100 m|sequoia sempervirens,california redwood
+94.9|Giant sequoia|~95 m|sequoiadendron
+100.8|Menara|100.8 m|shorea
+80|Giant kauri / big pines|~50–80 m|sugar pine,ponderosa pine
+40|Oak|~40 m|chestnut,elm,sycamore
+45|Baobab|~25 m (but fat)|banyan,cedar,cypress,yew,larch
+50|Kapok|~70 m|kapok,ceiba,teak,mahogany
+0.5|Bonsai|~50 cm|bush,shrub
+x|Not a tree|That's a grass, not a tree!|banana tree,banana plant
+x|Fictional|Real trees only!|ent,groot,the giving tree,tree of life,home tree`},
 {q:"A big explosion",u:"energy",d:`
 *1|Firework|~kilojoules|firework,firecracker,party popper,balloon,popcorn
 3|Grenade|~MJ|grenade
@@ -658,7 +1024,28 @@ x|Fictional|Real trees only!|world tree,yggdrasil,whomping willow,great deku tre
 *92|Gamma-ray burst|~10⁴⁴–10⁴⁷ J|gamma ray burst,grb
 *100|Black hole merger (GW150914)|~5×10⁴⁷ J|black hole merger,black hole collision,gw150914,gravitational wave,merging black holes,colliding black holes
 x|Big Bang|The Big Bang wasn't an explosion! Try again.|big bang
-x|Fictional|Real explosions only!|death star,alderaan,krypton,thanos snap`},
+x|Fictional|Real explosions only!|death star,alderaan,krypton,thanos snap
+1|Balloon pop|tiny|popping balloon,cracker,fart
+2|Firecracker|~1 g of powder|banger,sparkler,fireworks
+4|Car bomb|~100s kg TNT|car bomb,gas explosion,gas tank,propane tank,car explosion,bomb,explosion
+8|MOAB|~11 t TNT|moab,mother of all bombs,grand slam,bunker buster,father of all bombs,foab
+20|Texas City disaster|~3 kt|texas city,port chicago
+21|Minor Scale test|~4 kt|minor scale,biggest non nuclear explosion
+30|Trinity test|~20 kt|trinity,trinity test,first atomic bomb
+41|Castle Bravo|15 Mt|castle bravo,thermonuclear bomb,ivy mike
+35|Chelyabinsk meteor|~500 kt|chelyabinsk,chelyabinsk meteor,meteor,meteorite
+43|Mount St. Helens|~24 Mt|mount st helens,st helens,volcano,volcanic eruption,eruption,pinatubo,hunga tonga,vesuvius
+62|Asteroid impact|huge|meteor impact
+68|Theia impact|formed the Moon|theia,theia impact,moon forming impact,giant impact
+70|Solar flare (X-class)|~10²⁵ J|x class flare,carrington event
+80|Nova|~10³⁸ J|nova,classical nova
+84|Kilonova|neutron star merger|kilonova,neutron star merger,gw170817
+78|Magnetar flare|~10³⁹ J|magnetar,magnetar flare,sgr 1806 20
+90|Superluminous supernova|~10⁴⁵ J|superluminous supernova,pair instability supernova,sn 2006gy
+100|Ophiuchus cluster explosion|enormous|quasar,ms 0735,ophiuchus explosion,biggest explosion,ophiuchus supercluster explosion
+100|GW190521|8 Suns' energy as gravitational waves|gw190521
+x|Not an explosion|The Big Bang wasn't an explosion! Space itself expanded. Try another.|the big bang
+x|Fictional|Real explosions only!|the snap,big bang theory`},
 {q:"A big galaxy",u:"width",f:v=>10+90*Math.log10(v/1000)/Math.log10(23000),d:`
 *23000000|Porphyrion|~23 million ly (with jets)|porphyrion
 16000000|Alcyoneus|~16 million ly (with lobes)|alcyoneus
@@ -675,7 +1062,17 @@ x|Fictional|Real explosions only!|death star,alderaan,krypton,thanos snap`},
 *10000|Sagittarius Dwarf|~10,000 ly|sagittarius dwarf
 3000|Dwarf galaxy|~3,000 ly|dwarf galaxy
 *220|Segue 2|~220 ly|segue 2
-x|Not a galaxy|That's not a galaxy! Try again.|universe,solar system,nebula,orion nebula,star,sun,black hole,laniakea,supercluster`},
+x|Not a galaxy|That's not a galaxy! Try again.|universe,solar system,nebula,orion nebula,star,sun,black hole,laniakea,supercluster
+100000|Milky Way|~100,000 ly|the milky way
+32000|Large Magellanic Cloud|~32,000 ly|magellanic clouds
+76000|Whirlpool Galaxy|~76,000 ly|whirlpool galaxy
+50000|Sombrero Galaxy|~50,000 ly|sombrero galaxy
+2000|Dwarf galaxy|~2,000 ly|canis major dwarf
+170000|Pinwheel Galaxy|~170,000 ly|pinwheel,pinwheel galaxy,m101
+522000|NGC 6872|~522,000 ly|ngc 6872,condor galaxy
+x|Not a galaxy|That's a cluster of galaxies!|virgo cluster,local group,coma cluster
+x|Not a galaxy|That's a nebula!|crab nebula,pillars of creation,carina nebula
+x|Fictional|Real galaxies only!|a galaxy far far away,pegasus galaxy`},
 {q:"A big dog breed",u:"weight",f:v=>100*(v/155)**0.7,d:`
 *155|Zorba (record English Mastiff)|155.6 kg|zorba
 *100|English Mastiff|~100 kg|mastiff,english mastiff,tibetan mastiff,bullmastiff
@@ -693,7 +1090,16 @@ x|Not a galaxy|That's not a galaxy! Try again.|universe,solar system,nebula,orio
 *10|Beagle|~10 kg|beagle,shiba,shiba inu
 8|Pug|~8 kg|pug,dachshund,sausage dog,french bulldog,frenchie,jack russell
 *2|Chihuahua|~2 kg|chihuahua,yorkie,yorkshire terrier,pomeranian,maltese,toy poodle
-x|Not a dog breed|Domestic dog breeds only!|wolf,fox,hyena,coyote,dingo,clifford,cerberus,dog`},
+x|Not a dog breed|Domestic dog breeds only!|wolf,fox,hyena,coyote,dingo,clifford,cerberus,dog
+90|Great Dane|~70–90 kg|zeus
+80|Newfoundland|~70 kg|newfie
+65|Kangal|~60 kg|kangal,anatolian shepherd,caucasian shepherd,boerboel
+50|Rottweiler|~50 kg|great pyrenees,alaskan malamute
+35|German Shepherd|~35 kg|siberian husky
+25|Border Collie|~20 kg|staffie,greyhound,standard poodle
+3|Chihuahua|~2 kg|shih tzu,teacup dog
+x|Not a breed|That's a wild animal!|dire wolf,jackal
+x|Fictional|Real breeds only!|fluffy,snoopy,pluto,goofy`},
 {q:"A long bridge",u:"length",f:v=>100*(v/164.8)**0.5,d:`
 *164.8|Danyang–Kunshan Grand Bridge|164.8 km|danyang kunshan,danyang,danyang kunshan grand bridge
 157.3|Changhua–Kaohsiung Viaduct|157.3 km|changhua kaohsiung
@@ -711,7 +1117,18 @@ x|Not a dog breed|Domestic dog breeds only!|wolf,fox,hyena,coyote,dingo,clifford
 0.05|Rialto Bridge|48 m|rialto
 *0.01|Footbridge|~10 m|footbridge,bridge,small bridge,plank
 x|Not a bridge|That's a tunnel! Bridges only.|channel tunnel,chunnel,tunnel
-x|Fictional|Real bridges only!|bifrost,rainbow bridge,bridge of khazad dum`},
+x|Fictional|Real bridges only!|bifrost,rainbow bridge,bridge of khazad dum
+164.8|Danyang–Kunshan Grand Bridge|164.8 km|longest bridge
+38.4|Lake Pontchartrain Causeway|38.4 km|causeway
+36|Hangzhou Bay Bridge|36 km|hangzhou bay bridge
+17|Vasco da Gama Bridge|17 km|vasco da gama
+12.9|Confederation Bridge|12.9 km|confederation bridge
+3.9|Akashi Kaikyō Bridge|3.9 km|akashi kaikyo,akashi bridge
+2.4|Millau Viaduct|2.5 km|forth bridge,humber bridge
+0.244|Tower Bridge|244 m|ponte vecchio,rialto bridge,charles bridge
+0.005|Footbridge|a few m|rope bridge,drawbridge
+x|Not a bridge|That's a tunnel!|gotthard
+x|Fictional|Real bridges only!|bridge to terabithia`},
 {q:"A heavy element",u:"atomic number",f:v=>100*(v/118)**1.5,d:`
 *1|Hydrogen|1|hydrogen
 2|Helium|2|helium
@@ -754,7 +1171,25 @@ x|Fictional|Real bridges only!|bifrost,rainbow bridge,bridge of khazad dum`},
 117|Tennessine|117|tennessine
 *118|Oganesson|118|oganesson,element 118,ununoctium
 x|Fictional|Real elements only!|vibranium,adamantium,kryptonite,unobtanium,mithril,element 115 from call of duty,element zero
-x|Not an element|That's not an element! Try again.|water,salt,bronze,brass,neutronium,uranium 235`},
+x|Not an element|That's not an element! Try again.|water,salt,bronze,brass,neutronium,uranium 235
+92|Uranium|92|u
+94|Plutonium|94|pu
+82|Lead|82|pb
+79|Gold|79|au
+80|Mercury|80|hg
+77|Iridium|77|iridium
+95|Americium|95|americium
+98|Californium|98|californium
+100|Fermium|100|fermium
+101|Mendelevium|101|nobelium,lawrencium
+104|Rutherfordium|104|rutherfordium,dubnium,bohrium,hassium
+109|Meitnerium|109|meitnerium,darmstadtium
+112|Copernicium|112|copernicium
+47|Silver|47|ag
+26|Iron|26|fe,cobalt
+6|Carbon|6|beryllium,boron
+x|Not an element|That's a compound or alloy!|granite,titanium dioxide
+x|Fictional|Real elements only!|unobtainium,element 115 conspiracy,element x`},
 {q:"A big wave",u:"height",d:`
 *1|Ripple|cm|ripple,splash,puddle
 *3|Wave pool|~2 m|wave pool
@@ -766,7 +1201,20 @@ x|Not an element|That's not an element! Try again.|water,salt,bronze,brass,neutr
 42|Tōhoku tsunami (2011)|~40 m run-up|tohoku,japan tsunami,2011 tsunami,fukushima
 *90|Lituya Bay megatsunami (1958)|524 m run-up|lituya bay,lituya,megatsunami
 *100|Chicxulub impact tsunami|~1.5 km|chicxulub,chicxulub tsunami,dinosaur tsunami,asteroid tsunami
-x|Not a water wave|Water waves only!|sound wave,radio wave,microwave,mexican wave,heat wave,gravitational wave,new wave`},
+x|Not a water wave|Water waves only!|sound wave,radio wave,microwave,mexican wave,heat wave,gravitational wave,new wave
+2|Boat wake|~1 m|boat wake,wake,bath wave,cannonball
+8|Storm surf|~5 m|storm,swell
+15|Big wave surfing|~15–20 m|surfing wave
+22|Tsunami (typical)|~10 m|tidal wave
+30|Rogue wave|~25 m|monster wave
+36|Hurricane wave|~30 m|hurricane wave,typhoon wave
+38|Krakatoa tsunami (1883)|~30–40 m|krakatoa,krakatoa tsunami
+30|Storegga Slide tsunami|~20 m (prehistoric)|storegga,storegga slide
+50|Lake Vajont (1963)|~250 m|vajont,vajont dam
+55|Hunga Tonga tsunami|~90 m locally|hunga tonga,tonga
+60|Taan Fjord (2015)|193 m|taan fjord
+65|Greenland fjord (2023)|~200 m (seiche)|dickson fjord,greenland tsunami
+x|Not a water wave|That's not an ocean wave!|wave hello`},
 {q:"A long word",u:"letters",d:`
 *2|Cat|3 letters|cat,dog,hi
 10|Elephant|8 letters|elephant,beautiful
@@ -780,7 +1228,16 @@ x|Not a water wave|Water waves only!|sound wave,radio wave,microwave,mexican wav
 *55|Taumata… (New Zealand hill)|85 letters|taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu,taumata,taumatawhakatangihanga
 65|Lopado…pterygon (Aristophanes dish)|171 letters|lopadotemachoselachogaleokranioleipsanodrimhypotrimmatosilphioparaomelitokatakechymenokichlepikossyphophattoperisteralektryonoptekephalliokigklopeleiolagoiosiraiobaphetraganopterygon,lopadotemacho
 *100|Titin (full chemical name)|189,819 letters|titin,methionylthreonylthreonylglutaminylarginyl,methionylthreonylthreonyl,connectin
-x|Made up|Real words only!|aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,asdfghjkl,qwertyuiop,longword`},
+x|Made up|Real words only!|aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,asdfghjkl,qwertyuiop,longword
+7|Cheese|6 letters|cheese,banana,orange,purple
+10|Computer|8 letters|dinosaur,computer
+15|Encyclopedia|12 letters|encyclopedia,extraordinary,understanding,communication
+17|Uncopyrightable|15 letters|uncopyrightable,dermatoglyphics,misunderstanding
+23|Honorificabilitudinitatibus|27 letters|honorificabilitudinitatibus
+30|Hippopotomonstrosesquippedaliophobia|36 letters|hippopotomonstrosesquippedaliophobia,fear of long words
+25|Pseudopseudohypoparathyroidism|30 letters|pseudopseudohypoparathyroidism
+100|Titin (full chemical name)|189,819 letters|methionyl
+x|Not a word|Real words only!|keyboard smash,aaaaaa`},
 {q:"A big ship",u:"length",f:v=>100*(v/488)**1.2,d:`
 *488|Prelude FLNG|488 m|prelude,prelude flng
 *458|Seawise Giant|458 m|seawise giant,knock nevis,jahre viking,supertanker,oil tanker,tanker
@@ -796,7 +1253,16 @@ x|Made up|Real words only!|aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,asdfghjkl,qw
 85|Cutty Sark|85 m|cutty sark
 *30|Mayflower|~30 m|mayflower,pirate ship,galleon,viking ship,longship
 *5|Rowing boat|~5 m|rowboat,rowing boat,canoe,kayak,dinghy,boat,raft
-x|Fictional|Real ships only!|black pearl,millennium falcon,going merry,thousand sunny,flying dutchman,star destroyer,uss enterprise`},
+x|Fictional|Real ships only!|black pearl,millennium falcon,going merry,thousand sunny,flying dutchman,star destroyer,uss enterprise
+400|Ever Given|400 m|msc irina
+365|Icon of the Seas|365 m|oasis of the seas
+337|USS Gerald R. Ford|337 m|uss gerald ford
+345|Queen Mary 2|345 m|qm2,ocean liner
+263|Yamato|263 m|uss missouri,iowa class
+180|Azzam (superyacht)|180 m|azzam,yacht,superyacht
+150|Ferry|~150 m|ferry,cross channel ferry
+30|Mayflower|~30 m|santa maria
+x|Fictional|Real ships only!|enterprise,ark,noahs ark`},
 {q:"A big desert",u:"area",f:v=>100*(v/14.2)**0.5,d:`
 *14.2|Antarctic Desert|14.2M km²|antarctica,antarctic,antarctic desert,polar desert
 13.9|Arctic Desert|13.9M km²|arctic,arctic desert
@@ -818,7 +1284,13 @@ x|Fictional|Real ships only!|black pearl,millennium falcon,going merry,thousand 
 *0.047|Mojave|47,000 km²|mojave,death valley,las vegas
 0.0007|White Sands|700 km²|white sands
 *0.0000001|Sandpit|~10 m²|sandbox,sandpit,beach,sand pit
-x|Fictional|Real deserts only!|tatooine,arrakis,dune,jakku`},
+x|Fictional|Real deserts only!|tatooine,arrakis,dune,jakku
+0.5|Great Basin|0.5M km²|chihuahuan desert
+0.32|Sonoran Desert|0.31M km²|sonoran desert,mojave desert
+0.34|Great Victoria Desert|0.35M km²|the outback,great sandy desert,gibson
+0.2|Thar Desert|0.2M km²|thar desert,great indian desert
+0.081|Namib|0.08M km²|namib desert
+x|Fictional|Real deserts only!|desert of the real`},
 {q:"A long snake",u:"length",f:v=>100*(v/13)**1.2,d:`
 *13|Titanoboa (extinct)|~13 m|titanoboa
 12|Vasuki indicus (extinct)|~11–15 m (estimate)|vasuki,vasuki indicus
@@ -835,7 +1307,15 @@ x|Fictional|Real deserts only!|tatooine,arrakis,dune,jakku`},
 1|Adder|~1 m|adder,viper
 *0.1|Barbados threadsnake|~10 cm|threadsnake,barbados threadsnake,worm snake
 x|Not a snake|That's not a snake! Try again.|eel,worm,lizard,slow worm,legless lizard,glass lizard
-x|Fictional|Real snakes only!|basilisk,jormungandr,nagini,kaa,world serpent,quetzalcoatl`},
+x|Fictional|Real snakes only!|basilisk,jormungandr,nagini,kaa,world serpent,quetzalcoatl
+7.67|Medusa (reticulated python)|~7.6 m (record)|medusa
+5|Burmese python|~5 m|indian python
+4.5|Black mamba|~4.5 m|green mamba
+2|Rattlesnake|~2 m|rattler,cottonmouth,copperhead
+1.5|Corn snake|~1.5 m|milk snake,king snake
+0.1|Barbados threadsnake|~10 cm|smallest snake
+x|Not a snake|That's a lizard!|komodo dragon
+x|Not a snake|That's a fish!|moray eel,electric eel`},
 {q:"A big plane",u:"wingspan",f:v=>100*(v/117)**1.2,d:`
 *117|Stratolaunch Roc|117 m|stratolaunch,roc
 *97.5|Hughes H-4 Spruce Goose|97.5 m|spruce goose,hughes h 4,h 4 hercules
@@ -852,7 +1332,15 @@ x|Fictional|Real snakes only!|basilisk,jormungandr,nagini,kaa,world serpent,quet
 *12.3|Wright Flyer|12.3 m|wright flyer,wright brothers
 11|Cessna 172|11 m|cessna,cessna 172,small plane
 *0.2|Paper plane|~20 cm|paper plane,paper airplane
-x|Not a plane|Fixed-wing aircraft only!|airship,blimp,hindenburg,zeppelin,helicopter,rocket,space shuttle,hot air balloon`},
+x|Not a plane|Fixed-wing aircraft only!|airship,blimp,hindenburg,zeppelin,helicopter,rocket,space shuttle,hot air balloon
+117|Stratolaunch Roc|117 m|stratolaunch roc
+68|C-5 Galaxy|67.9 m|c5
+60|Boeing 787|60 m|787,dreamliner,a350,airbus a350,a340,a330
+40|Lockheed C-130|40 m|c 130,hercules,c 17
+14|Fighter jet|~14 m|sr 71
+52.4|B-2 Spirit|52.4 m|b 2,stealth bomber
+12|Wright Flyer|12.3 m|glider
+x|Fictional|Real planes only!|air force one movie,helicarrier,quinjet`},
 {q:"A populous country",u:"population",f:v=>100*(v/1440)**0.5,d:`
 *1440|India|~1.44 billion|india
 *1410|China|~1.41 billion|china
@@ -886,7 +1374,14 @@ x|Not a plane|Fixed-wing aircraft only!|airship,blimp,hindenburg,zeppelin,helico
 5.3|New Zealand|~5.3 million|new zealand,nz,ireland,norway
 *0.38|Iceland|~380,000|iceland
 *0.0008|Vatican City|~800|vatican,vatican city
-x|Not a country|That's not a country! Try again.|earth,world,asia,africa,europe,eu,european union,london,tokyo,ussr,soviet union`},
+x|Not a country|That's not a country! Try again.|earth,world,asia,africa,europe,eu,european union,london,tokyo,ussr,soviet union
+1440|India|~1.44 billion|bharat
+1410|China|~1.41 billion|prc
+57|England|~57 million|england,south africa,colombia
+40|Canada|~41 million|poland,ukraine
+5|Ireland|~5 million|denmark,finland,scotland,singapore
+0.0008|Vatican City|~800|monaco,tuvalu,nauru
+x|Not a country|That's a continent!|north america,south america`},
 {q:"A big crater",u:"width",f:v=>100*(v/3300)**0.5,d:`
 *3300|Utopia Planitia (Mars)|~3,300 km|utopia planitia,utopia
 *2500|South Pole–Aitken basin (Moon)|~2,500 km|south pole aitken,aitken,aitken basin
@@ -904,7 +1399,17 @@ x|Not a country|That's not a country! Try again.|earth,world,asia,africa,europe,
 *1.2|Meteor Crater (Arizona)|1.2 km|meteor crater,barringer,arizona crater
 *0.001|Pothole|~1 m|pothole,hole
 x|Not a crater|That's a canyon! Craters only.|grand canyon,valles marineris
-x|Not a crater|That's a volcano! Craters only.|olympus mons,volcano`},
+x|Not a crater|That's a volcano! Craters only.|olympus mons,volcano
+2500|South Pole–Aitken basin|~2,500 km|moon crater
+1100|Mare Imbrium|~1,100 km|sea of tranquility,mare tranquillitatis
+500|Rheasilvia (Vesta)|505 km|vesta crater
+180|Chicxulub|~180 km|yucatan crater
+100|Popigai|100 km|manicouagan,sudbury
+86|Tycho|86 km|copernicus crater,moon
+1.2|Meteor Crater|1.2 km|barringer crater
+0.07|Darvaza gas crater|~70 m|darvaza,door to hell,gates of hell
+0.01|Bomb crater|~10 m|bomb crater,crater
+x|Not a crater|That's a volcanic caldera!|yellowstone,crater lake,toba,ngorongoro`},
 {q:"A big cat",u:"weight",f:v=>100*(v/418)**0.8,d:`
 *418|Liger (Hercules)|~418 kg|liger,hercules the liger,hercules
 *400|Smilodon populator (extinct)|~400 kg|smilodon,sabertooth,saber tooth tiger,sabre tooth,sabretooth tiger
@@ -921,7 +1426,14 @@ x|Not a crater|That's a volcano! Craters only.|olympus mons,volcano`},
 16|Caracal|~16 kg|caracal,serval,bobcat,ocelot
 8|Maine Coon|~8 kg|maine coon,savannah cat
 *4.5|House cat|~4.5 kg|cat,house cat,tabby,siamese,persian,kitten
-x|Fictional|Real cats only!|garfield,simba,mufasa,scar,tigger,tony the tiger,cheshire cat,aslan,shere khan,hobbes,puss in boots`},
+x|Fictional|Real cats only!|garfield,simba,mufasa,scar,tigger,tony the tiger,cheshire cat,aslan,shere khan,hobbes,puss in boots
+400|Smilodon populator|~400 kg (extinct)|saber tooth,sabertooth tiger
+225|Lion|~190–250 kg|african lion
+70|Cougar|~70 kg|clouded leopard
+8|Maine Coon|~8 kg|ragdoll,norwegian forest cat
+4|House cat|~4 kg|sphynx
+2|Rusty-spotted cat|~1.5 kg|rusty spotted cat,black footed cat
+x|Fictional|Real cats only!|thundercats,catdog,nyan cat`},
 {q:"A tall waterfall",u:"height",f:v=>100*(v/3505)**0.5,d:`
 *3505|Denmark Strait cataract (underwater)|~3,500 m|denmark strait,underwater waterfall,denmark strait cataract
 *979|Angel Falls|979 m|angel falls,kerepakupai meru,salto angel
@@ -935,7 +1447,14 @@ x|Fictional|Real cats only!|garfield,simba,mufasa,scar,tigger,tony the tiger,che
 32|Gullfoss|32 m|gullfoss
 *2|Garden waterfall|~1–2 m|waterfall,fountain,stream,garden waterfall,tap
 x|Not a waterfall|That's a dam! Waterfalls only.|hoover dam,three gorges,dam
-x|Fictional|Real waterfalls only!|reichenbach,paradise falls,wakanda falls`},
+x|Fictional|Real waterfalls only!|reichenbach,paradise falls,wakanda falls
+948|Tugela Falls|948 m|tugela falls
+896|Tres Hermanas|~900 m|tres hermanas
+900|Olo'upena Falls|900 m|oloupena,olo upena
+580|Sutherland Falls|580 m|sutherland falls
+226|Kaieteur Falls|226 m|kaieteur
+82|Iguazu Falls|82 m|iguazu falls
+x|Fictional|Real waterfalls only!|reichenbach fictional`},
 {q:"A big stadium",u:"capacity",f:v=>100*(v/150000)**1.3,d:`
 *150000|Circus Maximus (ancient Rome)|~150,000|circus maximus
 *132000|Narendra Modi Stadium|132,000|narendra modi,motera,narendra modi stadium
@@ -956,7 +1475,20 @@ x|Fictional|Real waterfalls only!|reichenbach,paradise falls,wakanda falls`},
 *50000|Colosseum|~50,000|colosseum,coliseum
 *10000|Local stadium|~10,000|stadium,arena
 *500|School gym|~500|gym,school gym,sports hall
-x|Not a stadium|That's a racetrack! Stadiums only.|indianapolis motor speedway,indy,speedway,racetrack`},
+x|Not a stadium|That's a racetrack! Stadiums only.|indianapolis motor speedway,indy,speedway,racetrack
+114000|Rungrado May Day Stadium|~114,000|may 1st stadium
+107600|Michigan Stadium|107,600|the big house
+106572|Beaver Stadium|106,572|kyle field,neyland
+99354|Camp Nou|99,354|spotify camp nou,barcelona stadium
+94736|FNB Stadium|94,736|fnb stadium
+80000|Stade de France|80,000|stade de france,croke park
+74000|Old Trafford|74,000|santiago bernabeu,bernabeu,san siro
+61000|Anfield|~61,000|anfield,tottenham stadium,etihad
+50000|Colosseum (ancient)|~50,000|the colosseum,roman colosseum
+80000|AT&T Stadium|~80,000 (100k+ events)|att stadium,cowboys stadium,metlife stadium,sofi,sofi stadium
+5000|Local ground|~5,000|football stadium,local stadium,school field
+x|Not a stadium|That's a race track, counted differently!|indy 500,nurburgring,silverstone
+x|Fictional|Real stadiums only!|quidditch world cup,hunger games arena`},
 {q:"A big telescope",u:"size",d:`
 *1|Binoculars|~5 cm|binoculars,telescope,backyard telescope,magnifying glass,spyglass
 *10|Hubble|2.4 m mirror|hubble,hubble space telescope
@@ -970,7 +1502,19 @@ x|Not a stadium|That's a racetrack! Stadiums only.|indianapolis motor speedway,i
 70|Square Kilometre Array|~150 km (being built)|ska,square kilometre array,square kilometer array
 *80|Event Horizon Telescope|Earth-sized|event horizon telescope,eht
 *100|RadioAstron|~350,000 km baseline|radioastron,spektr r
-x|Not built yet|Not finished yet! Built telescopes only.|elt,extremely large telescope,thirty meter telescope,tmt`},
+x|Not built yet|Not finished yet! Built telescopes only.|elt,extremely large telescope,thirty meter telescope,tmt
+2|Backyard telescope|~20 cm|my telescope,amateur telescope,newtonian
+1|Galileo's telescope|~4 cm|galileo,galileos telescope
+6|Yerkes refractor|1 m|yerkes,biggest refractor
+10|Mount Wilson 100-inch|2.5 m|mount wilson,hooker telescope
+15|Palomar|5 m|palomar,hale telescope
+24|Very Large Telescope|4 × 8.2 m|vlt,very large telescope
+23|Subaru|8.2 m|subaru,gemini,lbt,large binocular telescope
+x|Not finished|Still being built! Name a working telescope.|giant magellan telescope
+42|Green Bank|100 m dish|green bank,green bank telescope,jodrell bank,lovell telescope,effelsberg,parkes,the dish
+55|IceCube|1 km³ of ice|icecube,neutrino telescope
+65|LIGO|4 km arms|ligo,virgo,gravitational wave detector
+x|Not a telescope|That's a microscope!|microscope,electron microscope`},
 {q:"A fast land animal",u:"top speed",f:v=>100*(v/112)**1.5,d:`
 *112|Cheetah|~112 km/h|cheetah
 *88|Pronghorn|~88 km/h|pronghorn,pronghorn antelope,antelope
@@ -989,7 +1533,20 @@ x|Not built yet|Not finished yet! Built telescopes only.|elt,extremely large tel
 17|Pig|~17 km/h|pig,chicken,squirrel
 *0.3|Tortoise|~0.3 km/h|tortoise,turtle,sloth,snail
 x|Not on land|That flies! Land animals only.|falcon,peregrine,peregrine falcon,eagle,bird,swift,hawk
-x|Not on land|That swims! Land animals only.|sailfish,marlin,dolphin,shark,orca,swordfish`},
+x|Not on land|That swims! Land animals only.|sailfish,marlin,dolphin,shark,orca,swordfish
+90|Springbok|~90 km/h|thomsons gazelle,blackbuck
+80|Lion|~80 km/h|lioness
+75|Greyhound|~72 km/h|saluki
+70|Horse|~70 km/h|thoroughbred
+65|Jaguar|~65–80 km/h|jaguar,leopard,tiger,cougar
+60|Hare|~70 km/h|coyote,fox,red fox
+50|Grizzly bear|~56 km/h|brown bear,hyena,wolf
+44|Usain Bolt|~44.7 km/h|bolt,road runner
+40|Elephant|~40 km/h|african elephant,crocodile
+20|Komodo dragon|~20 km/h|komodo dragon,iguana,lizard
+0.3|Tortoise|~0.3 km/h|slug
+x|Not on land|Land animals only!|golden eagle
+x|Fictional|Real animals only!|sonic,road runner cartoon,the flash,shadowfax`},
 {q:"A big lake",u:"area",f:v=>100*(v/371000)**0.5,d:`
 *371000|Caspian Sea|371,000 km²|caspian,caspian sea
 *82100|Lake Superior|82,100 km²|superior,lake superior
@@ -1014,7 +1571,16 @@ x|Not on land|That swims! Land animals only.|sailfish,marlin,dolphin,shark,orca,
 *56|Loch Ness|56 km²|loch ness,loch,lake
 *14.7|Windermere|14.7 km²|windermere,lake district
 *0.001|Pond|~1,000 m²|pond,duck pond,puddle
-x|Not a lake|That's an ocean! Lakes only.|pacific,atlantic,indian ocean,arctic ocean,ocean,mediterranean`},
+x|Not a lake|That's an ocean! Lakes only.|pacific,atlantic,indian ocean,arctic ocean,ocean,mediterranean
+31153|Great Bear Lake|31,153 km²|great bear
+29600|Lake Malawi|29,600 km²|nyasa
+24400|Lake Winnipeg|24,400 km²|winnipeg
+8264|Lake Nicaragua|8,264 km²|nicaragua
+4400|Great Salt Lake|~4,400 km²|great salt lake
+580|Lake Geneva|580 km²|lake constance,constance,garda,lake garda
+56|Loch Ness|56 km²|lough neagh
+x|Not a lake|That's an ocean!|sea
+x|Fictional|Real lakes only!|lake hylia,lake town,black lake`},
 {q:"An expensive painting",u:"sale price",f:v=>100*(v/450)**0.8,d:`
 *450|Salvator Mundi (da Vinci)|$450M|salvator mundi,da vinci,leonardo
 300|Interchange (de Kooning)|$300M|interchange,de kooning
@@ -1028,7 +1594,18 @@ x|Not a lake|That's an ocean! Lakes only.|pacific,atlantic,indian ocean,arctic o
 *110|Untitled 1982 (Basquiat)|$110M|basquiat
 *82.5|Portrait of Dr Gachet (Van Gogh)|$82.5M|portrait of dr gachet,gachet,van gogh,sunflowers
 *0.001|Your fridge drawing|priceless (to family)|drawing,my drawing,fridge drawing,child drawing,finger painting
-x|Never sold|That's never been sold! Name a painting that sold.|mona lisa,starry night,the starry night,girl with a pearl earring,the last supper,sistine chapel,guernica,the night watch,water lilies`},
+x|Never sold|That's never been sold! Name a painting that sold.|mona lisa,starry night,the starry night,girl with a pearl earring,the last supper,sistine chapel,guernica,the night watch,water lilies
+450|Salvator Mundi|$450M|leonardo da vinci
+300|Interchange|~$300M|willem de kooning
+250|The Card Players|~$250M|the card players
+179|Les Femmes d'Alger|$179M|les femmes dalger,women of algiers,pablo picasso
+82.5|Portrait of Dr Gachet|~$82M (1990)|dr gachet,vincent van gogh
+236|Portrait of Elisabeth Lederer (Klimt)|$236M|klimt,portrait of elisabeth lederer,elisabeth lederer
+135|Adele Bloch-Bauer I (Klimt)|$135M|adele bloch bauer,woman in gold
+110|Untitled (Basquiat)|$110M|untitled basquiat
+110|Monet Haystacks|$110M|monet,haystacks,meules
+180|Rembrandt portraits (pair)|~$180M|rembrandt
+x|Priceless|Never sold! Name a painting that's been bought.|the kiss,birth of venus`},
 {q:"A big asteroid",u:"width",f:v=>100*(v/939)**0.6,d:`
 *939|Ceres|939 km|ceres
 *525|Vesta|525 km|vesta
@@ -1045,7 +1622,14 @@ x|Never sold|That's never been sold! Name a painting that sold.|mona lisa,starry
 0.06|Tunguska object|~60 m|tunguska
 *0.02|Chelyabinsk meteor|~20 m|chelyabinsk
 *0.001|Meteorite|~1 m|meteorite,meteor,shooting star
-x|Not an asteroid|That's not an asteroid! Try again.|moon,pluto,comet,halley,halleys comet,mars,earth,jupiter,oumuamua`},
+x|Not an asteroid|That's not an asteroid! Try again.|moon,pluto,comet,halley,halleys comet,mars,earth,jupiter,oumuamua
+326|Interamnia|~330 km|interamnia,euphrosyne,davida
+17|Eros|~17 km|433 eros,gaspra
+0.5|Bennu|~0.5 km|itokawa
+0.16|Dimorphos|~160 m|dimorphos,didymos,dart
+x|Not an asteroid|That's a moon!|phobos,deimos,the moon
+x|Not an asteroid|That's a dwarf planet or comet!|eris,haumea,makemake
+x|Fictional|Real asteroids only!|armageddon asteroid,b 612,asteroid from armageddon`},
 {q:"A big storm",u:"size",d:`
 *2|Tornado|~0.5 km|tornado,twister,waterspout,dust devil
 *8|Thunderstorm|~20 km|thunderstorm,storm,rainstorm,hailstorm,blizzard,snowstorm
@@ -1058,7 +1642,17 @@ x|Not an asteroid|That's not an asteroid! Try again.|moon,pluto,comet,halley,hal
 88|Saturn's hexagon|~29,000 km|saturn hexagon,hexagon
 *92|Saturn's Great White Spot (2010)|wrapped round Saturn|great white spot,saturn storm,saturn
 *100|Coronal mass ejection|millions of km|coronal mass ejection,cme,solar storm,geomagnetic storm,solar wind
-x|Not a storm|That's not a storm! Try again.|brainstorm,storm from x men,perfect storm movie`},
+x|Not a storm|That's not a storm! Try again.|brainstorm,storm from x men,perfect storm movie
+3|Supercell|~20 km|supercell,lightning storm
+5|Blizzard|hundreds of km|winter storm,ice storm
+10|Monsoon|regional|monsoon,derecho
+15|Nor'easter|~1,000 km|noreaster,bomb cyclone,extratropical cyclone
+25|Hurricane Katrina|~650 km wide|hurricane sandy,hurricane andrew,hurricane harvey,hurricane maria,haiyan
+30|Superstorm Sandy|~1,800 km wide|superstorm sandy
+45|Haboob|huge dust storm|sahara dust storm
+60|Uranus storms|thousands of km|uranus storm,uranus
+95|Solar storm|huge|carrington event,solar flare
+x|Fictional|Real storms only!|the storm,sharknado`},
 {q:"A big rocket",u:"liftoff mass",f:v=>100*(v/5000)**0.7,d:`
 *5000|Starship|~5,000 t|starship,super heavy,spacex starship,bfr
 *2970|Saturn V|2,970 t|saturn v,saturn 5
@@ -1095,7 +1689,20 @@ x|Fictional|Real rockets only!|tintin rocket,destination moon,rocket raccoon`},
 2|Mouse|~2 years|mouse,hamster,rat
 *0.003|Mayfly|~1 day|mayfly,fruit fly,fly
 x|Not an animal|Animals only! Trees don't count.|tree,bristlecone,pando,methuselah tree
-x|Fictional|Real animals only!|dragon,phoenix,vampire,godzilla,highlander`},
+x|Fictional|Real animals only!|dragon,phoenix,vampire,godzilla,highlander
+507|Ocean quahog (Ming)|507 years|ming
+400|Greenland shark|~400 years|shark
+190|Giant tortoise|~190 years|galapagos tortoise,aldabra tortoise
+205|Rougheye rockfish|~205 years|rockfish,rougheye rockfish
+100|Lobster|~100 years|sturgeon,lake sturgeon
+80|Macaw|~80 years|albatross,wisdom the albatross
+70|Elephant|~70 years|asian elephant,african elephant,orca,killer whale
+30|Horse|~30 years|crocodile,alligator,goldfish
+15|Dog|~15 years|rabbit,pig
+0.003|Mayfly|~1 day|housefly,mosquito
+1000|Immortal jellyfish|biologically immortal|jellyfish
+x|Not an animal|That's a plant!|bristlecone pine,methuselah,old tjikko,redwood
+x|Fictional|Real animals only!|unicorn,yoda`},
 {q:"A tall volcano",u:"height above sea level",f:v=>100*(v/6893)**1.5,d:`
 *6893|Ojos del Salado|6,893 m|ojos del salado
 6739|Llullaillaco|6,739 m|llullaillaco
@@ -1116,7 +1723,12 @@ x|Fictional|Real animals only!|dragon,phoenix,vampire,godzilla,highlander`},
 924|Stromboli|924 m|stromboli
 *155|Anak Krakatau|~155 m|krakatoa,krakatau,anak krakatau
 x|Not on Earth|That's on Mars! Earth only.|olympus mons
-x|Fictional|Real volcanoes only!|mount doom,orodruin`},
+x|Fictional|Real volcanoes only!|mount doom,orodruin
+6268|Chimborazo|6,263 m|chimborazo
+5636|Pico de Orizaba|5,636 m|pico de orizaba
+4392|Mount Rainier|4,392 m|rainier,mount rainier
+x|Not on Earth|Earth only!|maxwell montes
+x|Not a volcano|That's not a volcano!|mount everest,everest,k2,matterhorn,mont blanc,denali`},
 {q:"A big diamond",u:"size",d:`
 *1|Engagement ring|~1 carat|ring,engagement ring,diamond ring,wedding ring,diamond
 *10|Hope Diamond|45.5 carats|hope,hope diamond
@@ -1128,7 +1740,20 @@ x|Fictional|Real volcanoes only!|mount doom,orodruin`},
 *45|Cullinan (rough)|3,106 carats|cullinan,cullinan diamond
 *80|55 Cancri e ("diamond planet")|maybe ⅓ carbon (disputed)|55 cancri e,diamond planet,janssen
 *100|Lucy (BPM 37093)|~10³⁴ carats|lucy,bpm 37093,diamond star,crystallized white dwarf,white dwarf
-x|Fake|Real diamonds only!|cubic zirconia,moissanite,glass,crystal,rhinestone`},
+x|Fake|Real diamonds only!|cubic zirconia,moissanite,glass,crystal,rhinestone
+2|Big engagement ring|~5 carats|big diamond ring,5 carat diamond
+11|Pink Star|59.6 carats|pink star,pink diamond
+5|Oppenheimer Blue|14.6 carats|oppenheimer blue,blue diamond
+16|Regent Diamond|141 carats|regent,regent diamond
+18|Orlov|189 carats|orlov,orlov diamond
+18|Great Mogul|~280 carats|great mogul
+19|Millennium Star|203 carats|millennium star
+22|Centenary Diamond|273 carats|centenary diamond
+34|Excelsior|995 carats (rough)|excelsior,excelsior diamond
+42|Lucara (2024)|2,492 carats|lucara,karowe diamond,botswana diamond 2024
+46|Sergio (carbonado)|3,167 carats|sergio,carbonado,black diamond
+90|White dwarf core|a crystallised star core|crystallized star
+x|Fictional|Real diamonds only!|heart of the ocean,the heart of the ocean,pink panther,arkenstone,diamond pickaxe,minecraft diamond`},
 {q:"A long tunnel",u:"length",f:v=>100*(v/137)**0.5,d:`
 *137|Delaware Aqueduct|137 km (water)|delaware aqueduct
 *57.1|Gotthard Base Tunnel|57.1 km|gotthard,gotthard base,gotthard base tunnel
@@ -1143,7 +1768,14 @@ x|Fake|Real diamonds only!|cubic zirconia,moissanite,glass,crystal,rhinestone`},
 *2.6|Holland Tunnel|2.6 km|holland tunnel,lincoln tunnel
 *0.1|Underpass|~100 m|underpass,subway,tunnel
 x|Not built|Not finished yet! Built tunnels only.|brenner base tunnel,brenner
-x|Fictional|Real tunnels only!|hogwarts tunnel,moria,mines of moria`},
+x|Fictional|Real tunnels only!|hogwarts tunnel,moria,mines of moria
+24.5|Lærdal Tunnel|24.5 km|longest road tunnel
+28.4|Guadarrama|28 km|guadarrama
+21|Elizabeth line tunnels|21 km|elizabeth line,crossrail
+2.6|Holland Tunnel|2.6 km|blackwall tunnel,dartford tunnel
+0.1|Underpass|~100 m|rabbit hole,mole tunnel
+x|Not a tunnel|That's a cave!|cave,krubera,mammoth cave,son doong
+x|Fictional|Real tunnels only!|tunnel of love,shawshank tunnel,the boring company tunnel to mars`},
 {q:"Something wide",u:"width",d:`
 *1|Football pitch|~100 m|football pitch,soccer field,field,pitch
 3|City|~50 km|city,london,new york,tokyo
@@ -1165,7 +1797,25 @@ x|Fictional|Real tunnels only!|hogwarts tunnel,moria,mines of moria`},
 90|Huge-LQG|~4 billion ly|huge lqg,large quasar group
 *93|Hercules–Corona Borealis Great Wall|~10 billion ly|hercules corona borealis great wall,hercules corona borealis,great wall
 *100|Observable universe|~93 billion ly|universe,observable universe,the universe,cosmos
-2|Great Wall of China|21,000 km long (but thin!)|great wall of china`},
+2|Great Wall of China|21,000 km long (but thin!)|great wall of china
+1|Road|~10 m|road,motorway,highway,river,football field,soccer pitch,house
+3|London|~50 km|mexico city
+5|Grand Canyon|~29 km|grand canyon,mountain,everest
+8|USA|~4,500 km|us,america,china,brazil
+10|Pacific Ocean|~19,000 km|pacific,pacific ocean,ocean,atlantic
+12|Earth|~12,700 km|planet earth,the world
+14|The Moon's orbit|~770,000 km|moons orbit,the moon,moon
+20|Jupiter|~140,000 km|saturn,saturns rings
+18|Neptune|~49,000 km|neptune,uranus
+40|Solar system|~280 billion km (to heliopause)|our solar system,kuiper belt
+50|Orion Nebula|~24 light-years|crab nebula,pillars of creation,eagle nebula
+58|Tarantula Nebula|~1,800 ly|tarantula nebula
+65|Milky Way|~100,000 ly|our galaxy
+68|IC 1101|~4 million ly|ic 1101,alcyoneus
+72|Virgo Cluster|~15 million ly|virgo cluster,galaxy cluster,coma cluster
+85|Big Ring|~1.3 billion ly|the big ring
+100|The universe|~93 billion ly|everything
+x|Not a thing|Name a real thing!|my mom,your mom,yo mama,my waist,wide awake`},
 {q:"A big bird",u:"wingspan",f:v=>100*(v/7.4)**1.2,d:`
 *7.4|Pelagornis sandersi (extinct)|~7.4 m|pelagornis,pelagornis sandersi
 7|Argentavis (extinct)|~7 m|argentavis
@@ -1184,7 +1834,18 @@ x|Fictional|Real tunnels only!|hogwarts tunnel,moria,mines of moria`},
 0.25|Sparrow|~25 cm|sparrow,robin,finch,blue tit,budgie
 *0.1|Hummingbird|~10 cm|hummingbird,bee hummingbird
 x|Not a bird|Not a bird! Pterosaurs are reptiles.|pterodactyl,pteranodon,quetzalcoatlus,pterosaur
-x|Not a bird|Not a bird! Try again.|bat,plane,dragon,butterfly`},
+x|Not a bird|Not a bird! Try again.|bat,plane,dragon,butterfly
+3.2|Marabou stork|~3.2 m|marabou stork
+3|Dalmatian pelican|~3 m|great white pelican
+3|Trumpeter swan|~3 m|trumpeter swan
+2.8|Lammergeier|~2.8 m|lammergeier,bearded vulture
+2.5|Golden eagle|~2.3 m|philippine eagle
+2.2|Great bustard|~2.4 m|great bustard,bustard,kori bustard
+1.8|Heron|~1.8 m|crane,flamingo,goose,canada goose
+1.5|Owl|~1.5 m|buzzard,peregrine falcon,osprey
+1.2|Turkey|~1.3 m|turkey,peacock
+0.7|Pigeon|~0.7 m|raven,magpie,macaw
+x|Fictional|Real birds only!|phoenix,thunderbird,roc,big bird,zazu,iago,hedwig,fawkes`},
 {q:"A long dinosaur",u:"length",f:v=>100*(v/37)**1.2,d:`
 *37|Patagotitan|~31–37 m|patagotitan
 35|Argentinosaurus|~35 m|argentinosaurus,titanosaur,sauropod
@@ -1202,7 +1863,18 @@ x|Not a bird|Not a bird! Try again.|bat,plane,dragon,butterfly`},
 *2|Velociraptor|~2 m|velociraptor,raptor
 *1|Compsognathus|~1 m|compsognathus
 x|Not a dinosaur|Not technically a dinosaur! Try again.|pterodactyl,pteranodon,mosasaurus,plesiosaur,megalodon,mammoth,dimetrodon,ichthyosaur,loch ness monster
-x|Fictional|Real dinosaurs only!|indominus rex,godzilla,barney,rex toy story,yoshi`},
+x|Fictional|Real dinosaurs only!|indominus rex,godzilla,barney,rex toy story,yoshi
+26|Diplodocus|~26 m|diplodocus carnegii,dippy
+26|Mamenchisaurus|~26 m|mamenchisaurus
+27|Dreadnoughtus|~26 m|dreadnoughtus
+30|Sauroposeidon|~30 m|sauroposeidon
+22|Apatosaurus|~22 m|apatosaurus louisae
+15|Shantungosaurus|~15 m|shantungosaurus,edmontosaurus,parasaurolophus,hadrosaur,duck billed dinosaur
+9|Allosaurus|~9 m|allosaurus,carcharodontosaurus,carnotaurus
+4.5|Pachycephalosaurus|~4.5 m|pachycephalosaurus,dilophosaurus
+2|Oviraptor|~2 m|oviraptor,gallimimus,microraptor
+x|Not a dinosaur|That's a bird... technically a dinosaur, but try a classic one!|chicken,pigeon,bird,ostrich
+x|Not a dinosaur|That's not a dinosaur!|crocodile,komodo dragon,lizard,woolly mammoth`},
 {q:"A loud sound",u:"loudness",d:`
 *1|Whisper|30 dB|whisper,breathing,leaves,rustling,mouse
 *5|Conversation|60 dB|talking,conversation,voice,laugh,laughing
@@ -1218,7 +1890,23 @@ x|Fictional|Real dinosaurs only!|indominus rex,godzilla,barney,rex toy story,yos
 45|Sperm whale click|~230 dB (in water)|sperm whale
 *70|Tsar Bomba|~224 dB (estimate)|tsar bomba,nuke,nuclear bomb,atomic bomb,h bomb
 *100|Krakatoa eruption (1883)|heard 4,800 km away|krakatoa,krakatau
-x|No sound|There's no sound in space! Try again.|big bang,supernova,black hole,space`},
+x|No sound|There's no sound in space! Try again.|big bang,supernova,black hole,space
+5|Normal talking|~60 dB|speech,dog bark,barking
+10|Train|~100 dB|train,subway,motorcycle,car horn,horn,crying baby
+12|Concert|~110 dB|club,headphones,stereo
+14|Siren|~120 dB|siren,ambulance,police siren,air horn,vuvuzela
+25|Fighter jet|~140 dB|f 35
+22|Stadium crowd|~142 dB (record)|arrowhead stadium
+28|Shotgun|~160 dB|shotgun,rifle
+50|Volcanic eruption|~200 dB+|volcano,volcanic eruption,eruption
+55|Rocket launch|~170–200 dB|space shuttle,starship
+90|Hunga Tonga eruption (2022)|heard 10,000 km away|hunga tonga,tonga,tonga eruption
+55|Chelyabinsk meteor|shockwave|chelyabinsk,meteor,sonic boom
+65|Nuclear bomb|~250 dB|hiroshima,hydrogen bomb
+75|Tunguska event|~300 dB|tunguska
+100|Chicxulub impact|beyond any scale|chicxulub,asteroid impact,dinosaur asteroid
+x|Not a sound|Sound can't travel through space!|the sun,black hole merger
+x|Fictional|Real sounds only!|the wilhelm scream,godzilla roar,dragon roar,the end of the world`},
 {q:"A planet in the solar system",u:"width",f:v=>100*(v/139820)**0.6,d:`
 *139820|Jupiter|139,820 km|jupiter
 *116460|Saturn|116,460 km|saturn
@@ -1235,7 +1923,11 @@ x|No sound|There's no sound in space! Try again.|big bang,supernova,black hole,s
 939|Ceres (dwarf planet)|939 km|ceres
 x|Not a planet|That's a moon! Planets only.|moon,the moon,ganymede,titan,europa,io,callisto
 x|Not a planet|That's a star! Planets only.|sun,the sun
-x|Not found|Not discovered yet! Try again.|planet nine,planet x,nibiru,theia`},
+x|Not found|Not discovered yet! Try again.|planet nine,planet x,nibiru,theia
+12742|Earth|12,742 km|planet earth,our planet
+6779|Mars|6,779 km|red planet
+x|Not a planet|That's a dwarf planet!|sedna
+x|Not in the solar system|Solar system only!|kepler 22b,proxima b,trappist 1e,tatooine,pandora,arrakis,krypton`},
 {q:"A big sheet of ice",u:"area",f:v=>100*(v/14)**0.5,d:`
 *14|Antarctic ice sheet|~14M km²|antarctic ice sheet,antarctica,south pole,antarctic,east antarctic ice sheet
 *1.71|Greenland ice sheet|1.71M km²|greenland,greenland ice sheet
@@ -1248,7 +1940,16 @@ x|Not found|Not discovered yet! Try again.|planet nine,planet x,nibiru,theia`},
 *0.0000001|Small glacier|~0.1 km²|glacier
 *0.0000000018|Ice rink|~1,800 m²|ice rink,skating rink,frozen pond,frozen lake
 x|Not land ice|Sea ice doesn't count! Land ice only.|sea ice,arctic sea ice,arctic,north pole,iceberg,ice shelf
-x|Long gone|Present-day ice only!|laurentide,laurentide ice sheet,snowball earth,ice age`},
+x|Long gone|Present-day ice only!|laurentide,laurentide ice sheet,snowball earth,ice age
+14.5|Arctic sea ice (winter)|~14–15M km²|arctic ice
+0.48|Ross Ice Shelf|487,000 km²|ross ice shelf
+0.43|Ronne Ice Shelf|430,000 km²|ronne,filchner ronne,ronne ice shelf
+0.0081|Vatnajökull|7,700 km²|iceland glacier
+0.0003|Thwaites Glacier|192,000 km² (basin)|thwaites,doomsday glacier
+0.00003|Big glacier|~30 km²|mer de glace,franz josef
+0.0000001|Ice rink|~1,800 m²|ice cube
+x|Not on Earth|Earth only!|europa,enceladus,pluto,sputnik planitia,mars polar cap,mars ice cap
+x|Fictional|Real ice only!|the wall,hoth,elsas castle,arendelle`},
 // ---- batch 2 (added 2026-12-13) ----
 {q:"A strong wind",u:"wind speed",d:`
 *2|Breeze|~10 km/h|breeze,wind,draft,draught
@@ -1262,7 +1963,21 @@ x|Long gone|Present-day ice only!|laurentide,laurentide ice sheet,snowball earth
 75|HD 189733b|~8,700 km/h|hd 189733b
 *90|WASP-127b|~33,000 km/h|wasp 127b
 *100|Solar wind|~1.4 million km/h|solar wind,the sun,sun,coronal mass ejection,cme
-x|Not wind|Real wind only!|fart,blowing,the flash`},
+x|Not wind|Real wind only!|fart,blowing,the flash
+1|Light breeze|~5 km/h|light breeze,air,fan,desk fan,hair dryer,hairdryer,sneeze,cough
+4|Strong wind|~50 km/h|strong wind,windy day,mistral,sirocco,chinook
+15|Storm|~100 km/h|thunderstorm,blizzard,nor'easter,derecho,downburst,microburst
+22|Hurricane|~150 km/h|hurricane katrina,katrina,hurricane andrew,haiyan,typhoon haiyan
+28|Mount Washington gust (1934)|372 km/h|mount washington
+22|Jet stream|~400 km/h|jet stream
+33|Tornado|~300–480 km/h|f5 tornado,ef5,ef5 tornado,el reno tornado,joplin tornado
+30|Venus upper winds|~360 km/h|venus
+45|Uranus winds|~900 km/h|uranus
+8|Mars dust storm|~100 km/h (thin air)|mars
+100|Stellar wind|~2,000+ km/s|stellar wind,wolf rayet wind
+100|Pulsar wind|near light speed|pulsar wind,pulsar,crab nebula wind
+x|Not wind|Real wind only!|the wind beneath my wings,wind of change,second wind
+x|Not real|Real wind only!|gust of wind spell,wind from avatar`},
 {q:"A tall statue",u:"height",f:v=>100*(v/182)**1.2,d:`
 *182|Statue of Unity|182 m|statue of unity,sardar patel
 *128|Spring Temple Buddha|128 m|spring temple buddha
@@ -1279,7 +1994,18 @@ x|Not wind|Real wind only!|fart,blowing,the flash`},
 *5.2|Michelangelo's David|5.2 m|david,statue of david,michelangelo
 2|Life-size statue|~2 m|statue
 *0.34|Oscar statuette|34 cm|oscar,trophy,award
-x|Not a statue|Statues only!|eiffel tower,burj khalifa,big ben,tower,building`},
+x|Not a statue|Statues only!|eiffel tower,burj khalifa,big ben,tower,building
+93|Statue of Liberty (with pedestal)|93 m|liberty with pedestal
+98|Peter the Great Statue|98 m|peter the great,peter the great statue
+100|Sendai Daikannon|100 m|sendai daikannon,kannon
+71|Leshan Giant Buddha|71 m|leshan,leshan giant buddha,giant buddha,buddha
+36|Christ the King (Poland)|36 m|christ the king,swiebodzin
+22|The Angel of the North|20 m|angel of the north
+1.25|Little Mermaid|1.25 m|little mermaid
+4|Moai (Easter Island)|~4 m (biggest 10 m)|moai,easter island,easter island heads
+1.8|Terracotta Army soldier|~1.8 m|terracotta army,terracotta warrior
+0.3|Garden gnome|~30 cm|garden gnome,gnome,figurine,action figure
+x|Not real|Real statues only!|argonath,colossus of braavos,titan of braavos,statue of the four kings`},
 {q:"A big spider",u:"leg span",f:v=>100*(v/30)**1.2,d:`
 *30|Giant huntsman|~30 cm|giant huntsman,huntsman
 *28|Goliath birdeater|~28 cm|goliath birdeater,goliath,tarantula,bird eating spider,birdeater
@@ -1293,7 +2019,8 @@ x|Not a statue|Statues only!|eiffel tower,burj khalifa,big ben,tower,building`},
 *1.5|Jumping spider|~1.5 cm|jumping spider,money spider,spider,garden spider
 *0.04|Patu digua|~0.4 mm|patu digua,smallest spider
 x|Not a true spider|Not a true spider!|camel spider,sun spider,solifuge,scorpion,harvestman
-x|Fictional|Real spiders only!|shelob,aragog,charlotte,spider man,spiderman`},
+x|Fictional|Real spiders only!|shelob,aragog,charlotte,spider man,spiderman
+x|Extinct|That's not a spider!|megarachne`},
 {q:"Something far away",u:"distance from Earth",d:`
 *2|The Moon|384,000 km|moon,the moon
 5|Mars|~225 million km|mars,venus
@@ -1312,8 +2039,23 @@ x|Fictional|Real spiders only!|shelob,aragog,charlotte,spider man,spiderman`},
 75|A quasar|billions of light-years|quasar,ton 618,3c 273
 85|GN-z11|~32 billion light-years (now)|gn z11
 *90|MoM-z14 (most distant galaxy)|~33+ billion light-years (now)|mom z14,jades gs z14 0,most distant galaxy
-*100|Edge of the observable universe|~46 billion light-years|edge of the universe,observable universe,cosmic microwave background,cmb,universe
-x|Not real|Real places only!|heaven,narnia,a galaxy far far away,tatooine,hogwarts,mordor`},
+*100|Cosmic microwave background|~46 billion light-years (oldest light)|edge of the universe,observable universe,cosmic microwave background,cmb,universe
+x|Not real|Real places only!|heaven,narnia,a galaxy far far away,tatooine,hogwarts,mordor
+1|Next town|~10 km|next town,the shops,school,work,australia,the other side of the world,new zealand
+2|The Moon|384,000 km|moon landing
+1|ISS|~400 km up|iss,international space station,space,space station
+4|Venus|~40 million km|mercury
+9|Jupiter|~600 million km|jupiter,saturn,asteroid belt
+14|Kuiper Belt|~5–8 billion km|kuiper belt,eris,sedna,arrokoth
+22|Oort Cloud|~1–2 light-years|oort cloud
+33|Barnard's Star|6 light-years|barnards star,wolf 359,trappist 1,trappist,exoplanet
+39|Pleiades|444 light-years|pleiades,seven sisters,north star,deneb
+42|Orion Nebula|1,344 light-years|orion nebula,pillars of creation,crab nebula,nebula
+55|Large Magellanic Cloud|160,000 light-years|large magellanic cloud,lmc,magellanic clouds
+62|Triangulum|2.7 million light-years|triangulum
+72|Laniakea|~250 million light-years|laniakea,great attractor
+89|JADES-GS-z14-0|~34 billion light-years (now)|jades
+x|Fictional|Real places only!|neverland,oz,wonderland,far far away`},
 {q:"A hot pepper",u:"Scoville heat",f:v=>100*Math.log10(v/100)/Math.log10(26900),d:`
 *2690000|Pepper X|~2.69M SHU|pepper x
 *1640000|Carolina Reaper|~1.64M SHU|carolina reaper,reaper
@@ -1421,7 +2163,8 @@ x|Fictional|Real people only!|hagrid,bfg,shrek,groot,gandalf,goliath,giant`},
 *0.05|Goldfish|~5 cm|goldfish,guppy,clownfish,nemo,dory
 0.008|Paedocypris|~8 mm|paedocypris,smallest fish
 x|Not a fish|Whales are mammals! Fish only.|blue whale,whale,dolphin,orca,killer whale,sperm whale,seal
-x|Fictional|Real fish only!|kraken,leviathan,big mouth billy bass`},
+x|Fictional|Real fish only!|kraken,leviathan,big mouth billy bass
+x|Not a fish|That's a reptile!|mosasaurus,plesiosaur,ichthyosaur,liopleurodon`},
 {q:"A big pyramid",u:"volume",f:v=>100*(v/4.45)**0.5,d:`
 *4.45|Great Pyramid of Cholula|~4.45M m³|cholula,great pyramid of cholula
 *2.58|Great Pyramid of Giza|~2.6M m³|great pyramid,giza,pyramid of giza,khufu,pyramid of khufu,cheops,pyramid
@@ -1453,7 +2196,15 @@ x|Fictional|Real pyramids only!|pyramid head,triangle,illuminati`},
 *40|Wolf|~40 kg|wolf,hyena
 *4|House cat|~4 kg|cat,fox
 x|Plant eater|That's a plant eater!|elephant,hippo,rhino,giraffe,cow,brachiosaurus,triceratops,stegosaurus,gorilla,panda
-x|Not on land|Land animals only!|orca,killer whale,shark,great white,sperm whale,mosasaurus,megalodon`},
+x|Not on land|Land animals only!|orca,killer whale,shark,great white,sperm whale,mosasaurus,megalodon
+6800|Tyrannotitan|~6,800 kg|tyrannotitan,acrocanthosaurus
+1000|Andrewsarchus (extinct)|~1,000+ kg|andrewsarchus
+1100|Majungasaurus|~1,100 kg|majungasaurus,carnotaurus
+75|Leopard|~60–90 kg|leopard,jaguar,cougar,puma,cheetah
+60|Hyena|~60 kg|african wild dog
+0.2|Weasel|~0.2 kg|weasel,stoat,ferret,mongoose
+x|Plant eater|That's a plant eater!|brontosaurus,diplodocus,apatosaurus,argentinosaurus,patagotitan,ankylosaurus,iguanodon,parasaurolophus,mammoth,woolly mammoth,bison,moose,horse,deer,kangaroo,camel,koala
+x|Not on land|Land animals only!|blue whale,whale,liopleurodon,leopard seal,walrus`},
 {q:"A long day",u:"time to spin once",f:v=>100*(v/243)**0.4,d:`
 *243|Venus|243 Earth days|venus
 *59|Mercury|59 Earth days|mercury
@@ -1467,7 +2218,8 @@ x|Not on land|Land animals only!|orca,killer whale,shark,great white,sperm whale
 0.44|Saturn|10.7 hours|saturn
 *0.41|Jupiter|~10 hours|jupiter
 0.00000001|Pulsar|milliseconds|pulsar,neutron star
-x|Not a day|A day is one spin of a world! Try a planet or moon.|monday,birthday,christmas,leap day,longest day of the year,summer solstice`},
+x|Not a day|A day is one spin of a world! Try a planet or moon.|monday,birthday,christmas,leap day,longest day of the year,summer solstice
+x|Not a world|Days belong to planets and moons!|friday,tuesday,wednesday,thursday,saturday,sunday,a long day at work,school day`},
 {q:"A big bear",u:"weight",f:v=>100*(v/1600)**0.5,d:`
 *1600|Arctotherium (extinct)|~1,600 kg|arctotherium
 *900|Short-faced bear (extinct)|~900 kg|short faced bear,arctodus
@@ -1480,7 +2232,8 @@ x|Not a day|A day is one spin of a world! Try a planet or moon.|monday,birthday,
 100|Sloth bear|~100 kg|sloth bear
 *50|Sun bear|~50 kg|sun bear
 x|Not a bear|Not actually a bear!|koala,red panda,bearcat,binturong,water bear,tardigrade
-x|Fictional|Real bears only!|paddington,winnie the pooh,pooh,baloo,yogi bear,teddy bear,care bear,fozzie`},
+x|Fictional|Real bears only!|paddington,winnie the pooh,pooh,baloo,yogi bear,teddy bear,care bear,fozzie
+x|Extinct|Not a real bear!|bear grylls,care bears,pooh bear`},
 {q:"An expensive thing",u:"price",d:`
 *1|Cup of coffee|~$3|coffee,candy,chocolate,sandwich,pizza
 *5|Smartphone|~$1,000|iphone,phone,smartphone,laptop,computer,tv
@@ -1498,7 +2251,19 @@ x|Fictional|Real bears only!|paddington,winnie the pooh,pooh,baloo,yogi bear,ted
 72|James Webb Space Telescope|~$10 billion|james webb,jwst,webb
 *75|USS Gerald R. Ford|~$13 billion|aircraft carrier,carrier,gerald ford
 *100|International Space Station|~$150 billion|iss,international space station,space station
-x|Priceless|Name something with a price tag!|love,friendship,happiness,time,life,earth,the moon,the sun,mona lisa,my family,family`},
+x|Priceless|Name something with a price tag!|love,friendship,happiness,time,life,earth,the moon,the sun,mona lisa,my family,family
+6|Designer handbag|~$5,000|handbag,designer bag,birkin,rolex,watch,diamond ring,ring,engagement ring,gold
+12|Gold bar|~$100,000+|gold bar,gaming pc,pc
+14|Lamborghini|~$400,000|lamborghini,ferrari,bentley,mclaren
+30|Mansion|~$10 million|castle,penthouse,island,private island
+40|Pink Star diamond|$71 million|pink star,diamond,hope diamond,koh i noor
+60|Sports team|~$1–7 billion|football club,sports team,dallas cowboys,real madrid,man utd,manchester united
+50|Hollywood blockbuster|~$400 million|movie,avengers endgame,star wars movie
+60|Cruise ship|~$2 billion|cruise ship,icon of the seas
+68|Stadium|~$5 billion|stadium,sofi stadium
+100|Apollo program|~$25 billion ($250B today)|apollo,apollo program,moon landing,space shuttle,space shuttle program
+100|A big company|~$1 trillion+|apple,microsoft,nvidia,google,amazon,company
+x|Not for sale|Name something with a price tag!|the universe,a planet`},
 {q:"A deep lake",u:"depth",f:v=>100*(v/1642)**0.8,d:`
 *1642|Lake Baikal|1,642 m|baikal,lake baikal
 *1470|Lake Tanganyika|1,470 m|tanganyika
@@ -1516,7 +2281,8 @@ x|Priceless|Name something with a price tag!|love,friendship,happiness,time,life
 310|Lake Geneva|310 m|geneva,lake geneva,loch morar
 *230|Loch Ness|230 m|loch ness,nessie,loch,lake
 *2|Pond|~2 m|pond,duck pond
-x|Not a lake|That's an ocean! Lakes only.|pacific,atlantic,ocean,mariana trench,sea`},
+x|Not a lake|That's an ocean! Lakes only.|pacific,atlantic,ocean,mariana trench,sea
+x|Fictional|Real lakes only!|black lake,lake hylia,lake town`},
 {q:"A big bone",u:"length",f:v=>100*(v/7)**0.7,d:`
 *7|Blue whale jawbone|~7 m|blue whale jaw,blue whale jawbone,whale jaw,whale bone,blue whale
 5|Sperm whale jaw|~5 m|sperm whale jaw,sperm whale
@@ -1532,7 +2298,8 @@ x|Not a lake|That's an ocean! Lakes only.|pacific,atlantic,ocean,mariana trench,
 *0.03|Finger bone|~3 cm|finger,toe,finger bone
 *0.003|Stapes (ear bone)|3 mm|stapes,stirrup,ear bone,smallest bone
 x|Not a bone|That's a nerve!|funny bone
-x|Fictional|Real bones only!|dragon bone,wishbone of a dragon`},
+x|Fictional|Real bones only!|dragon bone,wishbone of a dragon
+x|Be specific|Name a specific animal's bone!|skeleton,bone,bones,dog bone`},
 {q:"A loud animal",u:"loudness",d:`
 *100|Sperm whale click|~230 dB (in water)|sperm whale
 90|Pistol shrimp snap|~200 dB (in water)|pistol shrimp,snapping shrimp
@@ -1548,7 +2315,18 @@ x|Fictional|Real bones only!|dragon bone,wishbone of a dragon`},
 *20|Human scream|~105 dB|human,scream,baby,screaming baby,me
 *5|Cat meow|~45 dB|cat,kitten
 *1|Mouse squeak|~20 dB|mouse,goldfish,fish,snail
-x|Fictional|Real animals only!|godzilla,dragon,banshee,kong,king kong`},
+x|Fictional|Real animals only!|godzilla,dragon,banshee,kong,king kong
+2|Hamster|very quiet|hamster,rabbit,snake,turtle,butterfly
+10|Bird song|~70–90 dB|bird,birds,songbird,parrot,crow,seagull
+15|Frog chorus|~90 dB|frog,frogs,coqui frog,toad,bullfrog
+25|Pig squeal|~115 dB|pig,pig squeal,goat,donkey,bray,cow,sheep
+47|White bellbird|~125 dB|white bellbird,bellbird,screaming piha
+36|Hyena|~115 dB|hyena,hippo,gorilla,chimpanzee,chimp,coyote
+42|Tiger|~114 dB|tiger roar,jaguar,leopard,bear
+48|Kakapo boom|~132 dB|kakapo boom
+70|Bowhead whale song|~180 dB in water|bowhead,orca,killer whale,dolphin,beluga
+x|Fictional|Real animals only!|t rex
+x|Not loud|That's quiet!|giraffe,jellyfish,starfish,sloth`},
 {q:"A big flower",u:"bloom size",f:v=>100*(v/10)**0.5,d:`
 *10|Puya raimondii (flower spike)|~10 m|puya raimondii,puya,queen of the andes
 *8|Talipot palm (flower cluster)|~8 m|talipot,talipot palm
@@ -1575,7 +2353,8 @@ x|Not a flower|Flowers only!|tree,redwood,cactus,mushroom,fern`},
 3|Oppenheimer|3 hours|oppenheimer,avengers endgame,endgame
 *2|Average film|~2 hours|movie,film,average movie
 *0.2|Short film|~10 min|short film,tiktok,youtube video,trailer
-x|Not a film|That's a TV show! Films only.|the simpsons,friends,one piece,doctor who,game of thrones,breaking bad`},
+x|Not a film|That's a TV show! Films only.|the simpsons,friends,one piece,doctor who,game of thrones,breaking bad
+x|Fictional|Real films only!|my life,life`},
 {q:"A heavy flying animal",u:"weight",f:v=>100*(v/250)**0.4,d:`
 *250|Quetzalcoatlus (extinct)|~200–250 kg|quetzalcoatlus,pterosaur,pterodactyl
 *70|Argentavis (extinct)|~70 kg|argentavis
@@ -1620,7 +2399,8 @@ x|Fictional|Real creatures only!|kraken,leviathan,loch ness monster,nessie,sea s
 *3|Capuchin|~3 kg|capuchin,lemur
 0.1|Tarsier|~100 g|tarsier
 *0.1|Pygmy marmoset|~100 g|pygmy marmoset,marmoset
-x|Fictional|Real primates only!|king kong,bigfoot,sasquatch,yeti,donkey kong,curious george,caesar`},
+x|Fictional|Real primates only!|king kong,bigfoot,sasquatch,yeti,donkey kong,curious george,caesar
+x|Not a primate|That's not a primate!|bear,sloth,raccoon,koala,kangaroo`},
 {q:"A tall dam",u:"height",f:v=>100*(v/305)**1.3,d:`
 *305|Jinping-I Dam|305 m|jinping,jinping i
 300|Nurek Dam|300 m|nurek
@@ -1633,7 +2413,8 @@ x|Fictional|Real primates only!|king kong,bigfoot,sasquatch,yeti,donkey kong,cur
 *111|Aswan High Dam|111 m|aswan,aswan dam
 *3|Beaver dam|~3 m|beaver dam,beaver
 *0.3|Sandcastle dam|~30 cm|dam,sandcastle
-x|Not built yet|Not finished yet!|rogun,rogun dam`},
+x|Not built yet|Not finished yet!|rogun,rogun dam
+x|Fictional|Real dams only!|beaver dam cartoon,dam it`},
 {q:"An animal with lots of legs",u:"number of legs",f:v=>100*(v/1306)**0.4,d:`
 *1306|Eumillipes persephone|1,306 legs|eumillipes persephone,eumillipes
 *750|Illacme plenipes|750 legs|illacme plenipes,illacme
@@ -1673,7 +2454,8 @@ x|Fictional|Real libraries only!|library of babel,jedi archives,hogwarts library
 *4.8|Mont Blanc|4.8 km|mont blanc
 2.9|Mount Olympus (Greece)|2.9 km|mount olympus,olympus
 *1.3|Ben Nevis|1.3 km|ben nevis,hill,mountain
-x|Fictional|Real mountains only!|mount doom,misty mountains,lonely mountain,erebor`},
+x|Fictional|Real mountains only!|mount doom,misty mountains,lonely mountain,erebor
+x|Not a mountain|That's a planet!|mars,jupiter,the moon`},
 {q:"A big earthquake",u:"magnitude",d:`
 *100|Magnetar starquake (SGR 1806-20)|~magnitude 23 (equivalent)|starquake,magnetar,sgr 1806 20,neutron star quake
 *85|Chicxulub impact quake|~magnitude 10–11.5 (est.)|chicxulub,dinosaur asteroid,asteroid impact
@@ -1689,7 +2471,15 @@ x|Fictional|Real mountains only!|mount doom,misty mountains,lonely mountain,ereb
 25|Moonquake|up to ~5.5|moonquake,moon
 *20|Northridge (1994)|6.7|northridge,los angeles
 *5|Small earthquake|~3 (barely felt)|tremor,small earthquake,earthquake
-x|Not real|Real quakes only!|san andreas movie,the big one`},
+x|Not real|Real quakes only!|san andreas movie,the big one
+3|Small tremor|~2|small tremor,shaking,vibration,truck driving past
+10|Moderate quake|~5|moderate quake,uk earthquake,earthquake in england
+22|Loma Prieta (1989)|6.9|loma prieta,kobe,kobe earthquake,christchurch
+46|Mexico City (1985)|8.0|mexico city,1985 mexico
+52|Lisbon (1755)|~8.5|lisbon,lisbon 1755
+54|Assam–Tibet (1950)|8.6|assam,tibet
+62|Kamchatka (1952)|9.0|kamchatka 1952
+x|Not an earthquake|That's not an earthquake!|tsunami,volcano,eruption,landslide`},
 {q:"Something that spins fast",u:"spins per minute",f:v=>100*Math.log10(v)/Math.log10(6e10),d:`
 *6e10|Spinning nanoparticle (lab record)|~60 billion rpm|nanoparticle,nanorotor,fastest spinning object
 *400000|Dental drill|~400,000 rpm|dental drill,dentist drill,drill
@@ -1707,7 +2497,8 @@ x|Not real|Real quakes only!|san andreas movie,the big one`},
 *33|Vinyl record|33 rpm|record,vinyl,record player,turntable
 5|Merry-go-round|~5 rpm|merry go round,carousel,ferris wheel
 *0.0007|Earth|1 turn a day|earth,the earth,planet
-x|Fictional|Real things only!|tardis,the flash,sonic,taz`},
+x|Fictional|Real things only!|tardis,the flash,sonic,taz
+x|Not real|Real things only!|my head,my room,dizzy,the room`},
 {q:"Something sweet",u:"sweetness vs sugar",f:v=>100*Math.log10(v*10)/Math.log10(3000000),d:`
 *300000|Lugduname|~300,000× sugar|lugduname
 *20000|Advantame|~20,000× sugar|advantame
@@ -1723,7 +2514,8 @@ x|Fictional|Real things only!|tardis,the flash,sonic,taz`},
 *1|Sugar|1× (the baseline)|sugar,sucrose,candy,cake,chocolate,sweets,cotton candy,syrup,maple syrup
 *0.3|Lactose|~0.3× sugar|lactose,milk
 *0.05|Carrot|a little|carrot,apple,fruit,vegetable
-x|Not food|That's not edible!|antifreeze,ethylene glycol,lead acetate`},
+x|Not food|That's not edible!|antifreeze,ethylene glycol,lead acetate
+x|Not sweet|That's not sweet!|salt,lemon,coffee,bitter,vinegar,my girlfriend,my boyfriend,you,cute`},
 {q:"Something acidic",u:"acidity",d:`
 *1|Pure water|pH 7|water,pure water
 3|Milk|pH 6.7|milk
@@ -1741,7 +2533,20 @@ x|Not food|That's not edible!|antifreeze,ethylene glycol,lead acetate`},
 80|Magic acid|H₀ ≈ −19|magic acid
 *100|Fluoroantimonic acid|H₀ ≈ −28|fluoroantimonic acid,fluoroantimonic
 x|Not acidic|That's a base (alkaline)!|bleach,soap,baking soda,ammonia,lye
-x|Fictional|Real acids only!|xenomorph blood,alien blood`},
+x|Fictional|Real acids only!|xenomorph blood,alien blood
+8|Black coffee|pH ~5|black coffee,tea,wine,tomato juice
+15|Apple|pH ~3.5|apple,grapes,strawberry,pineapple,sour candy,sour sweets,warheads
+20|Sprite|pH ~3|sprite,7up,energy drink,red bull,monster
+28|Lime juice|pH ~2|lime juice,citric acid,vitamin c
+35|Gastric acid|pH ~1|stomach
+66|Sulfuric acid (100%)|H₀ ≈ −12|concentrated sulfuric acid,acid,acid rain
+52|Nitric acid|very strong|nitric acid,aqua regia
+40|Hydrofluoric acid|weak but deadly|hydrofluoric acid,hf
+68|Perchloric acid|very strong|perchloric acid
+78|Carborane acid|H₀ ≈ −18|carborane acid,carborane
+72|Fluorosulfuric acid|H₀ ≈ −15|fluorosulfuric acid
+x|Not acidic|That's a base (alkaline)!|sodium hydroxide,milk of magnesia
+x|Fictional|Real acids only!|acid from alien`},
 {q:"A big tooth or tusk",u:"length",f:v=>100*(v/4.2)**0.7,d:`
 *4.2|Columbian mammoth tusk|~4.2 m|mammoth,mammoth tusk,columbian mammoth
 3.5|Woolly mammoth tusk|~3.5 m|woolly mammoth
@@ -1821,7 +2626,8 @@ x|Fictional|Real necks only!|loch ness monster,nessie,slender man`},
 *0.3|Human|~300 g|human,me,person
 0.2|Dog|~200 g|dog,cat
 *0.0002|Mouse|~0.2 g|mouse,hummingbird
-x|Fictional|Real hearts only!|heart of the ocean,grinch,tin man,heart of gold`},
+x|Fictional|Real hearts only!|heart of the ocean,grinch,tin man,heart of gold
+x|Not a real heart|Real hearts only!|big heart,kind heart,my heart,my mom,your mom`},
 {q:"A heavy bell",u:"weight",f:v=>100*(v/202)**0.4,d:`
 *202|Tsar Bell|~202 t|tsar bell,tsar kolokol,moscow bell
 *116|Bell of Good Luck|~116 t|bell of good luck,foquan temple bell
@@ -1833,7 +2639,8 @@ x|Fictional|Real hearts only!|heart of the ocean,grinch,tin man,heart of gold`},
 0.01|School bell|~10 kg|school bell,cowbell
 *0.0001|Bicycle bell|~100 g|bicycle bell,bike bell,doorbell,jingle bell
 x|Lost|That one's lost! Name a bell that exists.|great bell of dhammazedi,dhammazedi
-x|Not a bell|Not that kind of bell!|tinkerbell,tinker bell,taco bell,bluebell,belle`},
+x|Not a bell|Not that kind of bell!|tinkerbell,tinker bell,taco bell,bluebell,belle
+x|Not a bell|Not that kind of bell!|bell pepper,barbell,dumbbell,kettlebell`},
 {q:"A big ring",u:"width",d:`
 *1|Finger ring|~2 cm|ring,wedding ring,engagement ring
 *3|Hula hoop|~1 m|hula hoop,hoop
@@ -1846,7 +2653,18 @@ x|Not a bell|Not that kind of bell!|tinkerbell,tinker bell,taco bell,bluebell,be
 *80|J1407b's rings|~180 million km|j1407b,j1407,super saturn
 95|Giant Arc (almost a ring)|~3.3 billion ly long|giant arc
 *100|The Big Ring|~1.3 billion ly|big ring,the big ring
-x|Fictional|Real rings only!|the one ring,one ring,ringworld,halo,halo ring`},
+x|Fictional|Real rings only!|the one ring,one ring,ringworld,halo,halo ring
+1|Bracelet|~6 cm|bracelet,bangle,necklace,donut,doughnut,bagel,tyre,tire
+5|Ferris wheel|~100 m+|ferris wheel,london eye,ring road,circle line
+8|Stadium bowl|~250 m|stadium,colosseum
+10|Fairy ring|up to ~600 m|fairy ring,mushroom ring
+22|Particle accelerator|several km|particle accelerator,synchrotron,tevatron
+30|Crater ring|hundreds of km|crater,meteor crater
+48|Neptune's rings|~100,000 km|neptune
+60|Saturn's E ring|~1 million km|e ring
+85|Einstein ring|light bent in a ring|einstein ring
+88|Hoag's Object|~100,000 ly|hoags object,ring galaxy,cartwheel galaxy
+x|Fictional|Real rings only!|lord of the rings,ring of power,green lantern ring,sonic ring,the ring film`},
 {q:"A big penguin",u:"weight",f:v=>100*(v/150)**0.6,d:`
 *150|Kumimanu fordycei (extinct)|~150 kg|kumimanu,kumimanu fordycei
 *115|Palaeeudyptes klekowskii (extinct)|~115 kg|palaeeudyptes
@@ -1858,7 +2676,8 @@ x|Fictional|Real rings only!|the one ring,one ring,ringworld,halo,halo ring`},
 4|Macaroni penguin|~4 kg|macaroni,rockhopper
 *1|Little penguin|~1 kg|little penguin,fairy penguin,blue penguin
 x|Fictional|Real penguins only!|pingu,the penguin,skipper,happy feet,mumble,tux
-x|Not a penguin|That's not a penguin!|puffin,auk,great auk`},
+x|Not a penguin|That's not a penguin!|puffin,auk,great auk
+x|Not real|Real penguins only!|penguin from batman,club penguin`},
 {q:"A long flight",u:"distance",f:v=>100*(v/41467)**0.5,d:`
 *41467|GlobalFlyer (2006)|41,467 km nonstop|globalflyer,global flyer,steve fossett
 *40212|Rutan Voyager (1986)|40,212 km nonstop|rutan voyager,voyager plane
@@ -1871,7 +2690,8 @@ x|Not a penguin|That's not a penguin!|puffin,auk,great auk`},
 *344|London–Paris|344 km|london paris
 *0.26|Wright brothers' first flight|260 m|wright brothers,first flight,kitty hawk
 x|Not a flight|That's an orbit, not a flight!|iss,space station,apollo,moon landing,rocket
-x|Not real|Real flights only!|flying carpet,santa,superman`},
+x|Not real|Real flights only!|flying carpet,santa,superman
+x|Not a flight|That's a space mission!|voyager,voyager 1,new horizons,apollo 13`},
 {q:"A salty body of water",u:"salt content",f:v=>100*(v/44)**0.8,d:`
 *44|Don Juan Pond|~44% salt|don juan pond
 43|Gaet'ale Pond|~43%|gaetale pond,gaetale
@@ -1909,7 +2729,8 @@ x|Not water|Bodies of water only!|salt,crisps,chips,soy sauce,bacon,salt mine`},
 2389|Germany|2,389 km|germany
 *4.1|Monaco|~4 km|monaco
 x|Landlocked|That country has no coast!|switzerland,austria,mongolia,bolivia,paraguay,nepal,hungary,czechia,czech republic,kazakhstan,chad
-x|Not a country|Countries only!|antarctica,africa,asia,europe,earth,world`},
+x|Not a country|Countries only!|antarctica,africa,asia,europe,earth,world
+x|Not a country|Countries only!|california,florida,scotland,texas,hawaii`},
 {q:"A big volcanic eruption",u:"material blasted out",f:v=>100*(v/5000)**0.3,d:`
 *5000|La Garita Caldera|~5,000 km³|la garita,fish canyon tuff
 *2800|Toba (74,000 years ago)|~2,800 km³|toba,lake toba
@@ -1923,7 +2744,8 @@ x|Not a country|Countries only!|antarctica,africa,asia,europe,earth,world`},
 *1|Mount St. Helens (1980)|~1 km³|st helens,mount st helens
 0.25|Eyjafjallajökull (2010)|~0.25 km³|eyjafjallajokull,iceland volcano
 *0.00001|Small lava fountain|tiny|lava,volcano,eruption,lava fountain
-x|Not on Earth|Earth only!|olympus mons,io,loki patera`},
+x|Not on Earth|Earth only!|olympus mons,io,loki patera
+x|Fictional|Real eruptions only!|dantes peak,volcano movie,mount doom`},
 {q:"A long insect",u:"length",f:v=>100*(v/64)**0.8,d:`
 *64|Phryganistria chinensis (stick insect)|64 cm|phryganistria,chinese stick insect,longest stick insect
 *57|Phobaeticus chani|57 cm|phobaeticus chani,chans megastick,stick insect,walking stick,stick bug
@@ -1937,7 +2759,8 @@ x|Not on Earth|Earth only!|olympus mons,io,loki patera`},
 *5|Grasshopper|~5 cm|grasshopper,locust,cricket,cockroach,beetle
 *1.5|Bee|~1.5 cm|bee,wasp,fly,ladybug,ant,mosquito
 *0.014|Fairyfly|~0.14 mm|fairyfly,smallest insect
-x|Not an insect|Not an insect!|spider,tarantula,scorpion,centipede,millipede,arthropleura,lobster,crab,woodlouse`},
+x|Not an insect|Not an insect!|spider,tarantula,scorpion,centipede,millipede,arthropleura,lobster,crab,woodlouse
+x|Fictional|Real insects only!|mothra,bee movie,jiminy cricket,the hungry caterpillar,very hungry caterpillar`},
 {q:"A fast car",u:"top speed",f:v=>100*(v/1228)**1.3,d:`
 *1228|ThrustSSC|1,228 km/h|thrustssc,thrust ssc,thrust
 1010|Bloodhound LSR|~1,010 km/h|bloodhound
@@ -1954,7 +2777,8 @@ x|Not an insect|Not an insect!|spider,tarantula,scorpion,centipede,millipede,art
 72|Ford Model T|72 km/h|model t,ford model t
 60|Go-kart|~60 km/h|go kart,kart
 *25|Golf cart|~25 km/h|golf cart
-x|Fictional|Real cars only!|lightning mcqueen,batmobile,delorean,kitt,general lee`},
+x|Fictional|Real cars only!|lightning mcqueen,batmobile,delorean,kitt,general lee
+x|Not a car|That's a train or plane!|train,bullet train,maglev,jet,plane,rocket,motorbike,motorcycle,bike,bicycle`},
 {q:"A heavy fruit or vegetable",u:"weight",f:v=>100*(v/1247)**0.4,d:`
 *1247|Record giant pumpkin|1,247 kg|giant pumpkin,record pumpkin,atlantic giant
 *159|Record watermelon|159 kg|record watermelon,giant watermelon
@@ -1968,7 +2792,8 @@ x|Fictional|Real cars only!|lightning mcqueen,batmobile,delorean,kitt,general le
 1|Pineapple|~1 kg|pineapple,melon,cantaloupe,cabbage
 *0.2|Apple|~200 g|apple,orange,banana,potato,tomato,pear,carrot
 *0.005|Grape|~5 g|grape,blueberry,cherry,pea,raspberry,strawberry
-x|Not a fruit or veg|Plants we eat only!|egg,cake,pizza,steak`}
+x|Not a fruit or veg|Plants we eat only!|egg,cake,pizza,steak
+x|Fictional|Real produce only!|giant peach,james and the giant peach,forbidden fruit`}
 ,
 {q:"A big crab",u:"leg span",f:v=>100*(v/3.7)**0.7,d:`
 *3.7|Japanese spider crab|~3.7 m|japanese spider crab,spider crab
@@ -1981,7 +2806,8 @@ x|Not a fruit or veg|Plants we eat only!|egg,cake,pizza,steak`}
 *0.05|Hermit crab|~5 cm|hermit crab
 *0.01|Pea crab|~1 cm|pea crab
 x|Not a crab|That's not a true crab!|horseshoe crab,lobster,crayfish,shrimp
-x|Fictional|Real crabs only!|mr krabs,sebastian,crabby patty`},
+x|Fictional|Real crabs only!|mr krabs,sebastian,crabby patty
+x|Not a crab|That's not a crab!|crabapple,crab cake,crab rangoon,crabs`},
 {q:"A tall cactus",u:"height",f:v=>100*(v/19.2)**1.2,d:`
 *19.2|Mexican giant cardón|19.2 m|cardon,mexican giant cardon,pachycereus pringlei,elephant cactus
 *13.8|Saguaro (champion)|~13.8 m|saguaro,carnegiea
@@ -1992,5 +2818,6 @@ x|Fictional|Real crabs only!|mr krabs,sebastian,crabby patty`},
 0.5|Christmas cactus|~50 cm|christmas cactus
 *0.1|Houseplant cactus|~10 cm|cactus,small cactus,houseplant
 0.01|Blossfeldia|~1 cm|blossfeldia,smallest cactus
-x|Not a cactus|That's not a cactus!|aloe,aloe vera,agave,succulent,euphorbia,joshua tree`}
+x|Not a cactus|That's not a cactus!|aloe,aloe vera,agave,succulent,euphorbia,joshua tree
+x|Fictional|Real cacti only!|cacnea,cactus from mario,pokey`}
 ]};
