@@ -44,6 +44,8 @@ button.b2{background:var(--mint)}button.b3{background:transparent;color:var(--in
 #q{font-size:clamp(20px,4.4vw,34px);line-height:1.35;color:var(--mint);margin-bottom:22px;overflow-wrap:anywhere}
 form{display:flex;gap:10px;flex-wrap:wrap}
 .inp{flex:1 1 220px;display:flex;align-items:center;background:#000;border:3px solid #fff;padding:0 12px}
+.inp:focus-within{border-color:var(--mint)}
+.inp input:focus,.inp input:focus-visible{outline:none}
 .inp span{color:var(--mint);font-size:28px;margin-right:8px}
 input{flex:1;width:100%;font:28px VT323,monospace;background:transparent;border:0;color:var(--mint);padding:8px 0;caret-color:var(--mint);outline:0}
 input::placeholder{color:#4d6a86}
