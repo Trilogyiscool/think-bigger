@@ -107,7 +107,7 @@ pre{margin:0;background:#000;border:3px solid #fff;padding:14px 16px;font:26px/1
 </section>
 
 <section id="play" hidden>
-  <div id="hud"><span id="hMode">DAILY #1</span><span id="hRnd">RND 1/5</span><span id="hSc">SCORE 000</span><button id="bSnd" class="b3" type="button">SND ON</button></div>
+  <div id="hud"><span id="hMode">DAILY #1</span><span id="hRnd">RND 1/5</span><span id="hSc">SCORE 000</span></div>
   <div class="scr">
     <div>
       <p id="unit" class="px">JUDGED BY TEMPERATURE</p>
@@ -227,11 +227,9 @@ const practicePool=()=>[...P.map((p,k)=>p.practice?k:-1).filter(k=>k>=0),...DAIL
 const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 
 // ---------- sound ----------
-let ac=null,snd=store.get('tb:snd')!==false;
+let ac=null,snd=true;
 function beep(f,dur=.08,type='square',at=0,vol=.06){if(!snd)return;try{ac=ac||new AudioContext();const t=ac.currentTime+at,o=ac.createOscillator(),g=ac.createGain();o.type=type;o.frequency.value=f;g.gain.setValueAtTime(vol,t);g.gain.exponentialRampToValueAtTime(.0001,t+dur);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+dur)}catch(e){}}
 const sfx={ok:s=>{const n=s>=85?5:s>=40?3:2;for(let i=0;i<n;i++)beep(440*2**(i*4/12),.1,'square',i*.08)},bad:()=>{beep(140,.18,'sawtooth');beep(110,.22,'sawtooth',.12)},click:()=>beep(880,.03)};
-$('bSnd').textContent=snd?'SND ON':'SND OFF';
-$('bSnd').onclick=()=>{snd=!snd;store.set('tb:snd',snd);$('bSnd').textContent=snd?'SND ON':'SND OFF';sfx.click()};
 
 // ---------- game ----------
 let mode,set,log,i,dayInfo;
