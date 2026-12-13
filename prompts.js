@@ -4468,5 +4468,467 @@ x|Fictional|Real animals only!|beholder,argus`},
 *5600|Bumblebee (tested)|~5,600 m+|bumblebee,bee
 *3000|Golden eagle|~3,000+ m|eagle,golden eagle
 *3000|Bat|~3,000 m|bat
-*10|Chicken|barely off the ground|chicken`}
+*10|Chicken|barely off the ground|chicken`},
+{q:"A high-value Monopoly space",u:"price",f:v=>100*(v/400)**1,d:`
+*400|Mayfair|£400|mayfair,boardwalk
+*350|Park Lane|£350|park lane,park place
+*320|Bond Street|£320|bond street
+*300|Oxford or Regent Street|£300|oxford street,regent street
+*260|Leicester Square|£260|leicester square,piccadilly
+*220|Trafalgar Square|£220|trafalgar square,strand,fleet street
+*200|A station|£200|station,kings cross
+*150|Utility|£150|water works,electric company
+*100|The Angel Islington|£100|angel islington,euston road
+*60|Old Kent Road|£60|old kent road,whitechapel`},
+{q:"A best-selling album",u:"copies sold",f:v=>100*(v/70)**0.6,d:`
+*70|Thriller|~70 million|thriller
+*50|Back in Black|~50 million|back in black
+*45|The Dark Side of the Moon|~45 million|dark side of the moon
+*44|The Bodyguard|~45 million|the bodyguard,bodyguard
+*40|Rumours|~40 million|rumours
+*32|Abbey Road|~30 million|abbey road
+*31|21 by Adele|~31 million|21,adele
+*30|ABBA Gold|~30 million|abba gold,gold
+*20|Nevermind|~30 million|nevermind
+*15|1989|~14 million+|1989`},
+{q:"A big musical instrument",u:"size",f:v=>100*(v/100)**0.5,d:`
+*100|Pipe organ|fills a building|organ,pipe organ,church organ
+*60|Grand piano|~2.7 m|grand piano,piano
+*40|Harp|~1.8 m|harp
+*35|Double bass|~1.8 m|double bass
+*25|Tuba|~1 m+|tuba,sousaphone
+*20|Drum kit|big|drum kit,drums
+*14|Cello|~1.2 m|cello
+*10|Guitar|~1 m|guitar,electric guitar
+*5|Violin|~60 cm|violin,viola
+*3|Flute|~67 cm|flute,clarinet,recorder
+*1|Harmonica|~10 cm|harmonica,triangle,kazoo`},
+{q:"A high playing card",u:"rank",f:v=>100*(v/14)**1,d:`
+*14|Ace|the top card|ace,ace of spades
+*13|King|second only to the ace|king
+*12|Queen|third|queen
+*11|Jack|fourth|jack
+*10|Ten|10|ten,10
+*9|Nine|9|nine,9
+*8|Eight|8|eight,8
+*7|Seven|7|seven,7
+*5|Five|5|five,5
+*2|Two|the lowest|two,2`},
+{q:"A big container of liquid",u:"capacity",f:v=>100*(v/2500000)**0.2,d:`
+*2500000|Olympic swimming pool|~2.5 million litres|olympic pool,olympic swimming pool,swimming pool,pool
+*40000|Tanker lorry|~40,000 litres|tanker,tanker lorry
+*1500|Hot tub|~1,500 litres|hot tub,jacuzzi,paddling pool
+*200|Oil barrel or water butt|~200 litres|barrel,water butt
+*80|Bathtub|~80-200 litres|bath,bathtub
+*60|Car fuel tank|~50-60 litres|fuel tank,petrol tank
+*10|Bucket|~10 litres|bucket
+*2|Big bottle|2 litres|bottle,2 litre bottle
+*0.5|Pint glass|~0.6 litres|pint,pint glass,glass
+*0.25|Mug|~250-350 ml|mug,cup`},
+{q:"A big world tour",u:"ticket sales",f:v=>100*(v/2000)**0.6,d:`
+*2000|Taylor Swift: Eras Tour|~$2 billion|eras tour,taylor swift
+*1500|Coldplay: Music of the Spheres|~$1.5 billion|coldplay
+*940|Elton John: Farewell|~$940 million|elton john
+*780|Ed Sheeran: Divide|~$780 million|ed sheeran
+*740|U2: 360|~$735 million|u2
+*580|Beyoncé: Renaissance|~$580 million|beyonce
+*550|Harry Styles: Love On Tour|~$600 million|harry styles
+*430|The Weeknd|$400 million+|the weeknd,weeknd
+*250|BTS|$250 million+|bts`},
+{q:"A big shop",u:"size",f:v=>100*(v/100)**0.5,d:`
+*100|Shopping mall|hundreds of shops|mall,shopping mall,shopping centre,westfield
+*60|IKEA|~30,000 m²|ikea
+*40|Costco|~14,000 m²|costco
+*30|Hypermarket or superstore|~10,000 m²|hypermarket,superstore,walmart,tesco extra
+*25|Department store|several floors|department store,harrods,john lewis
+*15|Supermarket|~3,000 m²|supermarket,tesco,asda,sainsburys,aldi,lidl
+*6|Clothes shop|a few hundred m²|clothes shop,primark,h and m
+*2|Corner shop|~100 m²|corner shop,newsagent
+*1|Market stall|a few m²|market stall,kiosk`},
+{q:"A best-selling car",u:"number sold",f:v=>100*(v/50)**0.6,d:`
+*50|Toyota Corolla|~50 million|toyota corolla,corolla,toyota
+*40|Ford F-Series|~40 million|ford f series,f150,f 150,ford
+*37|Volkswagen Golf|~37 million|golf,vw golf,volkswagen golf
+*21|Volkswagen Beetle|~21 million|beetle,vw beetle
+*19|Volkswagen Passat|~30 million|passat
+*17|Honda Civic|~27 million|honda civic,civic,honda
+*12|Ford Fiesta|~22 million|fiesta,ford fiesta
+*6|Mini|~5-10 million|mini,mini cooper
+*4|Tesla Model Y|~4 million|tesla,model y`},
+{q:"A high rank in karate or judo",u:"belt",f:v=>100*(v/10)**1,d:`
+*10|Red belt (10th dan)|the highest|red belt,10th dan
+*9|Black belt|expert|black belt,black
+*7|Brown belt|just below black|brown belt,brown
+*6|Purple belt|senior grade|purple belt,purple
+*5|Blue belt|middle grade|blue belt,blue
+*4|Green belt|middle grade|green belt,green
+*3|Orange belt|early grade|orange belt,orange
+*2|Yellow belt|beginner|yellow belt,yellow
+*1|White belt|starter|white belt,white`},
+{q:"A big thing in a garden",u:"size",f:v=>100*(v/100)**0.5,d:`
+*100|Tree|can be 20 m+|tree,oak tree
+*60|Greenhouse|a small building|greenhouse,conservatory,summer house
+*45|Shed|~2-3 m|shed
+*40|Trampoline|~4 m wide|trampoline
+*30|Swing set|~2.5 m|swing,swing set,climbing frame
+*20|Pond|a few metres|pond
+*12|Hedge or bush|~1-2 m|hedge,bush
+*8|Barbecue|~1 m|bbq,barbecue
+*5|Lawnmower|~1 m|lawnmower,mower
+*1|Garden gnome|~30 cm|gnome,garden gnome`},
+{q:"A tall thing on the street",u:"height",f:v=>100*(v/300)**0.5,d:`
+*300|Skyscraper|300 m+|skyscraper,tower
+*100|Crane|~50-100 m|crane
+*50|Church spire|~50 m|church,church spire,steeple
+*20|Block of flats|~20-50 m|flats,block of flats,building
+*12|Tree|~10-20 m|tree
+*10|Lamp post|~10 m|lamp post,street light,lamppost
+*6|House|~6-8 m|house
+*4.4|Double-decker bus|~4.4 m|bus,double decker
+*3|Traffic light or bus stop|~3 m|traffic light,bus stop
+*1|Post box|~1.5 m|post box,bin,bollard`},
+{q:"A best-selling toy",u:"number sold",f:v=>100*(v/10000)**0.4,d:`
+*10000|LEGO bricks|hundreds of billions made|lego
+*1000|Barbie|1 billion+ dolls|barbie
+*800|Hot Wheels|billions of cars|hot wheels,toy car,matchbox
+*450|Rubik's Cube|~450 million|rubiks cube,rubix cube
+*275|Monopoly|~275 million|monopoly
+*100|Yo-yo|hundreds of millions|yoyo,yo yo
+*80|Tamagotchi|~90 million|tamagotchi
+*60|Teddy bear|everywhere|teddy bear,teddy
+*40|Furby|~40 million|furby
+*20|Fidget spinner|a short craze|fidget spinner,slinky`},
+{q:"A long film",u:"running time",f:v=>100*(v/238)**1,d:`
+*238|Gone with the Wind|~3 h 58|gone with the wind
+*228|Lawrence of Arabia|~3 h 48|lawrence of arabia
+*209|The Irishman|~3 h 29|the irishman,irishman
+*201|The Return of the King|~3 h 21|return of the king,lord of the rings
+*195|Titanic|~3 h 15|titanic,schindlers list
+*192|Avatar: The Way of Water|~3 h 12|avatar,avatar the way of water
+*181|Avengers: Endgame|~3 h|endgame,avengers endgame,avengers
+*180|Oppenheimer|~3 h|oppenheimer
+*100|Shrek|~1 h 30|shrek,toy story,frozen`},
+{q:"A big club for Champions League wins",u:"trophies",f:v=>100*(v/15)**0.6,d:`
+*15|Real Madrid|15|real madrid
+*7|AC Milan|7|ac milan,milan
+*6.1|Liverpool|6|liverpool
+*6|Bayern Munich|6|bayern,bayern munich
+*5|Barcelona|5|barcelona,barca
+*4|Ajax|4|ajax
+*3|Manchester United|3|man united,manchester united,man utd,inter milan
+*2|Chelsea|2|chelsea,juventus,benfica,porto,psg,nottingham forest
+*1|Manchester City|1|man city,manchester city,aston villa,celtic,dortmund`},
+{q:"A heavy thing in a gym",u:"weight",f:v=>100*(v/400)**0.5,d:`
+*400|Loaded leg press|hundreds of kg|leg press
+*250|Weight machine|~200 kg+|smith machine,weight machine,cable machine,rack,squat rack
+*180|Loaded barbell|~100-200 kg|barbell,deadlift
+*120|Treadmill|~100-150 kg|treadmill,running machine
+*60|Exercise bike|~40-60 kg|exercise bike,rowing machine,cross trainer
+*50|Heavy dumbbell|up to ~60 kg|dumbbell,weights
+*32|Kettlebell|~4-32 kg|kettlebell
+*20|Empty bar or plate|20 kg|plate,bar
+*8|Medicine ball|~3-10 kg|medicine ball
+*1|Skipping rope|light|skipping rope,yoga mat`},
+{q:"A big cake",u:"size",f:v=>100*(v/5000)**0.4,d:`
+*5000|Record giant cake|tonnes|giant cake,record cake
+*300|Wedding cake|several tiers|wedding cake
+*60|Sheet cake|feeds 50+|sheet cake,tray bake,traybake
+*40|Christmas cake|rich and heavy|christmas cake
+*30|Birthday cake|feeds ~12|birthday cake
+*20|Victoria sponge|feeds ~8|victoria sponge,sponge cake,chocolate cake,cake,carrot cake,cheesecake
+*4|Muffin|one person|muffin
+*2|Cupcake|one person|cupcake,fairy cake
+*1|Cake pop|one bite|cake pop`},
+{q:"A long piece of clothing",u:"length",f:v=>100*(v/300)**0.6,d:`
+*300|Wedding dress train|can be metres long|wedding dress,train,veil
+*180|Scarf|~1.8 m|scarf
+*150|Gown or robe|~1.5 m|gown,ball gown,dressing gown,robe,maxi dress
+*130|Trench coat|~1.2 m|coat,trench coat,long coat
+*110|Trousers|~1 m|trousers,jeans,leggings
+*80|Skirt|varies|skirt,dress
+*70|Shirt|~70 cm|shirt,t shirt,jumper,hoodie
+*45|Shorts|~45 cm|shorts
+*30|Socks|~30 cm|socks
+*5|Hat|small|hat,cap,gloves`},
+{q:"A big game show prize",u:"top prize",f:v=>100*(v/5000000)**0.4,d:`
+*5000000|Beast Games|$5 million|beast games,mrbeast
+*1000000|Millionaire|£1 million|who wants to be a millionaire,millionaire,survivor
+*500000|Big Brother (US)|~$500,000+|big brother
+*250000|The Chase / Deal or No Deal|up to ~£250,000|deal or no deal,britains got talent,bgt,the voice
+*120000|The Traitors|up to £120,000|traitors,the traitors
+*100000|Love Island|£50,000-100,000|love island,the chase
+*50000|The 1% Club|up to ~£100,000|1 percent club,the 1% club
+*10000|Family Fortunes|~£10,000|family fortunes
+*1|Pointless trophy / Bake Off|a trophy|bake off,great british bake off`},
+{q:"A long vegetable or fruit",u:"length",f:v=>100*(v/60)**0.6,d:`
+*60|Snake gourd or marrow|can pass 1 m|snake gourd,marrow
+*45|Rhubarb|~45 cm|rhubarb
+*35|Leek|~35 cm|leek
+*30|Cucumber|~30 cm|cucumber
+*28|Celery|~30 cm|celery
+*22|Parsnip|~20 cm|parsnip,courgette,zucchini
+*18|Banana|~18 cm|banana,carrot,corn,sweetcorn
+*12|Runner or green bean|~12-30 cm|bean,green bean,runner bean,chilli
+*7|Apple|~7 cm|apple,orange,potato,tomato
+*2|Grape|~2 cm|grape,pea,blueberry`},
+{q:"A loud thing at home",u:"noise",f:v=>100*(v/100)**1,d:`
+*100|Smoke alarm|~90-100 dB|smoke alarm,fire alarm
+*90|Blender|~90 dB|blender,drill,power drill
+*85|Lawnmower|~85-90 dB|lawnmower,dog barking,dog
+*80|Hairdryer|~80-90 dB|hairdryer,hair dryer
+*75|Vacuum cleaner|~75 dB|vacuum,hoover,vacuum cleaner
+*70|Washing machine spin|~70 dB|washing machine,tv,television
+*60|Kettle|~60-80 dB|kettle,microwave
+*45|Fridge hum|~40 dB|fridge,fan
+*20|Ticking clock|~20 dB|clock,ticking clock`},
+{q:"A high school year or stage",u:"age",f:v=>100*(v/22)**1,d:`
+*22|University final year|~21+|university,uni,degree
+*18|Year 13|17-18|year 13,sixth form,12th grade
+*16|Year 11|15-16|year 11,gcse
+*14|Year 9|13-14|year 9
+*12|Year 7|11-12|year 7,secondary school
+*11|Year 6|10-11|year 6
+*7|Year 2|6-7|year 2,primary school
+*5|Reception|4-5|reception,kindergarten
+*3|Nursery|3|nursery,preschool`},
+{q:"A long song",u:"length",f:v=>100*(v/23)**0.4,d:`
+*23|Echoes (Pink Floyd)|~23 min|echoes,pink floyd
+*17|In-A-Gadda-Da-Vida|~17 min|in a gadda da vida
+*10|All Too Well (10 min)|~10 min|all too well,taylor swift
+*8.9|American Pie|~8.5 min|american pie
+*8|Stairway to Heaven|~8 min|stairway to heaven
+*7|Hey Jude|~7 min|hey jude
+*6|Bohemian Rhapsody|~6 min|bohemian rhapsody
+*4|A typical pop song|~3-4 min|pop song,shape of you
+*2|Old Town Road|under 2 min|old town road`},
+{q:"A tall flower or garden plant",u:"height",f:v=>100*(v/900)**0.6,d:`
+*900|Bamboo|can pass 9 m|bamboo
+*300|Sunflower|~3 m (record 10 m)|sunflower
+*200|Hollyhock|~2 m|hollyhock,foxglove
+*150|Delphinium|~1.5 m|delphinium,lavender tree
+*100|Rose bush|~1 m+|rose,rose bush
+*60|Lily|~60-100 cm|lily
+*45|Tulip|~45 cm|tulip,daffodil
+*30|Lavender|~30-60 cm|lavender
+*10|Daisy|~10 cm|daisy,dandelion,daisies`},
+{q:"A big ball",u:"size",f:v=>100*(v/100)**0.6,d:`
+*100|Zorb or gym giant ball|1-3 m|zorb,zorb ball
+*65|Exercise ball|~65 cm|exercise ball,yoga ball,gym ball,space hopper
+*40|Beach ball|~40 cm|beach ball
+*24|Basketball|~24 cm|basketball
+*22|Football|~22 cm|football,soccer ball,bowling ball
+*21|Volleyball|~21 cm|volleyball,netball,rugby ball
+*10|Softball|~10 cm|softball
+*7|Tennis ball|~7 cm|tennis ball,baseball,cricket ball
+*4|Golf ball|~4 cm|golf ball,table tennis ball,ping pong ball
+*1.6|Marble|~1.6 cm|marble`},
+{q:"A big breakfast food",u:"size",f:v=>100*(v/100)**0.5,d:`
+*100|Full English|a full plate|full english,fry up
+*60|Stack of pancakes|several high|pancakes,pancake stack
+*40|Omelette|2-3 eggs|omelette,scrambled eggs
+*30|Bagel|~100 g|bagel
+*25|Bowl of porridge|a bowl|porridge,cereal
+*20|Croissant|~60 g|croissant,pastry
+*15|Slice of toast|~35 g|toast
+*10|Egg|~60 g|egg,boiled egg
+*5|Yogurt pot|small|yogurt,yoghurt`},
+{q:"A tall thing in a playground or park",u:"height",f:v=>100*(v/30)**0.6,d:`
+*30|Tree|up to 30 m|tree,oak
+*8|Climbing tower or zip wire|~5-10 m|zip wire,climbing tower,zipline
+*5|Climbing frame|~3 m|climbing frame
+*4|Flagpole or lamp post|~5 m|lamp post,flagpole,statue
+*3|Slide|~2-4 m|slide
+*2.5|Swings|~2.5 m|swing,swings
+*1|Roundabout|low|roundabout,seesaw
+*0.5|Bench|~45 cm|bench,sandpit,sandbox`},
+{q:"A big amount of money you might win",u:"prize",f:v=>100*(v/200000000)**0.3,d:`
+*200000000|EuroMillions jackpot|£200 million+|euromillions,euro millions
+*20000000|Lotto jackpot|millions|lotto,lottery,national lottery,powerball
+*1000000|Millionaire top prize|£1 million|millionaire,who wants to be a millionaire,premium bonds
+*100000|Raffle house or car|tens of thousands|raffle,car
+*500|Scratchcard prize|often small|scratchcard,scratch card
+*100|Bingo|tens of pounds|bingo
+*20|Pub quiz|a small pot|pub quiz,quiz
+*5|Arcade prize|pennies|arcade,claw machine`},
+{q:"A big number of players in a team game",u:"players a side",f:v=>100*(v/18)**1,d:`
+*18|Australian rules|18|aussie rules,australian rules
+*15|Rugby union|15|rugby,rugby union,gaelic football,hurling
+*13|Rugby league|13|rugby league
+*11|Football|11|football,soccer,cricket,american football,hockey
+*9|Baseball|9|baseball,rounders,softball
+*7|Netball|7|netball,water polo,handball,quidditch
+*6|Volleyball|6|volleyball,ice hockey
+*5|Basketball|5|basketball
+*2|Doubles tennis|2|doubles,doubles tennis,beach volleyball,badminton
+*1|Singles|1|tennis,golf,boxing`},
+{q:"A long-lasting item in your house",u:"how long it lasts",f:v=>100*(v/100)**0.5,d:`
+*100|Cast iron pan|a lifetime or more|cast iron,cast iron pan,pan
+*80|Grandfather clock|generations|grandfather clock,clock,piano
+*50|Wooden furniture|decades|table,furniture,wardrobe
+*20|Fridge|~10-20 years|fridge,freezer
+*12|Washing machine|~10 years|washing machine,dishwasher
+*10|LED bulb|~15 years+|led,light bulb,led bulb
+*8|TV|~7-10 years|tv,television
+*5|Kettle|~3-5 years|kettle,toaster
+*4|Phone|~3 years|phone
+*1|Toothbrush|3 months|toothbrush,sponge`},
+{q:"A heavy animal in the sea",u:"weight",f:v=>100*(v/150000)**0.3,d:`
+*150000|Blue whale|~150 tonnes|blue whale,whale
+*50000|Sperm whale|~50 tonnes|sperm whale,fin whale,humpback whale,humpback
+*19000|Whale shark|~19 tonnes|whale shark
+*6000|Orca|~6 tonnes|orca,killer whale
+*4000|Elephant seal|~4 tonnes|elephant seal
+*2000|Great white shark|~2 tonnes|great white,great white shark,shark
+*1500|Walrus|~1.5 tonnes|walrus
+*300|Dolphin|~150-300 kg|dolphin
+*30|Octopus|~30 kg|octopus
+*0.01|Shrimp|grams|shrimp,prawn,krill`},
+{q:"A high number on a clock or calendar",u:"number",f:v=>100*(v/366)**1,d:`
+*366|Days in a leap year|366|leap year,366
+*365|Days in a year|365|year,365,days in a year
+*100|Century|100 years|century,100
+*60|Minutes in an hour|60|minute,60,minutes
+*52|Weeks in a year|52|week,52,weeks
+*31|Longest month|31|31,month,january
+*24|Hours in a day|24|24,hours,day
+*12|Clock numbers|12|12,noon,midnight
+*7|Days in a week|7|7,week days`},
+{q:"A big desk or office item",u:"size",f:v=>100*(v/100)**0.5,d:`
+*100|Photocopier|as big as a person|photocopier,printer copier
+*80|Desk|~1.4 m|desk
+*60|Office chair|~1 m|chair,office chair
+*40|Monitor|~60 cm|monitor,computer,screen
+*35|Printer|~40 cm|printer
+*30|Keyboard|~45 cm|keyboard,laptop
+*15|Stapler|~15 cm|stapler,hole punch
+*12|Ruler|~30 cm|ruler
+*8|Pen|~14 cm|pen,pencil
+*1|Paper clip|~3 cm|paper clip,drawing pin`},
+{q:"A high temperature setting at home",u:"temperature",f:v=>100*(v/250)**1,d:`
+*250|Oven on max|~250 °C|oven,pizza oven
+*230|Hair straighteners|up to ~235 °C|straighteners,hair straighteners
+*230|Grill|~230 °C|grill,broiler
+*220|Iron (max)|~200-220 °C|iron
+*200|Air fryer|~200 °C|air fryer
+*185|Frying pan|~150-200 °C|frying pan,pan
+*100|Kettle|100 °C|kettle,boiling water
+*40|Hot shower|~40 °C|shower,bath,hot water
+*20|Thermostat|~20 °C|thermostat,heating,radiator`},
+{q:"A long queue or wait",u:"waiting time",f:v=>100*(v/525600)**0.3,d:`
+*525600|Organ transplant|often years|organ transplant,transplant
+*43200|Passport or visa|weeks|passport,visa
+*10080|NHS appointment|weeks to months|nhs,doctor,appointment,gp
+*720|Flight delay|hours|flight delay,flight
+*180|Theme park ride|up to 3 hours|theme park,ride
+*90|A&E|~1-4 hours|a and e,a&e,hospital
+*30|Restaurant table|~30 minutes|restaurant
+*10|Supermarket queue|a few minutes|supermarket,checkout,queue
+*3|Red light|~1-2 min|red light,traffic light`},
+{q:"A big bag or suitcase",u:"capacity",f:v=>100*(v/120)**0.6,d:`
+*120|Extra large suitcase|~120 litres|suitcase,large suitcase
+*80|Expedition rucksack|~60-90 litres|rucksack,hiking backpack,holdall
+*60|Gym bag|~40-60 litres|gym bag,duffel bag,duffel
+*40|Cabin bag|~40 litres|cabin bag,carry on,hand luggage
+*25|School backpack|~25 litres|backpack,school bag
+*20|Shopping bag|~20 litres|shopping bag,bag for life,tote,tote bag
+*5|Handbag|~5 litres|handbag
+*2|Bumbag|~2 litres|bumbag,bum bag
+*1|Purse or wallet|tiny|purse,wallet`},
+{q:"A long-necked or tall farm or zoo animal",u:"height",f:v=>100*(v/550)**0.6,d:`
+*550|Giraffe|~5.5 m|giraffe
+*320|African elephant|~3.2 m|elephant
+*250|Ostrich|~2.5 m|ostrich
+*200|Camel|~2 m|camel
+*180|Horse|~1.8 m|horse,moose
+*150|Cow|~1.5 m|cow,bull
+*120|Llama|~1.2 m|llama,alpaca,emu
+*100|Sheep|~1 m|sheep,goat
+*50|Pig|~80 cm|pig
+*20|Chicken|~30 cm|chicken,duck,goose`},
+{q:"A big appliance that uses lots of electricity",u:"power",f:v=>100*(v/11000)**0.5,d:`
+*11000|Electric shower|~8-11 kW|electric shower,shower
+*7000|Car charger|~7 kW|car charger,ev charger
+*3000|Immersion heater|~3 kW|immersion heater,boiler,kettle
+*2500|Oven|~2-3 kW|oven,cooker
+*2000|Tumble dryer|~2-3 kW|tumble dryer,dryer,iron,heater
+*1500|Washing machine|~1-2 kW|washing machine,dishwasher,hairdryer
+*1000|Microwave|~1 kW|microwave,toaster,vacuum
+*200|Fridge|~150 W|fridge,tv,television
+*10|LED bulb|~10 W|bulb,light bulb,phone charger,charger`},
+{q:"A big crowd at a sporting event you can attend",u:"spectators",f:v=>100*(v/2500000)**0.5,d:`
+*2500000|Tour de France|~10 million+ roadside|tour de france
+*1000000|London Marathon|~750,000+ roadside|london marathon,marathon,boston marathon
+*300000|Indianapolis 500|~300,000|indy 500,indianapolis 500
+*250000|Grand National / Derby|~150,000-250,000|grand national,derby,kentucky derby,royal ascot
+*200000|British Grand Prix|~150,000 a day|grand prix,silverstone,formula 1,f1
+*90000|FA Cup final|~90,000|fa cup final,fa cup,wembley,champions league final
+*80000|Six Nations game|~80,000|six nations,twickenham
+*40000|Wimbledon|~40,000 a day|wimbledon
+*20000|Darts or boxing night|~10-20,000|darts,boxing
+*500|Local match|a few hundred|local match,sunday league`},
+{q:"A long day out",u:"hours it takes",f:v=>100*(v/48)**0.6,d:`
+*48|Festival weekend|2+ days|festival,glastonbury
+*14|Theme park trip|~10-14 hours|theme park,disneyland
+*10|Zoo visit|a full day|zoo,safari park,beach
+*8|Shopping trip|several hours|shopping
+*5|Museum|a few hours|museum,aquarium,castle
+*4|Picnic|a few hours|picnic,park
+*3|Cinema|~3 hours|cinema,theatre
+*2|Bowling|~1-2 hours|bowling,swimming,crazy golf
+*1|Haircut|about an hour|haircut,coffee`},
+{q:"A big pile of sweets or snacks",u:"calories",f:v=>100*(v/2000)**0.5,d:`
+*2000|Family tub of chocolates|~2,000+ kcal|tub of chocolates,celebrations,quality street,roses,heroes
+*1500|Large popcorn|~1,000+ kcal|popcorn,cinema popcorn
+*1000|Sharing bag of crisps|~800 kcal|crisps,doritos,sharing bag
+*700|Big chocolate bar|~700 kcal|chocolate,toblerone,dairy milk
+*500|Bag of sweets|~500 kcal|sweets,haribo,candy
+*250|Packet of biscuits|a few biscuits|biscuits,cookies
+*130|Packet of crisps|~130 kcal|packet of crisps,crisp
+*80|Fruit|~80 kcal|fruit,apple,grapes`},
+{q:"A big pet or farm egg",u:"size",f:v=>100*(v/1500)**0.6,d:`
+*1500|Ostrich egg|~1.4 kg|ostrich
+*700|Emu egg|~700 g|emu
+*150|Goose egg|~150 g|goose
+*90|Turkey egg|~90 g|turkey
+*80|Duck egg|~80 g|duck
+*60|Chicken egg|~60 g|chicken,hen
+*20|Pigeon egg|~15 g|pigeon
+*10|Quail egg|~10 g|quail
+*3|Budgie egg|~2 g|budgie,canary,hummingbird`},
+{q:"A long walk or run",u:"distance",f:v=>100*(v/5000)**0.4,d:`
+*5000|Walk across a continent|thousands of km|across america,across australia,across europe,walk across america
+*1400|Land's End to John o' Groats|~1,400 km|lands end to john o groats
+*800|Camino de Santiago|~800 km|camino,camino de santiago
+*300|Coast to Coast walk|~300 km|coast to coast
+*100|Ultramarathon|100 km|ultramarathon,ultra
+*42|Marathon|42 km|marathon,london marathon
+*21|Half marathon|21 km|half marathon
+*10|10K|10 km|10k
+*5|Parkrun|5 km|parkrun,5k
+*1|Stroll|~1 km|stroll,dog walk,walk`},
+{q:"A big ice cream or dessert",u:"size",f:v=>100*(v/100)**0.5,d:`
+*100|Ice cream sharing sundae|a giant bowl|giant sundae,sharing sundae
+*60|Trifle or pavlova|feeds 8|trifle,pavlova,cheesecake
+*40|Knickerbocker glory|tall glass|knickerbocker glory,sundae,banana split
+*25|Waffle|big plate|waffle,crepe,pancake,brownie
+*20|Triple scoop cone|3 scoops|triple scoop,ice cream,cone
+*10|Ice lolly|small|ice lolly,lolly,popsicle
+*5|Mini bite|tiny|truffle,mochi,macaron`},
+{q:"A tall building in your town",u:"height",f:v=>100*(v/100)**0.5,d:`
+*100|Tower block|~30-100 m|tower block,skyscraper,high rise
+*60|Cathedral|~40-90 m|cathedral,minster
+*40|Church|~30 m|church,clock tower,town hall
+*25|Office block|~25 m|office,office block,hotel,hospital
+*20|Water tower|~20 m|water tower
+*12|School|~10-12 m|school,cinema,supermarket
+*8|House|~8 m|house,pub
+*4|Bungalow|~4 m|bungalow,shed,garage`},
+{q:"A long holiday break",u:"days off",f:v=>100*(v/90)**1,d:`
+*90|Long uni summer|~3 months|uni summer,summer holiday uni
+*42|School summer holiday|6 weeks|summer holiday,summer holidays,school summer
+*14|Christmas or Easter break|2 weeks|christmas holiday,christmas,easter,easter holidays
+*7|Half term|1 week|half term
+*4|Bank holiday weekend|3-4 days|bank holiday,long weekend
+*2|Weekend|2 days|weekend
+*1|Day off|1 day|day off,sick day`}
 ]};
