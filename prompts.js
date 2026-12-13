@@ -851,7 +851,625 @@ x|Not real|Real things only. Try again.|god,heaven,the light
 83|Fast radio burst|huge brief flash|fast radio burst,frb
 100|GRB 221009A (the BOAT)|brightest burst ever seen|brightest of all time,grb 080319b
 x|Fictional|Real things only!|lightsaber,the eye of sauron,the arkenstone,phial of galadriel
-x|Not bright|That's not light!|my future,genius,einstein,a smart person,clever,my brain`}
+x|Not bright|That's not light!|my future,genius,einstein,a smart person,clever,my brain`},
+{q:"A big country in Africa",u:"area",f:v=>100*(v/2382)**0.7,d:`
+*2382|Algeria|2.38M km²|algeria
+*2345|DR Congo|2.35M km²|congo,democratic republic of the congo
+*1886|Sudan|1.89M km²|sudan
+*1760|Libya|1.76M km²|libya
+*1284|Chad|1.28M km²|chad
+*1267|Niger|1.27M km²|niger
+*1221|South Africa|1.22M km²|south africa
+*1002|Egypt|1.0M km²|egypt
+*924|Nigeria|924,000 km²|nigeria
+*580|Kenya|580,000 km²|kenya
+*447|Morocco|447,000 km²|morocco
+*26|Rwanda|26,000 km²|rwanda
+*0.46|Seychelles|459 km²|seychelles`},
+{q:"A big country in Europe",u:"area",f:v=>100*(v/603)**0.7,d:`
+*603|Ukraine|604,000 km²|ukraine
+*552|France|552,000 km² (mainland)|france
+*506|Spain|506,000 km²|spain
+*450|Sweden|450,000 km²|sweden
+*357|Germany|357,000 km²|germany
+*338|Finland|338,000 km²|finland
+*324|Norway|324,000 km²|norway
+*313|Poland|313,000 km²|poland
+*301|Italy|301,000 km²|italy
+*244|United Kingdom|244,000 km²|uk,britain,great britain
+*92|Portugal|92,000 km²|portugal
+*41|Switzerland|41,000 km²|switzerland
+*0.3|Malta|316 km²|malta`},
+{q:"A big country in Asia",u:"area",f:v=>100*(v/9600)**0.6,d:`
+*9600|China|9.6M km²|china
+*3287|India|3.29M km²|india
+*2725|Kazakhstan|2.72M km²|kazakhstan
+*2150|Saudi Arabia|2.15M km²|saudi arabia
+*1905|Indonesia|1.9M km²|indonesia
+*1648|Iran|1.65M km²|iran
+*1564|Mongolia|1.56M km²|mongolia
+*881|Pakistan|881,000 km²|pakistan
+*784|Turkey|784,000 km²|turkiye
+*513|Thailand|513,000 km²|thailand
+*378|Japan|378,000 km²|japan
+*100|South Korea|100,000 km²|korea
+*0.73|Singapore|730 km²|singapore`},
+{q:"A big country in South America",u:"area",f:v=>100*(v/8515)**0.6,d:`
+*8515|Brazil|8.5M km²|brazil
+*2780|Argentina|2.78M km²|argentina
+*1285|Peru|1.29M km²|peru
+*1141|Colombia|1.14M km²|colombia
+*1099|Bolivia|1.1M km²|bolivia
+*916|Venezuela|916,000 km²|venezuela
+*756|Chile|756,000 km²|chile
+*407|Paraguay|407,000 km²|paraguay
+*283|Ecuador|283,000 km²|ecuador
+*215|Guyana|215,000 km²|guyana
+*176|Uruguay|176,000 km²|uruguay
+*164|Suriname|164,000 km²|suriname`},
+{q:"A populous US state",u:"population",f:v=>100*(v/39)**0.6,d:`
+*39|California|~39 million|california
+*31|Texas|~31 million|texas
+*23|Florida|~23 million|florida
+*20|New York|~20 million|new york
+*13|Pennsylvania|~13 million|pennsylvania
+*12.7|Illinois|~12.7 million|illinois
+*11.8|Ohio|~11.8 million|ohio
+*11|Georgia|~11 million|georgia
+*10|Michigan|~10 million|michigan
+*7.8|Washington|~8 million|washington
+*5.9|Colorado|~6 million|colorado
+*1.4|Hawaii|~1.4 million|hawaii
+*0.58|Wyoming|~580,000|wyoming`},
+{q:"A big UK city",u:"city population",f:v=>100*(v/8.9)**0.45,d:`
+*8.9|London|~8.9 million|london
+*1.14|Birmingham|~1.1 million|birmingham
+*0.82|Leeds|~820,000|leeds
+*0.63|Glasgow|~630,000|glasgow
+*0.57|Sheffield|~570,000|sheffield
+*0.55|Manchester|~550,000|manchester
+*0.51|Edinburgh|~510,000|edinburgh
+*0.49|Liverpool|~490,000|liverpool
+*0.47|Bristol|~470,000|bristol
+*0.37|Cardiff|~370,000|cardiff
+*0.34|Belfast|~340,000|belfast
+*0.2|York|~200,000|york
+*0.002|St Davids|~1,600|st david`},
+{q:"A big Canadian province or territory",u:"area",f:v=>100*(v/2093)**0.6,d:`
+*2093|Nunavut|2.09M km²|nunavut
+*1542|Quebec|1.54M km²|quebec
+*1346|Northwest Territories|1.35M km²|northwest territories
+*1076|Ontario|1.08M km²|ontario
+*945|British Columbia|945,000 km²|bc
+*662|Alberta|662,000 km²|alberta
+*651|Saskatchewan|651,000 km²|saskatchewan
+*648|Manitoba|648,000 km²|manitoba
+*482|Yukon|482,000 km²|yukon
+*405|Newfoundland and Labrador|405,000 km²|newfoundland
+*73|New Brunswick|73,000 km²|new brunswick
+*55|Nova Scotia|55,000 km²|nova scotia
+*5.7|Prince Edward Island|5,700 km²|pei`},
+{q:"A big Australian state or territory",u:"area",f:v=>100*(v/2527)**0.6,d:`
+*2527|Western Australia|2.53M km²|wa
+*1730|Queensland|1.73M km²|queensland
+*1347|Northern Territory|1.35M km²|nt
+*984|South Australia|984,000 km²|sa
+*801|New South Wales|801,000 km²|nsw
+*227|Victoria|227,000 km²|victoria
+*68|Tasmania|68,000 km²|tasmania
+*2.4|Australian Capital Territory|2,400 km²|act,canberra`},
+{q:"A high mountain in Europe",u:"height",f:v=>100*(v/5642)**2,d:`
+*5642|Elbrus|5,642 m|mount elbrus
+*5205|Dykh-Tau|5,205 m|dykh tau
+*4806|Mont Blanc|4,806 m|mont blanc
+*4634|Monte Rosa|4,634 m|dufourspitze
+*4478|Matterhorn|4,478 m|matterhorn
+*4158|Jungfrau|4,158 m|jungfrau
+*3798|Grossglockner|3,798 m|grossglockner
+*3479|Mulhacén|3,479 m|mulhacén
+*3357|Etna|~3,350 m|mount etna
+*2918|Olympus|2,918 m|mount olympus
+*1345|Ben Nevis|1,345 m|ben nevis
+*1085|Snowdon|1,085 m|snowdon`},
+{q:"A high mountain in Africa",u:"height",f:v=>100*(v/5895)**1.5,d:`
+*5895|Kilimanjaro|5,895 m|mount kilimanjaro
+*5199|Mount Kenya|5,199 m|mount kenya
+*5109|Margherita / Stanley|5,109 m|mount stanley,rwenzori,margherita peak
+*4562|Mount Meru|4,562 m|meru
+*4550|Ras Dashen|4,550 m|ras dejen
+*4167|Toubkal|4,167 m|toubkal
+*4040|Mount Cameroon|4,040 m|mount cameroon
+*3482|Thabana Ntlenyana|3,482 m|thabana ntlenyana
+*3415|Emi Koussi|3,415 m|emi koussi
+*1085|Table Mountain|1,085 m|table mountain`},
+{q:"A high mountain in North America",u:"height",f:v=>100*(v/6190)**2,d:`
+*6190|Denali|6,190 m|mount mckinley,mckinley
+*5959|Mount Logan|5,959 m|logan
+*5636|Pico de Orizaba|5,636 m|orizaba
+*5489|Mount Saint Elias|5,489 m|mount st elias
+*5426|Popocatépetl|~5,400 m|popocatepetl
+*4421|Mount Whitney|4,421 m|whitney
+*4392|Mount Rainier|4,392 m|rainier
+*4302|Pikes Peak|4,302 m|pikes peak
+*2549|Mount St Helens|2,549 m|mount saint helens
+*1917|Mount Washington|1,917 m|mount washington`},
+{q:"A long river in Europe",u:"length",f:v=>100*(v/3530)**0.9,d:`
+*3530|Volga|3,530 km|volga
+*2850|Danube|2,850 km|danube
+*2428|Ural|2,428 km|ural
+*2201|Dnieper|2,201 km|dnieper
+*1870|Don|1,870 km|don
+*1230|Rhine|1,230 km|rhine
+*1094|Elbe|1,094 km|elbe
+*1047|Vistula|1,047 km|vistula
+*1012|Loire|1,012 km|loire
+*1007|Tagus|1,007 km|tagus
+*777|Seine|777 km|seine
+*652|Po|652 km|river po
+*354|Severn|354 km|severn
+*346|Thames|346 km|thames`},
+{q:"A big Mediterranean island",u:"area",f:v=>100*(v/25700)**0.6,d:`
+*25700|Sicily|25,700 km²|sicily
+*24100|Sardinia|24,100 km²|sardinia
+*9251|Cyprus|9,251 km²|cyprus
+*8680|Corsica|8,680 km²|corsica
+*8336|Crete|8,336 km²|crete
+*3660|Euboea|3,660 km²|evia
+*3620|Majorca|3,620 km²|mallorca
+*1633|Lesbos|1,633 km²|lesbos
+*1400|Rhodes|1,400 km²|rhodes
+*700|Menorca|700 km²|minorca
+*571|Ibiza|571 km²|ibiza
+*246|Malta|246 km²|malta
+*10|Capri|10 km²|capri`},
+{q:"A Great Lake",u:"area",f:v=>100*(v/82100)**1,d:`
+*82100|Superior|82,100 km²|lake superior
+*59600|Huron|59,600 km²|lake huron
+*57800|Michigan|57,800 km²|lake michigan
+*25700|Erie|25,700 km²|lake erie
+*19000|Ontario|19,000 km²|lake ontario`},
+{q:"A planet with lots of moons",u:"known moons",f:v=>100*Math.log(v/0.5)/Math.log(274/0.5),d:`
+*274|Saturn|274 moons|saturn
+*97|Jupiter|~97 moons|jupiter
+*29|Uranus|~29 moons|uranus
+*16|Neptune|16 moons|neptune
+*5|Pluto (dwarf)|5 moons|pluto
+*2|Mars|2 moons|mars
+*1|Earth|1 moon|earth`},
+{q:"A heavy sports ball",u:"weight",f:v=>100*(v/7260)**0.5,d:`
+*7260|Shot put|7.26 kg|shot,shot put ball
+*6000|Tenpin bowling ball|up to ~7 kg|bowling ball
+*1000|Bocce / boules|~1 kg|boule,petanque,bocce ball
+*624|Basketball|~600 g|basketball
+*430|Football|~430 g|soccer ball,soccer,rugby ball
+*270|Volleyball|~270 g|netball
+*163|Cricket ball|~160 g|cricket
+*145|Baseball|~145 g|softball,hockey ball
+*58|Tennis ball|~58 g|tennis
+*46|Golf ball|~46 g|golf
+*24|Squash ball|~24 g|squash
+*2.7|Ping pong ball|2.7 g|table tennis ball,ping pong`},
+{q:"A fast ball in sport",u:"top speed",f:v=>100*(v/565)**0.8,d:`
+*565|Badminton shuttlecock|~565 km/h (smash record)|badminton,shuttlecock,shuttle
+*349|Golf ball|~350 km/h|golf
+*302|Jai alai pelota|~300 km/h|jai alai,pelota
+*281|Squash ball|~280 km/h|squash
+*263|Tennis serve|~260 km/h|tennis,tennis ball
+*211|Football shot|~200 km/h|football,soccer
+*170|Baseball pitch|~170 km/h|baseball
+*161|Cricket delivery|161 km/h|cricket,cricket ball
+*117|Table tennis smash|~110 km/h|table tennis,ping pong
+*60|Netball pass|slow|netball,basketball`},
+{q:"A long running race",u:"distance",f:v=>100*Math.log(v/50)/Math.log(5000000/50),d:`
+*5000000|Trans-Am / Self-Transcendence|~5,000 km|self transcendence,3100 mile race,trans am
+*217000|Badwater|217 km|badwater ultramarathon
+*160900|100 miler|161 km|100 mile,western states
+*89000|Comrades|~89 km|comrades marathon
+*42195|Marathon|42.2 km|marathon
+*21097|Half marathon|21.1 km|half marathon
+*10000|10,000 m|10 km|10k,10000
+*5000|5,000 m|5 km|5k,parkrun,5000
+*1500|1,500 m|1.5 km|1500,mile
+*400|400 m|400 m|400
+*100|100 m|100 m|100,sprint`},
+{q:"A big sports pitch or course",u:"area",f:v=>100*Math.log(v/10)/Math.log(600000/10),d:`
+*600000|Golf course|~60 hectares|golf,golf course
+*40000|Polo field|~4 hectares|polo
+*17000|Cricket ground|~1.5 hectares|cricket,cricket oval,afl oval,australian rules football
+*7140|Football pitch|~7,000 m²|football,soccer,rugby
+*5350|American football field|~5,400 m²|american football,nfl
+*5000|Hockey pitch|~5,000 m²|hockey,baseball
+*1800|Ice rink|~1,800 m²|ice hockey,ice rink
+*420|Basketball court|~420 m²|basketball
+*260|Tennis court|~260 m²|tennis
+*162|Volleyball court|~162 m²|volleyball
+*82|Badminton court|~82 m²|badminton
+*62|Squash court|~62 m²|squash
+*14|Boxing ring / table|tiny|boxing ring,boxing`},
+{q:"A sport with a big team",u:"players per side",f:v=>100*(v/18)**0.8,d:`
+*18|Australian rules football|18|afl,aussie rules
+*15|Rugby union|15|rugby,hurling,gaelic football
+*13|Rugby league|13|rugby league
+*11|Football|11|soccer,cricket,american football,hockey
+*9|Baseball|9|softball
+*7|Netball|7|water polo,handball,quidditch,kabaddi
+*6|Volleyball|6|ice hockey
+*5|Basketball|5|futsal
+*4|Polo|4|curling
+*3|3x3 basketball|3|3x3
+*2|Beach volleyball|2|doubles,tennis
+*1|Singles / solo|1|golf,boxing,chess,badminton`},
+{q:"A high-scoring Scrabble letter",u:"points",f:v=>100*(v/10)**1,d:`
+*10|Q or Z|10 points|q,z
+*8|J or X|8 points|j,x
+*5|K|5 points|k
+*4|F, H, V, W or Y|4 points|f,h,v,w,y
+*3|B, C, M or P|3 points|b,c,m,p
+*2|D or G|2 points|d,g
+*1|A, E, I and co|1 point|a,e,i,o,u,l,n,r,s,t`},
+{q:"A big metric prefix",u:"power of ten",f:v=>100*Math.log(v/0.9)/Math.log(30/0.9),d:`
+*30|Quetta|10³⁰|quetta
+*27|Ronna|10²⁷|ronna
+*24|Yotta|10²⁴|yottabyte
+*21|Zetta|10²¹|zettabyte
+*18|Exa|10¹⁸|exabyte
+*15|Peta|10¹⁵|petabyte
+*12|Tera|10¹²|terabyte
+*9|Giga|10⁹|gigabyte
+*6|Mega|10⁶|megabyte
+*3|Kilo|10³|kilobyte,kilogram
+*2|Hecto|10²|hectare
+*1|Deca|10¹|deka`},
+{q:"A shape with lots of sides",u:"number of sides",f:v=>100*Math.log(v/2.5)/Math.log(1000000/2.5),d:`
+*1000000|Megagon|1,000,000 sides|megagon
+*10000|Myriagon|10,000 sides|myriagon
+*1000|Chiliagon|1,000 sides|chiliagon
+*100|Hectogon|100 sides|hectogon
+*20|Icosagon|20 sides|icosagon
+*12|Dodecagon|12 sides|dodecagon
+*10|Decagon|10 sides|decagon
+*8|Octagon|8 sides|octagon
+*7|Heptagon|7 sides|heptagon
+*6|Hexagon|6 sides|hexagon
+*5|Pentagon|5 sides|pentagon
+*4|Square|4 sides|rectangle,quadrilateral
+*3|Triangle|3 sides|triangle`},
+{q:"A long unit of time",u:"length",f:v=>100*Math.log(v/0.5)/Math.log(4320000000/0.5),d:`
+*4320000000|Kalpa / aeon|billions of years|kalpa,aeon,eon
+*250000000|Galactic year|~230 million years|cosmic year
+*1000000|Megaannum|1 million years|epoch,million years
+*1000|Millennium|1,000 years|millennium
+*100|Century|100 years|century
+*10|Decade|10 years|decade
+*5|Lustrum|5 years|lustrum
+*1|Year|1 year|year
+*0.083|Month|1 month|month
+*0.038|Fortnight|2 weeks|fortnight
+*0.0192|Week|1 week|week
+*0.00274|Day|1 day|day`},
+{q:"A long unit of distance",u:"length",f:v=>100*Math.log(v/0.001)/Math.log(3.086e25/0.001),d:`
+*3.086e25|Gigaparsec|~3 billion light-years|gigaparsec
+*3.086e22|Megaparsec|~3 million light-years|megaparsec
+*3.086e16|Parsec|3.26 light-years|parsec
+*9.46e15|Light-year|9.46 trillion km|lightyear,light year
+*1.496e11|Astronomical unit|150 million km|au
+*1852|Nautical mile|1,852 m|nautical mile
+*1609|Mile|1.6 km|mile
+*1000|Kilometre|1,000 m|kilometer,km
+*201|Furlong|201 m|furlong
+*20|Chain|20 m|chain
+*0.914|Yard|0.9 m|metre,meter
+*0.305|Foot|30 cm|feet
+*0.025|Inch|2.5 cm|inch`},
+{q:"A strong poker hand",u:"rank",f:v=>100*(v/10)**1,d:`
+*10|Royal flush|the best|royal flush
+*9|Straight flush|straight flush|straight flush
+*8|Four of a kind|four of a kind|quads
+*7|Full house|full house|full house
+*6|Flush|flush|flush
+*5|Straight|straight|straight
+*4|Three of a kind|three of a kind|trips
+*3|Two pair|two pair|two pair
+*2|One pair|one pair|pair
+*1|High card|high card|high card`},
+{q:"A rare blood type",u:"how rare (% of UK people)",f:v=>v,d:`
+*100|Rh-null|a few dozen people ever|golden blood,rhnull
+*95|Bombay|about 1 in 10,000+|bombay blood,hh
+*70|AB negative|~1%|ab neg,ab-
+*55|B negative|~2%|b neg
+*45|AB positive|~2%|ab pos,ab
+*35|B positive|~8%|b pos,b
+*25|A negative|~8%|a neg
+*22|O negative|~13%|o neg
+*10|A positive|~30%|a pos,a
+*5|O positive|~35%|o pos,o`},
+{q:"Something common in the air",u:"share of dry air",f:v=>100*Math.log(v/1e-06)/Math.log(78/1e-06),d:`
+*78|Nitrogen|78%|nitrogen
+*21|Oxygen|21%|oxygen
+*0.93|Argon|0.93%|argon
+*0.042|Carbon dioxide|0.04%|co2
+*0.0018|Neon|0.0018%|neon
+*0.0005|Helium|0.0005%|helium
+*0.00019|Methane|~0.0002%|methane
+*0.00011|Krypton|0.0001%|krypton
+*0.00005|Hydrogen|0.00005%|hydrogen
+*0.000009|Xenon|0.000009%|xenon`},
+{q:"A common element in Earth's crust",u:"share by mass",f:v=>100*Math.log(v/1e-07)/Math.log(46/1e-07),d:`
+*46|Oxygen|46%|oxygen
+*28|Silicon|28%|silicon
+*8.2|Aluminium|8%|aluminum
+*5.6|Iron|5.6%|iron
+*4.2|Calcium|4%|calcium
+*2.4|Sodium|2.4%|sodium
+*2.3|Magnesium|2.3%|magnesium
+*2.1|Potassium|2%|potassium
+*0.57|Titanium|0.6%|titanium
+*0.14|Hydrogen|0.14%|hydrogen
+*0.02|Carbon|0.02%|carbon
+*0.006|Copper|0.006%|copper
+*0.000008|Silver|trace|silver
+*0.0000004|Gold|trace|gold`},
+{q:"A big organ in your body",u:"weight",f:v=>100*(v/4000)**0.4,d:`
+*4000|Skin|~4 kg|skin
+*1500|Liver|~1.5 kg|liver
+*1350|Brain|~1.35 kg|brain
+*1000|Lungs|~1 kg|lung
+*330|Heart|~300 g|heart
+*150|Spleen|~150 g|spleen
+*140|Kidney|~140 g|kidneys
+*90|Pancreas|~90 g|pancreas
+*40|Thyroid|~25-40 g|thyroid
+*30|Gallbladder|small|gall bladder,appendix,bladder`},
+{q:"A long bone in your body",u:"length",f:v=>100*(v/45)**0.8,d:`
+*45|Femur|~45 cm|thigh bone,thighbone
+*38|Tibia|~38 cm|shin bone,shin
+*37|Fibula|~37 cm|fibula
+*33|Humerus|~33 cm|upper arm,funny bone
+*26|Ulna|~26 cm|ulna
+*24|Radius|~24 cm|radius
+*20|Rib|~20 cm (longer curved)|ribs
+*17|Sternum|~17 cm|breastbone
+*15|Collarbone|~15 cm|clavicle
+*7|Metacarpal|~7 cm|hand bone
+*0.3|Stapes|3 mm|stirrup`},
+{q:"A short-lived animal",u:"shortness of life",f:v=>v,d:`
+*100|Mayfly|adults live hours|mayfly
+*85|Gastrotrich|a few days|gastrotrich
+*70|Fruit fly|~7 weeks|fruit fly
+*68|Housefly|~4 weeks|fly
+*60|Worker bee|~6 weeks|bee
+*55|Ant|weeks to months|ant
+*48|Pygmy goby|~8 weeks|coral goby
+*40|Labord's chameleon|~1 year|chameleon
+*30|Mouse|~2 years|mouse
+*20|Hamster|~2-3 years|hamster
+*12|Rabbit|~9 years|rabbit
+*8|Dog|~12 years|cat
+*2|Human|~73 years|human`},
+{q:"A slow animal",u:"slowness",f:v=>v,d:`
+*100|Sea anemone|barely moves|anemone
+*95|Coral / sponge|fixed to the spot|coral,sponge,barnacle
+*90|Seahorse|~1.5 m/h|seahorse
+*85|Starfish|cm per minute|sea star
+*80|Snail|~3 m/h|snail
+*75|Slug|slow|slug
+*65|Sloth|~0.25 km/h|sloth
+*50|Giant tortoise|~0.3 km/h|tortoise
+*40|Koala|slow|koala
+*30|Manatee|~5 km/h|manatee
+*20|Turtle|slow on land|turtle
+*5|Human|~5 km/h walking|human`},
+{q:"A long tongue",u:"length",f:v=>100*(v/60)**0.5,d:`
+*50|Giraffe|~50 cm|giraffe
+*60|Giant anteater|~60 cm|anteater
+*45|Okapi|~45 cm|okapi
+*30|Sun bear|~25-30 cm|bear
+*28|Morgan's sphinx moth|~28 cm|sphinx moth,hawk moth,moth
+*20|Tube-lipped nectar bat|~9 cm|bat,nectar bat
+*15|Chameleon|long for body|chameleon
+*10|Human|~10 cm|human
+*8|Dog|~8-10 cm|dog
+*3|Frog|~3-5 cm|toad`},
+{q:"A long tail",u:"length",f:v=>100*(v/300)**0.5,d:`
+*240|Giraffe|~2.4 m|giraffe
+*300|Thresher shark|~3 m tail fin|thresher shark
+*150|Asian elephant|~1.5 m|elephant
+*100|Snow leopard|~1 m|leopard
+*90|Spider monkey|~90 cm|monkey
+*80|Kangaroo|~1 m|kangaroo
+*70|Tiger|~1 m|lion
+*60|Horse|~90 cm|horse
+*30|Cat|~30 cm|cat
+*25|Dog|~30 cm|dog
+*10|Rat|~20 cm|mouse
+*2|Rabbit|~5 cm|bear`},
+{q:"An animal with big ears",u:"ear size",f:v=>100*(v/120)**1,d:`
+*120|African elephant|~1.2 m|elephant
+*60|Asian elephant|~60 cm|asian elephant
+*30|English lop rabbit|~30-70 cm span|lop rabbit,english lop
+*28|Donkey|~28 cm|mule
+*22|Rhino / giraffe|~22 cm|rhino,giraffe
+*18|Basset hound|long droopy|bloodhound,dog
+*15|Fennec fox|~15 cm|fennec,fox
+*12|Jackrabbit|~12 cm|hare,rabbit
+*8|Aye-aye|big for size|aye aye,bat
+*3|Mouse|~2 cm|mouse
+*1|Human|~6 cm|human`},
+{q:"A big horn or antler",u:"span or length",f:v=>100*(v/360)**0.6,d:`
+*360|Moose antlers|~2 m span|moose
+*300|Irish elk antlers|extinct, ~3.6 m|irish elk
+*250|Ankole-Watusi|~2 m+ horns|watusi,ankole
+*220|Texas longhorn|~2 m span|longhorn
+*150|Elk antlers|~1.5 m|elk,wapiti,red deer,deer,stag
+*110|Argali / water buffalo|~1.5 m|argali,water buffalo,buffalo
+*100|Kudu|~1 m|kudu
+*95|Narwhal tusk|not a horn, but long|narwhal
+*90|Rhino|up to ~90 cm+|rhinoceros
+*60|Ibex|~1 m|goat
+*20|Cow|short|bull`},
+{q:"A big horse breed",u:"weight",f:v=>100*(v/1000)**1,d:`
+*1000|Shire|~1,000 kg|shire horse
+*950|Belgian draft|~950 kg|belgian
+*900|Percheron|~900 kg|percheron
+*850|Clydesdale|~850 kg|clydesdale
+*700|Friesian|~650 kg|friesian
+*500|Thoroughbred|~500 kg|thoroughbred
+*450|Arabian|~450 kg|arab
+*400|Mustang|~400 kg|quarter horse
+*300|Connemara|~350 kg|new forest pony
+*200|Shetland pony|~200 kg|shetland,pony
+*70|Falabella|~70 kg|falabella`},
+{q:"A heavy farm animal",u:"weight",f:v=>100*(v/1000)**0.6,d:`
+*1000|Bull|~1,000 kg|ox
+*900|Horse|~900 kg draft|horse
+*700|Cow|~700 kg|cattle
+*800|Water buffalo|~800 kg|buffalo
+*650|Camel|~600 kg|camel
+*300|Pig|~300 kg|boar,hog
+*250|Donkey|~250 kg|mule
+*150|Llama|~150 kg|alpaca
+*100|Ostrich|~100 kg|emu
+*80|Sheep|~80 kg|ram
+*60|Goat|~60 kg|goat
+*10|Turkey|~10 kg|goose
+*3|Chicken|~3 kg|hen,duck`},
+{q:"A drink high in caffeine",u:"mg per serving",f:v=>100*(v/300)**0.6,d:`
+*300|Energy shot / strong pre-workout|~200-300 mg|pre workout,energy shot
+*200|Cold brew|~200 mg|cold brew coffee
+*160|Energy drink (large can)|~160 mg|energy drink,monster,prime
+*100|Filter coffee|~95-140 mg|coffee,americano,filter coffee
+*63|Espresso|~63 mg a shot|latte,cappuccino,flat white
+*80|Red Bull|80 mg|redbull
+*50|Black tea|~50 mg|tea
+*34|Cola|~35 mg|coke,pepsi,coca cola,diet coke
+*30|Green tea|~30 mg|matcha
+*5|Decaf coffee|~3 mg|decaf,hot chocolate`},
+{q:"A high-calorie food",u:"kcal per 100 g",f:v=>100*(v/900)**1,d:`
+*900|Lard or oil|~900 kcal|lard,oil,olive oil,dripping
+*720|Butter|~720 kcal|butter
+*690|Macadamia nuts|~720 kcal|macadamia,pecan,walnut
+*600|Peanut butter|~600 kcal|peanuts,almond,nuts
+*540|Chocolate|~540 kcal|chocolate
+*530|Crisps|~530 kcal|chips
+*460|Biscuit|~480 kcal|cookie,cake,doughnut,donut
+*400|Cheese|~400 kcal|cheddar
+*310|Chips / fries|~300 kcal|fries
+*260|Pizza|~260 kcal|burger
+*130|Rice|~130 kcal|pasta
+*52|Apple|~52 kcal|banana,fruit
+*15|Lettuce|~15 kcal|cucumber,celery`},
+{q:"A very watery food",u:"water content",f:v=>100*(v/96)**8,d:`
+*96|Cucumber|~96%|cucumber
+*95|Lettuce|~95%|celery,iceberg lettuce
+*94|Courgette / tomato|~94%|courgette,zucchini,tomato,radish
+*92|Watermelon|~92%|watermelon
+*91|Strawberry|~91%|melon
+*87|Orange|~87%|orange
+*85|Apple|~85%|apple
+*79|Potato|~79%|potato
+*75|Banana|~75%|banana
+*60|Chicken|~60%|meat,steak
+*35|Bread|~35%|bread
+*15|Raisins|~15%|raisin,dried fruit
+*2|Crisps|~2%|biscuit,cracker`},
+{q:"A long wedding anniversary",u:"years",f:v=>100*(v/80)**0.8,d:`
+*80|Oak|80 years|oak anniversary
+*70|Platinum|70 years|platinum
+*65|Blue sapphire|65 years|blue sapphire
+*60|Diamond|60 years|diamond
+*55|Emerald|55 years|emerald
+*50|Golden|50 years|gold
+*45|Sapphire|45 years|sapphire
+*40|Ruby|40 years|ruby
+*30|Pearl|30 years|pearl
+*25|Silver|25 years|silver
+*20|China|20 years|china
+*15|Crystal|15 years|crystal
+*10|Tin|10 years|tin
+*5|Wood|5 years|wood
+*1|Paper|1 year|paper`},
+{q:"A big Roman numeral",u:"value",f:v=>100*Math.log(v/0.6)/Math.log(1000/0.6),d:`
+*1000|M|1,000|m
+*500|D|500|d
+*100|C|100|c
+*50|L|50|l
+*10|X|10|x
+*5|V|5|v
+*1|I|1|i`},
+{q:"A big champagne bottle",u:"litres",f:v=>100*Math.log(v/0.1)/Math.log(30/0.1),d:`
+*30|Melchizedek|30 L|midas
+*27|Primat|27 L|primat
+*18|Solomon|18 L|solomon
+*15|Nebuchadnezzar|15 L|nebuchadnezzar
+*12|Balthazar|12 L|balthazar
+*9|Salmanazar|9 L|salmanazar
+*6|Methuselah|6 L|methuselah
+*4.5|Rehoboam|4.5 L|rehoboam
+*3|Jeroboam|3 L|double magnum
+*1.5|Magnum|1.5 L|magnum
+*0.75|Standard bottle|750 ml|bottle
+*0.2|Piccolo|~200 ml|split,quarter`},
+{q:"A big paper size",u:"area",f:v=>100*Math.log(v/0.001)/Math.log(2.378/0.001),d:`
+*2.378|4A0|2.4 m²|4a0
+*1.189|2A0|1.7 m²|2a0
+*1|A0|1 m²|a0
+*0.5|A1|0.5 m²|a1
+*0.25|A2|a2|a2
+*0.125|A3|a3|a3
+*0.0625|A4|a4|a4
+*0.031|A5|a5|a5
+*0.0156|A6|a6|a6,postcard
+*0.004|A8|a8|a8
+*0.002|A10|a10|a10,stamp`},
+{q:"Something with a high frequency",u:"part of the spectrum",f:v=>100*(v/100)**1,d:`
+*100|Gamma rays|above ~10¹⁹ Hz|gamma,gamma ray
+*88|X-rays|~10¹⁸ Hz|x ray
+*72|Ultraviolet|~10¹⁶ Hz|uv
+*62|Violet light|~750 THz|violet,purple
+*58|Blue light|~650 THz|blue
+*54|Green light|~560 THz|green,light,visible light,yellow
+*48|Red light|~430 THz|red
+*36|Infrared|~10¹³ Hz|infrared
+*22|Microwaves|~10¹⁰ Hz|microwave,wifi
+*10|Radio waves|below ~1 GHz|radio`},
+{q:"A low-pitched instrument",u:"lowness",f:v=>v,d:`
+*100|Octobass|~16 Hz|octobass
+*95|Pipe organ|~16 Hz and below|organ
+*80|Contrabassoon|~29 Hz|contrabassoon
+*75|Piano|27.5 Hz|piano
+*70|Tuba|~30 Hz|tuba
+*60|Double bass|~41 Hz|bass,bass guitar
+*45|Bassoon|~58 Hz|bass clarinet
+*38|Cello|65 Hz|timpani
+*30|Trombone|~80 Hz|french horn
+*22|Guitar|82 Hz|guitar
+*12|Viola|~130 Hz|saxophone,clarinet,trumpet
+*5|Violin|~196 Hz|flute
+*1|Piccolo|~590 Hz|piccolo`},
+{q:"A heavy spacecraft",u:"mass",f:v=>100*Math.log(v/0.05)/Math.log(420/0.05),d:`
+*420|International Space Station|~420 t|iss,space station
+*130|Mir|~130 t|mir
+*100|Tiangong|~100 t|tiangong space station
+*77|Skylab|~77 t|skylab
+*100|Starship|100 t+|starship
+*75|Space Shuttle orbiter|~75-100 t|space shuttle,shuttle
+*15|Apollo lunar module|~15 t|lunar module
+*11|Hubble|~11 t|hubble space telescope
+*6.2|James Webb|~6 t|jwst,james webb space telescope
+*0.72|Voyager|~720 kg|voyager 1
+*0.3|Starlink satellite|~300 kg+|starlink
+*0.084|Sputnik 1|84 kg|sputnik`},
+{q:"A long stay in space",u:"single-mission days",f:v=>100*(v/437)**1,d:`
+*437|Valeri Polyakov|437 days|polyakov
+*374|Oleg Kononenko / Chub|374 days|kononenko,chub
+*371|Frank Rubio|371 days|rubio
+*366|Musa Manarov / Titov|~365 days|manarov,titov,vladimir titov
+*340|Scott Kelly|340 days|scott kelly
+*328|Christina Koch|328 days|koch
+*286|Sunita Williams|286 days|suni williams,sunita williams,butch wilmore
+*199|Tim Peake|186 days|tim peake,peake
+*8|Neil Armstrong|8 days|armstrong,buzz aldrin
+*0.075|Yuri Gagarin|108 minutes|gagarin`}
 ],
 daily:[
 {q:"Something cold",u:"temperature",d:`
