@@ -179,6 +179,9 @@ function matchAnswer(p,raw){
   const t=toks(raw),whole=t.join(' ');
   if(!t.length)return null;
   if(p.num){const nv=numScore(raw);if(nv)return nv}
+  // typing an entry's own name always scores that entry (ladder entry first)
+  const own=p.l.filter(e=>!e.rej&&toks(e.n).join(' ')===whole).sort((a,b)=>b.rung-a.rung||b.s-a.s)[0];
+  if(own)return{name:own.n,measure:own.m,score:own.s};
   let best=null;
   for(const e of p.l)for(const a of e.al){
     const at=a.split(' ').length;
