@@ -1229,72 +1229,6 @@ x|Not bright|That's not light!|my future,genius,einstein,a smart person,clever,m
 *25|Small|~25 cm|small
 *18|Personal|~18 cm|personal
 *5|Pizza bite|tiny|pizza roll,pizza bite`},
-{q:"A big burger",u:"weight",f:v=>100*Math.log(v/20)/Math.log(2300/20),d:`
-*2300|Restaurant challenge burger|several kg|challenge burger,giant burger
-*450|Triple stack|~450 g|triple,triple burger
-*300|Double cheeseburger|~300 g|double,double cheeseburger,big mac,whopper
-*220|Quarter pounder|~220 g|quarter pounder
-*120|Cheeseburger|~120 g|cheeseburger,hamburger
-*40|Slider|~40 g|slider,mini burger`},
-{q:"A big sandwich or sub",u:"length",f:v=>100*(v/200)**0.6,d:`
-*200|Party sub|~2 m|party sub
-*30|Footlong|~30 cm|footlong,foot long,subway
-*25|Baguette|~25 cm half|baguette,hoagie
-*18|Burrito|~18-25 cm|burrito,wrap
-*12|Sandwich|~12 cm|sandwich,toastie,blt,club sandwich
-*6|Finger sandwich|~6 cm|finger sandwich,tea sandwich`},
-{q:"A sweet treat with lots of sugar",u:"sugar per serving",f:v=>100*(v/100)**0.7,d:`
-*100|Giant milkshake|~100 g|milkshake,freakshake
-*60|Can of energy drink (large)|~60 g|monster,energy drink
-*39|Can of cola|~39 g|coke,cola,pepsi,fizzy drink,soda
-*35|Doughnut|~15-35 g|doughnut,donut
-*30|Chocolate bar|~25-30 g|chocolate,chocolate bar,mars bar,snickers
-*24|Slice of cake|~25 g|cake
-*20|Ice cream scoop|~20 g|ice cream
-*14|Cookie|~10-15 g|cookie,biscuit
-*3|Mint|~3 g|mint,polo,gum`},
-{q:"A spicy food",u:"heat",f:v=>100*(v/100)**1,d:`
-*100|Carolina Reaper dish|2M+ Scoville|carolina reaper,reaper
-*90|Ghost pepper curry|~1M Scoville|ghost pepper,bhut jolokia
-*80|Vindaloo|very hot|vindaloo,phaal
-*70|Scotch bonnet jerk|hot|jerk chicken,scotch bonnet,habanero
-*55|Buffalo wings|medium-hot|wings,buffalo wings,hot wings
-*50|Sriracha / jalapeño|medium|sriracha,jalapeno,hot sauce,tabasco
-*35|Wasabi|sharp|wasabi,horseradish
-*30|Spicy noodles|medium|spicy noodles,buldak
-*20|Salsa|mild-medium|salsa,chilli con carne
-*10|Korma|mild|korma,mustard
-*3|Black pepper|barely|pepper,ginger`},
-{q:"A big supermarket item",u:"weight",f:v=>100*(v/25)**0.5,d:`
-*25|Sack of rice|~10-25 kg|rice sack,sack of rice
-*20|Bag of potatoes|~10-25 kg|potatoes,sack of potatoes
-*12|Pack of bottled water|~9-12 kg|water,bottled water,crate of water
-*9|Turkey|~5-9 kg|turkey
-*8|Watermelon|~5-10 kg|watermelon
-*5|Washing powder|~5 kg|washing powder,laundry detergent
-*2|Milk (4 pints)|~2.3 kg|milk
-*1|Bag of sugar|1 kg|sugar,flour
-*0.4|Loaf of bread|~800 g|bread`},
-{q:"A big kitchen appliance",u:"size",f:v=>100*(v/190)**0.6,d:`
-*190|American fridge-freezer|~1.8 m tall|american fridge,fridge freezer
-*180|Fridge|~1.7 m|fridge,refrigerator
-*90|Range cooker / oven|~90 cm|oven,cooker,range,aga
-*85|Dishwasher|~85 cm|dishwasher,washing machine,tumble dryer
-*50|Microwave|~50 cm|microwave
-*35|Air fryer|~35 cm|air fryer,slow cooker,bread maker
-*30|Kettle|~25 cm|kettle,toaster,blender,coffee machine
-*15|Hand mixer|small|mixer,whisk`},
-{q:"A big house pet",u:"weight",f:v=>100*(v/500)**0.5,d:`
-*500|Pet horse|~500 kg|horse,pony
-*100|Pet pig|~70-150 kg|pig,pot bellied pig
-*70|Great Dane|~70 kg|great dane,big dog,mastiff
-*30|Labrador|~30 kg|labrador,lab,golden retriever,dog
-*15|Tortoise|~15 kg big|tortoise
-*5|Cat|~4-5 kg|cat,kitten,rabbit
-*1|Guinea pig|~1 kg|guinea pig,ferret,chinchilla
-*0.3|Rat|~300 g|rat,parrot
-*0.1|Hamster|~100 g|hamster,gerbil,budgie,mouse
-*0.01|Goldfish|tiny|goldfish,fish`},
 {q:"A long-living pet",u:"lifespan",f:v=>100*(v/150)**0.5,d:`
 *150|Tortoise|100+ years|tortoise
 *80|Parrot (macaw)|~60-80 years|parrot,macaw,cockatoo,african grey
@@ -1307,36 +1241,6 @@ x|Not bright|That's not light!|my future,genius,einstein,a smart person,clever,m
 *7|Guinea pig|~5-7 years|guinea pig
 *3|Rat|~2-3 years|rat
 *2.5|Hamster|~2-3 years|hamster,mouse,gerbil`},
-{q:"A heavy piece of furniture",u:"weight",f:v=>100*(v/500)**0.5,d:`
-*500|Grand piano|~500 kg|grand piano,piano
-*250|Upright piano|~250 kg|upright piano
-*150|Pool table|~300 kg|pool table,snooker table
-*100|Wardrobe|~100 kg|wardrobe,closet
-*80|Sofa|~80 kg|sofa,couch,settee
-*60|Double bed|~60 kg|bed,double bed
-*40|Dining table|~40 kg|table,dining table,desk
-*20|Bookcase|~20-40 kg|bookcase,bookshelf,chest of drawers
-*7|Chair|~7 kg|chair,stool
-*2|Lamp|~2 kg|lamp,cushion`},
-{q:"A tall thing in a house",u:"height",f:v=>100*(v/5)**1,d:`
-*5|Staircase (two floors)|~5 m|stairs,staircase
-*3|Christmas tree|~2-3 m|christmas tree
-*2.4|Ceiling|~2.4 m|ceiling,wall
-*2.1|Door|~2 m|door,wardrobe
-*1.8|Fridge-freezer|~1.8 m|fridge,bookcase,curtains
-*1|Kitchen counter|~90 cm|counter,worktop,table,radiator
-*0.75|Desk|~75 cm|desk,chair,toilet,sink
-*0.45|Sofa seat|~45 cm|sofa,bed`},
-{q:"A big TV or screen",u:"size",f:v=>100*(v/250)**1,d:`
-*250|Cinema screen|huge|cinema screen,imax,cinema
-*100|Projector screen|~100 inch|projector,projector screen
-*98|Huge TV|~98 inch|98 inch tv
-*65|Big TV|~65 inch|65 inch,big tv,tv,television
-*32|Monitor or small TV|~27-32 inch|monitor,computer screen,small tv
-*15|Laptop|~13-16 inch|laptop
-*11|Tablet|~11 inch|tablet,ipad
-*6|Phone|~6 inch|phone,smartphone,iphone
-*1.5|Smartwatch|~1.5 inch|watch,smartwatch,apple watch`},
 {q:"Something with a big battery",u:"capacity",f:v=>100*Math.log(v/0.2)/Math.log(75000/0.2),d:`
 *75000|Electric car|~75 kWh|electric car,tesla,ev
 *13500|Home battery|~13.5 kWh|powerwall,home battery
@@ -1413,20 +1317,6 @@ x|Not bright|That's not light!|my future,genius,einstein,a smart person,clever,m
 *1.75|Football match|~1 h 45|football,soccer,rugby
 *1.5|Ice hockey game|~2.5 h|ice hockey,hockey
 *0.4|Boxing match|~45 min|boxing,ufc,mma`},
-{q:"A popular sport",u:"fans worldwide",f:v=>100*(v/4000)**0.5,d:`
-*4000|Football (soccer)|~4 billion|football,soccer
-*2500|Cricket|~2.5 billion|cricket
-*2200|Hockey|~2 billion|hockey,field hockey
-*1000|Tennis|~1 billion|tennis
-*900|Volleyball|~900 million|volleyball
-*850|Table tennis|~850 million|table tennis,ping pong
-*800|Basketball|~800 million+|basketball
-*500|Baseball|~500 million|baseball
-*450|Golf|~450 million|golf
-*400|American football|~400 million|american football,nfl
-*400|Rugby|~400 million|rugby
-*300|Formula 1|~500 million|f1,formula 1
-*200|Boxing / UFC|large|boxing,ufc,mma`},
 {q:"A big music festival",u:"crowd",f:v=>100*(v/700)**0.6,d:`
 *700|Mawazine|~700,000+ across days|mawazine
 *400|Coachella|~250,000 over two weekends|coachella
@@ -1568,973 +1458,271 @@ x|Not bright|That's not light!|my future,genius,einstein,a smart person,clever,m
 *2000|Jack|~2,000|jack,harry,theo,oscar
 *1500|Sophia|~1,500|sophia,emily,grace,mia
 *50|Rare name|a few|rare name`},
-{q:"A big school or class",u:"pupils",f:v=>100*(v/55000)**0.6,d:`
-*55000|City Montessori School|~55,000 pupils|city montessori,cms lucknow
-*5000|Huge secondary school|~5,000|big school
-*1500|Secondary school|~1,000-1,500|secondary school,high school
-*400|Primary school|~200-400|primary school,elementary school
-*30|Class|~30 pupils|class,classroom
-*12|Sixth-form set|~12|small class,sixth form
-*1|Home school|1|homeschool,home school,tutor`},
-{q:"A tall amusement ride",u:"height",f:v=>100*(v/190)**1,d:`
-*190|Tallest coaster / drop tower|~190 m|drop tower,falcons flight,tallest coaster
-*135|Giant Ferris wheel|~135-250 m|ferris wheel,london eye,big wheel
-*100|Giant swing ride|~100 m|starflyer,swing ride
-*60|Big roller coaster|~60 m|roller coaster,rollercoaster,the big one
-*40|Log flume drop|~15-40 m|log flume,water ride,splash mountain
-*25|Pirate ship|~20 m|pirate ship
-*15|Helter skelter|~12 m|helter skelter
-*10|Carousel|~8 m|carousel,merry go round
-*5|Bumper cars|ground level|bumper cars,dodgems
-*3|Teacups|ground level|teacups,spinning cups`},
-{q:"A big party or dance",u:"guests",f:v=>100*(v/1000000)**0.5,d:`
-*1000000|Rio Carnival|~2 million a day|rio carnival,carnival
-*1000000|Notting Hill Carnival|~1 million+|notting hill carnival
-*100000|Rave or festival|~100,000|rave,festival
-*3000|Big wedding|hundreds to thousands|big wedding,indian wedding
-*500|Prom|~200-500|prom,school dance
-*150|Wedding|~100-150|wedding
-*50|House party|~50|house party,party
-*15|Birthday party|~15|birthday party,sleepover
-*2|Date night|2|date`},
-{q:"A big toy",u:"size",f:v=>100*(v/100)**.5,d:`
-*100|Trampoline|#1 of 9 on the ladder|trampoline
-*60|Ride-on car|#2 of 9 on the ladder|ride on car
-*40|Dolls house|#3 of 9 on the ladder|dolls house
-*30|Rocking horse|#4 of 9 on the ladder|rocking horse
-*20|Scooter|#5 of 9 on the ladder|scooter
-*12|Teddy bear|#6 of 9 on the ladder|teddy bear,teddy
-*6|Doll|#7 of 9 on the ladder|doll,barbie
-*3|Toy car|#8 of 9 on the ladder|toy car
-*1|Marble|#9 of 9 on the ladder|marble`},
-{q:"A sharp thing",u:"sharpness",f:v=>100*(v/100)**1,d:`
-*100|Scalpel|#1 of 9 on the ladder|scalpel,surgical scalpel
-*90|Razor blade|#2 of 9 on the ladder|razor blade,razor
-*80|Sword|#3 of 9 on the ladder|sword,katana
-*70|Chef's knife|#4 of 9 on the ladder|chefs knife,knife,kitchen knife
-*55|Scissors|#5 of 9 on the ladder|scissors
-*45|Needle|#6 of 9 on the ladder|needle,pin
-*30|Cactus spine|#7 of 9 on the ladder|cactus spine,cactus,thorn
-*20|Pencil point|#8 of 9 on the ladder|pencil point,pencil
-*3|Spoon|#9 of 9 on the ladder|spoon`},
-{q:"A soft thing",u:"softness",f:v=>100*(v/100)**1,d:`
-*100|Cloud|#1 of 9 on the ladder|cloud
-*90|Feather|#2 of 9 on the ladder|feather,feathers
-*80|Cotton wool|#3 of 9 on the ladder|cotton wool,cotton
-*70|Marshmallow|#4 of 9 on the ladder|marshmallow
-*60|Pillow|#5 of 9 on the ladder|pillow,cushion
-*50|Teddy bear|#6 of 9 on the ladder|teddy bear,teddy
-*40|Blanket|#7 of 9 on the ladder|blanket,duvet
-*25|Sponge|#8 of 9 on the ladder|sponge
-*3|Wood|#9 of 9 on the ladder|wood,table`},
-{q:"A slippery thing",u:"slipperiness",f:v=>100*(v/100)**1,d:`
-*100|Ice rink|#1 of 9 on the ladder|ice rink,ice,black ice
-*85|Banana skin|#2 of 9 on the ladder|banana skin,banana peel
-*80|Soap|#3 of 9 on the ladder|soap,bar of soap
-*70|Oil on floor|#4 of 9 on the ladder|oil on floor,oil,butter
-*60|Eel|#5 of 9 on the ladder|eel,fish
-*45|Wet floor|#6 of 9 on the ladder|wet floor,water
-*35|Water slide|#7 of 9 on the ladder|water slide,slide
-*20|Mud|#8 of 9 on the ladder|mud,leaves
-*3|Carpet|#9 of 9 on the ladder|carpet`},
-{q:"A sticky thing",u:"stickiness",f:v=>100*(v/100)**1,d:`
-*100|Superglue|#1 of 8 on the ladder|superglue,super glue
-*85|Honey|#2 of 8 on the ladder|honey
-*75|Chewing gum|#3 of 8 on the ladder|chewing gum,gum
-*65|Tape|#4 of 8 on the ladder|tape,sellotape
-*55|Glue stick|#5 of 8 on the ladder|glue stick,glue,pritt
-*50|Toffee|#6 of 8 on the ladder|toffee,caramel
-*40|Syrup|#7 of 8 on the ladder|syrup,treacle,jam
-*25|Sticky note|#8 of 8 on the ladder|sticky note,post it`},
-{q:"A smelly thing",u:"smell",f:v=>100*(v/100)**1,d:`
-*100|Skunk spray|#1 of 9 on the ladder|skunk spray,skunk
-*90|Durian|#2 of 9 on the ladder|durian
-*80|Stinky cheese|#3 of 9 on the ladder|stinky cheese,cheese,blue cheese
-*70|Rubbish bin|#4 of 9 on the ladder|rubbish bin,bin,rubbish,dump
-*60|Old socks|#5 of 9 on the ladder|old socks,socks,feet,trainers
-*50|Fish|#6 of 9 on the ladder|fish
-*40|Onion|#7 of 9 on the ladder|onion,garlic
-*20|Wet dog|#8 of 9 on the ladder|wet dog,dog
-*5|Flower|#9 of 9 on the ladder|flower,rose`},
-{q:"A bouncy thing",u:"bounce",f:v=>100*(v/100)**1,d:`
-*100|Super ball|#1 of 9 on the ladder|super ball,bouncy ball
-*85|Trampoline|#2 of 9 on the ladder|trampoline
-*75|Pogo stick|#3 of 9 on the ladder|pogo stick
-*65|Tennis ball|#4 of 9 on the ladder|tennis ball
-*55|Basketball|#5 of 9 on the ladder|basketball,football
-*40|Space hopper|#6 of 9 on the ladder|space hopper
-*30|Kangaroo|#7 of 9 on the ladder|kangaroo
-*20|Bed|#8 of 9 on the ladder|bed,mattress
-*2|Brick|#9 of 9 on the ladder|brick`},
-{q:"A round thing",u:"size",f:v=>100*(v/100000)**.3,d:`
-*100000|The Sun|#1 of 9 on the ladder|the sun,sun
-*9000|The Earth|#2 of 9 on the ladder|the earth,earth,planet
-*2000|The Moon|#3 of 9 on the ladder|the moon,moon
-*135|London Eye|#4 of 9 on the ladder|london eye,ferris wheel
-*10|Roundabout|#5 of 9 on the ladder|roundabout
-*1|Car wheel|#6 of 9 on the ladder|car wheel,wheel,tyre
-*0.3|Pizza|#7 of 9 on the ladder|pizza,plate
-*0.22|Football|#8 of 9 on the ladder|football,ball
-*0.025|Coin|#9 of 9 on the ladder|coin,button`},
-{q:"A big letter or parcel",u:"size",f:v=>100*(v/100)**.5,d:`
-*100|Pallet|#1 of 8 on the ladder|pallet,crate
-*60|Fridge box|#2 of 8 on the ladder|fridge box,appliance box
-*40|TV box|#3 of 8 on the ladder|tv box,large box
-*20|Shoebox|#4 of 8 on the ladder|shoebox,shoe box
-*10|Small parcel|#5 of 8 on the ladder|small parcel,parcel
-*5|Large envelope|#6 of 8 on the ladder|large envelope,envelope
-*3|Letter|#7 of 8 on the ladder|letter
-*1|Postcard|#8 of 8 on the ladder|postcard,stamp`},
-{q:"A high floor or level",u:"height",f:v=>100*(v/163)**.5,d:`
-*163|Burj Khalifa|#1 of 9 on the ladder|burj khalifa
-*100|Skyscraper|#2 of 9 on the ladder|skyscraper
-*72|The Shard|#3 of 9 on the ladder|the shard,shard
-*30|Tower block|#4 of 9 on the ladder|tower block,flats
-*10|Hotel|#5 of 9 on the ladder|hotel
-*3|Office|#6 of 9 on the ladder|office
-*2|Upstairs|#7 of 9 on the ladder|upstairs,first floor
-*1|Ground floor|#8 of 9 on the ladder|ground floor
-*0.5|Basement|#9 of 9 on the ladder|basement,cellar`},
-{q:"A big fire",u:"size",f:v=>100*(v/100000)**.4,d:`
-*100000|Wildfire|#1 of 8 on the ladder|wildfire,bushfire,forest fire
-*10000|Building fire|#2 of 8 on the ladder|building fire,house fire
-*1000|Bonfire night bonfire|#3 of 8 on the ladder|bonfire night bonfire,bonfire
-*100|Campfire|#4 of 8 on the ladder|campfire,camp fire
-*60|Fireplace|#5 of 8 on the ladder|fireplace,fire place,log fire
-*40|Barbecue|#6 of 8 on the ladder|barbecue,bbq
-*5|Gas hob|#7 of 8 on the ladder|gas hob,hob,stove
-*1|Candle|#8 of 8 on the ladder|candle,match,lighter`},
-{q:"A bright light",u:"brightness",f:v=>100*(v/100000)**.3,d:`
-*100000|The Sun|#1 of 9 on the ladder|the sun,sun
-*10000|Lighthouse|#2 of 9 on the ladder|lighthouse
-*5000|Stadium floodlight|#3 of 9 on the ladder|stadium floodlight,floodlight
-*1000|Car headlight|#4 of 9 on the ladder|car headlight,headlights
-*300|Street lamp|#5 of 9 on the ladder|street lamp,street light
-*100|Ceiling light|#6 of 9 on the ladder|ceiling light,lamp,light bulb
-*40|Phone torch|#7 of 9 on the ladder|phone torch,torch
-*5|Candle|#8 of 9 on the ladder|candle
-*1|Glow stick|#9 of 9 on the ladder|glow stick,firefly`},
-{q:"A big amount of water",u:"amount",f:v=>100*(v/1000000000)**.1,d:`
-*1000000000|Pacific Ocean|#1 of 9 on the ladder|pacific ocean,ocean,pacific,sea
-*1000000|Great lake|#2 of 9 on the ladder|great lake,lake
-*10000|Reservoir|#3 of 9 on the ladder|reservoir,dam
-*2500|Swimming pool|#4 of 9 on the ladder|swimming pool,pool
-*1|Pond|#5 of 9 on the ladder|pond
-*0.08|Bathtub|#6 of 9 on the ladder|bathtub,bath
-*0.01|Bucket|#7 of 9 on the ladder|bucket
-*0.0003|Cup|#8 of 9 on the ladder|cup,glass,mug
-*0.00001|Raindrop|#9 of 9 on the ladder|raindrop,drop,tear`},
-{q:"A windy or wet weather event",u:"strength",f:v=>100*(v/100)**1,d:`
-*100|Hurricane|#1 of 9 on the ladder|hurricane,typhoon,cyclone
-*95|Tornado|#2 of 9 on the ladder|tornado,twister
-*80|Thunderstorm|#3 of 9 on the ladder|thunderstorm,storm,lightning
-*70|Blizzard|#4 of 9 on the ladder|blizzard,snowstorm
-*60|Gale|#5 of 9 on the ladder|gale
-*50|Heavy rain|#6 of 9 on the ladder|heavy rain,rain,downpour
-*40|Hail|#7 of 9 on the ladder|hail,hailstorm
-*20|Drizzle|#8 of 9 on the ladder|drizzle,shower
-*10|Breeze|#9 of 9 on the ladder|breeze,fog,mist`},
-{q:"A big breakfast drink or cup",u:"size",f:v=>100*(v/100)**.6,d:`
-*100|Pint of squash|#1 of 9 on the ladder|pint of squash,pint
-*80|Smoothie|#2 of 9 on the ladder|smoothie
-*60|Large coffee|#3 of 9 on the ladder|large coffee,latte,coffee
-*50|Mug of tea|#4 of 9 on the ladder|mug of tea,tea,mug
-*40|Glass of orange juice|#5 of 9 on the ladder|glass of orange juice,orange juice,juice
-*30|Glass of milk|#6 of 9 on the ladder|glass of milk,milk
-*20|Teacup|#7 of 9 on the ladder|teacup,cup
-*5|Espresso|#8 of 9 on the ladder|espresso
-*3|Shot of ginger|#9 of 9 on the ladder|shot of ginger,shot`},
-{q:"A long thing in a kitchen",u:"length",f:v=>100*(v/300)**.6,d:`
-*300|Roll of foil|#1 of 9 on the ladder|roll of foil,foil,cling film,kitchen roll
-*100|Kitchen counter|#2 of 9 on the ladder|kitchen counter,worktop,counter
-*60|Rolling pin|#3 of 9 on the ladder|rolling pin
-*45|Baguette|#4 of 9 on the ladder|baguette,bread
-*35|Ladle|#5 of 9 on the ladder|ladle,whisk
-*30|Spatula|#6 of 9 on the ladder|spatula,wooden spoon
-*25|Knife|#7 of 9 on the ladder|knife
-*20|Fork|#8 of 9 on the ladder|fork,spoon
-*8|Teaspoon|#9 of 9 on the ladder|teaspoon`},
-{q:"A long thing in a school bag",u:"length",f:v=>100*(v/100)**.6,d:`
-*100|Metre ruler|#1 of 9 on the ladder|metre ruler,metre stick
-*40|Folder|#2 of 9 on the ladder|folder,binder,laptop
-*30|Ruler|#3 of 9 on the ladder|ruler
-*21|Exercise book|#4 of 9 on the ladder|exercise book,book,notebook
-*18|Pencil case|#5 of 9 on the ladder|pencil case
-*15|Pencil|#6 of 9 on the ladder|pencil,pen
-*10|Glue stick|#7 of 9 on the ladder|glue stick,glue
-*5|Rubber|#8 of 9 on the ladder|rubber,eraser
-*3|Sharpener|#9 of 9 on the ladder|sharpener,paper clip`},
-{q:"A heavy thing you might carry",u:"weight",f:v=>100*(v/50)**.6,d:`
-*50|Another person|#1 of 9 on the ladder|another person,person,child,friend
-*30|Suitcase|#2 of 9 on the ladder|suitcase,luggage
-*20|Sack of potatoes|#3 of 9 on the ladder|sack of potatoes,potatoes
-*12|Crate of water|#4 of 9 on the ladder|crate of water,water
-*8|School bag|#5 of 9 on the ladder|school bag,backpack,rucksack
-*5|Cat|#6 of 9 on the ladder|cat
-*3|Laptop bag|#7 of 9 on the ladder|laptop bag,shopping
-*1|Bag of sugar|#8 of 9 on the ladder|bag of sugar,sugar
-*0.2|Phone|#9 of 9 on the ladder|phone`},
-{q:"A tiny thing in the house",u:"smallness",f:v=>100*(v/100)**1,d:`
-*100|Dust mite|#1 of 9 on the ladder|dust mite,bacteria,germ,atom
-*85|Grain of salt|#2 of 9 on the ladder|grain of salt,salt,sugar grain
-*75|Crumb|#3 of 9 on the ladder|crumb,dust
-*65|Grain of rice|#4 of 9 on the ladder|grain of rice,rice
-*55|Pinhead|#5 of 9 on the ladder|pinhead,pin
-*45|Ant|#6 of 9 on the ladder|ant
-*35|Bead|#7 of 9 on the ladder|bead,sequin
-*20|Button|#8 of 9 on the ladder|button,coin
-*3|Sofa|#9 of 9 on the ladder|sofa`},
-{q:"A big piece of sports kit",u:"size",f:v=>100*(v/732)**.6,d:`
-*732|Football goal|#1 of 10 on the ladder|football goal,goal,goalpost
-*500|Sailing boat|#2 of 10 on the ladder|sailing boat,boat,yacht
-*300|Surfboard|#3 of 10 on the ladder|surfboard,canoe,kayak
-*270|Tennis net|#4 of 10 on the ladder|tennis net,net
-*200|Skis|#5 of 10 on the ladder|skis,ski,pole vault pole
-*110|Hockey stick|#6 of 10 on the ladder|hockey stick
-*85|Cricket bat|#7 of 10 on the ladder|cricket bat,bat,baseball bat
-*68|Tennis racket|#8 of 10 on the ladder|tennis racket,racket
-*22|Ball|#9 of 10 on the ladder|ball,football
-*4|Golf ball|#10 of 10 on the ladder|golf ball,shuttlecock`},
-{q:"A fast thing on water",u:"speed",f:v=>100*(v/500)**.5,d:`
-*500|Speed record boat|#1 of 10 on the ladder|speed record boat,record boat
-*350|Powerboat|#2 of 10 on the ladder|powerboat,speedboat
-*110|Jet ski|#3 of 10 on the ladder|jet ski
-*80|Catamaran racing yacht|#4 of 10 on the ladder|catamaran racing yacht,yacht
-*60|Ferry|#5 of 10 on the ladder|ferry,speed ferry
-*45|Cruise ship|#6 of 10 on the ladder|cruise ship,ship
-*30|Sailing boat|#7 of 10 on the ladder|sailing boat,boat
-*20|Rowing boat|#8 of 10 on the ladder|rowing boat,canoe,kayak
-*8|Swimmer|#9 of 10 on the ladder|swimmer
-*3|Pedalo|#10 of 10 on the ladder|pedalo`},
-{q:"A high place you can visit",u:"height",f:v=>100*(v/8849)**.5,d:`
-*8849|Everest summit|#1 of 9 on the ladder|everest summit,everest,mount everest
-*4800|Mont Blanc|#2 of 9 on the ladder|mont blanc
-*3776|Mount Fuji|#3 of 9 on the ladder|mount fuji,fuji
-*1345|Ben Nevis|#4 of 9 on the ladder|ben nevis
-*828|Burj Khalifa|#5 of 9 on the ladder|burj khalifa
-*330|Eiffel Tower|#6 of 9 on the ladder|eiffel tower
-*135|London Eye|#7 of 9 on the ladder|london eye,big wheel
-*30|Church tower|#8 of 9 on the ladder|church tower,church
-*10|Diving board|#9 of 9 on the ladder|diving board`},
-{q:"A big zoo animal",u:"weight",f:v=>100*(v/6000)**.4,d:`
-*6000|Elephant|#1 of 9 on the ladder|elephant,african elephant
-*2300|Rhino|#2 of 9 on the ladder|rhino,white rhino
-*1500|Hippo|#3 of 9 on the ladder|hippo,hippopotamus
-*1200|Giraffe|#4 of 9 on the ladder|giraffe
-*600|Polar bear|#5 of 9 on the ladder|polar bear,bear
-*250|Tiger|#6 of 9 on the ladder|tiger,lion
-*160|Gorilla|#7 of 9 on the ladder|gorilla
-*35|Penguin|#8 of 9 on the ladder|penguin,kangaroo
-*3|Meerkat|#9 of 9 on the ladder|meerkat,monkey`},
-{q:"A small furry animal",u:"smallness",f:v=>100*(v/100)**1,d:`
-*100|Mouse|#1 of 9 on the ladder|mouse
-*90|Shrew|#2 of 9 on the ladder|shrew,bat
-*80|Hamster|#3 of 9 on the ladder|hamster,gerbil
-*65|Mole|#4 of 9 on the ladder|mole,vole
-*55|Rat|#5 of 9 on the ladder|rat,chipmunk
-*45|Guinea pig|#6 of 9 on the ladder|guinea pig
-*35|Squirrel|#7 of 9 on the ladder|squirrel
-*25|Rabbit|#8 of 9 on the ladder|rabbit,hedgehog
-*5|Fox|#9 of 9 on the ladder|fox`},
-{q:"A colourful animal",u:"colourfulness",f:v=>100*(v/100)**1,d:`
-*100|Peacock|#1 of 10 on the ladder|peacock
-*90|Macaw|#2 of 10 on the ladder|macaw,parrot
-*85|Mandarin duck|#3 of 10 on the ladder|mandarin duck,duck
-*80|Chameleon|#4 of 10 on the ladder|chameleon
-*75|Butterfly|#5 of 10 on the ladder|butterfly
-*70|Clownfish|#6 of 10 on the ladder|clownfish,tropical fish,fish
-*55|Flamingo|#7 of 10 on the ladder|flamingo
-*45|Ladybird|#8 of 10 on the ladder|ladybird
-*30|Tiger|#9 of 10 on the ladder|tiger
-*5|Elephant grey|#10 of 10 on the ladder|elephant grey`},
-{q:"A scary animal",u:"fear factor",f:v=>100*(v/100)**1,d:`
-*100|Shark|#1 of 10 on the ladder|shark,great white
-*95|Crocodile|#2 of 10 on the ladder|crocodile,alligator
-*90|Snake|#3 of 10 on the ladder|snake,cobra
-*85|Spider|#4 of 10 on the ladder|spider,tarantula
-*80|Lion|#5 of 10 on the ladder|lion,tiger
-*70|Bear|#6 of 10 on the ladder|bear
-*60|Wolf|#7 of 10 on the ladder|wolf
-*45|Wasp|#8 of 10 on the ladder|wasp,bee
-*30|Bat|#9 of 10 on the ladder|bat,rat
-*3|Rabbit|#10 of 10 on the ladder|rabbit,kitten`},
-{q:"A friendly pet",u:"friendliness",f:v=>100*(v/100)**1,d:`
-*100|Dog|#1 of 9 on the ladder|dog,labrador,golden retriever,puppy
-*80|Cat|#2 of 9 on the ladder|cat,kitten
-*65|Rabbit|#3 of 9 on the ladder|rabbit,bunny
-*55|Guinea pig|#4 of 9 on the ladder|guinea pig
-*45|Horse|#5 of 9 on the ladder|horse,pony
-*35|Hamster|#6 of 9 on the ladder|hamster
-*25|Parrot|#7 of 9 on the ladder|parrot,budgie
-*15|Fish|#8 of 9 on the ladder|fish,goldfish
-*5|Snake|#9 of 9 on the ladder|snake`},
-{q:"A lazy animal",u:"sleep a day",f:v=>100*(v/22)**1,d:`
-*22|Koala|#1 of 9 on the ladder|koala
-*20|Sloth|#2 of 9 on the ladder|sloth,bat
-*18|Armadillo|#3 of 9 on the ladder|armadillo,opossum
-*16|Python|#4 of 9 on the ladder|python,snake
-*15|Cat|#5 of 9 on the ladder|cat,tiger
-*14|Lion|#6 of 9 on the ladder|lion
-*12|Dog|#7 of 9 on the ladder|dog,hamster
-*8|Human|#8 of 9 on the ladder|human,person
-*2|Giraffe|#9 of 9 on the ladder|giraffe,horse`},
-{q:"A big farm thing",u:"size",f:v=>100*(v/100)**.6,d:`
-*100|Barn|#1 of 9 on the ladder|barn
-*80|Combine harvester|#2 of 9 on the ladder|combine harvester,combine
-*60|Silo|#3 of 9 on the ladder|silo
-*45|Tractor|#4 of 9 on the ladder|tractor
-*30|Trailer|#5 of 9 on the ladder|trailer
-*20|Cow|#6 of 9 on the ladder|cow,bull,horse
-*10|Hay bale|#7 of 9 on the ladder|hay bale,bale
-*5|Wheelbarrow|#8 of 9 on the ladder|wheelbarrow,sheep
-*1|Bucket|#9 of 9 on the ladder|bucket,egg`},
-{q:"A big building site machine",u:"size",f:v=>100*(v/100)**.6,d:`
-*100|Tower crane|#1 of 9 on the ladder|tower crane,crane
-*60|Excavator|#2 of 9 on the ladder|excavator,digger
-*50|Dump truck|#3 of 9 on the ladder|dump truck,dumper,tipper
-*40|Bulldozer|#4 of 9 on the ladder|bulldozer
-*35|Cement mixer|#5 of 9 on the ladder|cement mixer,mixer lorry
-*25|Road roller|#6 of 9 on the ladder|road roller,steamroller
-*15|Forklift|#7 of 9 on the ladder|forklift
-*5|Wheelbarrow|#8 of 9 on the ladder|wheelbarrow
-*1|Hammer|#9 of 9 on the ladder|hammer,spade`},
-{q:"A long queue of vehicles",u:"length",f:v=>100*(v/400)**.5,d:`
-*400|Freight train|#1 of 9 on the ladder|freight train,train
-*75|Tram|#2 of 9 on the ladder|tram
-*40|Road train|#3 of 9 on the ladder|road train
-*18|Articulated lorry|#4 of 9 on the ladder|articulated lorry,lorry,truck
-*14|Coach|#5 of 9 on the ladder|coach,bus
-*7|Limo|#6 of 9 on the ladder|limo,limousine
-*5|Van|#7 of 9 on the ladder|van,car
-*3|Smart car|#8 of 9 on the ladder|smart car,mini
-*2|Motorbike|#9 of 9 on the ladder|motorbike,bike`},
-{q:"A fast thing you can ride",u:"speed",f:v=>100*(v/320)**.6,d:`
-*320|Bullet train|#1 of 9 on the ladder|bullet train,train
-*200|Superbike|#2 of 9 on the ladder|superbike,motorbike
-*150|Roller coaster|#3 of 9 on the ladder|roller coaster,rollercoaster
-*130|Zip wire|#4 of 9 on the ladder|zip wire,zipline
-*100|Bobsleigh|#5 of 9 on the ladder|bobsleigh,car
-*65|Horse|#6 of 9 on the ladder|horse,racehorse
-*45|Bicycle|#7 of 9 on the ladder|bicycle,bike
-*20|Scooter|#8 of 9 on the ladder|scooter,skateboard
-*10|Donkey|#9 of 9 on the ladder|donkey,camel`},
-{q:"A big thing at the seaside",u:"size",f:v=>100*(v/300)**.5,d:`
-*300|Pier|#1 of 9 on the ladder|pier
-*200|Cliff|#2 of 9 on the ladder|cliff
-*50|Lighthouse|#3 of 9 on the ladder|lighthouse
-*30|Ferris wheel|#4 of 9 on the ladder|ferris wheel,big wheel
-*10|Beach hut|#5 of 9 on the ladder|beach hut
-*5|Boat|#6 of 9 on the ladder|boat
-*3|Parasol|#7 of 9 on the ladder|parasol,umbrella
-*1|Sandcastle|#8 of 9 on the ladder|sandcastle
-*0.1|Seashell|#9 of 9 on the ladder|seashell,shell,pebble`},
-{q:"A big thing at a fairground",u:"size",f:v=>100*(v/100)**.5,d:`
-*100|Ferris wheel|#1 of 9 on the ladder|ferris wheel,big wheel
-*80|Roller coaster|#2 of 9 on the ladder|roller coaster,rollercoaster
-*60|Drop tower|#3 of 9 on the ladder|drop tower
-*40|Pirate ship|#4 of 9 on the ladder|pirate ship
-*30|Carousel|#5 of 9 on the ladder|carousel,merry go round
-*25|Dodgems|#6 of 9 on the ladder|dodgems,bumper cars
-*20|Ghost train|#7 of 9 on the ladder|ghost train
-*5|Coconut shy|#8 of 9 on the ladder|coconut shy,hook a duck
-*1|Candy floss|#9 of 9 on the ladder|candy floss`},
-{q:"A big thing you see at night",u:"size",f:v=>100*(v/100000)**.2,d:`
-*100000|Galaxy|#1 of 9 on the ladder|galaxy,milky way
-*1000|Star|#2 of 9 on the ladder|star
-*100|Planet|#3 of 9 on the ladder|planet,jupiter,venus
-*50|The Moon|#4 of 9 on the ladder|the moon,moon
-*5|Aurora|#5 of 9 on the ladder|aurora,northern lights
-*1|Cloud|#6 of 9 on the ladder|cloud
-*0.1|Plane|#7 of 9 on the ladder|plane
-*0.01|Owl|#8 of 9 on the ladder|owl,bat
-*0.001|Firefly|#9 of 9 on the ladder|firefly`},
-{q:"A long thing on a road",u:"length",f:v=>100*(v/10000)**.4,d:`
-*10000|Motorway|#1 of 9 on the ladder|motorway,m1,m6
-*1000|A road|#2 of 9 on the ladder|a road
-*300|Tunnel|#3 of 9 on the ladder|tunnel,bridge
-*100|Traffic jam|#4 of 9 on the ladder|traffic jam
-*20|Zebra crossing|#5 of 9 on the ladder|zebra crossing,crossing
-*15|Lorry|#6 of 9 on the ladder|lorry,truck
-*10|Lamp post|#7 of 9 on the ladder|lamp post
-*4|Car|#8 of 9 on the ladder|car
-*1|Cone|#9 of 9 on the ladder|cone,cat's eye`},
-{q:"A big shape",u:"number of sides",f:v=>100*(v/100)**.5,d:`
-*100|Circle|#1 of 9 on the ladder|circle
-*12|Dodecagon|#2 of 9 on the ladder|dodecagon
-*10|Decagon|#3 of 9 on the ladder|decagon
-*8|Octagon|#4 of 9 on the ladder|octagon
-*7|Heptagon|#5 of 9 on the ladder|heptagon
-*6|Hexagon|#6 of 9 on the ladder|hexagon
-*5|Pentagon|#7 of 9 on the ladder|pentagon
-*4|Square|#8 of 9 on the ladder|square,rectangle,diamond
-*3|Triangle|#9 of 9 on the ladder|triangle`},
-{q:"A high number of something on your body",u:"how many",f:v=>100*(v/37000000000000)**.2,d:`
-*37000000000000|Cells|#1 of 9 on the ladder|cells,cell
-*5000000|Hairs|#2 of 9 on the ladder|hairs,hair
-*100000|Head hairs|#3 of 9 on the ladder|head hairs,head hair
-*206|Bones|#4 of 9 on the ladder|bones,bone
-*32|Teeth|#5 of 9 on the ladder|teeth,tooth
-*20|Fingers and toes|#6 of 9 on the ladder|fingers and toes,nails
-*10|Fingers|#7 of 9 on the ladder|fingers,finger
-*2|Eyes|#8 of 9 on the ladder|eyes,ears,hands
-*1|Nose|#9 of 9 on the ladder|nose,mouth`},
-{q:"A long body part",u:"length",f:v=>100*(v/100)**.6,d:`
-*100|Leg|#1 of 9 on the ladder|leg,legs
-*75|Arm|#2 of 9 on the ladder|arm,arms
-*60|Long hair|#3 of 9 on the ladder|long hair,hair
-*45|Thigh bone|#4 of 9 on the ladder|thigh bone,femur
-*35|Forearm|#5 of 9 on the ladder|forearm
-*25|Foot|#6 of 9 on the ladder|foot,feet
-*18|Hand|#7 of 9 on the ladder|hand
-*8|Finger|#8 of 9 on the ladder|finger
-*5|Nose|#9 of 9 on the ladder|nose,ear,toe`},
-{q:"A big chocolate or sweet",u:"size",f:v=>100*(v/100)**.6,d:`
-*100|Giant Easter egg|#1 of 9 on the ladder|giant easter egg,easter egg,chocolate egg
-*60|Toblerone giant|#2 of 9 on the ladder|toblerone giant,toblerone
-*40|Lollipop giant|#3 of 9 on the ladder|lollipop giant,lollipop,lolly
-*25|Chocolate bar|#4 of 9 on the ladder|chocolate bar,dairy milk
-*15|Mars bar|#5 of 9 on the ladder|mars bar,snickers
-*10|Creme egg|#6 of 9 on the ladder|creme egg
-*5|Gobstopper|#7 of 9 on the ladder|gobstopper
-*3|Truffle|#8 of 9 on the ladder|truffle
-*1|Smartie|#9 of 9 on the ladder|smartie,tic tac,skittle`},
-{q:"A big savoury food",u:"size",f:v=>100*(v/100)**.6,d:`
-*100|Hog roast|#1 of 9 on the ladder|hog roast,roast pig
-*60|Whole turkey|#2 of 9 on the ladder|whole turkey,turkey
-*45|Lasagne tray|#3 of 9 on the ladder|lasagne tray,lasagne
-*40|Pizza|#4 of 9 on the ladder|pizza
-*30|Pie|#5 of 9 on the ladder|pie
-*20|Burger|#6 of 9 on the ladder|burger
-*15|Sandwich|#7 of 9 on the ladder|sandwich
-*8|Sausage roll|#8 of 9 on the ladder|sausage roll,sausage
-*2|Crisp|#9 of 9 on the ladder|crisp,pea`},
-{q:"A crunchy food",u:"crunch",f:v=>100*(v/100)**1,d:`
-*100|Raw carrot|#1 of 9 on the ladder|raw carrot,carrot
-*90|Crisps|#2 of 9 on the ladder|crisps,crisp
-*85|Apple|#3 of 9 on the ladder|apple
-*80|Toast|#4 of 9 on the ladder|toast
-*75|Celery|#5 of 9 on the ladder|celery,cucumber
-*65|Nuts|#6 of 9 on the ladder|nuts,almond
-*55|Cereal|#7 of 9 on the ladder|cereal,cornflakes
-*45|Biscuit|#8 of 9 on the ladder|biscuit,cracker
-*5|Banana|#9 of 9 on the ladder|banana,yogurt`},
-{q:"A sour food",u:"sourness",f:v=>100*(v/100)**1,d:`
-*100|Lemon|#1 of 9 on the ladder|lemon
-*90|Lime|#2 of 9 on the ladder|lime
-*80|Sour sweets|#3 of 9 on the ladder|sour sweets,toxic waste,warheads
-*70|Vinegar|#4 of 9 on the ladder|vinegar
-*60|Grapefruit|#5 of 9 on the ladder|grapefruit
-*50|Rhubarb|#6 of 9 on the ladder|rhubarb,gooseberry
-*40|Pickle|#7 of 9 on the ladder|pickle,gherkin
-*25|Yogurt|#8 of 9 on the ladder|yogurt
-*5|Banana|#9 of 9 on the ladder|banana,sugar`},
-{q:"A salty food",u:"saltiness",f:v=>100*(v/100)**1,d:`
-*100|Salt|#1 of 9 on the ladder|salt,sea salt
-*90|Soy sauce|#2 of 9 on the ladder|soy sauce
-*80|Anchovies|#3 of 9 on the ladder|anchovies,anchovy
-*70|Marmite|#4 of 9 on the ladder|marmite
-*60|Bacon|#5 of 9 on the ladder|bacon
-*50|Olives|#6 of 9 on the ladder|olives,olive,feta
-*40|Crisps|#7 of 9 on the ladder|crisps
-*30|Popcorn|#8 of 9 on the ladder|popcorn,cheese
-*3|Fruit|#9 of 9 on the ladder|fruit,apple`},
-{q:"A food with a long shape",u:"length",f:v=>100*(v/100)**.6,d:`
-*100|Spaghetti|#1 of 9 on the ladder|spaghetti,noodles,liquorice lace
-*80|Sausage string|#2 of 9 on the ladder|sausage string,sausages
-*60|Baguette|#3 of 9 on the ladder|baguette
-*45|Leek|#4 of 9 on the ladder|leek,rhubarb
-*30|Cucumber|#5 of 9 on the ladder|cucumber
-*25|Churro|#6 of 9 on the ladder|churro,churros
-*18|Banana|#7 of 9 on the ladder|banana,hot dog
-*10|Chip|#8 of 9 on the ladder|chip,fry,fries
-*3|Pea|#9 of 9 on the ladder|pea`},
-{q:"A big thing for camping",u:"size",f:v=>100*(v/100)**.6,d:`
-*100|Caravan|#1 of 8 on the ladder|caravan,motorhome
-*60|Family tent|#2 of 8 on the ladder|family tent,tent
-*40|Gazebo|#3 of 8 on the ladder|gazebo,awning
-*20|Sleeping bag|#4 of 8 on the ladder|sleeping bag
-*15|Camping chair|#5 of 8 on the ladder|camping chair,chair
-*10|Stove|#6 of 8 on the ladder|stove,cooler box
-*5|Rucksack|#7 of 8 on the ladder|rucksack,backpack
-*2|Torch|#8 of 8 on the ladder|torch,mug`},
-{q:"A big party item",u:"size",f:v=>100*(v/100)**.6,d:`
-*100|Bouncy castle|#1 of 9 on the ladder|bouncy castle
-*60|Marquee|#2 of 9 on the ladder|marquee,gazebo
-*40|Disco speakers|#3 of 9 on the ladder|disco speakers,speaker
-*30|Pinata|#4 of 9 on the ladder|pinata
-*20|Banner|#5 of 9 on the ladder|banner
-*15|Balloon|#6 of 9 on the ladder|balloon
-*10|Birthday cake|#7 of 9 on the ladder|birthday cake,cake
-*5|Party hat|#8 of 9 on the ladder|party hat
-*2|Candle|#9 of 9 on the ladder|candle,confetti`},
-{q:"A long thing at a wedding",u:"length",f:v=>100*(v/10)**.5,d:`
-*10|Ceremony aisle|#1 of 8 on the ladder|ceremony aisle,aisle
-*5|Long table|#2 of 8 on the ladder|long table,top table,table
-*3|Dress train|#3 of 8 on the ladder|dress train,train,veil
-*2.5|Limo|#4 of 8 on the ladder|limo,limousine
-*2|Red carpet|#5 of 8 on the ladder|red carpet,carpet
-*1|Bouquet|#6 of 8 on the ladder|bouquet,flowers
-*0.6|Tie|#7 of 8 on the ladder|tie
-*0.1|Ring|#8 of 8 on the ladder|ring`},
-{q:"A big thing in a bathroom",u:"size",f:v=>100*(v/100)**.6,d:`
-*100|Bath|#1 of 9 on the ladder|bath,bathtub
-*90|Shower|#2 of 9 on the ladder|shower
-*50|Bathroom cabinet|#3 of 9 on the ladder|bathroom cabinet,cabinet
-*45|Sink|#4 of 9 on the ladder|sink,basin
-*40|Toilet|#5 of 9 on the ladder|toilet,loo
-*30|Mirror|#6 of 9 on the ladder|mirror
-*25|Towel|#7 of 9 on the ladder|towel
-*5|Toilet roll|#8 of 9 on the ladder|toilet roll
-*2|Toothbrush|#9 of 9 on the ladder|toothbrush,soap`},
-{q:"A big thing in a bedroom",u:"size",f:v=>100*(v/100)**.6,d:`
-*100|Bed|#1 of 9 on the ladder|bed,double bed
-*90|Wardrobe|#2 of 9 on the ladder|wardrobe
-*60|Chest of drawers|#3 of 9 on the ladder|chest of drawers,drawers
-*40|Desk|#4 of 9 on the ladder|desk
-*30|Mirror|#5 of 9 on the ladder|mirror
-*20|Chair|#6 of 9 on the ladder|chair
-*10|Pillow|#7 of 9 on the ladder|pillow
-*5|Lamp|#8 of 9 on the ladder|lamp
-*1|Alarm clock|#9 of 9 on the ladder|alarm clock,clock`},
-{q:"A big thing in a living room",u:"size",f:v=>100*(v/100)**.6,d:`
-*100|Sofa|#1 of 9 on the ladder|sofa,couch,settee
-*70|TV|#2 of 9 on the ladder|tv,television
-*60|Bookcase|#3 of 9 on the ladder|bookcase,bookshelf
-*50|Fireplace|#4 of 9 on the ladder|fireplace
-*40|Armchair|#5 of 9 on the ladder|armchair,chair
-*30|Coffee table|#6 of 9 on the ladder|coffee table,table
-*15|Cushion|#7 of 9 on the ladder|cushion,lamp
-*5|Vase|#8 of 9 on the ladder|vase
-*1|Remote|#9 of 9 on the ladder|remote,remote control`},
-{q:"A big thing in a classroom",u:"size",f:v=>100*(v/100)**.6,d:`
-*100|Whiteboard|#1 of 9 on the ladder|whiteboard,interactive board,board
-*60|Teacher's desk|#2 of 9 on the ladder|teachers desk,desk
-*50|Cupboard|#3 of 9 on the ladder|cupboard
-*30|Table|#4 of 9 on the ladder|table
-*20|Chair|#5 of 9 on the ladder|chair
-*12|Globe|#6 of 9 on the ladder|globe,map
-*5|Book|#7 of 9 on the ladder|book
-*2|Pencil|#8 of 9 on the ladder|pencil,pen
-*1|Rubber|#9 of 9 on the ladder|rubber,eraser`},
-{q:"A big thing in an office or shop",u:"size",f:v=>100*(v/100)**.6,d:`
-*100|Lift|#1 of 9 on the ladder|lift,elevator
-*80|Escalator|#2 of 9 on the ladder|escalator
-*50|Vending machine|#3 of 9 on the ladder|vending machine
-*40|Photocopier|#4 of 9 on the ladder|photocopier
-*30|Till|#5 of 9 on the ladder|till,checkout
-*25|Trolley|#6 of 9 on the ladder|trolley,shopping trolley
-*15|Water cooler|#7 of 9 on the ladder|water cooler
-*5|Basket|#8 of 9 on the ladder|basket
-*1|Receipt|#9 of 9 on the ladder|receipt`},
-{q:"A big thing at an airport",u:"size",f:v=>100*(v/3000)**.4,d:`
-*3000|Runway|#1 of 9 on the ladder|runway
-*500|Terminal|#2 of 9 on the ladder|terminal
-*80|Control tower|#3 of 9 on the ladder|control tower
-*70|Plane|#4 of 9 on the ladder|plane,jumbo jet
-*30|Hangar|#5 of 9 on the ladder|hangar
-*12|Shuttle bus|#6 of 9 on the ladder|shuttle bus,bus
-*3|Baggage trolley|#7 of 9 on the ladder|baggage trolley,trolley
-*1|Suitcase|#8 of 9 on the ladder|suitcase,luggage
-*0.1|Passport|#9 of 9 on the ladder|passport,ticket`},
-{q:"A big thing at a train station",u:"size",f:v=>100*(v/400)**.4,d:`
-*400|Platform|#1 of 9 on the ladder|platform
-*200|Train|#2 of 9 on the ladder|train
-*100|Roof|#3 of 9 on the ladder|roof,station roof
-*30|Footbridge|#4 of 9 on the ladder|footbridge,bridge
-*10|Carriage|#5 of 9 on the ladder|carriage
-*5|Departure board|#6 of 9 on the ladder|departure board,board
-*2|Bench|#7 of 9 on the ladder|bench
-*1|Ticket machine|#8 of 9 on the ladder|ticket machine
-*0.1|Ticket|#9 of 9 on the ladder|ticket`},
-{q:"A big thing at a hospital",u:"size",f:v=>100*(v/100)**.5,d:`
-*100|Car park|#1 of 8 on the ladder|car park
-*60|Operating theatre|#2 of 8 on the ladder|operating theatre,theatre
-*40|MRI scanner|#3 of 8 on the ladder|mri scanner,mri,scanner
-*30|Ambulance|#4 of 8 on the ladder|ambulance
-*20|Hospital bed|#5 of 8 on the ladder|hospital bed,bed
-*12|Wheelchair|#6 of 8 on the ladder|wheelchair
-*5|Crutches|#7 of 8 on the ladder|crutches,crutch
-*1|Stethoscope|#8 of 8 on the ladder|stethoscope,plaster`},
-{q:"A big emergency vehicle",u:"size",f:v=>100*(v/100)**.6,d:`
-*100|Aircraft carrier rescue|#1 of 9 on the ladder|aircraft carrier rescue,aircraft carrier
-*60|Fire engine|#2 of 9 on the ladder|fire engine,fire truck
-*45|Lifeboat|#3 of 9 on the ladder|lifeboat
-*40|Air ambulance|#4 of 9 on the ladder|air ambulance,helicopter
-*30|Ambulance|#5 of 9 on the ladder|ambulance
-*25|Police van|#6 of 9 on the ladder|police van,van
-*20|Police car|#7 of 9 on the ladder|police car,car
-*10|Police motorbike|#8 of 9 on the ladder|police motorbike,motorbike
-*5|Police horse|#9 of 9 on the ladder|police horse,horse`},
-{q:"A long thing in nature",u:"length",f:v=>100*(v/7000)**.3,d:`
-*7000|Mountain range|#1 of 9 on the ladder|mountain range,andes,himalayas
-*6650|River Nile|#2 of 9 on the ladder|river nile,river,nile
-*2300|Great Barrier Reef|#3 of 9 on the ladder|great barrier reef,reef,coral reef
-*600|Cave system|#4 of 9 on the ladder|cave system,cave
-*5|Glacier|#5 of 9 on the ladder|glacier
-*0.1|Tree|#6 of 9 on the ladder|tree,vine
-*0.01|Snake|#7 of 9 on the ladder|snake
-*0.0005|Worm|#8 of 9 on the ladder|worm
-*0.00001|Ant|#9 of 9 on the ladder|ant`},
-{q:"A green thing",u:"size",f:v=>100*(v/100000)**.2,d:`
-*100000|Rainforest|#1 of 9 on the ladder|rainforest,amazon,forest,jungle
-*10000|Field|#2 of 9 on the ladder|field,meadow
-*100|Tree|#3 of 9 on the ladder|tree
-*10|Bush|#4 of 9 on the ladder|bush,hedge
-*5|Crocodile|#5 of 9 on the ladder|crocodile,alligator
-*1|Cabbage|#6 of 9 on the ladder|cabbage,lettuce
-*0.5|Frog|#7 of 9 on the ladder|frog
-*0.2|Apple|#8 of 9 on the ladder|apple
-*0.05|Pea|#9 of 9 on the ladder|pea,leaf`},
-{q:"A red thing",u:"size",f:v=>100*(v/100000)**.2,d:`
-*100000|Mars|#1 of 9 on the ladder|mars
-*5000|Uluru|#2 of 9 on the ladder|uluru,ayers rock
-*200|Golden Gate Bridge|#3 of 9 on the ladder|golden gate bridge,bridge
-*14|London bus|#4 of 9 on the ladder|london bus,bus,double decker
-*8|Fire engine|#5 of 9 on the ladder|fire engine
-*1.5|Post box|#6 of 9 on the ladder|post box,phone box
-*0.5|Stop sign|#7 of 9 on the ladder|stop sign,traffic cone
-*0.08|Apple|#8 of 9 on the ladder|apple,tomato
-*0.02|Cherry|#9 of 9 on the ladder|cherry,strawberry,ladybird`},
-{q:"A blue thing",u:"size",f:v=>100*(v/100000)**.2,d:`
-*100000|The sky|#1 of 9 on the ladder|the sky,sky
-*80000|The ocean|#2 of 9 on the ladder|the ocean,ocean,sea
-*1000|Lake|#3 of 9 on the ladder|lake
-*30|Blue whale|#4 of 9 on the ladder|blue whale,whale
-*2|Jeans|#5 of 9 on the ladder|jeans,denim
-*1|Peacock|#6 of 9 on the ladder|peacock,macaw
-*0.3|Blue tit|#7 of 9 on the ladder|blue tit,bluebird
-*0.05|Blueberry|#8 of 9 on the ladder|blueberry
-*0.02|Sapphire|#9 of 9 on the ladder|sapphire,bluebell`},
-{q:"A white thing",u:"size",f:v=>100*(v/100000)**.2,d:`
-*100000|Antarctica|#1 of 9 on the ladder|antarctica,snow
-*10000|Cloud|#2 of 9 on the ladder|cloud
-*500|White Cliffs of Dover|#3 of 9 on the ladder|white cliffs of dover,cliffs,white cliffs
-*50|Iceberg|#4 of 9 on the ladder|iceberg,glacier
-*3|Polar bear|#5 of 9 on the ladder|polar bear
-*1.5|Swan|#6 of 9 on the ladder|swan,sheep
-*0.3|Milk bottle|#7 of 9 on the ladder|milk bottle,milk
-*0.1|Egg|#8 of 9 on the ladder|egg
-*0.01|Tooth|#9 of 9 on the ladder|tooth,rice`},
-{q:"A yellow thing",u:"size",f:v=>100*(v/100000)**.2,d:`
-*100000|The Sun|#1 of 9 on the ladder|the sun,sun
-*10000|Sahara desert|#2 of 9 on the ladder|sahara desert,desert,sand,sahara
-*100|Field of rapeseed|#3 of 9 on the ladder|field of rapeseed,sunflower field,rapeseed
-*12|School bus|#4 of 9 on the ladder|school bus,digger
-*3|Sunflower|#5 of 9 on the ladder|sunflower
-*1|Canary|#6 of 9 on the ladder|canary,duckling
-*0.2|Banana|#7 of 9 on the ladder|banana
-*0.1|Lemon|#8 of 9 on the ladder|lemon
-*0.01|Buttercup|#9 of 9 on the ladder|buttercup`},
-{q:"A black thing",u:"size",f:v=>100*(v/100000)**.2,d:`
-*100000|Black hole|#1 of 9 on the ladder|black hole
-*80000|Night sky|#2 of 9 on the ladder|night sky,space,night
-*500|Volcanic beach|#3 of 9 on the ladder|volcanic beach,black sand,tarmac,road
-*30|Orca|#4 of 9 on the ladder|orca,killer whale
-*5|Black bear|#5 of 9 on the ladder|black bear,panther,gorilla
-*1|Tyre|#6 of 9 on the ladder|tyre,bin bag
-*0.5|Crow|#7 of 9 on the ladder|crow,raven
-*0.1|Coal|#8 of 9 on the ladder|coal
-*0.01|Ant|#9 of 9 on the ladder|ant,blackberry`},
-{q:"A famous tall thing in London",u:"height",f:v=>100*(v/310)**.8,d:`
-*310|The Shard|#1 of 9 on the ladder|the shard,shard
-*235|One Canada Square|#2 of 9 on the ladder|one canada square,canary wharf
-*180|The Gherkin|#3 of 9 on the ladder|the gherkin,gherkin
-*135|London Eye|#4 of 9 on the ladder|london eye
-*111|St Paul's Cathedral|#5 of 9 on the ladder|st pauls cathedral,st pauls
-*96|Big Ben|#6 of 9 on the ladder|big ben,elizabeth tower
-*65|Tower Bridge|#7 of 9 on the ladder|tower bridge
-*52|Nelson's Column|#8 of 9 on the ladder|nelsons column
-*21|Buckingham Palace|#9 of 9 on the ladder|buckingham palace`},
-{q:"A big UK landmark",u:"size",f:v=>100*(v/117000)**.3,d:`
-*117000|Hadrian's Wall|#1 of 9 on the ladder|hadrians wall
-*2900|Humber Bridge|#2 of 9 on the ladder|humber bridge
-*1345|Ben Nevis|#3 of 9 on the ladder|ben nevis
-*310|The Shard|#4 of 9 on the ladder|the shard,shard
-*100|Wembley|#5 of 9 on the ladder|wembley,wembley stadium
-*96|Big Ben|#6 of 9 on the ladder|big ben
-*40|Angel of the North|#7 of 9 on the ladder|angel of the north
-*33|Stonehenge|#8 of 9 on the ladder|stonehenge
-*4|Cerne Abbas Giant|#9 of 9 on the ladder|cerne abbas giant,postbox`},
-{q:"A big world landmark",u:"size",f:v=>100*(v/21000000)**.3,d:`
-*21000000|Great Wall of China|#1 of 9 on the ladder|great wall of china,great wall
-*828|Burj Khalifa|#2 of 9 on the ladder|burj khalifa
-*330|Eiffel Tower|#3 of 9 on the ladder|eiffel tower
-*230|Great Pyramid|#4 of 9 on the ladder|great pyramid,pyramids,pyramid
-*93|Statue of Liberty|#5 of 9 on the ladder|statue of liberty
-*57|Leaning Tower of Pisa|#6 of 9 on the ladder|leaning tower of pisa,pisa
-*50|Colosseum|#7 of 9 on the ladder|colosseum
-*30|Christ the Redeemer|#8 of 9 on the ladder|christ the redeemer
-*20|Sphinx|#9 of 9 on the ladder|sphinx`},
-{q:"A popular pizza topping",u:"popularity",f:v=>100*(v/100)**1,d:`
-*100|Pepperoni|#1 of 9 on the ladder|pepperoni
-*90|Cheese|#2 of 9 on the ladder|cheese,mozzarella
-*80|Mushroom|#3 of 9 on the ladder|mushroom,mushrooms
-*70|Ham|#4 of 9 on the ladder|ham
-*60|Chicken|#5 of 9 on the ladder|chicken
-*50|Onion|#6 of 9 on the ladder|onion,peppers
-*40|Pineapple|#7 of 9 on the ladder|pineapple
-*30|Sweetcorn|#8 of 9 on the ladder|sweetcorn,bacon
-*10|Anchovies|#9 of 9 on the ladder|anchovies,anchovy`},
-{q:"A popular ice cream flavour",u:"popularity",f:v=>100*(v/100)**1,d:`
-*100|Vanilla|#1 of 9 on the ladder|vanilla
-*90|Chocolate|#2 of 9 on the ladder|chocolate
-*80|Strawberry|#3 of 9 on the ladder|strawberry
-*70|Cookie dough|#4 of 9 on the ladder|cookie dough
-*60|Mint choc chip|#5 of 9 on the ladder|mint choc chip,mint
-*50|Salted caramel|#6 of 9 on the ladder|salted caramel,caramel
-*40|Cookies and cream|#7 of 9 on the ladder|cookies and cream,oreo
-*25|Pistachio|#8 of 9 on the ladder|pistachio
-*10|Rum and raisin|#9 of 9 on the ladder|rum and raisin`},
-{q:"A popular crisp flavour",u:"popularity",f:v=>100*(v/100)**1,d:`
-*100|Cheese and onion|#1 of 9 on the ladder|cheese and onion
-*95|Ready salted|#2 of 9 on the ladder|ready salted,plain,original
-*85|Salt and vinegar|#3 of 9 on the ladder|salt and vinegar
-*60|Prawn cocktail|#4 of 9 on the ladder|prawn cocktail
-*55|Smoky bacon|#5 of 9 on the ladder|smoky bacon,bacon
-*50|Sour cream and onion|#6 of 9 on the ladder|sour cream and onion,sour cream
-*40|Barbecue|#7 of 9 on the ladder|barbecue,bbq
-*30|Roast chicken|#8 of 9 on the ladder|roast chicken,chicken
-*10|Marmite|#9 of 9 on the ladder|marmite`},
-{q:"A popular fruit",u:"popularity",f:v=>100*(v/100)**1,d:`
-*100|Banana|#1 of 9 on the ladder|banana
-*90|Apple|#2 of 9 on the ladder|apple
-*80|Strawberry|#3 of 9 on the ladder|strawberry
-*70|Grapes|#4 of 9 on the ladder|grapes,grape
-*60|Orange|#5 of 9 on the ladder|orange
-*50|Mango|#6 of 9 on the ladder|mango,watermelon
-*40|Blueberry|#7 of 9 on the ladder|blueberry,raspberry
-*25|Pear|#8 of 9 on the ladder|pear,peach
-*10|Kiwi|#9 of 9 on the ladder|kiwi,plum`},
-{q:"A popular hobby",u:"popularity",f:v=>100*(v/100)**1,d:`
-*100|Watching TV|#1 of 9 on the ladder|watching tv,tv,films
-*90|Music|#2 of 9 on the ladder|music
-*80|Gaming|#3 of 9 on the ladder|gaming,video games
-*70|Reading|#4 of 9 on the ladder|reading
-*65|Cooking|#5 of 9 on the ladder|cooking,baking
-*55|Gym|#6 of 9 on the ladder|gym,running
-*45|Gardening|#7 of 9 on the ladder|gardening,walking
-*30|Drawing|#8 of 9 on the ladder|drawing,painting
-*10|Stamp collecting|#9 of 9 on the ladder|stamp collecting,knitting`},
-{q:"A popular school subject",u:"popularity",f:v=>100*(v/100)**1,d:`
-*100|PE|#1 of 9 on the ladder|pe,sport,gym
-*85|Art|#2 of 9 on the ladder|art
-*75|Lunch break|#3 of 9 on the ladder|lunch break,lunch,break
-*65|Maths|#4 of 9 on the ladder|maths,math
-*60|English|#5 of 9 on the ladder|english
-*55|Science|#6 of 9 on the ladder|science
-*45|History|#7 of 9 on the ladder|history
-*35|Geography|#8 of 9 on the ladder|geography,music
-*20|French|#9 of 9 on the ladder|french,spanish,latin`},
-{q:"A popular colour",u:"popularity",f:v=>100*(v/100)**1,d:`
-*100|Blue|#1 of 9 on the ladder|blue
-*85|Red|#2 of 9 on the ladder|red
-*75|Green|#3 of 9 on the ladder|green
-*65|Black|#4 of 9 on the ladder|black
-*55|Purple|#5 of 9 on the ladder|purple
-*45|Pink|#6 of 9 on the ladder|pink
-*35|Yellow|#7 of 9 on the ladder|yellow
-*25|Orange|#8 of 9 on the ladder|orange,white
-*10|Brown|#9 of 9 on the ladder|brown,grey,beige`},
-{q:"A popular job kids want",u:"popularity",f:v=>100*(v/100)**1,d:`
-*100|YouTuber|#1 of 9 on the ladder|youtuber,influencer,streamer
-*90|Footballer|#2 of 9 on the ladder|footballer
-*80|Teacher|#3 of 9 on the ladder|teacher
-*75|Vet|#4 of 9 on the ladder|vet
-*70|Doctor|#5 of 9 on the ladder|doctor,nurse
-*60|Police officer|#6 of 9 on the ladder|police officer,police
-*55|Firefighter|#7 of 9 on the ladder|firefighter,astronaut
-*40|Singer|#8 of 9 on the ladder|singer,actor
-*10|Accountant|#9 of 9 on the ladder|accountant,lawyer`},
-{q:"A popular superhero",u:"popularity",f:v=>100*(v/100)**1,d:`
-*100|Spider-Man|#1 of 9 on the ladder|spider man,spiderman
-*90|Batman|#2 of 9 on the ladder|batman
-*85|Superman|#3 of 9 on the ladder|superman
-*75|Iron Man|#4 of 9 on the ladder|iron man,ironman
-*65|Wonder Woman|#5 of 9 on the ladder|wonder woman
-*60|Hulk|#6 of 9 on the ladder|hulk
-*55|Captain America|#7 of 9 on the ladder|captain america
-*40|Thor|#8 of 9 on the ladder|thor,black panther
-*15|Ant-Man|#9 of 9 on the ladder|ant man,antman,aquaman`},
-{q:"A popular sandwich filling",u:"popularity",f:v=>100*(v/100)**1,d:`
-*100|Cheese|#1 of 9 on the ladder|cheese
-*90|Ham|#2 of 9 on the ladder|ham
-*85|Chicken|#3 of 9 on the ladder|chicken
-*75|BLT|#4 of 9 on the ladder|blt,bacon
-*65|Tuna|#5 of 9 on the ladder|tuna
-*55|Egg|#6 of 9 on the ladder|egg,egg mayo
-*45|Jam|#7 of 9 on the ladder|jam
-*30|Peanut butter|#8 of 9 on the ladder|peanut butter,nutella
-*10|Cucumber|#9 of 9 on the ladder|cucumber`},
-{q:"A popular takeaway",u:"popularity",f:v=>100*(v/100)**1,d:`
-*100|Chinese|#1 of 9 on the ladder|chinese
-*90|Pizza|#2 of 9 on the ladder|pizza
-*85|Fish and chips|#3 of 9 on the ladder|fish and chips,chippy
-*80|Indian|#4 of 9 on the ladder|indian,curry
-*70|Burger|#5 of 9 on the ladder|burger,mcdonalds
-*55|Kebab|#6 of 9 on the ladder|kebab
-*45|Fried chicken|#7 of 9 on the ladder|fried chicken,kfc
-*30|Thai|#8 of 9 on the ladder|thai,sushi
-*10|Salad|#9 of 9 on the ladder|salad`},
-{q:"A popular holiday spot",u:"visitors",f:v=>100*(v/100)**1,d:`
-*100|Spain|#1 of 9 on the ladder|spain,benidorm,majorca
-*90|France|#2 of 9 on the ladder|france,paris
-*80|Italy|#3 of 9 on the ladder|italy,rome
-*70|USA|#4 of 9 on the ladder|usa,america,florida
-*60|Greece|#5 of 9 on the ladder|greece
-*50|Turkey|#6 of 9 on the ladder|turkey
-*40|Portugal|#7 of 9 on the ladder|portugal
-*25|Dubai|#8 of 9 on the ladder|dubai,egypt
-*5|Antarctica|#9 of 9 on the ladder|antarctica,iceland`},
-{q:"A strong thing",u:"strength",f:v=>100*(v/100)**1,d:`
-*100|Diamond|#1 of 9 on the ladder|diamond
-*90|Steel|#2 of 9 on the ladder|steel,titanium
-*80|Elephant|#3 of 9 on the ladder|elephant
-*70|Gorilla|#4 of 9 on the ladder|gorilla
-*60|Bodybuilder|#5 of 9 on the ladder|bodybuilder,weightlifter,strongman
-*50|Ox|#6 of 9 on the ladder|ox,horse
-*40|Ant|#7 of 9 on the ladder|ant
-*30|Spider silk|#8 of 9 on the ladder|spider silk,web
-*5|Paper|#9 of 9 on the ladder|paper,tissue`},
-{q:"A clever animal",u:"cleverness",f:v=>100*(v/100)**1,d:`
-*100|Human|#1 of 9 on the ladder|human,person
-*90|Chimpanzee|#2 of 9 on the ladder|chimpanzee,chimp,monkey,ape
-*85|Dolphin|#3 of 9 on the ladder|dolphin
-*75|Elephant|#4 of 9 on the ladder|elephant
-*70|Octopus|#5 of 9 on the ladder|octopus
-*65|Crow|#6 of 9 on the ladder|crow,raven,parrot
-*55|Pig|#7 of 9 on the ladder|pig
-*45|Dog|#8 of 9 on the ladder|dog
-*5|Jellyfish|#9 of 9 on the ladder|jellyfish,worm`},
-{q:"A noisy event",u:"noise",f:v=>100*(v/100)**1,d:`
-*100|Rocket launch|#1 of 9 on the ladder|rocket launch,rocket
-*90|Fireworks|#2 of 9 on the ladder|fireworks
-*85|Rock concert|#3 of 9 on the ladder|rock concert,concert
-*80|Football match|#4 of 9 on the ladder|football match,football
-*70|Party|#5 of 9 on the ladder|party
-*55|Playground|#6 of 9 on the ladder|playground,school
-*40|Restaurant|#7 of 9 on the ladder|restaurant,cafe
-*15|Library|#8 of 9 on the ladder|library
-*5|Sleep|#9 of 9 on the ladder|sleep,meditation`},
-{q:"A tall vehicle",u:"height",f:v=>100*(v/5.5)**1,d:`
-*5.5|Monster truck|#1 of 9 on the ladder|monster truck
-*5|Articulated lorry|#2 of 9 on the ladder|articulated lorry,lorry,truck
-*4.4|Double-decker bus|#3 of 9 on the ladder|double decker bus,bus,double decker
-*3.5|Fire engine|#4 of 9 on the ladder|fire engine
-*3|Tractor|#5 of 9 on the ladder|tractor,digger
-*2.5|Van|#6 of 9 on the ladder|van
-*1.8|4x4|#7 of 9 on the ladder|4x4,suv,jeep,land rover
-*1.4|Car|#8 of 9 on the ladder|car
-*1|Go-kart|#9 of 9 on the ladder|go kart,bike`},
-{q:"A big number on a sports scoreboard",u:"typical score",f:v=>100*(v/300)**.5,d:`
-*300|Cricket innings|#1 of 9 on the ladder|cricket innings,cricket
-*180|Darts top visit|#2 of 9 on the ladder|darts top visit,darts
-*110|Basketball|#3 of 9 on the ladder|basketball,netball
-*30|American football|#4 of 9 on the ladder|american football,nfl
-*25|Volleyball|#5 of 9 on the ladder|volleyball,table tennis
-*20|Rugby|#6 of 9 on the ladder|rugby
-*6|Tennis set|#7 of 9 on the ladder|tennis set,tennis
-*3|Football|#8 of 9 on the ladder|football,hockey
-*1|Chess|#9 of 9 on the ladder|chess`},
-{q:"A long thing you can learn",u:"time it takes",f:v=>100*(v/120)**.4,d:`
-*120|Becoming a surgeon|#1 of 9 on the ladder|becoming a surgeon,surgeon,doctor
-*84|A language|#2 of 9 on the ladder|a language,language
-*48|An instrument|#3 of 9 on the ladder|an instrument,piano,guitar
-*36|A trade|#4 of 9 on the ladder|a trade,plumbing,electrician
-*12|Driving|#5 of 9 on the ladder|driving,drive
-*3|Swimming|#6 of 9 on the ladder|swimming,swim
-*0.5|Riding a bike|#7 of 9 on the ladder|riding a bike,bike,cycling
-*0.1|Juggling|#8 of 9 on the ladder|juggling
-*0.01|Tying a shoelace|#9 of 9 on the ladder|tying a shoelace,shoelaces`},
-{q:"A long job around the house",u:"time it takes",f:v=>100*(v/100)**.6,d:`
-*100|Painting a house|#1 of 9 on the ladder|painting a house,painting,decorating
-*50|Clearing the loft|#2 of 9 on the ladder|clearing the loft,loft,garage
-*30|Spring clean|#3 of 9 on the ladder|spring clean
-*15|Gardening|#4 of 9 on the ladder|gardening,mowing
-*8|Ironing|#5 of 9 on the ladder|ironing
-*5|Cleaning the bathroom|#6 of 9 on the ladder|cleaning the bathroom,cleaning
-*3|Vacuuming|#7 of 9 on the ladder|vacuuming,hoovering
-*2|Washing up|#8 of 9 on the ladder|washing up,dishes
-*1|Making the bed|#9 of 9 on the ladder|making the bed,bins`},
-{q:"A big thing that flies",u:"size",f:v=>100*(v/100)**.5,d:`
-*100|Airship|#1 of 9 on the ladder|airship,blimp
-*90|Jumbo jet|#2 of 9 on the ladder|jumbo jet,plane,a380
-*40|Hot air balloon|#3 of 9 on the ladder|hot air balloon
-*20|Helicopter|#4 of 9 on the ladder|helicopter
-*12|Glider|#5 of 9 on the ladder|glider
-*9|Hang glider|#6 of 9 on the ladder|hang glider,parachute
-*3|Albatross|#7 of 9 on the ladder|albatross,eagle
-*1|Drone|#8 of 9 on the ladder|drone,kite
-*0.1|Bee|#9 of 9 on the ladder|bee,butterfly`},
-{q:"A big thing with wheels",u:"size",f:v=>100*(v/100)**.5,d:`
-*100|Mining truck|#1 of 9 on the ladder|mining truck,dump truck
-*70|Train|#2 of 9 on the ladder|train
-*50|Lorry|#3 of 9 on the ladder|lorry,truck
-*40|Bus|#4 of 9 on the ladder|bus
-*15|Car|#5 of 9 on the ladder|car
-*6|Motorbike|#6 of 9 on the ladder|motorbike
-*3|Bicycle|#7 of 9 on the ladder|bicycle,bike
-*1|Skateboard|#8 of 9 on the ladder|skateboard
-*0.5|Roller skates|#9 of 9 on the ladder|roller skates,skates,suitcase`},
-{q:"A thing with lots of buttons",u:"number of buttons",f:v=>100*(v/100)**.5,d:`
-*100|Aeroplane cockpit|#1 of 9 on the ladder|aeroplane cockpit,cockpit,plane
-*88|Piano|#2 of 9 on the ladder|piano
-*80|Keyboard|#3 of 9 on the ladder|keyboard,computer
-*50|TV remote|#4 of 9 on the ladder|tv remote,remote
-*25|Calculator|#5 of 9 on the ladder|calculator
-*12|Game controller|#6 of 9 on the ladder|game controller,controller
-*6|Microwave|#7 of 9 on the ladder|microwave
-*3|Shirt|#8 of 9 on the ladder|shirt,coat
-*1|Doorbell|#9 of 9 on the ladder|doorbell`},
-{q:"A thing with lots of pages",u:"pages",f:v=>100*(v/20000)**.4,d:`
-*20000|Encyclopaedia set|#1 of 9 on the ladder|encyclopaedia set,encyclopedia,encyclopaedia
-*2000|Dictionary|#2 of 9 on the ladder|dictionary
-*1200|Bible|#3 of 9 on the ladder|bible
-*700|Harry Potter book|#4 of 9 on the ladder|harry potter book,harry potter,novel
-*300|Catalogue|#5 of 9 on the ladder|catalogue,cookbook
-*100|Magazine|#6 of 9 on the ladder|magazine
-*40|Newspaper|#7 of 9 on the ladder|newspaper
-*24|Picture book|#8 of 9 on the ladder|picture book,comic
-*2|Leaflet|#9 of 9 on the ladder|leaflet,flyer`},
-{q:"A big collection of animals",u:"group size",f:v=>100*(v/100000000)**.3,d:`
-*100000000|Locust swarm|#1 of 9 on the ladder|locust swarm,locusts,swarm
-*100000|Ant colony|#2 of 9 on the ladder|ant colony,ants
-*50000|Beehive|#3 of 9 on the ladder|beehive,bees
-*1000|Flock of starlings|#4 of 9 on the ladder|flock of starlings,starlings,birds
-*500|Fish shoal|#5 of 9 on the ladder|fish shoal,fish,shoal
-*100|Herd of cows|#6 of 9 on the ladder|herd of cows,cows,herd
-*40|Pack of wolves|#7 of 9 on the ladder|pack of wolves,wolves,monkeys
-*15|Pride of lions|#8 of 9 on the ladder|pride of lions,lions
-*2|Pair of swans|#9 of 9 on the ladder|pair of swans,swans`},
-{q:"A famous long journey in a story",u:"distance",f:v=>100*(v/384400)**.3,d:`
-*384400|Trip to the Moon|#1 of 9 on the ladder|trip to the moon,moon,apollo
-*80000|Around the World in 80 Days|#2 of 9 on the ladder|around the world in 80 days,around the world
-*20000|Finding Nemo|#3 of 9 on the ladder|finding nemo,nemo
-*2900|Lord of the Rings|#4 of 9 on the ladder|lord of the rings,frodo,mordor
-*2000|Wizard of Oz|#5 of 9 on the ladder|wizard of oz,oz
-*500|Forrest Gump run|#6 of 9 on the ladder|forrest gump run,forrest gump
-*100|Santa's first stop|#7 of 9 on the ladder|santas first stop,santa
-*1|Little Red Riding Hood|#8 of 9 on the ladder|little red riding hood,red riding hood
-*0.1|Jack up the beanstalk|#9 of 9 on the ladder|jack up the beanstalk,beanstalk`},
-{q:"A big fairytale or story character",u:"size",f:v=>100*(v/100)**.5,d:`
-*100|Giant|#1 of 9 on the ladder|giant,the giant,bfg
-*80|King Kong|#2 of 9 on the ladder|king kong,godzilla
-*40|Dragon|#3 of 9 on the ladder|dragon
-*20|Gruffalo|#4 of 9 on the ladder|gruffalo
-*12|Big Bad Wolf|#5 of 9 on the ladder|big bad wolf,wolf
-*10|Shrek|#6 of 9 on the ladder|shrek,ogre
-*8|Goldilocks|#7 of 9 on the ladder|goldilocks,princess
-*3|Seven Dwarfs|#8 of 9 on the ladder|seven dwarfs,dwarf
-*1|Tinker Bell|#9 of 9 on the ladder|tinker bell,fairy,thumbelina`},
-{q:"A thing that gets very hot",u:"temperature",f:v=>100*(v/5500)**.3,d:`
-*5500|The Sun|#1 of 9 on the ladder|the sun,sun
-*1200|Lava|#2 of 9 on the ladder|lava,volcano
-*1000|Fire|#3 of 9 on the ladder|fire,bonfire
-*800|Candle flame|#4 of 9 on the ladder|candle flame,candle
-*250|Oven|#5 of 9 on the ladder|oven
-*200|Iron|#6 of 9 on the ladder|iron
-*100|Boiling water|#7 of 9 on the ladder|boiling water,kettle
-*60|Radiator|#8 of 9 on the ladder|radiator,hot drink
-*37|Your body|#9 of 9 on the ladder|your body,body`}
+{q:"A high-value snooker ball",u:"points",f:v=>100*(v/7)**1,d:`
+*7|Black|7 points|black
+*6|Pink|6 points|pink
+*5|Blue|5 points|blue
+*4|Brown|4 points|brown
+*3|Green|3 points|green
+*2|Yellow|2 points|yellow
+*1|Red|1 points|red`},
+{q:"A high-scoring play in rugby union",u:"points",f:v=>100*(v/5)**1,d:`
+*5|Try|5 points|try
+*3|Penalty kick|3 points|penalty kick,penalty
+*3.0|Drop goal|3 points|drop goal
+*2|Conversion|2 points|conversion`},
+{q:"A high-scoring play in American football",u:"points",f:v=>100*(v/6)**1,d:`
+*6|Touchdown|6 points|touchdown
+*3|Field goal|3 points|field goal
+*2|Safety|2 points|safety,two point conversion
+*1|Extra point|1 points|extra point,pat`},
+{q:"A high-scoring ring in archery",u:"points",f:v=>100*(v/10)**1,d:`
+*10|Gold inner ring|10 points|gold inner ring,gold,bullseye,yellow
+*8|Red|8 points|red
+*6|Blue|6 points|blue
+*4|Black|4 points|black
+*2|White|2 points|white`},
+{q:"A high-value US coin",u:"cents",f:v=>100*(v/100)**.5,d:`
+*100|Dollar coin|100 cents|dollar coin,dollar
+*50|Half dollar|50 cents|half dollar
+*25|Quarter|25 cents|quarter
+*10|Dime|10 cents|dime
+*5|Nickel|5 cents|nickel
+*1|Penny|1 cents|penny,cent`},
+{q:"A big paper size",u:"area",f:v=>100*(v/9999)**.5,d:`
+*9999|A0|9999 cm²|a0
+*4999|A1|4999 cm²|a1
+*2494|A2|2494 cm²|a2
+*1247|A3|1247 cm²|a3
+*624|A4|624 cm²|a4
+*311|A5|311 cm²|a5
+*155|A6|155 cm²|a6
+*77|A7|77 cm²|a7`},
+{q:"A big group of musicians by name",u:"players",f:v=>100*(v/9)**1,d:`
+*9|Nonet|9 players|nonet
+*8|Octet|8 players|octet
+*7|Septet|7 players|septet
+*6|Sextet|6 players|sextet
+*5|Quintet|5 players|quintet
+*4|Quartet|4 players|quartet
+*3|Trio|3 players|trio
+*2|Duo|2 players|duo,duet
+*1|Solo|1 players|solo,soloist`},
+{q:"A big multiple birth",u:"babies",f:v=>100*(v/9)**1,d:`
+*9|Nonuplets|9 babies|nonuplets
+*8|Octuplets|8 babies|octuplets
+*7|Septuplets|7 babies|septuplets
+*6|Sextuplets|6 babies|sextuplets
+*5|Quintuplets|5 babies|quintuplets
+*4|Quadruplets|4 babies|quadruplets,quads
+*3|Triplets|3 babies|triplets
+*2|Twins|2 babies|twins`},
+{q:"A shape with lots of sides",u:"sides",f:v=>100*(v/20)**.6,d:`
+*20|Icosagon|20 sides|icosagon
+*12|Dodecagon|12 sides|dodecagon
+*11|Hendecagon|11 sides|hendecagon
+*10|Decagon|10 sides|decagon
+*9|Nonagon|9 sides|nonagon
+*8|Octagon|8 sides|octagon
+*7|Heptagon|7 sides|heptagon
+*6|Hexagon|6 sides|hexagon
+*5|Pentagon|5 sides|pentagon
+*4|Square|4 sides|square,rectangle,quadrilateral,rhombus
+*3|Triangle|3 sides|triangle`},
+{q:"A wide angle",u:"degrees",f:v=>100*(v/360)**.7,d:`
+*360|Full turn|360 degrees|full turn,revolution,circle
+*270|Three quarter turn|270 degrees|three quarter turn,reflex angle,reflex
+*180|Straight angle|180 degrees|straight angle,straight line,half turn
+*135|Angle of an octagon|135 degrees|angle of an octagon,obtuse angle,obtuse
+*90|Right angle|90 degrees|right angle
+*60|Angle of an equilateral triangle|60 degrees|angle of an equilateral triangle,acute angle,acute`},
+{q:"A long unit of time",u:"years",f:v=>100*(v/1000000000)**.15,d:`
+*1000000000|Eon|1,000,000,000 years|eon,billion years
+*1000000|Million years|1,000,000 years|million years,megayear
+*1000|Millennium|1000 years|millennium
+*100|Century|100 years|century
+*10|Decade|10 years|decade
+*1|Year|1 years|year
+*0.0833|Month|0.0833 years|month
+*0.0383|Fortnight|0.0383 years|fortnight
+*0.0192|Week|0.0192 years|week
+*0.00274|Day|0.00274 years|day`},
+{q:"A heavy unit of weight",u:"grams",f:v=>100*(v/1000000)**.2,d:`
+*1000000|Tonne|1,000,000 g|tonne,metric ton
+*6350|Stone|6350 g|stone
+*1000|Kilogram|1000 g|kilogram,kilo,kg
+*453.6|Pound|453.6 g|pound,lb
+*28.35|Ounce|28.35 g|ounce,oz
+*1|Gram|1 g|gram
+*0.001|Milligram|0.001 g|milligram`},
+{q:"A big unit of data",u:"bytes",f:v=>100*(v/1000000000000000)**.15,d:`
+*1000000000000000|Petabyte|1,000,000,000,000,000 bytes|petabyte,pb
+*1000000000000|Terabyte|1,000,000,000,000 bytes|terabyte,tb
+*1000000000|Gigabyte|1,000,000,000 bytes|gigabyte,gb
+*1000000|Megabyte|1,000,000 bytes|megabyte,mb
+*1000|Kilobyte|1000 bytes|kilobyte,kb
+*1|Byte|1 bytes|byte
+*0.125|Bit|0.125 bytes|bit`},
+{q:"A big unit of liquid",u:"millilitres",f:v=>100*(v/4546)**.3,d:`
+*4546|UK gallon|4546 ml|uk gallon,gallon
+*1000|Litre|1000 ml|litre
+*568|UK pint|568 ml|uk pint,pint
+*250|Metric cup|250 ml|metric cup,cup
+*15|Tablespoon|15 ml|tablespoon
+*5|Teaspoon|5 ml|teaspoon
+*1|Millilitre|1 ml|millilitre,ml`},
+{q:"A long Olympic track race",u:"metres",f:v=>100*(v/10000)**.5,d:`
+*10000|10,000 metres|10,000 m|10000 metres,10000m,10k
+*5000|5,000 metres|5000 m|5000 metres,5000m,5k
+*3000|3000m steeplechase|3000 m|3000m steeplechase,steeplechase
+*1500|1500 metres|1500 m|1500 metres,1500m
+*800|800 metres|800 m|800 metres,800m
+*400|400 metres|400 m|400 metres,400m
+*200|200 metres|200 m|200 metres,200m
+*100|100 metres|100 m|100 metres,100m,sprint`},
+{q:"A heavy thing thrown in men's athletics",u:"kilograms",f:v=>100*(v/7.26)**.6,d:`
+*7.26|Shot put|7.26 kg|shot put,shot
+*7.259|Hammer|7.26 kg|hammer
+*2|Discus|2 kg|discus
+*0.8|Javelin|0.8 kg|javelin`},
+{q:"A planet far from the Sun",u:"million km",f:v=>100*(v/4495)**.5,d:`
+*4495|Neptune|4495 million km|neptune
+*2871|Uranus|2871 million km|uranus
+*1434|Saturn|1434 million km|saturn
+*778|Jupiter|778 million km|jupiter
+*228|Mars|228 million km|mars
+*150|Earth|150 million km|earth
+*108|Venus|108 million km|venus
+*58|Mercury|58 million km|mercury`},
+{q:"A hot planet",u:"average temperature",f:v=>100*(v/737)**1,d:`
+*737|Venus|737 K|venus
+*440|Mercury|440 K|mercury
+*288|Earth|288 K|earth
+*210|Mars|210 K|mars
+*165|Jupiter|165 K|jupiter
+*134|Saturn|134 K|saturn
+*76|Uranus|76 K|uranus
+*72|Neptune|72 K|neptune`},
+{q:"A planet with strong gravity",u:"surface gravity",f:v=>100*(v/24.8)**1,d:`
+*24.8|Jupiter|24.8 m/s²|jupiter
+*11.2|Neptune|11.2 m/s²|neptune
+*10.4|Saturn|10.4 m/s²|saturn
+*9.8|Earth|9.8 m/s²|earth
+*8.9|Venus|8.9 m/s²|venus
+*8.7|Uranus|8.7 m/s²|uranus
+*3.72|Mars|3.72 m/s²|mars
+*3.7|Mercury|3.7 m/s²|mercury`},
+{q:"A planet that orbits quickly",u:"orbital speed",f:v=>100*(v/47.4)**1,d:`
+*47.4|Mercury|47.4 km/s|mercury
+*35|Venus|35 km/s|venus
+*29.8|Earth|29.8 km/s|earth
+*24.1|Mars|24.1 km/s|mars
+*13.1|Jupiter|13.1 km/s|jupiter
+*9.7|Saturn|9.7 km/s|saturn
+*6.8|Uranus|6.8 km/s|uranus
+*5.4|Neptune|5.4 km/s|neptune`},
+{q:"A dense material",u:"density",f:v=>100*(v/22.59)**.6,d:`
+*22.59|Osmium|22.59 g/cm³|osmium
+*22.56|Iridium|22.56 g/cm³|iridium
+*21.45|Platinum|21.45 g/cm³|platinum
+*19.3|Gold|19.3 g/cm³|gold
+*19.25|Tungsten|19.25 g/cm³|tungsten
+*13.5|Mercury|13.5 g/cm³|mercury
+*11.34|Lead|11.34 g/cm³|lead
+*10.49|Silver|10.49 g/cm³|silver
+*8.96|Copper|8.96 g/cm³|copper
+*7.87|Iron|7.87 g/cm³|iron
+*2.7|Aluminium|2.7 g/cm³|aluminium,aluminum
+*1|Water|1 g/cm³|water
+*0.92|Ice|0.92 g/cm³|ice`},
+{q:"Something with a high melting point",u:"melting point",f:v=>100*(v/3422)**.7,d:`
+*3422|Tungsten|3422 °C|tungsten
+*2446|Iridium|2446 °C|iridium
+*1768|Platinum|1768 °C|platinum
+*1668|Titanium|1668 °C|titanium
+*1538|Iron|1538 °C|iron
+*1085|Copper|1085 °C|copper
+*1064|Gold|1064 °C|gold
+*962|Silver|962 °C|silver
+*660|Aluminium|660 °C|aluminium,aluminum
+*327|Lead|327 °C|lead
+*232|Tin|232 °C|tin
+*30|Gallium|30 °C|gallium
+*0.1|Ice|0 °C|ice,water`},
+{q:"Something with a high boiling point",u:"boiling point",f:v=>100*(v/5555)**.5,d:`
+*5555|Tungsten|5555 °C|tungsten
+*2862|Iron|2862 °C|iron
+*2562|Copper|2562 °C|copper
+*1749|Lead|1749 °C|lead
+*357|Mercury|357 °C|mercury
+*100|Water|100 °C|water
+*78|Ethanol|78 °C|ethanol,alcohol
+*56|Acetone|56 °C|acetone`},
+{q:"A country with lots of neighbours",u:"land borders",f:v=>100*(v/14)**.7,d:`
+*14|China|14 land borders|china,russia
+*10|Brazil|10 land borders|brazil
+*9|Germany|9 land borders|germany,democratic republic of the congo,dr congo
+*8|France|8 land borders|france,austria,turkey,tanzania
+*7|Poland|7 land borders|poland,mali,zambia
+*6|Italy|6 land borders|italy,hungary
+*2|United States|2 land borders|united states,usa,america
+*1|United Kingdom|1 land borders|united kingdom,uk,canada,portugal,denmark`},
+{q:"A tall British mountain",u:"height",f:v=>100*(v/1345)**2,d:`
+*1345|Ben Nevis|1345 m|ben nevis
+*1309|Ben Macdui|1309 m|ben macdui
+*1085|Snowdon|1085 m|snowdon,yr wyddfa
+*978|Scafell Pike|978 m|scafell pike
+*886|Pen y Fan|886 m|pen y fan
+*850|Slieve Donard|850 m|slieve donard
+*636|Kinder Scout|636 m|kinder scout`},
+{q:"A long-reigning monarch",u:"years on the throne",f:v=>100*(v/72)**1,d:`
+*72|Louis XIV|72 years|louis xiv,louis 14
+*70|Elizabeth II|70 years|elizabeth ii,queen elizabeth ii,queen elizabeth
+*63|Queen Victoria|63 years|queen victoria,victoria
+*59|George III|59 years|george iii
+*56|Henry III|56 years|henry iii
+*50|Edward III|50 years|edward iii
+*44|Elizabeth I|44 years|elizabeth i
+*37|Henry VIII|37 years|henry viii,henry 8
+*25|George VI|25 years|george vi`},
+{q:"A flag with lots of stars",u:"stars",f:v=>100*(v/50)**.5,d:`
+*50|United States|50 stars|united states,usa,america
+*27|Brazil|27 stars|brazil
+*12|European Union|12 stars|european union,eu
+*8|Venezuela|8 stars|venezuela
+*6|Australia|6 stars|australia
+*5|China|5 stars|china
+*4|New Zealand|4 stars|new zealand
+*1|Vietnam|1 stars|vietnam,somalia,chile,cuba`},
+{q:"An animal with lots of arms",u:"arms",f:v=>100*(v/24)**.6,d:`
+*24|Sunflower sea star|24 arms|sunflower sea star,sunflower starfish
+*10|Squid|10 arms|squid,cuttlefish
+*8|Octopus|8 arms|octopus
+*5|Starfish|5 arms|starfish,sea star
+*2|Human|2 arms|human,monkey,ape`},
+{q:"An animal with lots of hearts",u:"hearts",f:v=>100*(v/4)**1,d:`
+*4|Hagfish|4 hearts|hagfish
+*3|Octopus|3 hearts|octopus,squid,cuttlefish
+*1|Human|1 hearts|human,dog,cat,horse,whale,elephant`},
+{q:"A big set of game pieces",u:"pieces",f:v=>100*(v/144)**.7,d:`
+*144|Mahjong tiles|144 pieces|mahjong tiles,mahjong
+*108|Uno cards|108 pieces|uno cards,uno
+*100|English Scrabble tiles|100 pieces|english scrabble tiles,scrabble
+*78|Tarot cards|78 pieces|tarot cards,tarot
+*52|Playing cards|52 pieces|playing cards,deck of cards,cards
+*32|Chess pieces|32 pieces|chess pieces,chess
+*28|Dominoes|28 pieces|dominoes,domino
+*24|Draughts pieces|24 pieces|draughts pieces,draughts,checkers`},
+{q:"A recent invention",u:"year invented or launched",f:v=>100*(v/2007)**40,d:`
+*2007|iPhone|2007 |iphone,smartphone
+*1989|World Wide Web|1989 |world wide web,internet,web
+*1973|Mobile phone|1973 |mobile phone
+*1928|Penicillin|1928 |penicillin
+*1926|Television|1926 |television,tv
+*1903|Aeroplane|1903 |aeroplane,airplane,plane
+*1876|Telephone|1876 |telephone
+*1804|Steam locomotive|1804 |steam locomotive,train,steam train
+*1440|Printing press|1440 |printing press`}
 ],
 daily:[
 {q:"Something cold",u:"temperature",d:`
@@ -3713,16 +2901,6 @@ x|Fictional|Real animals only!|dragon,phoenix,vampire,godzilla,highlander
 1000|Immortal jellyfish|biologically immortal|jellyfish
 x|Not an animal|That's a plant!|bristlecone pine,methuselah,old tjikko,redwood
 x|Fictional|Real animals only!|unicorn,yoda`},
-{q:"A big clothing size",u:"size label",f:v=>100*(v/10)**1,d:`
-*10|XXXXL|4XL|4xl
-*9|XXXL|3XL|3xl
-*8|XXL|2XL|2xl
-*7|XL|extra large|extra large
-*6|L|large|large
-*5|M|medium|medium
-*4|S|small|small
-*3|XS|extra small|extra small
-*2|XXS|2XS|2xs`},
 {q:"A tall volcano",u:"height above sea level",f:v=>100*(v/6893)**1.5,d:`
 *6893|Ojos del Salado|6,893 m|ojos del salado
 6739|Llullaillaco|6,739 m|llullaillaco
@@ -4051,16 +3229,6 @@ x|Long gone|Present-day ice only!|laurentide,laurentide ice sheet,snowball earth
 0.0000001|Ice rink|~1,800 m²|ice cube
 x|Not on Earth|Earth only!|europa,enceladus,pluto,sputnik planitia,mars polar cap,mars ice cap
 x|Fictional|Real ice only!|the wall,hoth,elsas castle,arendelle`},
-{q:"A food that keeps a long time",u:"shelf life",f:v=>100*Math.log(v/0.005)/Math.log(3000/0.005),d:`
-*3000|Honey|millennia|honey
-*100|Salt or sugar|indefinitely|salt,sugar
-*30|White rice|~30 years|rice
-*5|Tinned food|years|tin,can,canned food,beans
-*2|Dried pasta|~2 years|pasta
-*0.5|Hard cheese|months|cheese
-*0.1|Eggs|~5 weeks|egg
-*0.02|Bread|~a week|bread
-*0.01|Fresh fish|1-2 days|fish`},
 {q:"A strong wind",u:"wind speed",d:`
 *2|Breeze|~10 km/h|breeze,wind,draft,draught
 *10|Gale|~75 km/h|gale,storm,windstorm
@@ -4364,14 +3532,6 @@ x|Not a fish|That's a reptile!|mosasaurus,plesiosaur,ichthyosaur,liopleurodon`},
 *0.0088|Louvre Pyramid|~9,000 m³|louvre,louvre pyramid
 *0.000001|Sandcastle pyramid|~1 m³|sandcastle,toy pyramid
 x|Fictional|Real pyramids only!|pyramid head,triangle,illuminati`},
-{q:"A long dance or party",u:"how long",f:v=>100*Math.log(v/0.05)/Math.log(1000/0.05),d:`
-*1000|Dance marathon|weeks|dance marathon
-*72|Music festival|~3-5 days|festival,glastonbury
-*36|Indian wedding|days|wedding,indian wedding
-*10|Rave|all night|rave
-*4|Prom|~4 h|ball
-*2|Kids party|~2 h|birthday party,party
-*0.06|Song|~3-4 min|dance,a song`},
 {q:"A big carnivore on land",u:"weight",f:v=>100*(v/8400)**0.45,d:`
 *8400|T. rex|~8,400 kg|t rex,trex,tyrannosaurus,tyrannosaurus rex
 8000|Giganotosaurus|~8,000 kg|giganotosaurus
@@ -5429,18 +4589,6 @@ x|Fictional|Real animals only!|beholder,argus`},
 *30|ABBA Gold|~30 million|abba gold,gold
 *20|Nevermind|~30 million|nevermind
 *15|1989|~14 million+|1989`},
-{q:"A big musical instrument",u:"size",f:v=>100*(v/100)**0.5,d:`
-*100|Pipe organ|fills a building|organ,pipe organ,church organ
-*60|Grand piano|~2.7 m|grand piano,piano
-*40|Harp|~1.8 m|harp
-*35|Double bass|~1.8 m|double bass
-*25|Tuba|~1 m+|tuba,sousaphone
-*20|Drum kit|big|drum kit,drums
-*14|Cello|~1.2 m|cello
-*10|Guitar|~1 m|guitar,electric guitar
-*5|Violin|~60 cm|violin,viola
-*3|Flute|~67 cm|flute,clarinet,recorder
-*1|Harmonica|~10 cm|harmonica,triangle,kazoo`},
 {q:"A high playing card",u:"rank",f:v=>100*(v/14)**1,d:`
 *14|Ace|the top card|ace,ace of spades
 *13|King|second only to the ace|king
@@ -5452,17 +4600,6 @@ x|Fictional|Real animals only!|beholder,argus`},
 *7|Seven|7|seven,7
 *5|Five|5|five,5
 *2|Two|the lowest|two,2`},
-{q:"A big container of liquid",u:"capacity",f:v=>100*(v/2500000)**0.2,d:`
-*2500000|Olympic swimming pool|~2.5 million litres|olympic pool,olympic swimming pool,swimming pool,pool
-*40000|Tanker lorry|~40,000 litres|tanker,tanker lorry
-*1500|Hot tub|~1,500 litres|hot tub,jacuzzi,paddling pool
-*200|Oil barrel or water butt|~200 litres|barrel,water butt
-*80|Bathtub|~80-200 litres|bath,bathtub
-*60|Car fuel tank|~50-60 litres|fuel tank,petrol tank
-*10|Bucket|~10 litres|bucket
-*2|Big bottle|2 litres|bottle,2 litre bottle
-*0.5|Pint glass|~0.6 litres|pint,pint glass,glass
-*0.25|Mug|~250-350 ml|mug,cup`},
 {q:"A big world tour",u:"ticket sales",f:v=>100*(v/2000)**0.6,d:`
 *2000|Taylor Swift: Eras Tour|~$2 billion|eras tour,taylor swift
 *1500|Coldplay: Music of the Spheres|~$1.5 billion|coldplay
@@ -5473,16 +4610,6 @@ x|Fictional|Real animals only!|beholder,argus`},
 *550|Harry Styles: Love On Tour|~$600 million|harry styles
 *430|The Weeknd|$400 million+|the weeknd,weeknd
 *250|BTS|$250 million+|bts`},
-{q:"A big shop",u:"size",f:v=>100*(v/100)**0.5,d:`
-*100|Shopping mall|hundreds of shops|mall,shopping mall,shopping centre,westfield
-*60|IKEA|~30,000 m²|ikea
-*40|Costco|~14,000 m²|costco
-*30|Hypermarket or superstore|~10,000 m²|hypermarket,superstore,walmart,tesco extra
-*25|Department store|several floors|department store,harrods,john lewis
-*15|Supermarket|~3,000 m²|supermarket,tesco,asda,sainsburys,aldi,lidl
-*6|Clothes shop|a few hundred m²|clothes shop,primark,h and m
-*2|Corner shop|~100 m²|corner shop,newsagent
-*1|Market stall|a few m²|market stall,kiosk`},
 {q:"A best-selling car",u:"number sold",f:v=>100*(v/50)**0.6,d:`
 *50|Toyota Corolla|~50 million|toyota corolla,corolla,toyota
 *40|Ford F-Series|~40 million|ford f series,f150,f 150,ford
@@ -5493,49 +4620,6 @@ x|Fictional|Real animals only!|beholder,argus`},
 *12|Ford Fiesta|~22 million|fiesta,ford fiesta
 *6|Mini|~5-10 million|mini,mini cooper
 *4|Tesla Model Y|~4 million|tesla,model y`},
-{q:"A high rank in karate or judo",u:"belt",f:v=>100*(v/10)**1,d:`
-*10|Red belt (10th dan)|the highest|red belt,10th dan
-*9|Black belt|expert|black belt,black
-*7|Brown belt|just below black|brown belt,brown
-*6|Purple belt|senior grade|purple belt,purple
-*5|Blue belt|middle grade|blue belt,blue
-*4|Green belt|middle grade|green belt,green
-*3|Orange belt|early grade|orange belt,orange
-*2|Yellow belt|beginner|yellow belt,yellow
-*1|White belt|starter|white belt,white`},
-{q:"A big thing in a garden",u:"size",f:v=>100*(v/100)**0.5,d:`
-*100|Tree|can be 20 m+|tree,oak tree
-*60|Greenhouse|a small building|greenhouse,conservatory,summer house
-*45|Shed|~2-3 m|shed
-*40|Trampoline|~4 m wide|trampoline
-*30|Swing set|~2.5 m|swing,swing set,climbing frame
-*20|Pond|a few metres|pond
-*12|Hedge or bush|~1-2 m|hedge,bush
-*8|Barbecue|~1 m|bbq,barbecue
-*5|Lawnmower|~1 m|lawnmower,mower
-*1|Garden gnome|~30 cm|gnome,garden gnome`},
-{q:"A tall thing on the street",u:"height",f:v=>100*(v/300)**0.5,d:`
-*300|Skyscraper|300 m+|skyscraper,tower
-*100|Crane|~50-100 m|crane
-*50|Church spire|~50 m|church,church spire,steeple
-*20|Block of flats|~20-50 m|flats,block of flats,building
-*12|Tree|~10-20 m|tree
-*10|Lamp post|~10 m|lamp post,street light,lamppost
-*6|House|~6-8 m|house
-*4.4|Double-decker bus|~4.4 m|bus,double decker
-*3|Traffic light or bus stop|~3 m|traffic light,bus stop
-*1|Post box|~1.5 m|post box,bin,bollard`},
-{q:"A best-selling toy",u:"number sold",f:v=>100*(v/10000)**0.4,d:`
-*10000|LEGO bricks|hundreds of billions made|lego
-*1000|Barbie|1 billion+ dolls|barbie
-*800|Hot Wheels|billions of cars|hot wheels,toy car,matchbox
-*450|Rubik's Cube|~450 million|rubiks cube,rubix cube
-*275|Monopoly|~275 million|monopoly
-*100|Yo-yo|hundreds of millions|yoyo,yo yo
-*80|Tamagotchi|~90 million|tamagotchi
-*60|Teddy bear|everywhere|teddy bear,teddy
-*40|Furby|~40 million|furby
-*20|Fidget spinner|a short craze|fidget spinner,slinky`},
 {q:"A long film",u:"running time",f:v=>100*(v/238)**1,d:`
 *238|Gone with the Wind|~3 h 58|gone with the wind
 *228|Lawrence of Arabia|~3 h 48|lawrence of arabia
@@ -5556,69 +4640,6 @@ x|Fictional|Real animals only!|beholder,argus`},
 *3|Manchester United|3|man united,manchester united,man utd,inter milan
 *2|Chelsea|2|chelsea,juventus,benfica,porto,psg,nottingham forest
 *1|Manchester City|1|man city,manchester city,aston villa,celtic,dortmund`},
-{q:"A heavy thing in a gym",u:"weight",f:v=>100*(v/400)**0.5,d:`
-*400|Loaded leg press|hundreds of kg|leg press
-*250|Weight machine|~200 kg+|smith machine,weight machine,cable machine,rack,squat rack
-*180|Loaded barbell|~100-200 kg|barbell,deadlift
-*120|Treadmill|~100-150 kg|treadmill,running machine
-*60|Exercise bike|~40-60 kg|exercise bike,rowing machine,cross trainer
-*50|Heavy dumbbell|up to ~60 kg|dumbbell,weights
-*32|Kettlebell|~4-32 kg|kettlebell
-*20|Empty bar or plate|20 kg|plate,bar
-*8|Medicine ball|~3-10 kg|medicine ball
-*1|Skipping rope|light|skipping rope,yoga mat`},
-{q:"A big cake",u:"size",f:v=>100*(v/5000)**0.4,d:`
-*5000|Record giant cake|tonnes|giant cake,record cake
-*300|Wedding cake|several tiers|wedding cake
-*60|Sheet cake|feeds 50+|sheet cake,tray bake,traybake
-*40|Christmas cake|rich and heavy|christmas cake
-*30|Birthday cake|feeds ~12|birthday cake
-*20|Victoria sponge|feeds ~8|victoria sponge,sponge cake,chocolate cake,cake,carrot cake,cheesecake
-*4|Muffin|one person|muffin
-*2|Cupcake|one person|cupcake,fairy cake
-*1|Cake pop|one bite|cake pop`},
-{q:"A long piece of clothing",u:"length",f:v=>100*(v/300)**0.6,d:`
-*300|Wedding dress train|can be metres long|wedding dress,train,veil
-*180|Scarf|~1.8 m|scarf
-*150|Gown or robe|~1.5 m|gown,ball gown,dressing gown,robe,maxi dress
-*130|Trench coat|~1.2 m|coat,trench coat,long coat
-*110|Trousers|~1 m|trousers,jeans,leggings
-*80|Skirt|varies|skirt,dress
-*70|Shirt|~70 cm|shirt,t shirt,jumper,hoodie
-*45|Shorts|~45 cm|shorts
-*30|Socks|~30 cm|socks
-*5|Hat|small|hat,cap,gloves`},
-{q:"A big game show prize",u:"top prize",f:v=>100*(v/5000000)**0.4,d:`
-*5000000|Beast Games|$5 million|beast games,mrbeast
-*1000000|Millionaire|£1 million|who wants to be a millionaire,millionaire,survivor
-*500000|Big Brother (US)|~$500,000+|big brother
-*250000|The Chase / Deal or No Deal|up to ~£250,000|deal or no deal,britains got talent,bgt,the voice
-*120000|The Traitors|up to £120,000|traitors,the traitors
-*100000|Love Island|£50,000-100,000|love island,the chase
-*50000|The 1% Club|up to ~£100,000|1 percent club,the 1% club
-*10000|Family Fortunes|~£10,000|family fortunes
-*1|Pointless trophy / Bake Off|a trophy|bake off,great british bake off`},
-{q:"A long vegetable or fruit",u:"length",f:v=>100*(v/60)**0.6,d:`
-*60|Snake gourd or marrow|can pass 1 m|snake gourd,marrow
-*45|Rhubarb|~45 cm|rhubarb
-*35|Leek|~35 cm|leek
-*30|Cucumber|~30 cm|cucumber
-*28|Celery|~30 cm|celery
-*22|Parsnip|~20 cm|parsnip,courgette,zucchini
-*18|Banana|~18 cm|banana,carrot,corn,sweetcorn
-*12|Runner or green bean|~12-30 cm|bean,green bean,runner bean,chilli
-*7|Apple|~7 cm|apple,orange,potato,tomato
-*2|Grape|~2 cm|grape,pea,blueberry`},
-{q:"A loud thing at home",u:"noise",f:v=>100*(v/100)**1,d:`
-*100|Smoke alarm|~90-100 dB|smoke alarm,fire alarm
-*90|Blender|~90 dB|blender,drill,power drill
-*85|Lawnmower|~85-90 dB|lawnmower,dog barking,dog
-*80|Hairdryer|~80-90 dB|hairdryer,hair dryer
-*75|Vacuum cleaner|~75 dB|vacuum,hoover,vacuum cleaner
-*70|Washing machine spin|~70 dB|washing machine,tv,television
-*60|Kettle|~60-80 dB|kettle,microwave
-*45|Fridge hum|~40 dB|fridge,fan
-*20|Ticking clock|~20 dB|clock,ticking clock`},
 {q:"A high school year or stage",u:"age",f:v=>100*(v/22)**1,d:`
 *22|University final year|~21+|university,uni,degree
 *18|Year 13|17-18|year 13,sixth form,12th grade
@@ -5639,16 +4660,6 @@ x|Fictional|Real animals only!|beholder,argus`},
 *6|Bohemian Rhapsody|~6 min|bohemian rhapsody
 *4|A typical pop song|~3-4 min|pop song,shape of you
 *2|Old Town Road|under 2 min|old town road`},
-{q:"A tall flower or garden plant",u:"height",f:v=>100*(v/900)**0.6,d:`
-*900|Bamboo|can pass 9 m|bamboo
-*300|Sunflower|~3 m (record 10 m)|sunflower
-*200|Hollyhock|~2 m|hollyhock,foxglove
-*150|Delphinium|~1.5 m|delphinium,lavender tree
-*100|Rose bush|~1 m+|rose,rose bush
-*60|Lily|~60-100 cm|lily
-*45|Tulip|~45 cm|tulip,daffodil
-*30|Lavender|~30-60 cm|lavender
-*10|Daisy|~10 cm|daisy,dandelion,daisies`},
 {q:"A big ball",u:"size",f:v=>100*(v/100)**0.6,d:`
 *100|Zorb or gym giant ball|1-3 m|zorb,zorb ball
 *65|Exercise ball|~65 cm|exercise ball,yoga ball,gym ball,space hopper
@@ -5660,34 +4671,6 @@ x|Fictional|Real animals only!|beholder,argus`},
 *7|Tennis ball|~7 cm|tennis ball,baseball,cricket ball
 *4|Golf ball|~4 cm|golf ball,table tennis ball,ping pong ball
 *1.6|Marble|~1.6 cm|marble`},
-{q:"A big breakfast food",u:"size",f:v=>100*(v/100)**0.5,d:`
-*100|Full English|a full plate|full english,fry up
-*60|Stack of pancakes|several high|pancakes,pancake stack
-*40|Omelette|2-3 eggs|omelette,scrambled eggs
-*30|Bagel|~100 g|bagel
-*25|Bowl of porridge|a bowl|porridge,cereal
-*20|Croissant|~60 g|croissant,pastry
-*15|Slice of toast|~35 g|toast
-*10|Egg|~60 g|egg,boiled egg
-*5|Yogurt pot|small|yogurt,yoghurt`},
-{q:"A tall thing in a playground or park",u:"height",f:v=>100*(v/30)**0.6,d:`
-*30|Tree|up to 30 m|tree,oak
-*8|Climbing tower or zip wire|~5-10 m|zip wire,climbing tower,zipline
-*5|Climbing frame|~3 m|climbing frame
-*4|Flagpole or lamp post|~5 m|lamp post,flagpole,statue
-*3|Slide|~2-4 m|slide
-*2.5|Swings|~2.5 m|swing,swings
-*1|Roundabout|low|roundabout,seesaw
-*0.5|Bench|~45 cm|bench,sandpit,sandbox`},
-{q:"A big amount of money you might win",u:"prize",f:v=>100*(v/200000000)**0.3,d:`
-*200000000|EuroMillions jackpot|£200 million+|euromillions,euro millions
-*20000000|Lotto jackpot|millions|lotto,lottery,national lottery,powerball
-*1000000|Millionaire top prize|£1 million|millionaire,who wants to be a millionaire,premium bonds
-*100000|Raffle house or car|tens of thousands|raffle,car
-*500|Scratchcard prize|often small|scratchcard,scratch card
-*100|Bingo|tens of pounds|bingo
-*20|Pub quiz|a small pot|pub quiz,quiz
-*5|Arcade prize|pennies|arcade,claw machine`},
 {q:"A big number of players in a team game",u:"players a side",f:v=>100*(v/18)**1,d:`
 *18|Australian rules|18|aussie rules,australian rules
 *15|Rugby union|15|rugby,rugby union,gaelic football,hurling
@@ -5699,17 +4682,6 @@ x|Fictional|Real animals only!|beholder,argus`},
 *5|Basketball|5|basketball
 *2|Doubles tennis|2|doubles,doubles tennis,beach volleyball,badminton
 *1|Singles|1|tennis,golf,boxing`},
-{q:"A long-lasting item in your house",u:"how long it lasts",f:v=>100*(v/100)**0.5,d:`
-*100|Cast iron pan|a lifetime or more|cast iron,cast iron pan,pan
-*80|Grandfather clock|generations|grandfather clock,clock,piano
-*50|Wooden furniture|decades|table,furniture,wardrobe
-*20|Fridge|~10-20 years|fridge,freezer
-*12|Washing machine|~10 years|washing machine,dishwasher
-*10|LED bulb|~15 years+|led,light bulb,led bulb
-*8|TV|~7-10 years|tv,television
-*5|Kettle|~3-5 years|kettle,toaster
-*4|Phone|~3 years|phone
-*1|Toothbrush|3 months|toothbrush,sponge`},
 {q:"A heavy animal in the sea",u:"weight",f:v=>100*(v/150000)**0.3,d:`
 *150000|Blue whale|~150 tonnes|blue whale,whale
 *50000|Sperm whale|~50 tonnes|sperm whale,fin whale,humpback whale,humpback
@@ -5731,47 +4703,6 @@ x|Fictional|Real animals only!|beholder,argus`},
 *24|Hours in a day|24|24,hours,day
 *12|Clock numbers|12|12,noon,midnight
 *7|Days in a week|7|7,week days`},
-{q:"A big desk or office item",u:"size",f:v=>100*(v/100)**0.5,d:`
-*100|Photocopier|as big as a person|photocopier,printer copier
-*80|Desk|~1.4 m|desk
-*60|Office chair|~1 m|chair,office chair
-*40|Monitor|~60 cm|monitor,computer,screen
-*35|Printer|~40 cm|printer
-*30|Keyboard|~45 cm|keyboard,laptop
-*15|Stapler|~15 cm|stapler,hole punch
-*12|Ruler|~30 cm|ruler
-*8|Pen|~14 cm|pen,pencil
-*1|Paper clip|~3 cm|paper clip,drawing pin`},
-{q:"A high temperature setting at home",u:"temperature",f:v=>100*(v/250)**1,d:`
-*250|Oven on max|~250 °C|oven,pizza oven
-*230|Hair straighteners|up to ~235 °C|straighteners,hair straighteners
-*230|Grill|~230 °C|grill,broiler
-*220|Iron (max)|~200-220 °C|iron
-*200|Air fryer|~200 °C|air fryer
-*185|Frying pan|~150-200 °C|frying pan,pan
-*100|Kettle|100 °C|kettle,boiling water
-*40|Hot shower|~40 °C|shower,bath,hot water
-*20|Thermostat|~20 °C|thermostat,heating,radiator`},
-{q:"A long queue or wait",u:"waiting time",f:v=>100*(v/525600)**0.3,d:`
-*525600|Organ transplant|often years|organ transplant,transplant
-*43200|Passport or visa|weeks|passport,visa
-*10080|NHS appointment|weeks to months|nhs,doctor,appointment,gp
-*720|Flight delay|hours|flight delay,flight
-*180|Theme park ride|up to 3 hours|theme park,ride
-*90|A&E|~1-4 hours|a and e,a&e,hospital
-*30|Restaurant table|~30 minutes|restaurant
-*10|Supermarket queue|a few minutes|supermarket,checkout,queue
-*3|Red light|~1-2 min|red light,traffic light`},
-{q:"A big bag or suitcase",u:"capacity",f:v=>100*(v/120)**0.6,d:`
-*120|Extra large suitcase|~120 litres|suitcase,large suitcase
-*80|Expedition rucksack|~60-90 litres|rucksack,hiking backpack,holdall
-*60|Gym bag|~40-60 litres|gym bag,duffel bag,duffel
-*40|Cabin bag|~40 litres|cabin bag,carry on,hand luggage
-*25|School backpack|~25 litres|backpack,school bag
-*20|Shopping bag|~20 litres|shopping bag,bag for life,tote,tote bag
-*5|Handbag|~5 litres|handbag
-*2|Bumbag|~2 litres|bumbag,bum bag
-*1|Purse or wallet|tiny|purse,wallet`},
 {q:"A long-necked or tall farm or zoo animal",u:"height",f:v=>100*(v/550)**0.6,d:`
 *550|Giraffe|~5.5 m|giraffe
 *320|African elephant|~3.2 m|elephant
@@ -5783,46 +4714,6 @@ x|Fictional|Real animals only!|beholder,argus`},
 *100|Sheep|~1 m|sheep,goat
 *50|Pig|~80 cm|pig
 *20|Chicken|~30 cm|chicken,duck,goose`},
-{q:"A big appliance that uses lots of electricity",u:"power",f:v=>100*(v/11000)**0.5,d:`
-*11000|Electric shower|~8-11 kW|electric shower,shower
-*7000|Car charger|~7 kW|car charger,ev charger
-*3000|Immersion heater|~3 kW|immersion heater,boiler,kettle
-*2500|Oven|~2-3 kW|oven,cooker
-*2000|Tumble dryer|~2-3 kW|tumble dryer,dryer,iron,heater
-*1500|Washing machine|~1-2 kW|washing machine,dishwasher,hairdryer
-*1000|Microwave|~1 kW|microwave,toaster,vacuum
-*200|Fridge|~150 W|fridge,tv,television
-*10|LED bulb|~10 W|bulb,light bulb,phone charger,charger`},
-{q:"A big crowd at a sporting event you can attend",u:"spectators",f:v=>100*(v/2500000)**0.5,d:`
-*2500000|Tour de France|~10 million+ roadside|tour de france
-*1000000|London Marathon|~750,000+ roadside|london marathon,marathon,boston marathon
-*300000|Indianapolis 500|~300,000|indy 500,indianapolis 500
-*250000|Grand National / Derby|~150,000-250,000|grand national,derby,kentucky derby,royal ascot
-*200000|British Grand Prix|~150,000 a day|grand prix,silverstone,formula 1,f1
-*90000|FA Cup final|~90,000|fa cup final,fa cup,wembley,champions league final
-*80000|Six Nations game|~80,000|six nations,twickenham
-*40000|Wimbledon|~40,000 a day|wimbledon
-*20000|Darts or boxing night|~10-20,000|darts,boxing
-*500|Local match|a few hundred|local match,sunday league`},
-{q:"A long day out",u:"hours it takes",f:v=>100*(v/48)**0.6,d:`
-*48|Festival weekend|2+ days|festival,glastonbury
-*14|Theme park trip|~10-14 hours|theme park,disneyland
-*10|Zoo visit|a full day|zoo,safari park,beach
-*8|Shopping trip|several hours|shopping
-*5|Museum|a few hours|museum,aquarium,castle
-*4|Picnic|a few hours|picnic,park
-*3|Cinema|~3 hours|cinema,theatre
-*2|Bowling|~1-2 hours|bowling,swimming,crazy golf
-*1|Haircut|about an hour|haircut,coffee`},
-{q:"A big pile of sweets or snacks",u:"calories",f:v=>100*(v/2000)**0.5,d:`
-*2000|Family tub of chocolates|~2,000+ kcal|tub of chocolates,celebrations,quality street,roses,heroes
-*1500|Large popcorn|~1,000+ kcal|popcorn,cinema popcorn
-*1000|Sharing bag of crisps|~800 kcal|crisps,doritos,sharing bag
-*700|Big chocolate bar|~700 kcal|chocolate,toblerone,dairy milk
-*500|Bag of sweets|~500 kcal|sweets,haribo,candy
-*250|Packet of biscuits|a few biscuits|biscuits,cookies
-*130|Packet of crisps|~130 kcal|packet of crisps,crisp
-*80|Fruit|~80 kcal|fruit,apple,grapes`},
 {q:"A big pet or farm egg",u:"size",f:v=>100*(v/1500)**0.6,d:`
 *1500|Ostrich egg|~1.4 kg|ostrich
 *700|Emu egg|~700 g|emu
@@ -5843,30 +4734,5 @@ x|Fictional|Real animals only!|beholder,argus`},
 *21|Half marathon|21 km|half marathon
 *10|10K|10 km|10k
 *5|Parkrun|5 km|parkrun,5k
-*1|Stroll|~1 km|stroll,dog walk,walk`},
-{q:"A big ice cream or dessert",u:"size",f:v=>100*(v/100)**0.5,d:`
-*100|Ice cream sharing sundae|a giant bowl|giant sundae,sharing sundae
-*60|Trifle or pavlova|feeds 8|trifle,pavlova,cheesecake
-*40|Knickerbocker glory|tall glass|knickerbocker glory,sundae,banana split
-*25|Waffle|big plate|waffle,crepe,pancake,brownie
-*20|Triple scoop cone|3 scoops|triple scoop,ice cream,cone
-*10|Ice lolly|small|ice lolly,lolly,popsicle
-*5|Mini bite|tiny|truffle,mochi,macaron`},
-{q:"A tall building in your town",u:"height",f:v=>100*(v/100)**0.5,d:`
-*100|Tower block|~30-100 m|tower block,skyscraper,high rise
-*60|Cathedral|~40-90 m|cathedral,minster
-*40|Church|~30 m|church,clock tower,town hall
-*25|Office block|~25 m|office,office block,hotel,hospital
-*20|Water tower|~20 m|water tower
-*12|School|~10-12 m|school,cinema,supermarket
-*8|House|~8 m|house,pub
-*4|Bungalow|~4 m|bungalow,shed,garage`},
-{q:"A long holiday break",u:"days off",f:v=>100*(v/90)**1,d:`
-*90|Long uni summer|~3 months|uni summer,summer holiday uni
-*42|School summer holiday|6 weeks|summer holiday,summer holidays,school summer
-*14|Christmas or Easter break|2 weeks|christmas holiday,christmas,easter,easter holidays
-*7|Half term|1 week|half term
-*4|Bank holiday weekend|3-4 days|bank holiday,long weekend
-*2|Weekend|2 days|weekend
-*1|Day off|1 day|day off,sick day`}
+*1|Stroll|~1 km|stroll,dog walk,walk`}
 ]};
