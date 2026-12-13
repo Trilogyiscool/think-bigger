@@ -1508,6 +1508,20 @@ x|Fictional|Real galaxies only!|a galaxy far far away,pegasus galaxy`},
 *3|Trio|3|trio
 *2|Duo|2|duet
 *1|Solo act|1|solo,soloist,busker`},
+{q:"A big social media app",u:"monthly users",f:v=>100*(v/3070)**0.6,d:`
+*3070|Facebook|~3 billion|fb
+*3000|WhatsApp|~3 billion|whatsapp
+*2900|Instagram|~3 billion|insta
+*2500|YouTube|~2.5 billion|youtube
+*1600|TikTok|~1.6 billion|tik tok
+*1350|WeChat|~1.4 billion|wechat
+*1000|Telegram|~1 billion|telegram
+*900|Snapchat|~900 million|snap
+*550|X (Twitter)|~550 million|twitter,x
+*450|Reddit / Pinterest|~500 million|reddit,pinterest
+*400|Threads|~400 million|threads
+*200|Discord|~200 million|discord
+*40|BeReal|~40 million|be real`},
 {q:"A big dog breed",u:"weight",f:v=>100*(v/155)**0.7,d:`
 *155|Zorba (record English Mastiff)|155.6 kg|zorba
 *100|English Mastiff|~100 kg|mastiff,english mastiff,tibetan mastiff,bullmastiff
@@ -1638,6 +1652,19 @@ x|Not an element|That's not an element! Try again.|water,salt,bronze,brass,neutr
 6|Carbon|6|beryllium,boron
 x|Not an element|That's a compound or alloy!|granite,titanium dioxide
 x|Fictional|Real elements only!|unobtainium,element 115 conspiracy,element x`},
+{q:"An old website or app",u:"years since launch",f:v=>100*(v/32)**1,d:`
+*32|Amazon / Yahoo|1994|amazon,yahoo
+*31|eBay|1995|ebay
+*28|Google|1998|google
+*25|Wikipedia|2001|wikipedia
+*23|MySpace|2003|my space,linkedin,skype
+*22|Facebook|2004|facebook
+*21|YouTube|2005|youtube
+*20|Twitter|2006|x
+*16|Instagram|2010|insta
+*15|Snapchat|2011|snapchat
+*10|TikTok|2016|tik tok
+*3|Threads|2023|threads`},
 {q:"A big wave",u:"height",d:`
 *1|Ripple|cm|ripple,splash,puddle
 *3|Wave pool|~2 m|wave pool
@@ -1723,6 +1750,18 @@ x|Fictional|Real ships only!|black pearl,millennium falcon,going merry,thousand 
 150|Ferry|~150 m|ferry,cross channel ferry
 30|Mayflower|~30 m|santa maria
 x|Fictional|Real ships only!|enterprise,ark,noahs ark`},
+{q:"A long post or message limit",u:"characters",f:v=>100*Math.log(v/30)/Math.log(63206/30),d:`
+*63206|Facebook post|63,206|facebook
+*40000|Reddit post|40,000|reddit
+*4000|TikTok caption|~4,000|tiktok,tik tok
+*3000|LinkedIn post|3,000|linkedin
+*2200|Instagram caption|2,200|instagram,insta
+*2000|Discord message|2,000|discord
+*500|Threads post|500|threads
+*300|Bluesky post|300|bluesky
+*280|Tweet|280|tweet,twitter,x
+*160|Text message|160|sms,text,text message
+*80|TikTok bio|80|bio`},
 {q:"A big desert",u:"area",f:v=>100*(v/14.2)**0.5,d:`
 *14.2|Antarctic Desert|14.2M km²|antarctica,antarctic,antarctic desert,polar desert
 13.9|Arctic Desert|13.9M km²|arctic,arctic desert
@@ -1814,6 +1853,18 @@ x|Not a plane|Fixed-wing aircraft only!|airship,blimp,hindenburg,zeppelin,helico
 52.4|B-2 Spirit|52.4 m|b 2,stealth bomber
 12|Wright Flyer|12.3 m|glider
 x|Fictional|Real planes only!|air force one movie,helicarrier,quinjet`},
+{q:"An old internet meme",u:"years ago",f:v=>100*(v/30)**0.6,d:`
+*30|Dancing Baby|1996|dancing baby
+*25|All your base|~2001|all your base are belong to us
+*19|Rickroll|2007|rickrolling,rick roll,keyboard cat
+*15|Nyan Cat|2011|nyan cat,trollface
+*13|Doge / Harlem Shake|2013|doge,harlem shake
+*12|Ice Bucket Challenge|2014|ice bucket
+*11|The Dress|2015|the dress
+*9|Distracted boyfriend|2017|distracted boyfriend
+*7|Baby Yoda|2019|baby yoda,grogu
+*3|Skibidi Toilet|2023|skibidi
+*1|6 7|2025|67,six seven`},
 {q:"An instrument with lots of keys or buttons",u:"number",f:v=>100*(v/300)**0.6,d:`
 *300|Pipe organ|hundreds|organ,church organ
 *120|Accordion|up to 120 bass buttons|accordion
@@ -1907,6 +1958,18 @@ x|Not a crater|That's a volcano! Craters only.|olympus mons,volcano
 0.07|Darvaza gas crater|~70 m|darvaza,door to hell,gates of hell
 0.01|Bomb crater|~10 m|bomb crater,crater
 x|Not a crater|That's a volcanic caldera!|yellowstone,crater lake,toba,ngorongoro`},
+{q:"A very viewed YouTube video",u:"views",f:v=>100*(v/16)**0.6,d:`
+*16|Baby Shark|~16 billion|baby shark dance
+*8.8|Despacito|~8.8 billion|despacito
+*8.3|Wheels on the Bus|~8 billion|the wheels on the bus
+*7.1|Johny Johny Yes Papa|~7 billion|johny johny,johnny johnny
+*6.8|See You Again|~6.8 billion|see you again
+*6.6|Shape of You|~6.6 billion|shape of you
+*5.7|Uptown Funk|~5.7 billion|uptown funk
+*5.6|Gangnam Style|~5.6 billion|gangnam
+*3.5|Baby|~3.5 billion|justin bieber baby
+*1.7|Never Gonna Give You Up|~1.7 billion|rickroll
+*0.4|Me at the zoo|the first video|me at the zoo`},
 {q:"A big cat",u:"weight",f:v=>100*(v/418)**0.8,d:`
 *418|Liger (Hercules)|~418 kg|liger,hercules the liger,hercules
 *400|Smilodon populator (extinct)|~400 kg|smilodon,sabertooth,saber tooth tiger,sabre tooth,sabretooth tiger
@@ -1977,6 +2040,20 @@ x|Fictional|Real waterfalls only!|reichenbach fictional`},
 *22|Hebrew|22|hebrew
 *21|Italian|21|italian
 *13|Hawaiian|~13|hawaiian`},
+{q:"A show with lots of episodes",u:"episode count",f:v=>100*Math.log(v/5)/Math.log(11000/5),d:`
+*11000|Coronation Street / soaps|11,000+|coronation street,eastenders,neighbours,emmerdale,home and away
+*1200|Pokemon|1,200+|pokemon
+*1100|One Piece|1,100+|one piece
+*890|Doctor Who|~890|doctor who
+*800|The Simpsons|~800|simpsons
+*560|Law & Order: SVU|550+|svu,law and order
+*450|Grey's Anatomy|450+|greys anatomy
+*330|South Park|~330|south park,spongebob
+*236|Friends|236|friends
+*201|The Office (US)|201|the office,office
+*62|Breaking Bad|62|breaking bad
+*42|Stranger Things|42|stranger things
+*22|Squid Game|22|squid game`},
 {q:"A big stadium",u:"capacity",f:v=>100*(v/150000)**1.3,d:`
 *150000|Circus Maximus (ancient Rome)|~150,000|circus maximus
 *132000|Narendra Modi Stadium|132,000|narendra modi,motera,narendra modi stadium
@@ -2080,6 +2157,18 @@ x|Not on land|That swims! Land animals only.|sailfish,marlin,dolphin,shark,orca,
 0.3|Tortoise|~0.3 km/h|slug
 x|Not on land|Land animals only!|golden eagle
 x|Fictional|Real animals only!|sonic,road runner cartoon,the flash,shadowfax`},
+{q:"A film that won lots of Oscars",u:"Oscars won",f:v=>100*(v/11)**0.8,d:`
+*11|Titanic / Ben-Hur / Return of the King|11|titanic,ben hur,return of the king,lord of the rings
+*10|West Side Story|10|west side story
+*9|The English Patient|9|gigi,english patient,the last emperor
+*8|Slumdog Millionaire|8|slumdog,gandhi,cabaret
+*7|Oppenheimer|7|everything everywhere all at once
+*6|Forrest Gump|6|la la land,forrest gump,dune
+*5|Anora|5|gladiator,the artist
+*4|Parasite|4|parasite
+*3|Jaws|3|jaws,black panther,whiplash
+*2|Frozen|2|toy story 3,up
+*1|Shrek|1|shrek,barbie`},
 {q:"A vehicle that carries lots of people",u:"passengers",f:v=>100*Math.log(v/0.8)/Math.log(7600/0.8),d:`
 *7600|Cruise ship|up to ~7,600|ship
 *2000|Ferry|~2,000|ferry
@@ -2162,6 +2251,16 @@ x|Priceless|Never sold! Name a painting that's been bought.|the kiss,birth of ve
 *107|Baseball bat|up to ~107 cm|baseball
 *68|Tennis racket|~68 cm|tennis,racket,badminton racket
 *26|Table tennis bat|~26 cm|ping pong bat,table tennis`},
+{q:"A big family from film or TV",u:"number of children",f:v=>100*(v/19)**0.6,d:`
+*19|The Duggars|19|duggars,19 kids and counting
+*12|Cheaper by the Dozen|12|the bakers,cheaper by the dozen
+*8|The Bridgertons|8|bridgerton,bridgertons,eight is enough
+*7|The Weasleys / von Trapps|7|weasleys,weasley,von trapps,sound of music
+*6|The Brady Bunch|6|brady bunch,kardashians,the kardashians,shameless,waltons
+*5|The Starks|5|starks,the starks,game of thrones
+*3|The Simpsons|3|simpsons,incredibles,the incredibles
+*2|The Addams Family|2|addams family,the addams family
+*1|Only child|1|only child`},
 {q:"A big asteroid",u:"width",f:v=>100*(v/939)**0.6,d:`
 *939|Ceres|939 km|ceres
 *525|Vesta|525 km|vesta
@@ -2234,6 +2333,16 @@ x|Fictional|Real storms only!|the storm,sharknado`},
 *12.5|V-2|12.5 t|v2,v 2
 *0.001|Model rocket|~1 kg|model rocket,firework,bottle rocket,firework rocket
 x|Fictional|Real rockets only!|tintin rocket,destination moon,rocket raccoon`},
+{q:"A big movie monster or giant",u:"height",f:v=>100*(v/120)**0.5,d:`
+*120|Godzilla|~120 m|godzilla
+*102|King Kong|~100 m|kong,king kong
+*80|Pacific Rim Jaeger|~80 m|jaeger,pacific rim
+*34|Stay Puft Marshmallow Man|~34 m|stay puft,marshmallow man
+*15|The Iron Giant|~15 m|iron giant
+*9|Optimus Prime|~9 m|optimus,transformer
+*6|T. rex (Jurassic Park)|~6 m|t rex,jurassic park
+*4|Hagrid|~3.5-7 m|hagrid,bfg
+*2.4|Shrek / Hulk|~2.5 m|shrek,hulk`},
 {q:"A high-scoring dart",u:"points",f:v=>100*(v/60)**1,d:`
 *60|Treble 20|60|treble twenty,t20
 *57|Treble 19|57|treble 19
@@ -2313,6 +2422,17 @@ x|Fictional|Real volcanoes only!|mount doom,orodruin
 4392|Mount Rainier|4,392 m|rainier,mount rainier
 x|Not on Earth|Earth only!|maxwell montes
 x|Not a volcano|That's not a volcano!|mount everest,everest,k2,matterhorn,mont blanc,denali`},
+{q:"A best-selling video game",u:"copies sold",f:v=>100*(v/350)**0.6,d:`
+*350|Minecraft|350 million|minecraft
+*220|GTA V|~220 million|gta,gta 5,gta v,grand theft auto
+*100|Tetris (paid mobile)|100 million+|tetris
+*85|Red Dead Redemption 2|~80 million|red dead,rdr2,wii sports
+*75|PUBG|~75 million|pubg
+*70|Mario Kart 8|~70 million|mario kart
+*60|The Witcher 3 / Terraria|~60 million|witcher,terraria
+*58|Super Mario Bros.|~58 million|super mario,mario
+*45|Animal Crossing|~48 million|animal crossing
+*15|Zelda: Tears of the Kingdom|~20 million|zelda`},
 {q:"A big diamond",u:"size",d:`
 *1|Engagement ring|~1 carat|ring,engagement ring,diamond ring,wedding ring,diamond
 *10|Hope Diamond|45.5 carats|hope,hope diamond
@@ -2379,6 +2499,20 @@ x|Fictional|Real tunnels only!|tunnel of love,shawshank tunnel,the boring compan
 *0.1|10p|10p|ten pence
 *0.05|5p|5p|five pence
 *0.01|Penny|1p|1p,one penny`},
+{q:"A best-selling games console",u:"units sold",f:v=>100*(v/160)**0.8,d:`
+*160|PlayStation 2|~160 million|ps2,playstation 2
+*155|Nintendo Switch|~155 million|switch
+*154|Nintendo DS|~154 million|ds
+*119|Game Boy|~119 million|gameboy,game boy
+*117|PlayStation 4|~117 million|ps4,playstation,playstation 4
+*102|PlayStation 1|~102 million|ps1
+*101|Wii|~101 million|wii
+*87|PlayStation 3|~87 million|ps3
+*84|Xbox 360|~84 million|360,xbox
+*80|PlayStation 5|~80 million|ps5
+*58|Xbox One|~58 million|xbox one
+*33|Nintendo 64|~33 million|n64
+*13|Wii U|~13 million|wii u`},
 {q:"Something wide",u:"width",d:`
 *1|Football pitch|~100 m|football pitch,soccer field,field,pitch
 3|City|~50 km|city,london,new york,tokyo
@@ -2489,6 +2623,14 @@ x|Fictional|Real dinosaurs only!|indominus rex,godzilla,barney,rex toy story,yos
 2|Oviraptor|~2 m|oviraptor,gallimimus,microraptor
 x|Not a dinosaur|That's a bird... technically a dinosaur, but try a classic one!|chicken,pigeon,bird,ostrich
 x|Not a dinosaur|That's not a dinosaur!|crocodile,komodo dragon,lizard,woolly mammoth`},
+{q:"An older generation",u:"how long ago born",f:v=>100*(v/98)**1,d:`
+*98|Silent Generation|born 1928-45|silent,silent generation
+*80|Baby Boomers|born 1946-64|boomer,boomers,baby boomer
+*62|Gen X|born 1965-80|gen x,x
+*46|Millennials|born 1981-96|millennial,gen y
+*30|Gen Z|born 1997-2012|gen z,zoomer,z
+*16|Gen Alpha|born 2010s-2024|alpha,gen alpha
+*2|Gen Beta|born 2025+|beta,gen beta`},
 {q:"A strong alcoholic drink",u:"alcohol by volume",f:v=>100*(v/96)**0.7,d:`
 *96|Spirytus|~96%|everclear
 *75|Overproof rum / absinthe|up to ~75-90%|absinthe,overproof rum
