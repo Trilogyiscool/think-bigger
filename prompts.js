@@ -935,93 +935,6 @@ x|Not bright|That's not light!|my future,genius,einstein,a smart person,clever,m
 *0.34|Belfast|~340,000|belfast
 *0.2|York|~200,000|york
 *0.002|St Davids|~1,600|st david`},
-{q:"A big Canadian province or territory",u:"area",f:v=>100*(v/2093)**0.6,d:`
-*2093|Nunavut|2.09M km²|nunavut
-*1542|Quebec|1.54M km²|quebec
-*1346|Northwest Territories|1.35M km²|northwest territories
-*1076|Ontario|1.08M km²|ontario
-*945|British Columbia|945,000 km²|bc
-*662|Alberta|662,000 km²|alberta
-*651|Saskatchewan|651,000 km²|saskatchewan
-*648|Manitoba|648,000 km²|manitoba
-*482|Yukon|482,000 km²|yukon
-*405|Newfoundland and Labrador|405,000 km²|newfoundland
-*73|New Brunswick|73,000 km²|new brunswick
-*55|Nova Scotia|55,000 km²|nova scotia
-*5.7|Prince Edward Island|5,700 km²|pei`},
-{q:"A big Australian state or territory",u:"area",f:v=>100*(v/2527)**0.6,d:`
-*2527|Western Australia|2.53M km²|wa
-*1730|Queensland|1.73M km²|queensland
-*1347|Northern Territory|1.35M km²|nt
-*984|South Australia|984,000 km²|sa
-*801|New South Wales|801,000 km²|nsw
-*227|Victoria|227,000 km²|victoria
-*68|Tasmania|68,000 km²|tasmania
-*2.4|Australian Capital Territory|2,400 km²|act,canberra`},
-{q:"A high mountain in Europe",u:"height",f:v=>100*(v/5642)**2,d:`
-*5642|Elbrus|5,642 m|mount elbrus
-*5205|Dykh-Tau|5,205 m|dykh tau
-*4806|Mont Blanc|4,806 m|mont blanc
-*4634|Monte Rosa|4,634 m|dufourspitze
-*4478|Matterhorn|4,478 m|matterhorn
-*4158|Jungfrau|4,158 m|jungfrau
-*3798|Grossglockner|3,798 m|grossglockner
-*3479|Mulhacén|3,479 m|mulhacén
-*3357|Etna|~3,350 m|mount etna
-*2918|Olympus|2,918 m|mount olympus
-*1345|Ben Nevis|1,345 m|ben nevis
-*1085|Snowdon|1,085 m|snowdon`},
-{q:"A high mountain in Africa",u:"height",f:v=>100*(v/5895)**1.5,d:`
-*5895|Kilimanjaro|5,895 m|mount kilimanjaro
-*5199|Mount Kenya|5,199 m|mount kenya
-*5109|Margherita / Stanley|5,109 m|mount stanley,rwenzori,margherita peak
-*4562|Mount Meru|4,562 m|meru
-*4550|Ras Dashen|4,550 m|ras dejen
-*4167|Toubkal|4,167 m|toubkal
-*4040|Mount Cameroon|4,040 m|mount cameroon
-*3482|Thabana Ntlenyana|3,482 m|thabana ntlenyana
-*3415|Emi Koussi|3,415 m|emi koussi
-*1085|Table Mountain|1,085 m|table mountain`},
-{q:"A high mountain in North America",u:"height",f:v=>100*(v/6190)**2,d:`
-*6190|Denali|6,190 m|mount mckinley,mckinley
-*5959|Mount Logan|5,959 m|logan
-*5636|Pico de Orizaba|5,636 m|orizaba
-*5489|Mount Saint Elias|5,489 m|mount st elias
-*5426|Popocatépetl|~5,400 m|popocatepetl
-*4421|Mount Whitney|4,421 m|whitney
-*4392|Mount Rainier|4,392 m|rainier
-*4302|Pikes Peak|4,302 m|pikes peak
-*2549|Mount St Helens|2,549 m|mount saint helens
-*1917|Mount Washington|1,917 m|mount washington`},
-{q:"A long river in Europe",u:"length",f:v=>100*(v/3530)**0.9,d:`
-*3530|Volga|3,530 km|volga
-*2850|Danube|2,850 km|danube
-*2428|Ural|2,428 km|ural
-*2201|Dnieper|2,201 km|dnieper
-*1870|Don|1,870 km|don
-*1230|Rhine|1,230 km|rhine
-*1094|Elbe|1,094 km|elbe
-*1047|Vistula|1,047 km|vistula
-*1012|Loire|1,012 km|loire
-*1007|Tagus|1,007 km|tagus
-*777|Seine|777 km|seine
-*652|Po|652 km|river po
-*354|Severn|354 km|severn
-*346|Thames|346 km|thames`},
-{q:"A big Mediterranean island",u:"area",f:v=>100*(v/25700)**0.6,d:`
-*25700|Sicily|25,700 km²|sicily
-*24100|Sardinia|24,100 km²|sardinia
-*9251|Cyprus|9,251 km²|cyprus
-*8680|Corsica|8,680 km²|corsica
-*8336|Crete|8,336 km²|crete
-*3660|Euboea|3,660 km²|evia
-*3620|Majorca|3,620 km²|mallorca
-*1633|Lesbos|1,633 km²|lesbos
-*1400|Rhodes|1,400 km²|rhodes
-*700|Menorca|700 km²|minorca
-*571|Ibiza|571 km²|ibiza
-*246|Malta|246 km²|malta
-*10|Capri|10 km²|capri`},
 {q:"A Great Lake",u:"area",f:v=>100*(v/82100)**1,d:`
 *82100|Superior|82,100 km²|lake superior
 *59600|Huron|59,600 km²|lake huron
@@ -1107,46 +1020,6 @@ x|Not bright|That's not light!|my future,genius,einstein,a smart person,clever,m
 *3|B, C, M or P|3 points|b,c,m,p
 *2|D or G|2 points|d,g
 *1|A, E, I and co|1 point|a,e,i,o,u,l,n,r,s,t`},
-{q:"A big metric prefix",u:"power of ten",f:v=>100*Math.log(v/0.9)/Math.log(30/0.9),d:`
-*30|Quetta|10³⁰|quetta
-*27|Ronna|10²⁷|ronna
-*24|Yotta|10²⁴|yottabyte
-*21|Zetta|10²¹|zettabyte
-*18|Exa|10¹⁸|exabyte
-*15|Peta|10¹⁵|petabyte
-*12|Tera|10¹²|terabyte
-*9|Giga|10⁹|gigabyte
-*6|Mega|10⁶|megabyte
-*3|Kilo|10³|kilobyte,kilogram
-*2|Hecto|10²|hectare
-*1|Deca|10¹|deka`},
-{q:"A shape with lots of sides",u:"number of sides",f:v=>100*Math.log(v/2.5)/Math.log(1000000/2.5),d:`
-*1000000|Megagon|1,000,000 sides|megagon
-*10000|Myriagon|10,000 sides|myriagon
-*1000|Chiliagon|1,000 sides|chiliagon
-*100|Hectogon|100 sides|hectogon
-*20|Icosagon|20 sides|icosagon
-*12|Dodecagon|12 sides|dodecagon
-*10|Decagon|10 sides|decagon
-*8|Octagon|8 sides|octagon
-*7|Heptagon|7 sides|heptagon
-*6|Hexagon|6 sides|hexagon
-*5|Pentagon|5 sides|pentagon
-*4|Square|4 sides|rectangle,quadrilateral
-*3|Triangle|3 sides|triangle`},
-{q:"A long unit of time",u:"length",f:v=>100*Math.log(v/0.5)/Math.log(4320000000/0.5),d:`
-*4320000000|Kalpa / aeon|billions of years|kalpa,aeon,eon
-*250000000|Galactic year|~230 million years|cosmic year
-*1000000|Megaannum|1 million years|epoch,million years
-*1000|Millennium|1,000 years|millennium
-*100|Century|100 years|century
-*10|Decade|10 years|decade
-*5|Lustrum|5 years|lustrum
-*1|Year|1 year|year
-*0.083|Month|1 month|month
-*0.038|Fortnight|2 weeks|fortnight
-*0.0192|Week|1 week|week
-*0.00274|Day|1 day|day`},
 {q:"A long unit of distance",u:"length",f:v=>100*Math.log(v/0.001)/Math.log(3.086e25/0.001),d:`
 *3.086e25|Gigaparsec|~3 billion light-years|gigaparsec
 *3.086e22|Megaparsec|~3 million light-years|megaparsec
@@ -1194,21 +1067,6 @@ x|Not bright|That's not light!|my future,genius,einstein,a smart person,clever,m
 *0.00011|Krypton|0.0001%|krypton
 *0.00005|Hydrogen|0.00005%|hydrogen
 *0.000009|Xenon|0.000009%|xenon`},
-{q:"A common element in Earth's crust",u:"share by mass",f:v=>100*Math.log(v/1e-07)/Math.log(46/1e-07),d:`
-*46|Oxygen|46%|oxygen
-*28|Silicon|28%|silicon
-*8.2|Aluminium|8%|aluminum
-*5.6|Iron|5.6%|iron
-*4.2|Calcium|4%|calcium
-*2.4|Sodium|2.4%|sodium
-*2.3|Magnesium|2.3%|magnesium
-*2.1|Potassium|2%|potassium
-*0.57|Titanium|0.6%|titanium
-*0.14|Hydrogen|0.14%|hydrogen
-*0.02|Carbon|0.02%|carbon
-*0.006|Copper|0.006%|copper
-*0.000008|Silver|trace|silver
-*0.0000004|Gold|trace|gold`},
 {q:"A big organ in your body",u:"weight",f:v=>100*(v/4000)**0.4,d:`
 *4000|Skin|~4 kg|skin
 *1500|Liver|~1.5 kg|liver
@@ -1372,22 +1230,6 @@ x|Not bright|That's not light!|my future,genius,einstein,a smart person,clever,m
 *35|Bread|~35%|bread
 *15|Raisins|~15%|raisin,dried fruit
 *2|Crisps|~2%|biscuit,cracker`},
-{q:"A long wedding anniversary",u:"years",f:v=>100*(v/80)**0.8,d:`
-*80|Oak|80 years|oak anniversary
-*70|Platinum|70 years|platinum
-*65|Blue sapphire|65 years|blue sapphire
-*60|Diamond|60 years|diamond
-*55|Emerald|55 years|emerald
-*50|Golden|50 years|gold
-*45|Sapphire|45 years|sapphire
-*40|Ruby|40 years|ruby
-*30|Pearl|30 years|pearl
-*25|Silver|25 years|silver
-*20|China|20 years|china
-*15|Crystal|15 years|crystal
-*10|Tin|10 years|tin
-*5|Wood|5 years|wood
-*1|Paper|1 year|paper`},
 {q:"A big Roman numeral",u:"value",f:v=>100*Math.log(v/0.6)/Math.log(1000/0.6),d:`
 *1000|M|1,000|m
 *500|D|500|d
@@ -1396,42 +1238,6 @@ x|Not bright|That's not light!|my future,genius,einstein,a smart person,clever,m
 *10|X|10|x
 *5|V|5|v
 *1|I|1|i`},
-{q:"A big champagne bottle",u:"litres",f:v=>100*Math.log(v/0.1)/Math.log(30/0.1),d:`
-*30|Melchizedek|30 L|midas
-*27|Primat|27 L|primat
-*18|Solomon|18 L|solomon
-*15|Nebuchadnezzar|15 L|nebuchadnezzar
-*12|Balthazar|12 L|balthazar
-*9|Salmanazar|9 L|salmanazar
-*6|Methuselah|6 L|methuselah
-*4.5|Rehoboam|4.5 L|rehoboam
-*3|Jeroboam|3 L|double magnum
-*1.5|Magnum|1.5 L|magnum
-*0.75|Standard bottle|750 ml|bottle
-*0.2|Piccolo|~200 ml|split,quarter`},
-{q:"A big paper size",u:"area",f:v=>100*Math.log(v/0.001)/Math.log(2.378/0.001),d:`
-*2.378|4A0|2.4 m²|4a0
-*1.189|2A0|1.7 m²|2a0
-*1|A0|1 m²|a0
-*0.5|A1|0.5 m²|a1
-*0.25|A2|a2|a2
-*0.125|A3|a3|a3
-*0.0625|A4|a4|a4
-*0.031|A5|a5|a5
-*0.0156|A6|a6|a6,postcard
-*0.004|A8|a8|a8
-*0.002|A10|a10|a10,stamp`},
-{q:"Something with a high frequency",u:"part of the spectrum",f:v=>100*(v/100)**1,d:`
-*100|Gamma rays|above ~10¹⁹ Hz|gamma,gamma ray
-*88|X-rays|~10¹⁸ Hz|x ray
-*72|Ultraviolet|~10¹⁶ Hz|uv
-*62|Violet light|~750 THz|violet,purple
-*58|Blue light|~650 THz|blue
-*54|Green light|~560 THz|green,light,visible light,yellow
-*48|Red light|~430 THz|red
-*36|Infrared|~10¹³ Hz|infrared
-*22|Microwaves|~10¹⁰ Hz|microwave,wifi
-*10|Radio waves|below ~1 GHz|radio`},
 {q:"A low-pitched instrument",u:"lowness",f:v=>v,d:`
 *100|Octobass|~16 Hz|octobass
 *95|Pipe organ|~16 Hz and below|organ
@@ -1832,17 +1638,6 @@ x|Not an element|That's not an element! Try again.|water,salt,bronze,brass,neutr
 6|Carbon|6|beryllium,boron
 x|Not an element|That's a compound or alloy!|granite,titanium dioxide
 x|Fictional|Real elements only!|unobtainium,element 115 conspiracy,element x`},
-{q:"A fast musical tempo",u:"beats per minute",f:v=>100*(v/200)**1,d:`
-*200|Prestissimo|200+ bpm|prestissimo
-*180|Presto|~180 bpm|presto
-*140|Vivace|~140 bpm|vivace
-*130|Allegro|~130 bpm|allegro
-*110|Moderato|~110 bpm|moderato
-*90|Andante|~90 bpm|andante
-*70|Adagio|~70 bpm|adagio
-*50|Lento|~50 bpm|lento
-*40|Largo|~40 bpm|largo
-*25|Grave|~25-40 bpm|grave`},
 {q:"A big wave",u:"height",d:`
 *1|Ripple|cm|ripple,splash,puddle
 *3|Wave pool|~2 m|wave pool
@@ -1928,15 +1723,6 @@ x|Fictional|Real ships only!|black pearl,millennium falcon,going merry,thousand 
 150|Ferry|~150 m|ferry,cross channel ferry
 30|Mayflower|~30 m|santa maria
 x|Fictional|Real ships only!|enterprise,ark,noahs ark`},
-{q:"A long musical note",u:"beats in 4/4",f:v=>100*Math.log(v/0.05)/Math.log(16/0.05),d:`
-*16|Longa|16 beats|longa
-*8|Breve|8 beats|double whole note
-*4|Semibreve|4 beats|whole note
-*2|Minim|2 beats|half note
-*1|Crotchet|1 beat|quarter note
-*0.5|Quaver|half a beat|eighth note
-*0.25|Semiquaver|quarter beat|sixteenth note
-*0.125|Demisemiquaver|1/8 beat|demisemiquaver`},
 {q:"A big desert",u:"area",f:v=>100*(v/14.2)**0.5,d:`
 *14.2|Antarctic Desert|14.2M km²|antarctica,antarctic,antarctic desert,polar desert
 13.9|Arctic Desert|13.9M km²|arctic,arctic desert
@@ -3922,82 +3708,6 @@ x|Fictional|Real aircraft only!|millennium falcon,x wing`},
 *70|The Big One|~65 m|the big one,pepsi max big one,big one
 *59|Steel Vengeance|~62 m|steel vengeance
 *30|Nemesis / small coaster|~13-30 m|nemesis,roller coaster,rollercoaster`},
-{q:"A big aquarium",u:"water volume",f:v=>100*Math.log(v/5e-05)/Math.log(75/5e-05),d:`
-*75|Chimelong Spaceship|~75 million litres|chimelong,chimelong spaceship,chimelong ocean kingdom
-*58|SeaWorld Abu Dhabi|~58 million litres|sea world abu dhabi,seaworld abu dhabi
-*38|Georgia Aquarium|~38 million litres|georgia aquarium
-*10|Dubai Aquarium|~10 million litres|dubai aquarium,dubai mall aquarium
-*4.5|Monterey Bay|~4.5 million litres tank|monterey bay aquarium,monterey
-*1|London Sea Life|~1-2 million litres|sea life london,london aquarium,sea life
-*0.0002|Home fish tank|~200 litres|fish tank,fishbowl,fish bowl`},
-{q:"A long cave",u:"surveyed length",f:v=>100*(v/690)**0.4,d:`
-*690|Mammoth Cave|~690 km|mammoth cave
-*500|Sistema Ox Bel Ha|~500 km|ox bel ha,sistema ox bel ha
-*400|Sac Actun|~370-500 km|sac actun,sistema sac actun
-*350|Jewel Cave|~350 km|jewel cave
-*260|Optymistychna|~265 km|optimisticheskaya,optymistychna,optimistic cave
-*260|Wind Cave|~260 km|wind cave
-*250|Clearwater Cave|~250 km|clearwater cave
-*90|Ease Gill / Three Counties|~90 km|ease gill,three counties system
-*2|Cheddar caves|a couple of km|cheddar gorge,goughs cave,cheddar caves`},
-{q:"A deep cave",u:"depth",f:v=>100*(v/2212)**0.7,d:`
-*2212|Veryovkina|~2,212 m|veryovkina,veryovkina cave
-*2197|Krubera (Voronya)|~2,197 m|krubera,voronya,krubera cave
-*1830|Sarma|~1,830 m|sarma,sarma cave
-*1760|Snezhnaya|~1,760 m|snezhnaya
-*1735|Lamprechtsofen|~1,730 m|lamprechtsofen
-*1733|Gouffre Mirolda|~1,730 m|gouffre mirolda,mirolda
-*400|Cave of Swallows|~330-400 m|cave of swallows,sotano de las golondrinas
-*130|Mammoth Cave|~125 m|mammoth cave`},
-{q:"A deep ocean trench",u:"depth",f:v=>100*(v/10935)**2.5,d:`
-*10935|Mariana Trench|~10,935 m|mariana,mariana trench,marianas trench,challenger deep
-*10820|Tonga Trench|~10,800 m|tonga,tonga trench,horizon deep
-*10540|Philippine Trench|~10,500 m|philippine,philippine trench,galathea depth
-*10047|Kermadec Trench|~10,000 m|kermadec,kermadec trench
-*9600|Kuril–Kamchatka Trench|~9,600 m|kuril kamchatka,kuril trench,kamchatka trench
-*8400|Puerto Rico Trench|~8,400 m|puerto rico,puerto rico trench
-*8065|Peru–Chile Trench|~8,000 m|peru chile trench,atacama trench
-*7290|Java (Sunda) Trench|~7,200 m|java trench,sunda trench`},
-{q:"A deep canyon",u:"depth",f:v=>100*(v/6009)**0.6,d:`
-*6009|Yarlung Tsangpo|~6,000 m|yarlung tsangpo,yarlung tsangpo grand canyon,tsangpo
-*5500|Kali Gandaki|~5,500 m|kali gandaki,kali gandaki gorge
-*3500|Cotahuasi|~3,500 m|cotahuasi,cotahuasi canyon
-*3270|Colca|~3,270 m|colca,colca canyon
-*1857|Grand Canyon|~1,850 m|grand canyon
-*1300|Tara River Canyon|~1,300 m|tara,tara canyon
-*550|Fish River Canyon|~550 m|fish river canyon
-*120|Cheddar Gorge|~120 m|cheddar gorge`},
-{q:"A heavy meteorite",u:"weight",f:v=>100*(v/60)**0.4,d:`
-*60|Hoba|~60 tonnes|hoba,hoba meteorite
-*30.8|Gancedo / El Chaco|~31 tonnes|gancedo,el chaco,campo del cielo
-*30.9|Ahnighito (Cape York)|~31 tonnes|cape york,ahnighito
-*28|Armanty|~28 tonnes|armanty,aletai,xinjiang
-*16|Mbozi|~16 tonnes|mbozi
-*15.5|Willamette|~15.5 tonnes|willamette
-*1|Fukang|~1 tonne|fukang,allende
-*0.002|Mars meteorite (ALH84001)|~2 kg|alh84001,murchison
-x|Not landed|Name one found on the ground!|asteroid,chicxulub,comet`},
-{q:"A big comet",u:"nucleus size",f:v=>100*(v/120)**0.45,d:`
-*120|Bernardinelli-Bernstein|~120 km|bernardinelli bernstein,c2014 un271
-*60|Hale-Bopp|~60 km|hale bopp
-*11|Halley's Comet|~11 km|halley,halleys comet,halleys
-*5|Hyakutake|~4 km|hyakutake
-*4.1|67P|~4 km|67p,churyumov gerasimenko
-*6|Tempel 1|~6 km|tempel 1
-*5.5|NEOWISE|~5 km|neowise`},
-{q:"A big constellation",u:"sky area",f:v=>100*(v/1303)**1.5,d:`
-*1303|Hydra|1,303 sq deg|hydra
-*1294|Virgo|1,294 sq deg|virgo
-*1280|Ursa Major|1,280 sq deg|ursa major,great bear,big dipper,the plough
-*1231|Cetus|1,231 sq deg|cetus
-*1225|Hercules|1,225 sq deg|hercules
-*1138|Eridanus|1,138 sq deg|eridanus
-*947|Leo|947 sq deg|leo
-*594|Orion|594 sq deg|orion
-*68|Crux|68 sq deg|crux,southern cross
-489|Taurus|797 sq deg|taurus
-514|Gemini|514 sq deg|gemini
-598|Cassiopeia|598 sq deg|cassiopeia`},
 {q:"A bright star in the night sky",u:"apparent magnitude",f:v=>Math.max(1,100-(v+1.46)*28),d:`
 *-1.46|Sirius|mag −1.46|sirius,dog star
 *-0.74|Canopus|mag −0.74|canopus
@@ -4032,21 +3742,6 @@ x|Not a star|That's not a star!|venus,jupiter,mars,moon,the moon,sun,the sun`},
 0.615|Venus|225 days|venus
 *0.24|Mercury|88 days|mercury
 75|Halley's Comet|~75 years|halleys comet,halley`},
-{q:"Something dense",u:"density",f:v=>100*(v/22.59)**0.7,d:`
-*22.59|Osmium|22.6 g/cm³|osmium
-*22.56|Iridium|22.6 g/cm³|iridium
-*21.45|Platinum|21.5 g/cm³|platinum
-*19.3|Gold|19.3 g/cm³|gold,tungsten,plutonium
-*19.05|Uranium|19 g/cm³|uranium,depleted uranium
-*13.5|Mercury|13.5 g/cm³|mercury
-*11.34|Lead|11.3 g/cm³|lead
-10.5|Silver|10.5 g/cm³|silver
-8.9|Copper|8.9 g/cm³|copper,nickel
-*7.87|Iron|7.9 g/cm³|iron,steel
-*2.7|Aluminium|2.7 g/cm³|aluminium,aluminum,rock,granite,concrete,glass
-*1|Water|1 g/cm³|water
-0.6|Wood|under 1 g/cm³|wood,cork
-x|Not on Earth|Pick something you could hold!|neutron star,black hole,white dwarf`},
 {q:"Something hard",u:"Mohs hardness",f:v=>100*(v/10)**1.5,d:`
 *10|Diamond|10|diamond
 *9.5|Boron nitride / moissanite|~9.5|moissanite,silicon carbide,boron nitride,cubic boron nitride
@@ -4058,24 +3753,6 @@ x|Not on Earth|Pick something you could hold!|neutron star,black hole,white dwar
 *3|Copper coin|~3|copper,coin,calcite,gold,silver
 *2.5|Fingernail|~2.5|fingernail,nail
 *1|Talc|1|talc,chalk,graphite`},
-{q:"A metal with a high melting point",u:"melting point",f:v=>100*(v/3422)**1,d:`
-*3422|Tungsten|3,422 °C|tungsten,wolfram
-*3186|Rhenium|3,186 °C|rhenium
-*3033|Osmium|3,033 °C|osmium
-*3017|Tantalum|3,017 °C|tantalum
-*2623|Molybdenum|2,623 °C|molybdenum
-2477|Niobium|2,477 °C|niobium
-2446|Iridium|2,446 °C|iridium
-1907|Chromium|1,907 °C|chromium
-*1768|Platinum|1,768 °C|platinum
-1668|Titanium|1,668 °C|titanium
-*1538|Iron|1,538 °C|iron,steel
-*1085|Copper|1,085 °C|copper
-*1064|Gold|1,064 °C|gold
-962|Silver|962 °C|silver
-*660|Aluminium|660 °C|aluminium,aluminum
-*327|Lead|327 °C|lead,tin,zinc
-*30|Gallium|30 °C|gallium,mercury`},
 {q:"A big US state",u:"area",f:v=>100*(v/1723)**0.6,d:`
 *1723|Alaska|1,723,000 km²|alaska
 *696|Texas|696,000 km²|texas
@@ -4141,26 +3818,6 @@ x|Not on Earth|Pick something you could hold!|neutron star,black hole,white dwar
 *640|A1 (Great North Road)|~660 km|a1,great north road
 *310|M1|~310 km|m1
 *188|M25|188 km|m25`},
-{q:"A long wall or fence",u:"length",f:v=>100*Math.log(v/1)/Math.log(21196/1),d:`
-*21196|Great Wall of China|21,196 km|great wall,great wall of china
-*5600|Dingo Fence|~5,600 km|dingo fence
-*195|Great Wall of Gorgan|~195 km|gorgan wall,great wall of gorgan
-*155|Berlin Wall|~155 km|berlin wall
-*117|Hadrian's Wall|~117 km|hadrians wall,hadrian wall
-*63|Antonine Wall|~63 km|antonine wall
-*36|Kumbhalgarh|~36 km|kumbhalgarh
-*4|Walls of Constantinople|a few km|walls of constantinople,theodosian walls
-x|Fictional|Real walls only!|the wall,wall in game of thrones`},
-{q:"A long railway line or journey",u:"length",f:v=>100*Math.log(v/10)/Math.log(13000/10),d:`
-*13000|Yiwu–Madrid railway|~13,000 km|yiwu madrid,yiwu to madrid
-*9289|Trans-Siberian Railway|9,289 km|trans siberian,trans siberian railway
-*8900|Trans-Mongolian / Manchurian|~7,600-9,000 km|trans manchurian,trans mongolian
-*4466|The Canadian|~4,466 km|the canadian,canadian
-*4352|Indian Pacific|4,352 km|indian pacific
-*2298|Beijing–Guangzhou|~2,300 km|beijing guangzhou
-*2400|Orient Express|~2,400+ km|orient express
-*632|East Coast Main Line|~630 km|east coast main line
-*515|Tokyo–Osaka Shinkansen|~515 km|tokaido shinkansen`},
 {q:"An old monument",u:"age",f:v=>100*Math.log(v/100)/Math.log(11500/100),d:`
 *11500|Göbekli Tepe|~11,500 years|gobekli tepe,gobekli
 *10000|Tower of Jericho|~10,000 years|tower of jericho,jericho
@@ -4173,34 +3830,6 @@ x|Fictional|Real walls only!|the wall,wall in game of thrones`},
 600|Machu Picchu|~575 years|machu picchu
 *375|Taj Mahal|~375 years|taj mahal
 *137|Eiffel Tower|~137 years|eiffel tower`},
-{q:"An old university",u:"founded",f:v=>Math.max(1,100-(v-859)/10),d:`
-*859|Al-Qarawiyyin|founded 859|al qarawiyyin,qarawiyyin,university of al qarawiyyin,fez
-*970|Al-Azhar|founded ~970|al azhar
-*1088|Bologna|founded 1088|bologna,university of bologna
-*1096|Oxford|teaching by 1096|oxford,university of oxford
-*1209|Cambridge|founded 1209|cambridge,university of cambridge
-*1218|Salamanca|founded 1218|salamanca
-1222|Padua|founded 1222|padua
-*1348|Prague (Charles)|founded 1348|charles university,prague
-*1410|St Andrews|founded ~1410|st andrews,saint andrews
-*1636|Harvard|founded 1636|harvard
-1701|Yale|founded 1701|yale
-1746|Princeton|founded 1746|princeton
-*1826|University College London|founded 1826|ucl,university college london
-*1885|Stanford|founded 1885|stanford,mit`},
-{q:"A long royal reign",u:"years on the throne",f:v=>100*(v/82)**2,d:`
-*82|Sobhuza II|~82 years|sobhuza,sobhuza ii
-*72|Louis XIV|72 years|louis xiv,louis 14,sun king
-*70.6|Elizabeth II|70 years|elizabeth ii,queen elizabeth ii,queen elizabeth,elizabeth 2
-*70.3|Bhumibol|70 years|bhumibol,rama ix
-*70.2|Johann II of Liechtenstein|70 years|johann ii
-*68|Franz Joseph|68 years|franz joseph
-*63.6|Victoria|63 years|victoria,queen victoria
-*62|Hirohito|62 years|hirohito
-*59|George III|59 years|george iii,george 3
-*56|Henry III|56 years|henry iii,henry 3
-*44|Elizabeth I|44 years|elizabeth i,elizabeth 1
-*37|Henry VIII|37 years|henry viii,henry 8`},
 {q:"A high-grossing film",u:"worldwide box office",f:v=>100*(v/2.92)**1.5,d:`
 *2.92|Avatar|~$2.9 bn|avatar
 *2.8|Avengers: Endgame|~$2.8 bn|endgame,avengers endgame
@@ -4308,15 +3937,5 @@ x|Fictional|Real animals only!|beholder,argus`},
 *5600|Bumblebee (tested)|~5,600 m+|bumblebee,bee
 *3000|Golden eagle|~3,000+ m|eagle,golden eagle
 *3000|Bat|~3,000 m|bat
-*10|Chicken|barely off the ground|chicken`},
-{q:"A tall lighthouse",u:"height",f:v=>100*(v/133)**0.9,d:`
-*133|Jeddah Light|~133 m|jeddah light,jeddah lighthouse
-*106|Yokohama Marine Tower|~106 m|yokohama marine tower
-*82.5|Île Vierge|~82 m|ile vierge
-*76|Lanterna of Genoa|~76 m|lanterna,genoa lighthouse,lantern of genoa
-*63|Cape Hatteras|~63 m|cape hatteras
-*49|Eddystone|~49 m|eddystone,eddystone lighthouse
-*43|Beachy Head|~43 m|lighthouse,beachy head
-*24|Portland Head|~24 m|portland head
-x|Long gone|Name one still standing!|pharos,pharos of alexandria,lighthouse of alexandria`}
+*10|Chicken|barely off the ground|chicken`}
 ]};
