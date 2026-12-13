@@ -161,19 +161,23 @@ const DAILY=P.map((p,k)=>p.practice?-1:k).filter(k=>k>=0);
 const sing=w=>w.length>3&&w.endsWith('s')&&!w.endsWith('ss')&&!w.endsWith('us')?w.slice(0,-1):w;
 const STOP=new Set(['a','an','the','my','some','our','that','this']);
 const toks=s=>{const t=String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/['’`]/g,'').replace(/[^a-z0-9]+/g,' ').trim().split(' ').filter(Boolean).map(sing);while(t.length>1&&STOP.has(t[0]))t.shift();return t};
+// grouped answers (e.g. pitbull listed under Husky) are shown as what was meant, not the group's name
+const title=s=>s.replace(/(^|[ -])([a-z])/g,(m,a,c)=>a+c.toUpperCase());
+const shown=(e,j)=>toks(e.n).join(' ').includes(e.al[j])?e.n:title(e.raw[j]);
 for(const p of P){
   p.l=p.d.trim().split('\n').map(line=>{
     let [v,n,m,al]=line.split('|');const rung=v[0]==='*';if(rung)v=v.slice(1);
     const rej=v==='x';const val=rej?0:+v;
     const s=rej?0:Math.max(1,Math.min(100,Math.round(p.f?p.f(val):val)));
-    return{n,m,s,rung,rej,al:[n,...(al||'').split(',')].filter(Boolean).map(x=>toks(x).join(' ')).filter(Boolean)};
+    const raws=[n,...(al||'').split(',')].filter(x=>x&&toks(x).length);
+    return{n,m,s,rung,rej,raw:raws,al:raws.map(x=>toks(x).join(' '))};
   });
   p.top=p.l.filter(e=>!e.rej).reduce((a,b)=>b.s>a.s?b:a);
 }
 const GLOBAL_REJ={'infinity':1,'infinite':1,'everything':1,'anything':1,'nothing':1,'idk':1,'god':1,'biggest':1,'the biggest':1,'your mom':1,'ur mom':1,'yo mama':1,'your mum':1,'something':1,'thing':1};
 
 function lev(a,b){if(a===b)return 0;const m=a.length,n=b.length;let prev=Array.from({length:n+1},(_,j)=>j);for(let i=1;i<=m;i++){const cur=[i];for(let j=1;j<=n;j++)cur[j]=Math.min(prev[j]+1,cur[j-1]+1,prev[j-1]+(a[i-1]===b[j-1]?0:1));prev=cur}return prev[n]}
-const thr=len=>len<=4?0:len<=7?1:len<=15?2:Math.floor(len/7);
+const thr=len=>len<=4?0:len<=8?1:len<=15?2:Math.floor(len/7);
 
 function matchAnswer(p,raw){
   const t=toks(raw),whole=t.join(' ');
@@ -183,18 +187,18 @@ function matchAnswer(p,raw){
   const own=p.l.filter(e=>!e.rej&&toks(e.n).join(' ')===whole).sort((a,b)=>b.rung-a.rung||b.s-a.s)[0];
   if(own)return{name:own.n,measure:own.m,score:own.s};
   let best=null;
-  for(const e of p.l)for(const a of e.al){
+  for(const e of p.l)for(const [j,a] of e.al.entries()){
     const at=a.split(' ').length;
     for(let i=0;i+at<=t.length;i++){
       const w=t.slice(i,i+at).join(' ');
       if(Math.abs(w.length-a.length)>2)continue;
       const d=w===a?0:lev(w,a);
-      if(d>thr(a.length))continue;
-      const k={e,d,len:a.length};
+      if(d>thr(a.length)||(d&&w[0]!==a[0]))continue;
+      const k={e,d,j,len:a.length};
       if(!best||k.d<best.d||(k.d===best.d&&k.len>best.len)||(k.d===best.d&&k.len===best.len&&e.s>best.e.s))best=k;
     }
   }
-  if(best)return best.e.rej?{rej:best.e.m}:{name:best.e.n,measure:best.e.m,score:best.e.s};
+  if(best)return best.e.rej?{rej:best.e.m}:{name:shown(best.e,best.j),measure:best.e.m,score:best.e.s};
   if(GLOBAL_REJ[whole]||GLOBAL_REJ[raw.trim().toLowerCase()])return{rej:"Nice try. Name a real thing!"};
   return null;
 }
