@@ -1220,18 +1220,7 @@ x|Not bright|That's not light!|my future,genius,einstein,a smart person,clever,m
 *6.2|James Webb|~6 t|jwst,james webb space telescope
 *0.72|Voyager|~720 kg|voyager 1
 *0.3|Starlink satellite|~300 kg+|starlink
-*0.084|Sputnik 1|84 kg|sputnik`},
-{q:"A long stay in space",u:"single-mission days",f:v=>100*(v/437)**1,d:`
-*437|Valeri Polyakov|437 days|polyakov
-*374|Oleg Kononenko / Chub|374 days|kononenko,chub
-*371|Frank Rubio|371 days|rubio
-*366|Musa Manarov / Titov|~365 days|manarov,titov,vladimir titov
-*340|Scott Kelly|340 days|scott kelly
-*328|Christina Koch|328 days|koch
-*286|Sunita Williams|286 days|suni williams,sunita williams,butch wilmore
-*199|Tim Peake|186 days|tim peake,peake
-*8|Neil Armstrong|8 days|armstrong,buzz aldrin
-*0.075|Yuri Gagarin|108 minutes|gagarin`}
+*0.084|Sputnik 1|84 kg|sputnik`}
 ],
 daily:[
 {q:"Something cold",u:"temperature",d:`
@@ -1453,6 +1442,28 @@ x|Not a galaxy|That's not a galaxy! Try again.|universe,solar system,nebula,orio
 x|Not a galaxy|That's a cluster of galaxies!|virgo cluster,local group,coma cluster
 x|Not a galaxy|That's a nebula!|crab nebula,pillars of creation,carina nebula
 x|Fictional|Real galaxies only!|a galaxy far far away,pegasus galaxy`},
+{q:"A most-streamed artist on Spotify",u:"all-time streams",f:v=>v,d:`
+*100|Taylor Swift|#1 all-time|taylor swift,taylor,swift
+*96|Bad Bunny|#2 all-time|bad bunny
+*92|Drake|#3 all-time|drake
+*88|The Weeknd|#4 all-time|weeknd,the weeknd
+*84|Ariana Grande|#5 all-time|ariana grande,ariana
+*80|Ed Sheeran|#6 all-time|ed sheeran,sheeran
+*76|Justin Bieber|#7 all-time|justin bieber,bieber
+*72|Billie Eilish|#8 all-time|billie eilish,billie
+*68|Eminem|#9 all-time|eminem
+*64|Kanye West|#10 all-time|kanye west,kanye,ye
+*60|Travis Scott|#11 all-time|travis scott
+*56|BTS|#12 all-time|bts
+*52|Post Malone|#13 all-time|post malone
+*48|Bruno Mars|#14 all-time|bruno mars
+*44|J Balvin|#15 all-time|j balvin
+*40|Rihanna|#16 all-time|rihanna
+*36|Coldplay|#17 all-time|coldplay
+*32|Kendrick Lamar|#18 all-time|kendrick lamar,kendrick
+*28|Future|#19 all-time|future
+*24|Juice WRLD|#20 all-time|juice wrld,juice world
+10|Another big artist|outside the top 20|dua lipa,harry styles,sza,olivia rodrigo,adele,sabrina carpenter,imagine dragons,shakira,beyonce,khalid,lana del rey,doja cat,one direction,queen,michael jackson,the beatles,beatles`},
 {q:"A big musical group",u:"number of players",f:v=>100*Math.log(v/0.9)/Math.log(100/0.9),d:`
 *100|Orchestra|~80-100|symphony orchestra
 *60|Brass or marching band|often 50+|marching band,brass band,concert band
@@ -1518,6 +1529,18 @@ x|Fictional|Real breeds only!|fluffy,snoopy,pluto,goofy`},
 *4|First World War|4 years|ww1,world war 1,first world war
 *3|Korean War|3 years|korean war
 *0.01|Six-Day War|6 days|six-day war`},
+{q:"A most-streamed song on Spotify",u:"all-time streams",f:v=>v,d:`
+*100|Blinding Lights|#1 all-time|blinding lights
+*92|Shape of You|#2 all-time|shape of you
+*84|Sweater Weather|#3 all-time|sweater weather
+*76|Starboy|#4 all-time|starboy
+*68|As It Was|#5 all-time|as it was
+*60|Someone You Loved|#6 all-time|someone you loved
+*52|Sunflower|#7 all-time|sunflower
+*44|One Dance|#8 all-time|one dance
+*36|Perfect|#9 all-time|perfect
+*28|Stay|#10 all-time|stay
+15|Another big hit|outside the top 10|believer,heat waves,lovely,yellow,africa,dance monkey,bohemian rhapsody,cruel summer,espresso,riptide,say you wont let go,rockstar,closer,birds of a feather,die with a smile`},
 {q:"A long bridge",u:"length",f:v=>100*(v/164.8)**0.5,d:`
 *164.8|Danyang–Kunshan Grand Bridge|164.8 km|danyang kunshan,danyang,danyang kunshan grand bridge
 157.3|Changhua–Kaohsiung Viaduct|157.3 km|changhua kaohsiung
@@ -1646,6 +1669,20 @@ x|Not a water wave|Water waves only!|sound wave,radio wave,microwave,mexican wav
 60|Taan Fjord (2015)|193 m|taan fjord
 65|Greenland fjord (2023)|~200 m (seiche)|dickson fjord,greenland tsunami
 x|Not a water wave|That's not an ocean wave!|wave hello`},
+{q:"A very followed Instagram account",u:"followers",f:v=>100*(v/684)**0.8,d:`
+*684|Instagram|~684 million|instagram
+*679|Cristiano Ronaldo|~679 million|ronaldo,cristiano,cristiano ronaldo,cr7
+*516|Lionel Messi|~516 million|messi,lionel messi,leo messi
+*401|Selena Gomez|~401 million|selena gomez,selena
+*390|Kylie Jenner|~390 million|kylie jenner,kylie
+*385|Dwayne Johnson|~385 million|dwayne johnson,the rock
+*370|Ariana Grande|~370 million|ariana grande,ariana
+*350|Kim Kardashian|~350 million|kim kardashian,kim
+*305|Beyoncé|~305 million|beyonce
+*290|Khloé Kardashian|~300 million|khloe kardashian,khloe
+*285|Justin Bieber|~290 million|justin bieber,bieber
+*280|Taylor Swift|~280 million|taylor swift,taylor
+*170|National Geographic / Real Madrid|~170-280 million|national geographic,real madrid,nike,neymar,kendall jenner`},
 {q:"A big empire",u:"peak size",f:v=>100*(v/35.5)**0.5,d:`
 *35.5|British Empire|~35 million km²|british
 *24|Mongol Empire|~24 million km²|mongol,mongols
@@ -1718,6 +1755,15 @@ x|Fictional|Real ships only!|enterprise,ark,noahs ark`},
 *280|Tweet|280|tweet,twitter,x
 *160|Text message|160|sms,text,text message
 *80|TikTok bio|80|bio`},
+{q:"A very followed TikTok account",u:"followers",f:v=>100*(v/163)**0.8,d:`
+*163|Khaby Lame|~163 million|khaby lame,khaby
+*160|Charli D'Amelio|~160 million|charli damelio,charli
+*145|MrBeast|~145 million|mrbeast,mr beast
+*93|Bella Poarch|~93 million|bella poarch
+*88|Addison Rae|~88 million|addison rae
+*83|Zach King|~83 million|zach king
+*75|Will Smith|~75 million|will smith
+*60|Dixie D'Amelio / Jason Derulo|~55-65 million|dixie damelio,jason derulo,the rock,dwayne johnson,billie eilish,selena gomez`},
 {q:"A big desert",u:"area",f:v=>100*(v/14.2)**0.5,d:`
 *14.2|Antarctic Desert|14.2M km²|antarctica,antarctic,antarctic desert,polar desert
 13.9|Arctic Desert|13.9M km²|arctic,arctic desert
@@ -1809,6 +1855,17 @@ x|Not a plane|Fixed-wing aircraft only!|airship,blimp,hindenburg,zeppelin,helico
 52.4|B-2 Spirit|52.4 m|b 2,stealth bomber
 12|Wright Flyer|12.3 m|glider
 x|Fictional|Real planes only!|air force one movie,helicarrier,quinjet`},
+{q:"A very subscribed YouTube channel",u:"followers",f:v=>100*(v/506)**0.8,d:`
+*506|MrBeast|~500 million|mrbeast,mr beast
+*317|T-Series|~317 million|t series,tseries
+*205|Cocomelon|~200 million|cocomelon
+*190|SET India|~190 million|set india,sony entertainment television
+*150|Vlad and Niki|~150 million|vlad and niki
+*140|Stokes Twins|~140 million|stokes twins
+*137|Kids Diana Show|~137 million|kids diana show,diana
+*130|Like Nastya|~130 million|like nastya,nastya
+*110|PewDiePie|~110 million|pewdiepie
+*40|Dude Perfect / Sidemen|~25-60 million|dude perfect,sidemen,ksi,markiplier,dream`},
 {q:"An old internet meme",u:"years ago",f:v=>100*(v/30)**0.6,d:`
 *30|Dancing Baby|1996|dancing baby
 *25|All your base|~2001|all your base are belong to us
