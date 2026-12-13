@@ -2819,5 +2819,566 @@ x|Not a crab|That's not a crab!|crabapple,crab cake,crab rangoon,crabs`},
 *0.1|Houseplant cactus|~10 cm|cactus,small cactus,houseplant
 0.01|Blossfeldia|~1 cm|blossfeldia,smallest cactus
 x|Not a cactus|That's not a cactus!|aloe,aloe vera,agave,succulent,euphorbia,joshua tree
-x|Fictional|Real cacti only!|cacnea,cactus from mario,pokey`}
+x|Fictional|Real cacti only!|cacnea,cactus from mario,pokey`},
+{q:"A big shark",u:"length",f:v=>100*(v/18.8)**0.9,d:`
+*18.8|Whale shark|~18.8 m|whale shark
+*12|Basking shark|~12 m|basking shark
+*7|Greenland shark|~7 m|greenland shark,sleeper shark
+*6|Great white|~6 m|great white,great white shark,white shark
+6.1|Great hammerhead|~6 m|hammerhead,great hammerhead,hammerhead shark
+5.5|Tiger shark|~5.5 m|tiger shark
+*3.5|Bull shark|~3.5 m|bull shark,mako,mako shark,shark
+*1.5|Blacktip reef shark|~1.5 m|reef shark,blacktip,blacktip reef shark
+*0.2|Dwarf lanternshark|~20 cm|dwarf lanternshark,lanternshark
+15|Megalodon|~15 m or more|megalodon
+x|Not a shark|That's not a shark!|blue whale,whale,dolphin,killer whale,orca
+x|Fictional|Real sharks only!|jaws,baby shark,sharknado`},
+{q:"A big reptile",u:"length",f:v=>100*(v/6.3)**0.8,d:`
+*6.3|Saltwater crocodile|~6.3 m|saltwater crocodile,salt water crocodile,saltie,crocodile,croc
+6|Reticulated python|~6 m+|reticulated python,python
+*5.2|Green anaconda|~5 m|anaconda,green anaconda
+*4.5|Nile crocodile|~4.5 m|nile crocodile,american alligator,alligator,gharial
+*3|Komodo dragon|~3 m|komodo dragon,komodo
+*2|Leatherback turtle|~2 m|leatherback,leatherback turtle,sea turtle
+*1.5|Iguana|~1.5 m|iguana,galapagos tortoise,giant tortoise,tortoise
+*0.3|Bearded dragon|~30-50 cm|bearded dragon,lizard,turtle
+*0.1|Gecko|~10 cm|gecko,chameleon
+x|Extinct|Living reptiles only!|t rex,dinosaur,sarcosuchus,titanoboa
+x|Not a reptile|That's not a reptile!|frog,salamander,shark`},
+{q:"A big turtle or tortoise",u:"weight",f:v=>100*(v/600)**0.6,d:`
+*600|Leatherback turtle|~600 kg+|leatherback,leatherback turtle
+*300|Aldabra / Galápagos tortoise|up to ~300 kg+|galapagos tortoise,giant tortoise,aldabra tortoise,aldabra giant tortoise
+250|Loggerhead turtle|~250 kg|loggerhead,loggerhead turtle
+*160|Green sea turtle|~160 kg|green turtle,green sea turtle,sea turtle
+*100|Alligator snapping turtle|~100 kg|alligator snapping turtle,snapping turtle
+*60|Hawksbill|~60 kg|hawksbill,hawksbill turtle
+*2|Box turtle|~1-2 kg|box turtle,tortoise,turtle
+0.5|Terrapin|~0.5 kg|terrapin,red eared slider
+x|Fictional|Real turtles only!|bowser,ninja turtle,franklin`},
+{q:"A big frog or salamander",u:"length",f:v=>100*(v/1.8)**0.5,d:`
+*1.8|South China giant salamander|~1.8 m|south china giant salamander,chinese giant salamander,giant salamander
+*1.5|Japanese giant salamander|~1.5 m|japanese giant salamander
+*0.74|Hellbender|~74 cm|hellbender
+*0.32|Goliath frog|~32 cm|goliath frog
+*0.2|American bullfrog|~20 cm|bullfrog,american bullfrog,cane toad,african bullfrog
+*0.1|Common toad|~10 cm|toad,common toad,frog
+*0.05|Tree frog|~5 cm|tree frog,poison dart frog,axolotl
+x|Fictional|Real amphibians only!|kermit,pepe`},
+{q:"A big rodent",u:"weight",f:v=>100*(v/66)**0.6,d:`
+*66|Capybara|~66 kg|capybara
+*30|Beaver|~30 kg|beaver
+*27|Porcupine|~27 kg|porcupine,crested porcupine
+*11|Patagonian mara|~11 kg|mara,patagonian mara
+*7|Marmot|~7 kg|marmot,nutria,coypu,groundhog,paca
+*1.5|Muskrat|~1.5 kg|muskrat,prairie dog,guinea pig,chinchilla
+*0.5|Rat|~500 g|rat,squirrel
+*0.03|Mouse|~30 g|mouse,hamster
+x|Not a rodent|That's not a rodent!|rabbit,wombat,bear`},
+{q:"A big deer",u:"weight",f:v=>100*(v/700)**0.6,d:`
+*700|Moose|~700 kg|moose,elk moose,eurasian elk
+*330|Elk / wapiti|~330 kg|elk,wapiti
+*240|Sambar|~240 kg|sambar,barasingha
+*200|Red deer|~200 kg|red deer,caribou,reindeer
+*100|White-tailed deer|~100 kg|white tailed deer,whitetail,mule deer,deer
+*70|Fallow deer|~70 kg|fallow deer
+*25|Roe deer|~25 kg|roe deer,muntjac
+*9|Pudu|~9 kg|pudu
+x|Extinct|Living deer only!|irish elk,megaloceros
+x|Fictional|Real deer only!|rudolph,bambi`},
+{q:"A big jellyfish",u:"length with tentacles",f:v=>100*Math.log(v/0.01)/Math.log(36/0.01),d:`
+*36|Lion's mane jellyfish|~36 m|lions mane,lions mane jellyfish
+*30|Portuguese man o' war|~30 m (a siphonophore)|portuguese man o war,man o war
+*3|Sea nettle|~3 m+|sea nettle
+*2|Nomura's jellyfish|~2 m bell|nomuras jellyfish,nomura
+*0.4|Moon jellyfish|~40 cm|moon jellyfish,jellyfish
+*0.025|Irukandji|~2.5 cm bell|irukandji
+x|Not a jellyfish|That's not a jellyfish!|octopus,squid`},
+{q:"A big octopus or squid",u:"length",f:v=>100*(v/13)**0.6,d:`
+*13|Giant squid|~13 m|giant squid
+*10|Colossal squid|~10 m|colossal squid
+*5|Giant Pacific octopus|~5 m arm span|giant pacific octopus,pacific octopus
+*1.9|Humboldt squid|~1.9 m|humboldt squid
+*1|Common octopus|~1 m|common octopus,octopus
+*0.6|Cuttlefish|~60 cm|cuttlefish,squid
+*0.15|Blue-ringed octopus|~15 cm|blue ringed octopus
+x|Fictional|Real creatures only!|kraken,squidward,cthulhu`},
+{q:"A big butterfly or moth",u:"wingspan",f:v=>100*(v/30)**0.8,d:`
+*30|White witch moth|~30 cm|white witch,white witch moth
+*27|Atlas moth|~27 cm|atlas moth,hercules moth
+*25|Queen Alexandra's birdwing|~25 cm|queen alexandra birdwing,queen alexandras birdwing,birdwing
+*15|Blue morpho|~15 cm|blue morpho,morpho
+*10|Monarch|~10 cm|monarch,monarch butterfly,swallowtail,luna moth
+*6|Red admiral|~6 cm|red admiral,peacock butterfly,butterfly,moth
+*1.5|Western pygmy blue|~1.5 cm|pygmy blue,western pygmy blue
+x|Fictional|Real insects only!|mothra`},
+{q:"A long worm",u:"length",f:v=>100*Math.log(v/0.01)/Math.log(55/0.01),d:`
+*55|Bootlace worm|~55 m (record)|bootlace worm,ribbon worm
+*25|Tapeworm|up to ~25 m|tapeworm
+*6.7|Giant African earthworm|~6.7 m (record)|giant african earthworm
+*3|Giant Gippsland earthworm|~3 m|gippsland earthworm,giant gippsland earthworm,bobbit worm
+*2.4|Giant tube worm|~2.4 m|tube worm,giant tube worm
+*0.3|Earthworm|~30 cm|earthworm,worm
+*0.05|Silkworm|~5 cm|silkworm,caterpillar
+x|Fictional|Real worms only!|sandworm,lambton worm`},
+{q:"A big seed",u:"weight",f:v=>100*Math.log(v/1e-06)/Math.log(25/1e-06),d:`
+*25|Coco de mer|~25 kg|coco de mer
+*1.4|Coconut|~1.4 kg|coconut
+*0.2|Avocado stone|~100-200 g|avocado,avocado seed,avocado pit
+*0.025|Brazil nut / conker|~25 g|brazil nut,conker,horse chestnut,chestnut,mango seed,walnut
+*0.001|Peanut / almond|~1 g|peanut,almond,bean,pumpkin seed,cashew
+*0.0001|Sunflower seed|~0.1 g|sunflower seed,apple seed,rice,corn
+*0.000002|Poppy / mustard seed|~1-2 mg|mustard seed,poppy seed,sesame seed,orchid seed
+x|Not a seed|That's not a seed!|egg,potato`},
+{q:"A big leaf",u:"length",f:v=>100*(v/25)**0.5,d:`
+*25|Raffia palm|~25 m|raffia palm,raffia
+*3|Giant water lily|~3 m pad|giant water lily,victoria amazonica,water lily,victoria boliviana
+*2.5|Gunnera|~2.5 m|gunnera,banana,banana leaf,elephant ear
+*1|Fern frond|~1 m|fern frond,fern
+*0.3|Maple leaf|~15-30 cm|maple,maple leaf,sycamore,fig leaf
+*0.1|Oak leaf|~10 cm|oak,oak leaf,leaf,birch
+*0.005|Duckweed|~5 mm|duckweed`},
+{q:"A fast train",u:"top speed",f:v=>100*(v/603)**1.5,d:`
+*603|L0 maglev (test)|603 km/h|l0,scmaglev,l0 series,japanese maglev,maglev
+*574.8|TGV (record run)|574.8 km/h|tgv
+*460|Shanghai maglev|~430-460 km/h|shanghai maglev,shanghai transrapid
+*350|Fuxing|~350 km/h in service|fuxing,china high speed rail,bullet train
+*320|Shinkansen|~320 km/h|shinkansen,eurostar,frecciarossa,ice
+*202|Mallard|202 km/h (steam record)|mallard
+*160|Flying Scotsman|~160 km/h|flying scotsman
+*80|Tube train|~80 km/h|tube,tube train,subway,metro,tram,train
+x|Fictional|Real trains only!|hogwarts express,thomas the tank engine,polar express`},
+{q:"A fast bird",u:"top speed",f:v=>100*(v/390)**0.8,d:`
+*390|Peregrine falcon|~390 km/h in a dive|peregrine,peregrine falcon,falcon
+*320|Golden eagle|~320 km/h in a dive|golden eagle,eagle
+*170|White-throated needletail|~170 km/h|needletail,white throated needletail,swift,common swift
+*150|Frigatebird|~150 km/h|frigatebird,frigate bird
+*127|Spur-winged goose|~140 km/h|spur winged goose,goose,duck
+*95|Pigeon|~95-150 km/h|pigeon,homing pigeon
+*70|Ostrich|~70 km/h (running)|ostrich
+*30|Sparrow|~30-45 km/h|sparrow,robin,chicken`},
+{q:"A fast fish",u:"top speed",f:v=>100*(v/110)**0.8,d:`
+*110|Black marlin|~110 km/h+ (claimed)|black marlin,marlin
+*100|Sailfish|~100 km/h|sailfish
+*80|Swordfish|~80 km/h|swordfish
+*75|Wahoo|~75 km/h|wahoo,tuna,bluefin tuna,yellowfin tuna
+*70|Mako shark|~70 km/h|mako,mako shark,shortfin mako
+*40|Salmon|~40 km/h|salmon,trout,great white,shark
+*5|Seahorse|very slow|seahorse,goldfish
+x|Not a fish|That's not a fish!|dolphin,orca,penguin`},
+{q:"A fast aircraft",u:"top speed",f:v=>100*(v/7270)**0.5,d:`
+*7270|X-15|7,270 km/h|x 15,x15,north american x 15
+*3530|SR-71 Blackbird|3,530 km/h|sr 71,sr71,blackbird,sr 71 blackbird
+*3000|MiG-25|~3,000 km/h|mig 25,mig25,foxbat
+*2180|Concorde|~2,180 km/h|concorde
+*1900|F-22 / F-16|~2,000 km/h|f 22,f22,f 16,f16,fighter jet,typhoon,eurofighter
+*950|Boeing 747|~950 km/h|747,boeing 747,boeing,airliner,airbus,jet
+*260|Cessna|~230-260 km/h|cessna,light aircraft
+*110|Hot air balloon / glider|slow|glider,hot air balloon,blimp,zeppelin
+x|Fictional|Real aircraft only!|millennium falcon,x wing`},
+{q:"A tall roller coaster",u:"height",f:v=>100*(v/195)**1,d:`
+*195|Falcon's Flight|~195 m|falcons flight,falcon flight
+*139|Kingda Ka (closed 2024)|139 m|kingda ka
+*128|Top Thrill 2|~128 m|top thrill dragster,top thrill 2
+*126|Superman: Escape from Krypton|~126 m|superman escape from krypton,superman
+*94|Fury 325 / Millennium Force|~94 m|fury 325,millennium force,leviathan,orion
+*70|The Big One|~65 m|the big one,pepsi max big one,big one
+*59|Steel Vengeance|~62 m|steel vengeance
+*30|Nemesis / small coaster|~13-30 m|nemesis,roller coaster,rollercoaster`},
+{q:"A big aquarium",u:"water volume",f:v=>100*Math.log(v/5e-05)/Math.log(75/5e-05),d:`
+*75|Chimelong Spaceship|~75 million litres|chimelong,chimelong spaceship,chimelong ocean kingdom
+*58|SeaWorld Abu Dhabi|~58 million litres|sea world abu dhabi,seaworld abu dhabi
+*38|Georgia Aquarium|~38 million litres|georgia aquarium
+*10|Dubai Aquarium|~10 million litres|dubai aquarium,dubai mall aquarium
+*4.5|Monterey Bay|~4.5 million litres tank|monterey bay aquarium,monterey
+*1|London Sea Life|~1-2 million litres|sea life london,london aquarium,sea life
+*0.0002|Home fish tank|~200 litres|fish tank,fishbowl,fish bowl`},
+{q:"A long cave",u:"surveyed length",f:v=>100*(v/690)**0.4,d:`
+*690|Mammoth Cave|~690 km|mammoth cave
+*500|Sistema Ox Bel Ha|~500 km|ox bel ha,sistema ox bel ha
+*400|Sac Actun|~370-500 km|sac actun,sistema sac actun
+*350|Jewel Cave|~350 km|jewel cave
+*260|Optymistychna|~265 km|optimisticheskaya,optymistychna,optimistic cave
+*260|Wind Cave|~260 km|wind cave
+*250|Clearwater Cave|~250 km|clearwater cave
+*90|Ease Gill / Three Counties|~90 km|ease gill,three counties system
+*2|Cheddar caves|a couple of km|cheddar gorge,goughs cave,cheddar caves`},
+{q:"A deep cave",u:"depth",f:v=>100*(v/2212)**0.7,d:`
+*2212|Veryovkina|~2,212 m|veryovkina,veryovkina cave
+*2197|Krubera (Voronya)|~2,197 m|krubera,voronya,krubera cave
+*1830|Sarma|~1,830 m|sarma,sarma cave
+*1760|Snezhnaya|~1,760 m|snezhnaya
+*1735|Lamprechtsofen|~1,730 m|lamprechtsofen
+*1733|Gouffre Mirolda|~1,730 m|gouffre mirolda,mirolda
+*400|Cave of Swallows|~330-400 m|cave of swallows,sotano de las golondrinas
+*130|Mammoth Cave|~125 m|mammoth cave`},
+{q:"A deep ocean trench",u:"depth",f:v=>100*(v/10935)**2.5,d:`
+*10935|Mariana Trench|~10,935 m|mariana,mariana trench,marianas trench,challenger deep
+*10820|Tonga Trench|~10,800 m|tonga,tonga trench,horizon deep
+*10540|Philippine Trench|~10,500 m|philippine,philippine trench,galathea depth
+*10047|Kermadec Trench|~10,000 m|kermadec,kermadec trench
+*9600|Kuril–Kamchatka Trench|~9,600 m|kuril kamchatka,kuril trench,kamchatka trench
+*8400|Puerto Rico Trench|~8,400 m|puerto rico,puerto rico trench
+*8065|Peru–Chile Trench|~8,000 m|peru chile trench,atacama trench
+*7290|Java (Sunda) Trench|~7,200 m|java trench,sunda trench`},
+{q:"A deep canyon",u:"depth",f:v=>100*(v/6009)**0.6,d:`
+*6009|Yarlung Tsangpo|~6,000 m|yarlung tsangpo,yarlung tsangpo grand canyon,tsangpo
+*5500|Kali Gandaki|~5,500 m|kali gandaki,kali gandaki gorge
+*3500|Cotahuasi|~3,500 m|cotahuasi,cotahuasi canyon
+*3270|Colca|~3,270 m|colca,colca canyon
+*1857|Grand Canyon|~1,850 m|grand canyon
+*1300|Tara River Canyon|~1,300 m|tara,tara canyon
+*550|Fish River Canyon|~550 m|fish river canyon
+*120|Cheddar Gorge|~120 m|cheddar gorge`},
+{q:"A heavy meteorite",u:"weight",f:v=>100*(v/60)**0.4,d:`
+*60|Hoba|~60 tonnes|hoba,hoba meteorite
+*30.8|Gancedo / El Chaco|~31 tonnes|gancedo,el chaco,campo del cielo
+*30.9|Ahnighito (Cape York)|~31 tonnes|cape york,ahnighito
+*28|Armanty|~28 tonnes|armanty,aletai,xinjiang
+*16|Mbozi|~16 tonnes|mbozi
+*15.5|Willamette|~15.5 tonnes|willamette
+*1|Fukang|~1 tonne|fukang,allende
+*0.002|Mars meteorite (ALH84001)|~2 kg|alh84001,murchison
+x|Not landed|Name one found on the ground!|asteroid,chicxulub,comet`},
+{q:"A big comet",u:"nucleus size",f:v=>100*(v/120)**0.45,d:`
+*120|Bernardinelli-Bernstein|~120 km|bernardinelli bernstein,c2014 un271
+*60|Hale-Bopp|~60 km|hale bopp
+*11|Halley's Comet|~11 km|halley,halleys comet,halleys
+*5|Hyakutake|~4 km|hyakutake
+*4.1|67P|~4 km|67p,churyumov gerasimenko
+*6|Tempel 1|~6 km|tempel 1
+*5.5|NEOWISE|~5 km|neowise`},
+{q:"A big constellation",u:"sky area",f:v=>100*(v/1303)**1.5,d:`
+*1303|Hydra|1,303 sq deg|hydra
+*1294|Virgo|1,294 sq deg|virgo
+*1280|Ursa Major|1,280 sq deg|ursa major,great bear,big dipper,the plough
+*1231|Cetus|1,231 sq deg|cetus
+*1225|Hercules|1,225 sq deg|hercules
+*1138|Eridanus|1,138 sq deg|eridanus
+*947|Leo|947 sq deg|leo
+*594|Orion|594 sq deg|orion
+*68|Crux|68 sq deg|crux,southern cross
+489|Taurus|797 sq deg|taurus
+514|Gemini|514 sq deg|gemini
+598|Cassiopeia|598 sq deg|cassiopeia`},
+{q:"A bright star in the night sky",u:"apparent magnitude",f:v=>Math.max(1,100-(v+1.46)*28),d:`
+*-1.46|Sirius|mag −1.46|sirius,dog star
+*-0.74|Canopus|mag −0.74|canopus
+*-0.27|Alpha Centauri|mag −0.27|alpha centauri,rigil kentaurus
+*-0.05|Arcturus|mag −0.05|arcturus
+*0.03|Vega|mag 0.03|vega
+0.08|Capella|mag 0.08|capella
+*0.13|Rigel|mag 0.13|rigel
+0.34|Procyon|mag 0.34|procyon
+*0.5|Betelgeuse|mag ~0.5|betelgeuse,betelgeux
+0.76|Altair|mag 0.76|altair
+*0.86|Aldebaran|mag 0.86|aldebaran
+1.0|Spica|mag 1.0|spica
+1.06|Antares|mag 1.06|antares
+1.14|Pollux|mag 1.14|pollux
+1.25|Deneb|mag 1.25|deneb
+*1.98|Polaris|mag 1.98|polaris,north star,pole star
+x|Not a star|That's not a star!|venus,jupiter,mars,moon,the moon,sun,the sun`},
+{q:"A long year",u:"orbit around the Sun",f:v=>100*Math.log(v/0.1)/Math.log(11400/0.1),d:`
+*11400|Sedna|~11,400 years|sedna
+*558|Eris|~558 years|eris
+*306|Makemake|~306 years|makemake
+*283|Haumea|~283 years|haumea
+*248|Pluto|248 years|pluto
+*165|Neptune|165 years|neptune
+*84|Uranus|84 years|uranus
+*29.5|Saturn|29.5 years|saturn
+*11.9|Jupiter|11.9 years|jupiter
+4.6|Ceres|4.6 years|ceres
+*1.88|Mars|1.9 years|mars
+*1|Earth|1 year|earth
+0.615|Venus|225 days|venus
+*0.24|Mercury|88 days|mercury
+75|Halley's Comet|~75 years|halleys comet,halley`},
+{q:"Something dense",u:"density",f:v=>100*(v/22.59)**0.7,d:`
+*22.59|Osmium|22.6 g/cm³|osmium
+*22.56|Iridium|22.6 g/cm³|iridium
+*21.45|Platinum|21.5 g/cm³|platinum
+*19.3|Gold|19.3 g/cm³|gold,tungsten,plutonium
+*19.05|Uranium|19 g/cm³|uranium,depleted uranium
+*13.5|Mercury|13.5 g/cm³|mercury
+*11.34|Lead|11.3 g/cm³|lead
+10.5|Silver|10.5 g/cm³|silver
+8.9|Copper|8.9 g/cm³|copper,nickel
+*7.87|Iron|7.9 g/cm³|iron,steel
+*2.7|Aluminium|2.7 g/cm³|aluminium,aluminum,rock,granite,concrete,glass
+*1|Water|1 g/cm³|water
+0.6|Wood|under 1 g/cm³|wood,cork
+x|Not on Earth|Pick something you could hold!|neutron star,black hole,white dwarf`},
+{q:"Something hard",u:"Mohs hardness",f:v=>100*(v/10)**1.5,d:`
+*10|Diamond|10|diamond
+*9.5|Boron nitride / moissanite|~9.5|moissanite,silicon carbide,boron nitride,cubic boron nitride
+*9|Corundum|9|corundum,sapphire,ruby,tungsten carbide
+*8|Topaz|8|topaz,emerald
+*7|Quartz|7|quartz,amethyst,granite
+*5.5|Glass|~5.5|glass,steel,knife
+*4|Fluorite|4|fluorite,iron
+*3|Copper coin|~3|copper,coin,calcite,gold,silver
+*2.5|Fingernail|~2.5|fingernail,nail
+*1|Talc|1|talc,chalk,graphite`},
+{q:"A metal with a high melting point",u:"melting point",f:v=>100*(v/3422)**1,d:`
+*3422|Tungsten|3,422 °C|tungsten,wolfram
+*3186|Rhenium|3,186 °C|rhenium
+*3033|Osmium|3,033 °C|osmium
+*3017|Tantalum|3,017 °C|tantalum
+*2623|Molybdenum|2,623 °C|molybdenum
+2477|Niobium|2,477 °C|niobium
+2446|Iridium|2,446 °C|iridium
+1907|Chromium|1,907 °C|chromium
+*1768|Platinum|1,768 °C|platinum
+1668|Titanium|1,668 °C|titanium
+*1538|Iron|1,538 °C|iron,steel
+*1085|Copper|1,085 °C|copper
+*1064|Gold|1,064 °C|gold
+962|Silver|962 °C|silver
+*660|Aluminium|660 °C|aluminium,aluminum
+*327|Lead|327 °C|lead,tin,zinc
+*30|Gallium|30 °C|gallium,mercury`},
+{q:"A big US state",u:"area",f:v=>100*(v/1723)**0.6,d:`
+*1723|Alaska|1,723,000 km²|alaska
+*696|Texas|696,000 km²|texas
+*424|California|424,000 km²|california
+*381|Montana|381,000 km²|montana
+*315|New Mexico|315,000 km²|new mexico
+*295|Arizona|295,000 km²|arizona
+286|Nevada|286,000 km²|nevada
+269|Colorado|269,000 km²|colorado
+254|Oregon|254,000 km²|oregon
+253|Wyoming|253,000 km²|wyoming
+250|Michigan|250,000 km²|michigan
+225|Minnesota|225,000 km²|minnesota
+*170|Florida|170,000 km²|florida,washington,georgia,utah,idaho,kansas
+*141|New York|141,000 km²|new york,illinois,ohio,virginia,pennsylvania
+*27|Massachusetts|27,000 km²|massachusetts,new jersey,hawaii,vermont,new hampshire
+*4|Rhode Island|4,000 km²|rhode island,delaware,connecticut`},
+{q:"A big continent",u:"area",f:v=>100*(v/44.6)**0.8,d:`
+*44.6|Asia|44.6 million km²|asia
+*30.4|Africa|30.4 million km²|africa
+*24.7|North America|24.7 million km²|north america
+*17.8|South America|17.8 million km²|south america
+*14.2|Antarctica|14.2 million km²|antarctica
+*10.2|Europe|10.2 million km²|europe
+*8.6|Australia|8.6 million km²|australia,oceania`},
+{q:"A tiny country",u:"area",f:v=>Math.max(1,100-100*Math.log(v/0.49)/Math.log(20000)),d:`
+*0.49|Vatican City|0.49 km²|vatican,vatican city,holy see
+*2.1|Monaco|2.1 km²|monaco
+*21|Nauru|21 km²|nauru
+*26|Tuvalu|26 km²|tuvalu
+*61|San Marino|61 km²|san marino
+*160|Liechtenstein|160 km²|liechtenstein
+181|Marshall Islands|181 km²|marshall islands
+261|Saint Kitts and Nevis|261 km²|saint kitts,st kitts and nevis
+*300|Maldives|~300 km²|maldives
+316|Malta|316 km²|malta
+*730|Singapore|~730 km²|singapore
+2586|Luxembourg|2,586 km²|luxembourg
+*5765|Brunei|~5,765 km²|brunei
+*9251|Cyprus|9,251 km²|cyprus`},
+{q:"A high capital city",u:"altitude",f:v=>100*(v/3640)**1,d:`
+*3640|La Paz|~3,640 m|la paz
+*2850|Quito|~2,850 m|quito
+*2640|Bogotá|~2,640 m|bogota
+*2355|Addis Ababa|~2,355 m|addis ababa,addis
+*2325|Asmara|~2,325 m|asmara
+*2320|Thimphu|~2,320 m|thimphu
+*2250|Sanaa|~2,250 m|sanaa,sana a
+*2240|Mexico City|~2,240 m|mexico city
+*1800|Kabul|~1,800 m|kabul
+*1700|Nairobi|~1,700 m|nairobi,windhoek
+*1400|Kathmandu|~1,400 m|kathmandu
+*667|Madrid|~650 m|madrid,ankara
+*10|London|~10 m|london,paris,tokyo`},
+{q:"A long road",u:"length",f:v=>100*Math.log(v/1)/Math.log(30000/1),d:`
+*30000|Pan-American Highway|~30,000 km|pan american highway,pan american
+*14500|Highway 1 (Australia)|~14,500 km|highway 1,australia highway 1
+*11000|Trans-Siberian Highway|~11,000 km|trans siberian highway
+*7800|Trans-Canada Highway|~7,800 km|trans canada highway
+*5400|US Route 20|~5,400 km|us route 20,route 20
+*3940|Route 66|~3,900 km|route 66
+*1000|Autobahn 7|~960 km|a7,autobahn
+*640|A1 (Great North Road)|~660 km|a1,great north road
+*310|M1|~310 km|m1
+*188|M25|188 km|m25`},
+{q:"A long wall or fence",u:"length",f:v=>100*Math.log(v/1)/Math.log(21196/1),d:`
+*21196|Great Wall of China|21,196 km|great wall,great wall of china
+*5600|Dingo Fence|~5,600 km|dingo fence
+*195|Great Wall of Gorgan|~195 km|gorgan wall,great wall of gorgan
+*155|Berlin Wall|~155 km|berlin wall
+*117|Hadrian's Wall|~117 km|hadrians wall,hadrian wall
+*63|Antonine Wall|~63 km|antonine wall
+*36|Kumbhalgarh|~36 km|kumbhalgarh
+*4|Walls of Constantinople|a few km|walls of constantinople,theodosian walls
+x|Fictional|Real walls only!|the wall,wall in game of thrones`},
+{q:"A long railway line or journey",u:"length",f:v=>100*Math.log(v/10)/Math.log(13000/10),d:`
+*13000|Yiwu–Madrid railway|~13,000 km|yiwu madrid,yiwu to madrid
+*9289|Trans-Siberian Railway|9,289 km|trans siberian,trans siberian railway
+*8900|Trans-Mongolian / Manchurian|~7,600-9,000 km|trans manchurian,trans mongolian
+*4466|The Canadian|~4,466 km|the canadian,canadian
+*4352|Indian Pacific|4,352 km|indian pacific
+*2298|Beijing–Guangzhou|~2,300 km|beijing guangzhou
+*2400|Orient Express|~2,400+ km|orient express
+*632|East Coast Main Line|~630 km|east coast main line
+*515|Tokyo–Osaka Shinkansen|~515 km|tokaido shinkansen`},
+{q:"An old monument",u:"age",f:v=>100*Math.log(v/100)/Math.log(11500/100),d:`
+*11500|Göbekli Tepe|~11,500 years|gobekli tepe,gobekli
+*10000|Tower of Jericho|~10,000 years|tower of jericho,jericho
+*5200|Newgrange|~5,200 years|newgrange
+*5000|Stonehenge|~5,000 years|stonehenge
+*4600|Great Pyramid of Giza|~4,600 years|great pyramid,pyramid,pyramids,pyramid of giza
+*4500|Sphinx|~4,500 years|sphinx
+*2470|Parthenon|~2,470 years|parthenon,acropolis
+*1945|Colosseum|~1,950 years|colosseum,coliseum
+600|Machu Picchu|~575 years|machu picchu
+*375|Taj Mahal|~375 years|taj mahal
+*137|Eiffel Tower|~137 years|eiffel tower`},
+{q:"An old university",u:"founded",f:v=>Math.max(1,100-(v-859)/10),d:`
+*859|Al-Qarawiyyin|founded 859|al qarawiyyin,qarawiyyin,university of al qarawiyyin,fez
+*970|Al-Azhar|founded ~970|al azhar
+*1088|Bologna|founded 1088|bologna,university of bologna
+*1096|Oxford|teaching by 1096|oxford,university of oxford
+*1209|Cambridge|founded 1209|cambridge,university of cambridge
+*1218|Salamanca|founded 1218|salamanca
+1222|Padua|founded 1222|padua
+*1348|Prague (Charles)|founded 1348|charles university,prague
+*1410|St Andrews|founded ~1410|st andrews,saint andrews
+*1636|Harvard|founded 1636|harvard
+1701|Yale|founded 1701|yale
+1746|Princeton|founded 1746|princeton
+*1826|University College London|founded 1826|ucl,university college london
+*1885|Stanford|founded 1885|stanford,mit`},
+{q:"A long royal reign",u:"years on the throne",f:v=>100*(v/82)**2,d:`
+*82|Sobhuza II|~82 years|sobhuza,sobhuza ii
+*72|Louis XIV|72 years|louis xiv,louis 14,sun king
+*70.6|Elizabeth II|70 years|elizabeth ii,queen elizabeth ii,queen elizabeth,elizabeth 2
+*70.3|Bhumibol|70 years|bhumibol,rama ix
+*70.2|Johann II of Liechtenstein|70 years|johann ii
+*68|Franz Joseph|68 years|franz joseph
+*63.6|Victoria|63 years|victoria,queen victoria
+*62|Hirohito|62 years|hirohito
+*59|George III|59 years|george iii,george 3
+*56|Henry III|56 years|henry iii,henry 3
+*44|Elizabeth I|44 years|elizabeth i,elizabeth 1
+*37|Henry VIII|37 years|henry viii,henry 8`},
+{q:"A high-grossing film",u:"worldwide box office",f:v=>100*(v/2.92)**1.5,d:`
+*2.92|Avatar|~$2.9 bn|avatar
+*2.8|Avengers: Endgame|~$2.8 bn|endgame,avengers endgame
+*2.32|Avatar: The Way of Water|~$2.3 bn|avatar the way of water,way of water,avatar 2
+*2.26|Titanic|~$2.3 bn|titanic
+*2.2|Ne Zha 2|~$2.2 bn|ne zha 2,nezha 2
+*2.07|The Force Awakens|~$2.1 bn|the force awakens,force awakens
+*2.05|Infinity War|~$2.0 bn|infinity war,avengers infinity war
+*1.92|Spider-Man: No Way Home|~$1.9 bn|no way home,spider man no way home
+*1.7|Inside Out 2|~$1.7 bn|inside out 2
+*1.67|Jurassic World|~$1.7 bn|jurassic world
+*1.66|The Lion King (2019)|~$1.7 bn|lion king
+1.8|Zootopia 2|~$1.8 bn|zootopia 2,zootropolis 2
+1.45|Frozen II|~$1.45 bn|frozen 2,frozen ii
+1.36|Barbie|~$1.45 bn|barbie
+*1|The Dark Knight|~$1 bn|the dark knight,dark knight`},
+{q:"A long-running TV show",u:"years on air",f:v=>100*(v/79)**0.7,d:`
+*79|Meet the Press|since 1947|meet the press
+*70|Eurovision|since 1956|eurovision
+*69|The Sky at Night|since 1957|sky at night,the sky at night
+*68|Blue Peter|since 1958|blue peter
+*66|Coronation Street|since 1960|coronation street,corrie
+*63|Doctor Who|since 1963 (with a gap)|doctor who
+*41|EastEnders|since 1985|eastenders,neighbours
+*37|The Simpsons|since 1989|simpsons,the simpsons
+*29|South Park|since 1997|south park
+*10|Friends|10 seasons|friends`},
+{q:"Something with lots of strings",u:"number of strings",f:v=>100*Math.log(v/1)/Math.log(230/1),d:`
+*230|Piano|~230 strings|piano,grand piano
+*125|Cimbalom|~125 strings|cimbalom,hammered dulcimer,dulcimer
+*72|Santur|~72 strings|santur,santoor
+*47|Concert harp|47 strings|harp,concert harp
+*21|Kora|21 strings|kora
+*19|Sitar|~19 strings|sitar
+*13|Koto|13 strings|koto
+*12|12-string guitar|12 strings|12 string guitar,twelve string guitar,mandolin
+*6|Guitar|6 strings|guitar
+*4|Violin|4 strings|violin,ukulele,cello,viola,double bass,bass
+*2|Erhu|2 strings|erhu
+x|No strings|That has no strings!|drum,flute,trumpet`},
+{q:"An animal with lots of teeth",u:"number of teeth",f:v=>100*Math.log(v/1)/Math.log(14000/1),d:`
+*14000|Snail|thousands on its radula|snail,slug
+*9000|Catfish|~9,000|catfish,wels catfish
+*3000|Great white shark|~300 at once, thousands in a life|shark,great white,great white shark
+*250|Spinner dolphin|~200-250|dolphin,spinner dolphin
+*100|Giant armadillo|~80-100|armadillo,giant armadillo
+*68|Crocodile|~65-70|crocodile,alligator,gharial
+*50|Opossum|50|opossum,possum
+*42|Dog|42|dog,wolf,bear
+*32|Human|32|human,person,me
+*26|Horse|36-44|horse
+*2|Elephant tusks|a few|elephant,walrus,narwhal
+x|No teeth|No teeth there!|bird,anteater,turtle`},
+{q:"An animal with lots of eyes",u:"number of eyes",f:v=>100*Math.log(v/1)/Math.log(200/1),d:`
+*200|Scallop|~200 eyes|scallop
+*24|Box jellyfish|24 eyes|box jellyfish
+*12|Scorpion|up to ~12|scorpion
+*8|Spider|8 eyes|spider,jumping spider,tarantula
+*5|Bee / dragonfly|5 eyes|bee,honeybee,dragonfly,wasp,ant,grasshopper,locust
+*4|Four-eyed fish|2 eyes split in 2|four eyed fish
+*3|Tuatara|3 (one on top)|tuatara
+*2|Human|2 eyes|human,dog,cat,person,me
+x|Fictional|Real animals only!|beholder,argus`},
+{q:"A long pregnancy",u:"gestation",f:v=>100*(v/42)**0.7,d:`
+*42|Frilled shark|~3.5 years|frilled shark
+*36|Alpine salamander|up to ~3 years|alpine salamander
+*22|African elephant|~22 months|elephant,african elephant
+*21|Asian elephant|~20-21 months|asian elephant
+*16|Rhinoceros|~16 months|rhino,rhinoceros,white rhino,black rhino
+*15.5|Sperm whale|~15-16 months|sperm whale
+*15|Giraffe|~15 months|giraffe
+*13|Camel|~13 months|camel
+*11|Horse|~11 months|horse,donkey,blue whale,dolphin
+*9|Human|~9 months|human,woman,person,cow
+*2|Dog|~2 months|dog,cat
+*0.4|Opossum|~12 days|opossum,hamster`},
+{q:"A big sleeper",u:"hours a day",f:v=>100*(v/22)**2,d:`
+*22|Koala|~18-22 h|koala
+*20|Little brown bat|~20 h|brown bat,little brown bat,bat
+*19|Giant armadillo|~18 h|armadillo,giant armadillo
+*18|Opossum|~18 h|opossum,possum
+*17|Lion|~16-20 h|lion,tiger
+*15|Sloth|~15 h|sloth
+*13|House cat|~13 h|cat,house cat
+*12|Dog|~12 h|dog
+*8|Human|~8 h|human,person,me,teenager
+*4|Horse|~3 h|horse,cow
+*2|Giraffe|~2 h|giraffe,elephant`},
+{q:"A deep-diving animal",u:"dive depth",f:v=>100*(v/2992)**0.45,d:`
+*2992|Cuvier's beaked whale|2,992 m|cuviers beaked whale,beaked whale
+*2388|Southern elephant seal|~2,400 m|elephant seal,southern elephant seal
+*2250|Sperm whale|~2,250 m|sperm whale
+*1280|Leatherback turtle|~1,280 m|leatherback,leatherback turtle
+*1500|Narwhal|~1,500 m|narwhal
+*564|Emperor penguin|~560 m|emperor penguin,penguin
+*300|Dolphin|~300 m|dolphin,bottlenose dolphin,orca
+*250|Human freediver|~250 m|human,freediver,diver,person
+*60|Cormorant|~45-100 m|cormorant,duck`},
+{q:"A high-flying animal",u:"altitude",f:v=>100*(v/11300)**1,d:`
+*11300|Rüppell's vulture|~11,300 m|ruppells vulture,ruppell griffon vulture,vulture
+*10000|Common crane|~10,000 m|common crane,crane
+*8800|Bar-headed goose|~8,000+ m|bar headed goose,goose
+*8200|Whooper swan|~8,200 m|whooper swan,swan
+*6500|Andean condor|~6,500 m|condor,andean condor
+*5600|Bumblebee (tested)|~5,600 m+|bumblebee,bee
+*3000|Golden eagle|~3,000+ m|eagle,golden eagle
+*3000|Bat|~3,000 m|bat
+*10|Chicken|barely off the ground|chicken`},
+{q:"A tall lighthouse",u:"height",f:v=>100*(v/133)**0.9,d:`
+*133|Jeddah Light|~133 m|jeddah light,jeddah lighthouse
+*106|Yokohama Marine Tower|~106 m|yokohama marine tower
+*82.5|Île Vierge|~82 m|ile vierge
+*76|Lanterna of Genoa|~76 m|lanterna,genoa lighthouse,lantern of genoa
+*63|Cape Hatteras|~63 m|cape hatteras
+*49|Eddystone|~49 m|eddystone,eddystone lighthouse
+*43|Beachy Head|~43 m|lighthouse,beachy head
+*24|Portland Head|~24 m|portland head
+x|Long gone|Name one still standing!|pharos,pharos of alexandria,lighthouse of alexandria`}
 ]};
