@@ -292,7 +292,11 @@ function round(){
 }
 function ladder(p,you){
   let rows=p.l.filter(e=>e.rung).map(e=>({n:e.n,m:e.m,s:e.s,top:e===p.top}));
-  if(you)rows.push({n:you.name,m:you.measure,s:you.score,me:1});
+  if(you){
+    // If your answer is already a rung, highlight that rung instead of adding a duplicate row.
+    const hit=rows.find(r=>r.n===you.name&&r.s===you.score);
+    if(hit)hit.me=1;else rows.push({n:you.name,m:you.measure,s:you.score,me:1});
+  }
   rows.sort((a,b)=>b.s-a.s||(b.me||0)-(a.me||0));
   $('rows').innerHTML=rows.map(r=>{
     const hid=!you;
