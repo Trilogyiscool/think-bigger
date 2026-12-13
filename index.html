@@ -267,15 +267,23 @@ function startDaily(){
   if(!i)track('daily-start');
   show('play');round();
 }
+// Practice avoids prompts seen in the last 24h; when all are used it loops, oldest-seen first.
+const SEEN_KEY='tb:seen',DAY_MS=864e5;
+function seenMap(){const s=store.get(SEEN_KEY)||{},now=Date.now();for(const k in s)if(now-s[k]>=DAY_MS)delete s[k];return s}
+function markSeen(q){const s=seenMap();s[q]=Date.now();store.set(SEEN_KEY,s)}
+function shuffle(a){for(let m=a.length-1;m>0;m--){const n=Math.floor(Math.random()*(m+1));[a[m],a[n]]=[a[n],a[m]]}return a}
 function startPractice(){
-  mode='practice';const a=practicePool().sort(()=>Math.random()-.5);set=a.slice(0,5);log=[];i=0;track('practice-start');show('play');round();
+  mode='practice';
+  const seen=seenMap(),pool=shuffle(practicePool());
+  const fresh=pool.filter(k=>!seen[P[k].q]),used=pool.filter(k=>seen[P[k].q]).sort((a,b)=>seen[P[a].q]-seen[P[b].q]);
+  set=[...fresh,...used].slice(0,5);log=[];i=0;track('practice-start');show('play');round();
 }
 function hud(){
   $('hMode').textContent=mode==='daily'?`DAILY #${dayInfo.ix+1}`:'PRACTICE';
   $('hRnd').textContent=`RND ${Math.min(i+1,5)}/5`;$('hSc').textContent='SCORE '+pad(total());
 }
 function round(){
-  const p=P[set[i]];hud();
+  const p=P[set[i]];hud();if(mode==='practice')markSeen(p.q);
   $('unit').textContent='JUDGED BY '+p.u.toUpperCase();
   $('q').textContent=p.q.toUpperCase();
   $('a').value='';$('msg').textContent='';
@@ -351,7 +359,7 @@ $('bCopy').onclick=async()=>{
 $('bDaily').onclick=()=>{sfx.click();startDaily()};
 $('bPrac').onclick=$('bPrac2').onclick=()=>{sfx.click();startPractice()};
 $('bMenu').onclick=()=>{sfx.click();clearInterval(timer);menu()};
-window.TB={P,matchAnswer,dailySet,practicePool,DAYS};
+window.TB={store,seenMap,P,matchAnswer,dailySet,practicePool,DAYS};
 menu();
 }
 </script>
