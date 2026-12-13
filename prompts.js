@@ -141,23 +141,19 @@ x|Not a forest|That's not a forest!|kelp forest,seaweed`},
 1123|Dione|1,123 km|dione
 1158|Ariel|1,158 km|ariel
 1169|Umbriel|1,169 km|umbriel
-1212|Charon|1,212 km|charon
+1212|Charon|1,212 km|charon,plutos moon
 1469|Iapetus|1,469 km|iapetus
 1523|Oberon|1,523 km|oberon
 *1527|Rhea|1,527 km|rhea
 1577|Titania|1,577 km|titania
-*2707|Triton|2,707 km|triton
+*2707|Triton|2,707 km|triton,neptunes moon
 3122|Europa|3,122 km|europa
-*3475|The Moon|3,475 km|moon,luna,our moon,earth moon,earths moon,the moon
+*3475|The Moon|3,475 km|moon,luna,our moon,earth moon,earths moon,the moon,selene,the moon of earth
 3643|Io|3,643 km|io
 *4821|Callisto|4,821 km|callisto
-*5150|Titan|5,150 km|titan
+*5150|Titan|5,150 km|titan,saturns moon
 *5268|Ganymede|5,268 km|ganymede
 x|Planet|That's a planet. Name a moon!|earth,mars,jupiter,saturn,venus,mercury,uranus,neptune,pluto,sun
-3474|The Moon|3,474 km|selene,the moon of earth
-1212|Charon|1,212 km|plutos moon
-2706|Triton|2,706 km|neptunes moon
-5150|Titan|5,150 km|saturns moon
 x|Not a moon|That's a dwarf planet!|ceres,eris,makemake,haumea
 x|Not in the solar system|Solar system moons only!|endor,pandora,moon of endor,kepler 1625b i
 x|Not a moon|That's a space station!|death star`},
@@ -373,7 +369,7 @@ x|Not a number|Name an actual number!|aleph one,a lot,lots,many,a big number,big
 90|Milky Way|~13.6 billion years|milky way,galaxy,our galaxy
 *91|Oldest stars|~13.5 billion years|oldest star,methuselah star,hd 140283
 97|Cosmic microwave background|~13.8 billion years|cmb,cosmic microwave background
-*100|The universe|13.8 billion years|universe,the universe,big bang,time,cosmos
+*100|The universe|13.8 billion years|universe,the universe,big bang,time,cosmos,the big bang
 1|A dog|~15 years|oldest dog,old dog,dog,cat,my dog,my cat
 2|A parent|~45 years|parent,my parents,dad,mom,mum,my dad,my mom,my mum,teacher,my grandma,granny,my grandpa,queen elizabeth,the queen,old woman,centenarian
 3|Jonathan the tortoise|~190 years|jonathan,giant tortoise
@@ -402,7 +398,6 @@ x|Not a number|Name an actual number!|aleph one,a lot,lots,many,a big number,big
 92|Oldest galaxies|~13.5 billion years|oldest galaxy,gn z11,jades gs z14 0,first galaxies,galaxies
 94|First stars|~13.6 billion years|first stars,population iii stars
 99|Hydrogen|~13.8 billion years|hydrogen,helium,atoms,protons,electrons
-100|The universe|13.8 billion years|the big bang
 x|Not real|Real things only!|yoda,gandalf,dumbledore,god,dracula,vampire,elves,the doctor,doctor who,highlander,your mom,your mother
 x|Nothing older|The universe is as old as it gets! Name a real thing.|before the big bang,before time,eternity,forever
 28|Jurassic dinosaurs|~150 million years|brontosaurus,apatosaurus,diplodocus,brachiosaurus,stegosaurus,allosaurus,archaeopteryx,jurassic
@@ -458,65 +453,51 @@ x|Not on Earth|Earth only!|mars,europa`},
 {q:"A long river",u:"length",f:v=>100*(v/6650)**1.3,d:`
 *6650|Nile|6,650 km|nile,river nile
 *6400|Amazon|~6,400 km|amazon,amazon river
-*6300|Yangtze|6,300 km|yangtze,chang jiang,yangtze river
+*6300|Yangtze|6,300 km|yangtze,chang jiang,yangtze river,changjiang
 6275|Mississippi–Missouri|6,275 km|mississippi missouri,missouri mississippi
-5539|Yenisei|5,539 km|yenisei
+5539|Yenisei|5,539 km|yenisei,yenisei river
 5464|Yellow River|5,464 km|yellow river,huang he
 5410|Ob–Irtysh|5,410 km|ob,ob irtysh,irtysh
 4880|Paraná|4,880 km|parana,rio de la plata
 *4700|Congo|4,700 km|congo,congo river,zaire
 4444|Amur|4,444 km|amur
 4400|Lena|4,400 km|lena
-4350|Mekong|4,350 km|mekong
+4350|Mekong|4,350 km|mekong,mekong river
 4241|Mackenzie|4,241 km|mackenzie
-4180|Niger|4,180 km|niger
+4180|Niger|4,180 km|niger,niger river
 3767|Missouri|3,767 km|missouri
 *3730|Mississippi|3,730 km|mississippi
-3530|Volga|3,530 km|volga
+3530|Volga|3,530 km|volga,volga river
 3190|Yukon|3,190 km|yukon
-3180|Indus|3,180 km|indus
+3180|Indus|3,180 km|indus,indus river
 3058|St. Lawrence|3,058 km|st lawrence,saint lawrence
-3051|Rio Grande|3,051 km|rio grande
+3051|Rio Grande|3,051 km|rio grande,rio grande river
 2900|Brahmaputra|~2,900 km|brahmaputra
-*2850|Danube|2,850 km|danube
+*2850|Danube|2,850 km|danube,danube river,the danube,blue danube
 2800|Euphrates|2,800 km|euphrates
-2574|Zambezi|2,574 km|zambezi
-2525|Ganges|2,525 km|ganges,ganga
+2574|Zambezi|2,574 km|zambezi,zambezi river
+2525|Ganges|2,525 km|ganges,ganga,ganges river
 2508|Murray|2,508 km|murray
-2330|Colorado|2,330 km|colorado
+2330|Colorado|2,330 km|colorado,colorado river,grand canyon river
 2140|Orinoco|2,140 km|orinoco
 1850|Tigris|1,850 km|tigris
-*1230|Rhine|1,230 km|rhine
-1094|Elbe|1,094 km|elbe
+*1230|Rhine|1,230 km|rhine,rhine river
+1094|Elbe|1,094 km|elbe,vistula,oder,ebro,tagus,douro,po,rhone,garonne
 1012|Loire|1,012 km|loire
 777|Seine|777 km|seine
 507|Hudson|507 km|hudson
 406|Tiber|406 km|tiber
-*346|Thames|346 km|thames
-6300|Yangtze|6,300 km|changjiang
-5539|Yenisei|5,539 km|yenisei river
-4909|Mekong|4,909 km|mekong river
-4180|Niger|4,180 km|niger river
-3531|Volga|3,531 km|volga river
-3180|Indus|3,180 km|indus river
-3051|Rio Grande|3,051 km|rio grande river
-2850|Danube|2,850 km|danube river,the danube,blue danube
-2574|Zambezi|2,574 km|zambezi river
-2525|Ganges|2,525 km|ganges river
-2330|Colorado|2,330 km|colorado river,grand canyon river
+*346|Thames|346 km|thames,river thames,the thames
 2000|Columbia|2,000 km|columbia river,snake river,ohio river,tennessee river,arkansas river
-1233|Rhine|1,233 km|rhine river
-1000|Elbe|~1,000 km|vistula,oder,ebro,tagus,douro,po,rhone,garonne
 354|Severn|354 km|river severn,shannon
-346|Thames|346 km|river thames,the thames
 5|Stream|a few km|stream,creek,brook
 x|Not a river|That's not a river!|amazon rainforest,gulf stream,ocean current,river song,river phoenix
 x|Fictional|Real rivers only!|river styx,styx,the river styx,anduin`},
 {q:"A big country",u:"area",f:v=>100*Math.sqrt(v/17.1),d:`
-*17.1|Russia|17.1M km²|russia,russian federation
+*17.1|Russia|17.1M km²|russia,russian federation,russland
 *9.98|Canada|9.98M km²|canada
-*9.83|United States|9.83M km²|united states,usa,us,u s,u s a,america,united states of america
-9.6|China|9.6M km²|china
+*9.83|United States|9.83M km²|united states,usa,us,u s,u s a,america,united states of america,the us,the usa,the states
+9.6|China|9.6M km²|china,prc,peoples republic of china
 8.5|Brazil|8.5M km²|brazil
 *7.7|Australia|7.7M km²|australia
 *3.29|India|3.29M km²|india
@@ -531,7 +512,7 @@ x|Fictional|Real rivers only!|river styx,styx,the river styx,anduin`},
 1.88|Sudan|1.88M km²|sudan
 1.65|Iran|1.65M km²|iran
 1.56|Mongolia|1.56M km²|mongolia
-1.29|Peru|1.29M km²|peru
+1.29|Peru|1.29M km²|peru,bolivia
 1.22|South Africa|1.22M km²|south africa
 1.14|Colombia|1.14M km²|colombia
 1.1|Ethiopia|1.1M km²|ethiopia
@@ -544,12 +525,12 @@ x|Fictional|Real rivers only!|river styx,styx,the river styx,anduin`},
 0.5|Spain|0.5M km²|spain
 0.45|Sweden|0.45M km²|sweden
 0.38|Japan|0.38M km²|japan
-0.36|Germany|0.36M km²|germany
+0.36|Germany|0.36M km²|germany,deutschland
 0.3|Italy|0.3M km²|italy,philippines
 0.27|New Zealand|0.27M km²|new zealand,nz
 *0.244|United Kingdom|0.24M km²|united kingdom,uk,britain,great britain
 0.13|England|130,000 km²|england,greece
-0.1|South Korea|100,000 km²|south korea,korea,portugal
+0.1|South Korea|100,000 km²|south korea,korea,portugal,north korea,iceland,cuba
 0.07|Ireland|70,000 km²|ireland,scotland
 0.043|Denmark|43,000 km²|denmark,netherlands,switzerland
 0.03|Belgium|30,000 km²|belgium,wales
@@ -557,16 +538,9 @@ x|Fictional|Real rivers only!|river styx,styx,the river styx,anduin`},
 0.011|Jamaica|11,000 km²|jamaica
 0.0007|Singapore|734 km²|singapore
 0.000002|Monaco|2 km²|monaco
-*0.00000044|Vatican City|0.44 km²|vatican,vatican city,holy see
+*0.00000044|Vatican City|0.44 km²|vatican,vatican city,holy see,the vatican,smallest country
 x|Not a country|That's not a country. Try again.|antarctica,africa,asia,europe,north america,south america,earth,world,soviet union,ussr,mongol empire,british empire
-17.1|Russia|17.1M km²|russland
-9.6|China|9.6M km²|prc,peoples republic of china
-9.5|United States|9.5M km²|the us,the usa,the states
-1.29|Peru|1.29M km²|bolivia
-0.36|Germany|0.36M km²|deutschland
-0.1|South Korea|~0.1M km²|north korea,iceland,cuba
 0.04|Netherlands|~0.04M km²|holland
-0.00000044|Vatican City|0.44 km²|the vatican,smallest country
 x|Not a country|That's a continent!|oceania,the americas
 x|Not a country|Countries only!|the world,the moon,siberia,texas,alaska,california,eu,european union`},
 {q:"A tall building or structure",u:"height",f:v=>100*(v/828)**1.2,d:`
@@ -574,14 +548,14 @@ x|Not a country|Countries only!|the world,the moon,siberia,texas,alaska,californ
 *679|Merdeka 118|679 m|merdeka,merdeka 118
 634|Tokyo Skytree|634 m|skytree,tokyo skytree
 *632|Shanghai Tower|632 m|shanghai tower
-629|KVLY-TV mast|629 m|kvly,tv mast,radio mast,mast
-601|Makkah Clock Tower|601 m|makkah,mecca clock,clock tower,abraj al bait
+629|KVLY-TV mast|629 m|kvly,tv mast,radio mast,mast,kvly tv mast
+601|Makkah Clock Tower|601 m|makkah,mecca clock,clock tower,abraj al bait,makkah clock tower,mecca clock tower
 599|Ping An Finance Center|599 m|ping an
 555|Lotte World Tower|555 m|lotte,lotte world tower
-553|CN Tower|553 m|cn tower
-541|One World Trade Center|541 m|one world trade center,one wtc,freedom tower,world trade center,wtc
+553|CN Tower|553 m|cn tower,toronto tower
+541|One World Trade Center|541 m|one world trade center,one wtc,freedom tower,world trade center,wtc,twin towers
 *508|Taipei 101|508 m|taipei 101,taipei
-452|Petronas Towers|452 m|petronas,petronas towers
+452|Petronas Towers|452 m|petronas,petronas towers,petronas twin towers
 *443|Empire State Building|443 m|empire state,empire state building
 442|Willis Tower|442 m|willis tower,sears tower
 *330|Eiffel Tower|330 m|eiffel,eiffel tower
@@ -590,28 +564,21 @@ x|Not a country|Countries only!|the world,the moon,siberia,texas,alaska,californ
 227|Golden Gate Bridge|227 m|golden gate,golden gate bridge
 192|Gateway Arch|192 m|gateway arch
 184|Space Needle|184 m|space needle
-139|Great Pyramid|139 m|pyramid,great pyramid,pyramids
+139|Great Pyramid|139 m|pyramid,great pyramid,pyramids,pyramid of giza
 *96|Big Ben|96 m|big ben,elizabeth tower
 93|Statue of Liberty|93 m|statue of liberty,lady liberty
 56|Leaning Tower of Pisa|56 m|pisa,leaning tower,leaning tower of pisa
 30|Christ the Redeemer|30 m|christ the redeemer,cristo redentor
 20|Lighthouse|~20 m|lighthouse,windmill,church,castle
-*8|House|~8 m|house,home,bungalow,my house
+*8|House|~8 m|house,home,bungalow,my house,shed,tree house
 x|Not finished|Not built yet. Finished things only!|jeddah tower,kingdom tower
 x|Not a building|Built things only. Try again.|everest,mountain,tree,redwood,giraffe
-5|House|~8 m|shed,tree house
 50|Tower block|~50 m|apartment,flats,block of flats,tower block,skyscraper,building,office building,cathedral
-146|Great Pyramid|146 m (original)|pyramid of giza
-452|Petronas Towers|452 m|petronas twin towers
-541|One World Trade Center|541 m|twin towers
-553|CN Tower|553 m|toronto tower
-601|Makkah Clock Tower|601 m|makkah clock tower,mecca clock tower
-629|KVLY-TV mast|629 m|kvly tv mast
 646|Warsaw Radio Mast (fell 1991)|646 m|warsaw radio mast
 x|Not built|Real built structures only!|tower of babel,barad dur,orthanc,avengers tower,stark tower,beanstalk,space elevator,minas tirith`},
 {q:"A high mountain on Earth",u:"height above sea level",f:v=>100*(v/8849)**1.5,d:`
 *8849|Mount Everest|8,849 m|everest,mount everest,mt everest,sagarmatha,chomolungma
-*8611|K2|8,611 m|k2,k 2,godwin austen
+*8611|K2|8,611 m|k2,k 2,godwin austen,mount k2
 8586|Kangchenjunga|8,586 m|kangchenjunga,kanchenjunga
 8516|Lhotse|8,516 m|lhotse
 8485|Makalu|8,485 m|makalu
@@ -634,20 +601,17 @@ x|Not built|Real built structures only!|tower of babel,barad dur,orthanc,avenger
 4421|Mount Whitney|4,421 m|whitney,mount whitney
 4392|Mount Rainier|4,392 m|rainier,mount rainier
 4207|Mauna Kea|4,207 m above sea level|mauna kea
-*3776|Mount Fuji|3,776 m|fuji,mount fuji,fujiyama,fuji san
+*3776|Mount Fuji|3,776 m|fuji,mount fuji,fujiyama,fuji san,fujisan
 3724|Aoraki / Mount Cook|3,724 m|aoraki,mount cook
 3357|Mount Etna|3,357 m|etna,mount etna
 2917|Mount Olympus|2,917 m|olympus,mount olympus
 2228|Mount Kosciuszko|2,228 m|kosciuszko
 *1345|Ben Nevis|1,345 m|ben nevis
-1085|Snowdon|1,085 m|snowdon,yr wyddfa
+1085|Snowdon|1,085 m|snowdon,yr wyddfa,scafell pike
 x|Not on Earth|That's on Mars. Earth only!|olympus mons
 x|Not on Earth|Earth only!|maxwell montes,rheasilvia
-8611|K2|8,611 m|mount k2
 4884|Puncak Jaya|4,884 m|puncak jaya,carstensz pyramid
-3776|Mount Fuji|3,776 m|fujisan
 2228|Kosciuszko|2,228 m|mount kosciuszko
-1085|Snowdon|1,085 m|scafell pike
 x|Not on Earth|Earth only!|mons huygens
 x|Not one mountain|That's a whole range! Name one peak.|himalayas,the himalayas,alps,the alps,andes,rocky mountains,rockies`},
 {q:"Something tiny",u:"smallness",d:`
@@ -732,42 +696,35 @@ x|Not real|Real animals only. Try again.|godzilla,kraken,dragon,king kong,leviat
 6|Stegosaurus|~5–7 t|stegosaurus,triceratops,ankylosaurus
 17|Apatosaurus|~15–20 t|apatosaurus`},
 {q:"A body of water",u:"area",f:v=>100*(v/165)**0.35,d:`
-*165|Pacific Ocean|165M km²|pacific,pacific ocean
-*106|Atlantic Ocean|106M km²|atlantic,atlantic ocean
+*165|Pacific Ocean|165M km²|pacific,pacific ocean,the pacific
+*106|Atlantic Ocean|106M km²|atlantic,atlantic ocean,the atlantic
 70.6|Indian Ocean|70.6M km²|indian ocean
 70|An ocean|~70M km² average|ocean,the ocean,sea,the sea
 22|Southern Ocean|22M km²|southern ocean,antarctic ocean
 *15.6|Arctic Ocean|15.6M km²|arctic,arctic ocean
 5.7|Philippine Sea|5.7M km²|philippine sea
 3.86|Arabian Sea|3.86M km²|arabian sea
-3.5|South China Sea|3.5M km²|south china sea
+3.5|South China Sea|3.5M km²|south china sea,coral sea
 2.75|Caribbean Sea|2.75M km²|caribbean,caribbean sea
 *2.5|Mediterranean Sea|2.5M km²|mediterranean,mediterranean sea,med
 2.17|Bay of Bengal|2.17M km²|bay of bengal
 2.0|Bering Sea|2.0M km²|bering sea
 1.55|Gulf of Mexico|1.55M km²|gulf of mexico,gulf of america
 1.23|Hudson Bay|1.23M km²|hudson bay
-0.575|North Sea|575,000 km²|north sea
+0.575|North Sea|575,000 km²|north sea,persian gulf,gulf
 0.438|Red Sea|438,000 km²|red sea
 0.436|Black Sea|436,000 km²|black sea
 0.377|Baltic Sea|377,000 km²|baltic,baltic sea
 *0.371|Caspian Sea|371,000 km²|caspian,caspian sea
 0.244|Great Lakes|244,000 km²|great lakes
-*0.082|Lake Superior|82,000 km²|superior,lake superior
+*0.082|Lake Superior|82,000 km²|superior,lake superior,lake huron
 0.069|Lake Victoria|69,000 km²|victoria,lake victoria
 0.058|Lake Michigan|58,000 km²|michigan,lake michigan
 0.0315|Lake Baikal|31,500 km²|baikal,lake baikal
-0.0006|Dead Sea|~600 km²|dead sea
+0.0006|Dead Sea|~600 km²|dead sea,sea of galilee,lake geneva,reservoir
 *0.000056|Loch Ness|56 km²|loch ness,lake,loch
-0.0000000004|Swimming pool|~400 m²|pool,swimming pool,pond,puddle,bath
-165|Pacific Ocean|165M km²|the pacific
-106|Atlantic Ocean|106M km²|the atlantic
-3.5|South China Sea|3.5M km²|coral sea
+0.0000000004|Swimming pool|~400 m²|pool,swimming pool,pond,puddle,bath,bathtub
 2.5|Mediterranean|2.5M km²|the med
-0.5|North Sea|~0.4–0.6M km²|persian gulf,gulf
-0.082|Lake Superior|82,000 km²|lake huron
-0.0006|Dead Sea|605 km²|sea of galilee,lake geneva,reservoir
-0.00000001|Swimming pool|~50 m²|bathtub
 x|Not on Earth|Earth only!|europa ocean,enceladus,titan seas,kraken mare`},
 {q:"Something bright",u:"light output",d:`
 *1|Candle|~1 candela|candle,match,lighter,firefly
@@ -1721,7 +1678,7 @@ daily:[
 *20|Liquid nitrogen|-196 °C|liquid nitrogen,nitrogen
 25|Pluto|-230 °C|pluto,neptune,uranus,triton
 *40|Liquid helium|-269 °C|liquid helium,helium
-45|Deep space|2.7 K|space,outer space,cosmic microwave background,cmb,deep space,vacuum of space
+45|Deep space|2.7 K|space,outer space,cosmic microwave background,cmb,deep space,vacuum of space,vacuum
 *55|Boomerang Nebula|~1 K|boomerang nebula
 *70|Laser-cooled atoms|~microkelvin|laser cooling,laser cooled atoms,optical molasses
 *100|Bose–Einstein condensate|billionths of a degree above absolute zero|bose einstein condensate,bec,bose einstein,cold atom lab,coldest thing,coldest atoms
@@ -1739,7 +1696,6 @@ x|Absolute zero|Absolute zero can't be reached! Name something real.|absolute ze
 30|Liquid hydrogen|−253 °C|liquid hydrogen
 38|MRI magnet|~−269 °C|superconductor,superconducting magnet,mri,mri machine,lhc magnets,lhc,james webb,jwst,webb telescope
 42|Superfluid helium|~−271 °C|superfluid,superfluid helium,helium 4
-45|Deep space|~−270 °C|vacuum
 62|Dilution refrigerator|~0.01 K|dilution refrigerator,quantum computer
 x|Impossible|Nothing can be colder than absolute zero! Try the closest thing.|below absolute zero,colder than absolute zero
 x|Not cold|That's not a temperature!|my ex,my exs heart,my heart,ice cold,the cold shoulder,cold war,a cold
@@ -1747,13 +1703,13 @@ x|Fictional|Real things only!|hoth,elsa,frozen,winterfell,the wall,white walkers
 {q:"A big city",u:"population",f:v=>100*(v/42)**0.5,d:`
 *42|Jakarta|~42 million (UN 2025)|jakarta
 37|Dhaka|~37 million|dhaka
-*33|Tokyo|~33 million|tokyo
+*33|Tokyo|~33 million|tokyo,greater tokyo,tokyo yokohama
 30.2|New Delhi|~30 million|delhi,new delhi
 29.6|Shanghai|~30 million|shanghai
 27.6|Guangzhou|~28 million|guangzhou,canton
 25.6|Cairo|~26 million|cairo
 24.7|Manila|~25 million|manila
-22.8|São Paulo|~23 million|sao paulo
+22.8|São Paulo|~23 million|sao paulo,cdmx
 22.7|Mexico City|~23 million|mexico city
 *22.6|Beijing|~23 million|beijing,peking
 22.5|Seoul|~22 million|seoul
@@ -1784,26 +1740,1398 @@ x|Fictional|Real things only!|hoth,elsa,frozen,winterfell,the wall,white walkers
 *0.0008|Vatican City|~800 people|vatican,vatican city
 x|Not a city|That's a country! Name a city.|china,india,usa,japan,russia,brazil,indonesia
 x|Fictional|Real cities only!|gotham,metropolis,atlantis,el dorado,springfield,zion
-37|Tokyo|~33–37 million|greater tokyo,tokyo yokohama
-22|São Paulo|~22 million|cdmx
-19|New York City|~19 million (metro)|big apple,manhattan,osaka
-18|Karachi|~18 million|chongqing
-11|Paris|~11 million|lima,bogota,tehran
-8.8|Chicago|~9 million (metro)|houston,dallas
-5|Sydney|~5 million|melbourne,barcelona
-1|Smaller city|~1 million|dublin,amsterdam,san francisco,edinburgh,glasgow,manchester,birmingham
+19|New York City|~19 million (metro)|big apple,manhattan
+1|Smaller city|~1 million|manchester
 0.01|Town|~10,000|town,village,my town,my city,hometown
 x|Fictional|Real cities only!|coruscant,bikini bottom,minas tirith,wakanda
-x|Not a city|That's a country!|uk,england`},
+x|Not a city|That's a country!|uk,england
+32.00|Chongqing|~32.1 million|chongqing
+20.94|Chengdu|~20.9 million|chengdu
+17.49|Shenzhen|~17.5 million|shenzhen
+14.00|Ho Chi Minh City|~14.0 million|ho chi minh city
+13.87|Tianjin|~13.9 million|tianjin
+12.95|Xi'an|~13.0 million|xi'an
+12.75|Suzhou|~12.7 million|suzhou
+12.60|Zhengzhou|~12.6 million|zhengzhou
+12.33|Bengaluru|~12.3 million|bengaluru
+12.33|Wuhan|~12.3 million|wuhan
+11.94|Hangzhou|~11.9 million|hangzhou
+11.54|Baoding|~11.5 million|baoding
+11.13|Lahore|~11.1 million|lahore
+10.64|Shijiazhuang|~10.6 million|shijiazhuang
+10.47|Dongguan|~10.5 million|dongguan
+10.07|Qingdao|~10.1 million|qingdao
+10.05|Changsha|~10.0 million|changsha
+10.01|Harbin|~10.0 million|harbin
+9.94|Lima|~9.9 million|lima
+9.71|Nanyang|~9.7 million|nanyang
+9.57|Wenzhou|~9.6 million|wenzhou
+9.50|Foshan|~9.5 million|foshan
+9.40|Ningbo|~9.4 million|ningbo
+9.39|Weifang|~9.4 million|weifang
+9.37|Hefei|~9.4 million|hefei
+9.31|Nanjing|~9.3 million|nanjing
+9.20|Jinan|~9.2 million|jinan
+9.19|Hyderabad|~9.2 million|hyderabad
+9.08|Xuzhou|~9.1 million|xuzhou
+9.07|Shenyang|~9.1 million|shenyang
+9.07|Changchun|~9.1 million|changchun
+9.00|Kuala Lumpur|~9.0 million|kuala lumpur
+8.97|Ganzhou|~9.0 million|ganzhou
+8.78|Quanzhou|~8.8 million|quanzhou
+8.74|Nanning|~8.7 million|nanning
+8.72|Hanoi|~8.7 million|hanoi
+8.69|Tehran|~8.7 million|tehran
+8.46|Kunming|~8.5 million|kunming
+8.36|Jining|~8.4 million|jining
+8.29|Fuzhou|~8.3 million|fuzhou
+8.20|Fuyang|~8.2 million|fuyang
+8.13|Baghdad|~8.1 million|baghdad
+8.06|Veracruz|~8.1 million|veracruz
+8.03|Bogotá|~8.0 million|bogotá
+7.82|Shangqiu|~7.8 million|shangqiu
+7.73|Nantong|~7.7 million|nantong
+7.72|Tangshan|~7.7 million|tangshan
+7.64|Ahmedabad|~7.6 million|ahmedabad
+7.46|Wuxi|~7.5 million|wuxi
+7.45|Dalian|~7.5 million|dalian
+7.30|Cangzhou|~7.3 million|cangzhou
+7.10|Yantai|~7.1 million|yantai
+7.06|Luoyang|~7.1 million|luoyang
+7.05|Jinhua|~7.1 million|jinhua
+6.98|Zhanjiang|~7.0 million|zhanjiang
+6.90|Bijie|~6.9 million|bijie
+6.87|Yangon|~6.9 million|yangon
+6.71|Yancheng|~6.7 million|yancheng
+6.65|Hengyang|~6.6 million|hengyang
+6.62|Taizhou|~6.6 million|taizhou
+6.61|Zunyi|~6.6 million|zunyi
+6.56|Shaoyang|~6.6 million|shaoyang
+6.33|Huanggang|~6.3 million|huanggang
+6.26|Santiago|~6.3 million|santiago
+6.26|Nanchang|~6.3 million|nanchang
+6.25|Xinxiang|~6.3 million|xinxiang
+6.23|Xinyang|~6.2 million|xinyang
+6.20|Pune|~6.2 million|pune
+6.17|Maoming|~6.2 million|maoming
+6.04|Huizhou|~6.0 million|huizhou
+5.99|Guiyang|~6.0 million|guiyang
+5.95|Prayagraj|~6.0 million|prayagraj
+5.95|Liaocheng|~6.0 million|liaocheng
+5.93|Surat|~5.9 million|surat
+5.85|Yulin|~5.8 million|yulin
+5.83|Changde|~5.8 million|changde
+5.80|Ankara|~5.8 million|ankara
+5.80|Yueyang|~5.8 million|yueyang
+5.77|Qujing|~5.8 million|qujing
+5.70|Addis Ababa|~5.7 million|addis ababa
+5.68|Xiangyang|~5.7 million|xiangyang
+5.65|Saint Petersburg|~5.7 million|saint petersburg
+5.62|Abidjan|~5.6 million|abidjan
+5.61|Dezhou|~5.6 million|dezhou
+5.61|Nanchong|~5.6 million|nanchong
+5.58|Jieyang|~5.6 million|jieyang
+5.57|Jingzhou|~5.6 million|jingzhou
+5.54|Nairobi|~5.5 million|nairobi
+5.50|Shantou|~5.5 million|shantou
+5.48|Anyang|~5.5 million|anyang
+5.47|Tai'an|~5.5 million|tai'an
+5.47|Dazhou|~5.5 million|dazhou
+5.46|Langfang|~5.5 million|langfang
+5.42|Suihua|~5.4 million|suihua
+5.40|Jiaxing|~5.4 million|jiaxing
+5.37|Qiqihar|~5.4 million|qiqihar
+5.36|Alexandria|~5.4 million|alexandria
+5.35|Melbourne|~5.4 million|melbourne
+5.34|Khartoum|~5.3 million|khartoum
+5.33|Kabul|~5.3 million|kabul
+5.30|Taiyuan|~5.3 million|taiyuan
+5.29|Yongzhou|~5.3 million|yongzhou
+5.28|Changzhou|~5.3 million|changzhou
+5.27|Shaoxing|~5.3 million|shaoxing
+5.16|Xiamen|~5.2 million|xiamen
+5.09|Zhaotong|~5.1 million|zhaotong
+5.09|Guilin|~5.1 million|guilin
+5.05|Zhangzhou|~5.1 million|zhangzhou
+4.99|Pingdingshan|~5.0 million|pingdingshan
+4.99|Suqian|~5.0 million|suqian
+4.98|Huaihua|~5.0 million|huaihua
+4.92|Xiaogan|~4.9 million|xiaogan
+4.89|Yibin|~4.9 million|yibin
+4.87|Mianyang|~4.9 million|mianyang
+4.82|Kaifeng|~4.8 million|kaifeng
+4.80|Johannesburg|~4.8 million|johannesburg
+4.80|Jiangmen|~4.8 million|jiangmen
+4.74|Chenzhou|~4.7 million|chenzhou
+4.71|Dar es Salaam|~4.7 million|dar es salaam
+4.70|Zibo|~4.7 million|zibo
+4.70|Jeddah|~4.7 million|jeddah
+4.69|Weinan|~4.7 million|weinan
+4.60|Jiujiang|~4.6 million|jiujiang
+4.60|Lianyungang|~4.6 million|lianyungang
+4.58|Kanpur|~4.6 million|kanpur
+4.56|Yangzhou|~4.6 million|yangzhou
+4.56|Huai'an|~4.6 million|huai'an
+4.47|Hengshui|~4.5 million|hengshui
+4.46|Giza|~4.5 million|giza
+4.42|Zhongshan|~4.4 million|zhongshan
+4.41|Yiyang|~4.4 million|yiyang
+4.41|Jilin City|~4.4 million|jilin city
+4.41|Guigang|~4.4 million|guigang
+4.39|Lu'an|~4.4 million|lu'an
+4.38|Xuchang|~4.4 million|xuchang
+4.36|Lanzhou|~4.4 million|lanzhou
+4.35|Kano|~4.3 million|kano
+4.35|Zhangjiakou|~4.3 million|zhangjiakou
+4.34|Chifeng|~4.3 million|chifeng
+4.23|Bamako|~4.2 million|bamako
+4.17|Anqing|~4.2 million|anqing
+4.16|Liuzhou|~4.2 million|liuzhou
+4.12|Guang'an|~4.1 million|guang'an
+4.11|Zhaoqing|~4.1 million|zhaoqing
+4.05|Ürümqi|~4.1 million|ürümqi
+4.05|New Taipei City|~4.0 million|new taipei city
+4.02|Zhuzhou|~4.0 million|zhuzhou
+4.02|Yichang|~4.0 million|yichang
+4.01|Amman|~4.0 million|amman
+3.99|Chuzhou|~4.0 million|chuzhou
+3.97|Qingyuan|~4.0 million|qingyuan
+3.96|Xianyang|~4.0 million|xianyang
+3.93|Loudi|~3.9 million|loudi
+3.90|Kumasi|~3.9 million|kumasi
+3.88|Deyang|~3.9 million|deyang
+3.87|Meizhou|~3.9 million|meizhou
+3.86|Zaozhuang|~3.9 million|zaozhuang
+3.78|Cape Town|~3.8 million|cape town
+3.77|Puyang|~3.8 million|puyang
+3.70|Neijiang|~3.7 million|neijiang
+3.64|Wuhu|~3.6 million|wuhu
+3.59|Jiaozuo|~3.6 million|jiaozuo
+3.48|Port Harcourt|~3.5 million|port harcourt
+3.47|Chengde|~3.5 million|chengde
+3.45|Busan|~3.5 million|busan
+3.45|Hohhot|~3.4 million|hohhot
+3.40|Shiyan|~3.4 million|shiyan
+3.39|Siping|~3.4 million|siping
+3.38|Lucknow|~3.4 million|lucknow
+3.38|Jinzhong|~3.4 million|jinzhong
+3.37|Huzhou|~3.4 million|huzhou
+3.33|Changzhi|~3.3 million|changzhi
+3.33|Madrid city|~3.3 million|madrid city
+3.33|Anshan|~3.3 million|anshan
+3.32|Baoji|~3.3 million|baoji
+3.32|Datong|~3.3 million|datong
+3.30|Qinzhou|~3.3 million|qinzhou
+3.30|Tongren|~3.3 million|tongren
+3.30|Bengbu|~3.3 million|bengbu
+3.28|Bazhong|~3.3 million|bazhong
+3.25|Suining|~3.3 million|suining
+3.24|Leshan|~3.2 million|leshan
+3.22|Casablanca|~3.2 million|casablanca
+3.21|Hanzhong|~3.2 million|hanzhong
+3.21|Putian|~3.2 million|putian
+3.21|Zhenjiang|~3.2 million|zhenjiang
+3.21|Cần Thơ|~3.2 million|cần thơ
+3.20|Faisalabad|~3.2 million|faisalabad
+3.15|Ningde|~3.1 million|ningde
+3.14|Tongliao|~3.1 million|tongliao
+3.14|Qinhuangdao|~3.1 million|qinhuangdao
+3.13|Jinzhou|~3.1 million|jinzhou
+3.12|Santa Cruz de la Sierra|~3.1 million|santa cruz de la sierra
+3.10|Vadodara|~3.1 million|vadodara
+3.07|Jaipur|~3.1 million|jaipur
+3.06|Wuzhou|~3.1 million|wuzhou
+3.03|Taichung|~3.0 million|taichung
+3.03|Huainan|~3.0 million|huainan
+3.03|Liupanshui|~3.0 million|liupanshui
+3.00|Brasília|~3.0 million|brasília
+2.99|Kuwait City|~3.0 million|kuwait city
+2.98|Tianshui|~3.0 million|tianshui
+2.97|Rizhao|~3.0 million|rizhao
+2.96|Sanaa|~3.0 million|sanaa
+2.96|Tashkent|~3.0 million|tashkent
+2.91|Weihai|~2.9 million|weihai
+2.90|Daqing|~2.9 million|daqing
+2.90|Bursa|~2.9 million|bursa
+2.90|Jingmen|~2.9 million|jingmen
+2.87|Haikou|~2.9 million|haikou
+2.87|Chaoyang|~2.9 million|chaoyang
+2.86|Xiangtan|~2.9 million|xiangtan
+2.86|Pyongyang|~2.9 million|pyongyang
+2.86|Yinchuan|~2.9 million|yinchuan
+2.86|Shaoguan|~2.9 million|shaoguan
+2.84|Heyuan|~2.8 million|heyuan
+2.82|San Luis Potosí|~2.8 million|san luis potosí
+2.82|Da Nang|~2.8 million|da nang
+2.81|Omdurman|~2.8 million|omdurman
+2.80|Mudanjiang|~2.8 million|mudanjiang
+2.77|Douala|~2.8 million|douala
+2.75|Osaka|~2.8 million|osaka
+2.74|Shanwei|~2.7 million|shanwei
+2.72|Longyan|~2.7 million|longyan
+2.72|Tieling|~2.7 million|tieling
+2.71|Baotou|~2.7 million|baotou
+2.71|Brisbane|~2.7 million|brisbane
+2.70|Dingxi|~2.7 million|dingxi
+2.69|Damascus|~2.7 million|damascus
+2.68|Nanping|~2.7 million|nanping
+2.68|Zigong|~2.7 million|zigong
+2.68|Gazipur|~2.7 million|gazipur
+2.66|Xianning|~2.7 million|xianning
+2.65|Guayaquil|~2.7 million|guayaquil
+2.62|Huludao|~2.6 million|huludao
+2.60|Yangjiang|~2.6 million|yangjiang
+2.59|Ziyang|~2.6 million|ziyang
+2.57|Chaozhou|~2.6 million|chaozhou
+2.56|Ibadan|~2.6 million|ibadan
+2.55|Jiamusi|~2.6 million|jiamusi
+2.53|Medellín|~2.5 million|medellín
+2.49|Havana|~2.5 million|havana
+2.49|Luanda|~2.5 million|luanda
+2.49|Sanming|~2.5 million|sanming
+2.48|Guangyuan|~2.5 million|guangyuan
+2.47|Huangshi|~2.5 million|huangshi
+2.47|Cali|~2.5 million|cali
+2.47|Anshun|~2.5 million|anshun
+2.47|Xining|~2.5 million|xining
+2.47|Lusaka|~2.5 million|lusaka
+2.45|Ouagadougou|~2.5 million|ouagadougou
+2.44|Dandong|~2.4 million|dandong
+2.44|Daegu|~2.4 million|daegu
+2.44|Taipei|~2.4 million|taipei
+2.44|Yaoundé|~2.4 million|yaoundé
+2.44|Zhuhai|~2.4 million|zhuhai
+2.43|Baoshan|~2.4 million|baoshan
+2.43|Yingkou|~2.4 million|yingkou
+2.43|Antalya|~2.4 million|antalya
+2.42|Beirut|~2.4 million|beirut
+2.41|Longnan|~2.4 million|longnan
+2.41|Nagpur|~2.4 million|nagpur
+2.40|Pu'er City|~2.4 million|pu'er city
+2.38|Yunfu|~2.4 million|yunfu
+2.38|Ghaziabad|~2.4 million|ghaziabad
+2.37|Luohe|~2.4 million|luohe
+2.36|Algiers|~2.4 million|algiers
+2.36|Taoyuan|~2.4 million|taoyuan
+2.33|Mogadishu|~2.3 million|mogadishu
+2.33|Nagoya|~2.3 million|nagoya
+2.32|Belo Horizonte|~2.3 million|belo horizonte
+2.30|Houston|~2.3 million|houston
+2.30|Manaus|~2.3 million|manaus
+2.30|Baku|~2.3 million|baku
+2.28|Yan'an|~2.3 million|yan'an
+2.28|Quzhou|~2.3 million|quzhou
+2.26|Lincang|~2.3 million|lincang
+2.25|Caracas|~2.2 million|caracas
+2.23|Konya|~2.2 million|konya
+2.23|Almaty|~2.2 million|almaty
+2.21|Qingyang|~2.2 million|qingyang
+2.20|Santo Domingo|~2.2 million|santo domingo
+2.19|Jincheng|~2.2 million|jincheng
+2.19|Dongying|~2.2 million|dongying
+2.19|Lomé|~2.2 million|lomé
+2.16|Ma'anshan|~2.2 million|ma'anshan
+2.15|Harare|~2.1 million|harare
+2.15|Brazzaville|~2.1 million|brazzaville
+2.14|Perth|~2.1 million|perth
+2.13|Phnom Penh|~2.1 million|phnom penh
+2.12|Haiphong|~2.1 million|haiphong
+2.10|Rawalpindi|~2.1 million|rawalpindi
+2.07|Pingliang|~2.1 million|pingliang
+2.04|Rajkot|~2.0 million|rajkot
+2.04|Shangluo|~2.0 million|shangluo
+2.04|Visakhapatnam|~2.0 million|visakhapatnam
+2.03|Sanmenxia|~2.0 million|sanmenxia
+2.03|Vienna|~2.0 million|vienna
+2.03|Gujranwala|~2.0 million|gujranwala
+2.00|Aleppo|~2.0 million|aleppo
+2.00|Puning|~2.0 million|puning
+2.00|Minsk|~2.0 million|minsk
+1.99|Indore|~2.0 million|indore
+1.99|Şanlıurfa|~2.0 million|şanlıurfa
+1.97|Kananga|~2.0 million|kananga
+1.97|Huaibei|~2.0 million|huaibei
+1.97|Peshawar|~2.0 million|peshawar
+1.96|Tijuana|~2.0 million|tijuana
+1.96|Isfahan|~2.0 million|isfahan
+1.96|Sapporo|~2.0 million|sapporo
+1.91|Irbid|~1.9 million|irbid
+1.90|Montreal|~1.9 million|montreal
+1.89|Thane|~1.9 million|thane
+1.87|Tainan|~1.9 million|tainan
+1.87|Multan|~1.9 million|multan
+1.87|Hamburg|~1.9 million|hamburg
+1.86|Warsaw|~1.9 million|warsaw
+1.86|Jixi|~1.9 million|jixi
+1.86|Fushun|~1.9 million|fushun
+1.86|Liaoyang|~1.9 million|liaoyang
+1.85|Beihai|~1.9 million|beihai
+1.82|Fuxin|~1.8 million|fuxin
+1.82|Wuwei|~1.8 million|wuwei
+1.80|Pingxiang|~1.8 million|pingxiang
+1.80|Bhopal|~1.8 million|bhopal
+1.79|Mosul|~1.8 million|mosul
+1.79|Lubumbashi|~1.8 million|lubumbashi
+1.78|Accra|~1.8 million|accra
+1.78|Benin City|~1.8 million|benin city
+1.77|Curitiba|~1.8 million|curitiba
+1.77|Adana|~1.8 million|adana
+1.76|Quito|~1.8 million|quito
+1.76|Monrovia|~1.8 million|monrovia
+1.75|Garoua|~1.8 million|garoua
+1.75|Kigali|~1.7 million|kigali
+1.73|Diyarbakır|~1.7 million|diyarbakır
+1.72|Barcelona|~1.7 million|barcelona
+1.72|Bucharest|~1.7 million|bucharest
+1.71|Shuozhou|~1.7 million|shuozhou
+1.71|Benxi|~1.7 million|benxi
+1.71|Baiyin|~1.7 million|baiyin
+1.69|Abuja|~1.7 million|abuja
+1.68|Patna|~1.7 million|patna
+1.68|Gaziantep|~1.7 million|gaziantep
+1.68|Kampala|~1.7 million|kampala
+1.67|Heihe|~1.7 million|heihe
+1.67|Conakry|~1.7 million|conakry
+1.64|Masvingo|~1.6 million|masvingo
+1.64|Novosibirsk|~1.6 million|novosibirsk
+1.62|Jingdezhen|~1.6 million|jingdezhen
+1.62|Ludhiana|~1.6 million|ludhiana
+1.61|Phoenix|~1.6 million|phoenix
+1.60|Philadelphia|~1.6 million|philadelphia
+1.60|Fukuoka|~1.6 million|fukuoka
+1.59|Agra|~1.6 million|agra
+1.58|León|~1.6 million|león
+1.57|Meerut|~1.6 million|meerut
+1.57|Abu Dhabi|~1.6 million|abu dhabi
+1.57|Hebi|~1.6 million|hebi
+1.56|Madurai|~1.6 million|madurai
+1.56|Jamshedpur|~1.6 million|jamshedpur
+1.55|Maracaibo|~1.6 million|maracaibo
+1.54|Panama City|~1.5 million|panama city
+1.54|Zhangjiajie|~1.5 million|zhangjiajie
+1.52|Kobe|~1.5 million|kobe
+1.52|Rui'an|~1.5 million|rui'an
+1.51|Guiping|~1.5 million|guiping
+1.51|Ya'an|~1.5 million|ya'an
+1.51|Munich|~1.5 million|munich
+1.50|Ciudad Juárez|~1.5 million|ciudad juárez
+1.50|New Cairo|~1.5 million|new cairo
+1.50|Niamey|~1.5 million|niamey
+1.49|Gwangju|~1.5 million|gwangju
+1.49|Recife|~1.5 million|recife
+1.49|Nashik|~1.5 million|nashik
+1.48|Valencia|~1.5 million|valencia
+1.48|Onitsha|~1.5 million|onitsha
+1.48|Daejeon|~1.5 million|daejeon
+1.47|Auckland|~1.5 million|auckland
+1.47|Yekaterinburg|~1.5 million|yekaterinburg
+1.46|Kyoto|~1.5 million|kyoto
+1.46|Shuangyashan|~1.5 million|shuangyashan
+1.45|Yueqing|~1.5 million|yueqing
+1.45|Nouakchott|~1.4 million|nouakchott
+1.44|Dakar|~1.4 million|dakar
+1.44|Goiânia|~1.4 million|goiânia
+1.43|San Antonio|~1.4 million|san antonio
+1.43|Guyuan|~1.4 million|guyuan
+1.42|Muscat|~1.4 million|muscat
+1.42|Pointe-Noire|~1.4 million|pointe-noire
+1.42|Wenling|~1.4 million|wenling
+1.41|Medina|~1.4 million|medina
+1.40|Faridabad|~1.4 million|faridabad
+1.40|Prague|~1.4 million|prague
+1.40|Ulaanbaatar|~1.4 million|ulaanbaatar
+1.39|Panjin|~1.4 million|panjin
+1.39|Kayseri|~1.4 million|kayseri
+1.39|Porto Alegre|~1.4 million|porto alegre
+1.39|Adelaide|~1.4 million|adelaide
+1.39|San Diego|~1.4 million|san diego
+1.39|Guadalajara|~1.4 million|guadalajara
+1.38|Wuzhong|~1.4 million|wuzhong
+1.37|Samsun|~1.4 million|samsun
+1.37|Kisangani|~1.4 million|kisangani
+1.36|Milan|~1.4 million|milan
+1.33|Tbilisi|~1.3 million|tbilisi
+1.33|Huangshan|~1.3 million|huangshan
+1.33|Kazan|~1.3 million|kazan
+1.33|Gaozhou|~1.3 million|gaozhou
+1.33|Barranquilla|~1.3 million|barranquilla
+1.33|Basra|~1.3 million|basra
+1.33|Saitama|~1.3 million|saitama
+1.32|Guarulhos|~1.3 million|guarulhos
+1.32|Yangquan|~1.3 million|yangquan
+1.31|Tongling|~1.3 million|tongling
+1.31|Taguig|~1.3 million|taguig
+1.31|Calgary|~1.3 million|calgary
+1.30|Dallas|~1.3 million|dallas
+1.30|Belém|~1.3 million|belém
+1.30|Montevideo|~1.3 million|montevideo
+1.30|Nova Iguaçu|~1.3 million|nova iguaçu
+1.29|Tripoli|~1.3 million|tripoli
+1.28|East Berlin|~1.3 million|east berlin
+1.28|Tangier|~1.3 million|tangier
+1.28|Antananarivo|~1.3 million|antananarivo
+1.27|Soweto|~1.3 million|soweto
+1.27|Jabalpur|~1.3 million|jabalpur
+1.26|Zapopan|~1.3 million|zapopan
+1.26|Yongcheng|~1.3 million|yongcheng
+1.25|Yuyao City|~1.3 million|yuyao city
+1.25|Lijiang|~1.3 million|lijiang
+1.25|Balıkesir|~1.3 million|balıkesir
+1.25|Sharjah|~1.2 million|sharjah
+1.24|Huế|~1.2 million|huế
+1.24|Lufeng|~1.2 million|lufeng
+1.23|Suwon|~1.2 million|suwon
+1.23|Hargeisa|~1.2 million|hargeisa
+1.23|Mandalay|~1.2 million|mandalay
+1.22|Vasai-Virar|~1.2 million|vasai-virar
+1.21|Panzhihua|~1.2 million|panzhihua
+1.21|Campinas|~1.2 million|campinas
+1.21|Sofia|~1.2 million|sofia
+1.21|Beiliu|~1.2 million|beiliu
+1.21|Mombasa|~1.2 million|mombasa
+1.20|Xinyu|~1.2 million|xinyu
+1.20|Zhangye|~1.2 million|zhangye
+1.20|Varanasi|~1.2 million|varanasi
+1.20|Nizhny Novgorod|~1.2 million|nizhny novgorod
+1.20|Hiroshima|~1.2 million|hiroshima
+1.20|Chiang Mai|~1.2 million|chiang mai
+1.20|Belgrade|~1.2 million|belgrade
+1.20|Maiduguri|~1.2 million|maiduguri
+1.19|Shymkent|~1.2 million|shymkent
+1.19|Bishkek|~1.2 million|bishkek
+1.18|Ahvaz|~1.2 million|ahvaz
+1.18|Srinagar|~1.2 million|srinagar
+1.18|Aurangabad|~1.2 million|aurangabad
+1.17|Fez|~1.2 million|fez
+1.16|Naypyidaw|~1.2 million|naypyidaw
+1.16|Aba|~1.2 million|aba
+1.16|Amritsar|~1.2 million|amritsar
+1.16|Zhoushan|~1.2 million|zhoushan
+1.15|Krasnodar|~1.2 million|krasnodar
+1.15|Aden|~1.2 million|aden
+1.15|Samara|~1.2 million|samara
+1.15|Yingtan|~1.2 million|yingtan
+1.15|Leiyang|~1.2 million|leiyang
+1.15|Yichun|~1.1 million|yichun
+1.14|Rostov-on-Don|~1.1 million|rostov-on-don
+1.14|Monterrey|~1.1 million|monterrey
+1.14|Birmingham|~1.1 million|birmingham
+1.13|Maputo|~1.1 million|maputo
+1.13|Van|~1.1 million|van
+1.13|Ulsan|~1.1 million|ulsan
+1.12|Quilamba Quiaxi|~1.1 million|quilamba quiaxi
+1.12|Navi Mumbai|~1.1 million|navi mumbai
+1.12|Guwahati|~1.1 million|guwahati
+1.11|Yerevan|~1.1 million|yerevan
+1.10|Biên Hòa|~1.1 million|biên hòa
+1.10|Maracay|~1.1 million|maracay
+1.10|Omsk|~1.1 million|omsk
+1.10|Jiuquan|~1.1 million|jiuquan
+1.09|Krasnoyarsk|~1.1 million|krasnoyarsk
+1.09|Gongzhuling|~1.1 million|gongzhuling
+1.09|N'Djamena|~1.1 million|n'djamena
+1.08|Mexicali|~1.1 million|mexicali
+1.08|Ezhou|~1.1 million|ezhou
+1.08|Astana|~1.1 million|astana
+1.07|Ranchi|~1.1 million|ranchi
+1.07|Gwalior|~1.1 million|gwalior
+1.07|Zhongwei|~1.1 million|zhongwei
+1.07|Bosaso|~1.1 million|bosaso
+1.06|Goyang|~1.1 million|goyang
+1.06|Barquisimeto|~1.1 million|barquisimeto
+1.06|Hegang|~1.1 million|hegang
+1.06|Tegucigalpa|~1.1 million|tegucigalpa
+1.06|Chandigarh|~1.1 million|chandigarh
+1.05|Jerusalem|~1.1 million|jerusalem
+1.05|Vijayawada|~1.0 million|vijayawada
+1.05|Fangchenggang|~1.0 million|fangchenggang
+1.04|Voronezh|~1.0 million|voronezh
+1.04|Mersin|~1.0 million|mersin
+1.04|São Luís|~1.0 million|são luís
+1.03|Jodhpur|~1.0 million|jodhpur
+1.03|Matola|~1.0 million|matola
+1.03|Ogbomosho|~1.0 million|ogbomosho
+1.03|Ashgabat|~1.0 million|ashgabat
+1.03|Enugu|~1.0 million|enugu
+1.03|Denizli|~1.0 million|denizli
+1.03|Perm|~1.0 million|perm
+1.03|Shobra Elkhema|~1.0 million|shobra elkhema
+1.03|Cologne|~1.0 million|cologne
+1.02|Ottawa|~1.0 million|ottawa
+1.01|Islamabad|~1.0 million|islamabad
+1.01|Thủ Đức|~1.0 million|thủ đức
+1.01|San Jose|~1.0 million|san jose
+1.01|Volgograd|~1.0 million|volgograd
+1.01|Edmonton|~1.0 million|edmonton
+1.01|Raipur|~1.0 million|raipur
+1.01|Arequipa|~1.0 million|arequipa
+1.00|Marrakech|~1.0 million|marrakech
+1.00|Kota|~1.0 million|kota
+1.00|Quetta|~1.0 million|quetta
+1.00|Bareilly|~1.0 million|bareilly
+0.99|Guatemala City|~995,000|guatemala city
+0.99|Lilongwe|~989,000|lilongwe
+0.99|Port-au-Prince|~987,000|port-au-prince
+0.98|Stockholm|~985,000|stockholm
+0.98|Chiba|~975,000|chiba
+0.97|Kirkuk|~975,000|kirkuk
+0.97|Ruzhou|~975,000|ruzhou
+0.97|Dnipro|~969,000|dnipro
+0.97|Narayanganj|~968,000|narayanganj
+0.96|Charlotte|~965,000|charlotte
+0.96|Asmara|~963,000|asmara
+0.96|Campo Grande|~963,000|campo grande
+0.96|Austin|~962,000|austin
+0.96|Coimbatore|~960,000|coimbatore
+0.95|Danzhou|~954,000|danzhou
+0.95|Solapur|~952,000|solapur
+0.95|Freetown|~951,000|freetown
+0.95|Seongnam|~949,000|seongnam
+0.95|Vientiane|~948,000|vientiane
+0.95|Dushanbe|~948,000|dushanbe
+0.95|Kermanshah|~947,000|kermanshah
+0.95|Salé|~945,000|salé
+0.94|Yingde|~941,000|yingde
+0.94|Kingston|~938,000|kingston
+0.94|Luoding|~937,000|luoding
+0.94|Khartoum North|~936,000|khartoum north
+0.94|Kitakyūshū|~935,000|kitakyūshū
+0.93|Aguascalientes|~934,000|aguascalientes
+0.93|Khulna|~929,000|khulna
+0.93|Chihuahua City|~926,000|chihuahua city
+0.92|Amsterdam|~921,000|amsterdam
+0.92|Mysore|~921,000|mysore
+0.92|Qitaihe|~920,000|qitaihe
+0.92|Trujillo|~920,000|trujillo
+0.92|Fort Worth|~919,000|fort worth
+0.92|Tiruchirappalli|~917,000|tiruchirappalli
+0.91|Cartagena|~915,000|cartagena
+0.91|Owerri|~908,000|owerri
+0.91|Columbus|~906,000|columbus
+0.90|Bobo-Dioulasso|~904,000|bobo-dioulasso
+0.90|Lubango|~904,000|lubango
+0.90|Dammam|~903,000|dammam
+0.90|Naples|~902,000|naples
+0.90|Donetsk|~902,000|donetsk
+0.90|Libreville|~899,000|libreville
+0.90|São Gonçalo|~897,000|são gonçalo
+0.89|Mérida|~892,000|mérida
+0.89|Bangui|~889,000|bangui
+0.89|Abeokuta|~889,000|abeokuta
+0.89|Cancún|~889,000|cancún
+0.89|Moradabad|~888,000|moradabad
+0.89|Indianapolis|~888,000|indianapolis
+0.89|Duque de Caxias|~887,000|duque de caxias
+0.89|Marseille|~886,000|marseille
+0.89|Tabuk|~886,000|tabuk
+0.89|El Alto|~885,000|el alto
+0.88|Sulaymaniyah|~878,000|sulaymaniyah
+0.88|Klang|~878,000|klang
+0.88|Jamnagar|~877,000|jamnagar
+0.88|Gurgaon|~877,000|gurgaon
+0.88|Yangchun|~876,000|yangchun
+0.87|Ramadi|~875,000|ramadi
+0.87|Aligarh|~874,000|aligarh
+0.87|San Francisco|~874,000|san francisco
+0.87|Barinas|~874,000|barinas
+0.87|Jalandhar|~874,000|jalandhar
+0.87|Eskişehir|~871,000|eskişehir
+0.87|Teresina|~868,000|teresina
+0.87|Lhasa|~868,000|lhasa
+0.87|Ipoh|~867,000|ipoh
+0.87|Viana|~866,000|viana
+0.86|Saltillo|~864,000|saltillo
+0.86|Ikeja|~861,000|ikeja
+0.86|Turin|~856,000|turin
+0.86|Hermosillo|~856,000|hermosillo
+0.85|Cheongju|~848,000|cheongju
+0.85|Akure|~848,000|akure
+0.85|Ilorin|~848,000|ilorin
+0.85|Erbil|~846,000|erbil
+0.85|Kathmandu|~846,000|kathmandu
+0.84|Huambo|~844,000|huambo
+0.84|Saratov|~838,000|saratov
+0.84|Bhubaneswar|~838,000|bhubaneswar
+0.83|Tongchuan|~834,000|tongchuan
+0.83|João Pessoa|~834,000|joão pessoa
+0.83|Sakai|~827,000|sakai
+0.82|Trabzon|~824,000|trabzon
+0.82|Cazenga|~823,000|cazenga
+0.82|Jos|~822,000|jos
+0.82|Seberang Perai|~816,000|seberang perai
+0.81|Mira-Bhayandar|~815,000|mira-bhayandar
+0.81|São Bernardo do Campo|~811,000|são bernardo do campo
+0.81|Culiacán|~808,000|culiacán
+0.80|Kraków|~804,000|kraków
+0.80|Oran|~803,000|oran
+0.80|Bandar Lampung|~800,000|bandar lampung
+0.80|Blantyre|~800,000|blantyre
+0.80|Shigatse|~798,000|shigatse
+0.80|Bordeaux Métropole|~796,000|bordeaux métropole
+0.79|Laiyang|~795,000|laiyang
+0.79|Querétaro|~795,000|querétaro
+0.79|George Town|~794,000|george town
+0.79|Port Said|~792,000|port said
+0.79|Niigata|~791,000|niigata
+0.79|Hamamatsu|~788,000|hamamatsu
+0.79|Gongyi|~785,000|gongyi
+0.78|Kashgar|~783,000|kashgar
+0.78|Cotonou|~780,000|cotonou
+0.78|Xingning|~779,000|xingning
+0.78|Homs|~775,000|homs
+0.77|City of Valencia|~769,000|city of valencia
+0.77|Hamhung|~769,000|hamhung
+0.77|Erzurum|~768,000|erzurum
+0.77|Zagreb|~767,000|zagreb
+0.77|Al Ain|~767,000|al ain
+0.77|Zaria|~766,000|zaria
+0.76|Pikine|~765,000|pikine
+0.76|Bahawalpur|~762,000|bahawalpur
+0.76|Uberlândia|~762,000|uberlândia
+0.76|Chamdo|~761,000|chamdo
+0.76|Frankfurt|~761,000|frankfurt
+0.76|Kaduna|~760,000|kaduna
+0.76|La Paz|~756,000|la paz
+0.75|Maturín|~753,000|maturín
+0.75|Shizuishan|~751,000|shizuishan
+0.75|Ciudad Guayana|~751,000|ciudad guayana
+0.75|Natal|~751,000|natal
+0.75|Winnipeg|~750,000|winnipeg
+0.75|Santo André|~749,000|santo andré
+0.74|Thiruvananthapuram|~744,000|thiruvananthapuram
+0.74|Nampula|~743,000|nampula
+0.74|Pretoria|~742,000|pretoria
+0.74|Calabar|~741,000|calabar
+0.74|Bouaké|~740,000|bouaké
+0.74|Cabinda|~739,000|cabinda
+0.74|Kumamoto|~738,000|kumamoto
+0.74|São José dos Campos|~737,000|são josé dos campos
+0.74|Seattle|~737,000|seattle
+0.74|Urmia|~736,000|urmia
+0.73|Dispur|~735,000|dispur
+0.73|Namyangju|~732,000|namyangju
+0.73|Ribeirão Preto|~732,000|ribeirão preto
+0.73|Osogbo|~731,000|osogbo
+0.73|Tamale|~730,000|tamale
+0.73|Jiyuan|~727,000|jiyuan
+0.73|Sagamihara|~726,000|sagamihara
+0.72|Najaf|~725,000|najaf
+0.72|Sorocaba|~724,000|sorocaba
+0.72|Okayama|~720,000|okayama
+0.72|San Pedro Sula|~719,000|san pedro sula
+0.72|Mississauga|~718,000|mississauga
+0.72|Lviv|~717,000|lviv
+0.72|Shihezi|~717,000|shihezi
+0.72|Suez|~716,000|suez
+0.72|Denver|~716,000|denver
+0.71|Jaboatão dos Guararapes|~711,000|jaboatão dos guararapes
+0.71|Zaporizhzhia|~710,000|zaporizhzhia
+0.71|Zanzibar City|~710,000|zanzibar city
+0.71|Bhiwandi|~710,000|bhiwandi
+0.71|Latakia|~709,000|latakia
+0.71|Subang Jaya|~708,000|subang jaya
+0.71|Mwanza|~706,000|mwanza
+0.71|Saharanpur|~705,000|saharanpur
+0.70|Warangal|~705,000|warangal
+0.70|Parachinar|~700,000|parachinar
+0.70|Jeju|~698,000|jeju
+0.70|Hama|~697,000|hama
+0.69|Helsinki|~694,000|helsinki
+0.69|Turpan|~694,000|turpan
+0.69|Bauchi|~694,000|bauchi
+0.69|Salem|~693,000|salem
+0.69|Sinnuris|~693,000|sinnuris
+0.69|Lokoja|~692,000|lokoja
+0.69|Guadalupe|~692,000|guadalupe
+0.69|Cuiabá|~692,000|cuiabá
+0.69|Reynosa|~692,000|reynosa
+0.69|Torreón|~690,000|torreón
+0.69|Karbala|~690,000|karbala
+0.69|Washington, D.C.|~690,000|washington d.c.
+0.69|Nashville|~689,000|nashville
+0.69|Shizuoka|~686,000|shizuoka
+0.68|Seville city|~684,000|seville city
+0.68|Macau|~682,000|macau
+0.68|Oklahoma City|~681,000|oklahoma city
+0.68|Dairut|~681,000|dairut
+0.68|Rasht|~680,000|rasht
+0.68|El Paso|~679,000|el paso
+0.68|Kochi|~677,000|kochi
+0.68|Boston|~676,000|boston
+0.67|Gothenburg|~675,000|gothenburg
+0.67|Contagem|~674,000|contagem
+0.67|Acapulco|~673,000|acapulco
+0.67|Gorakhpur|~673,000|gorakhpur
+0.67|Vitarte|~669,000|vitarte
+0.67|Chongjin|~668,000|chongjin
+0.67|Copenhagen|~667,000|copenhagen
+0.67|Zaragoza|~667,000|zaragoza
+0.67|Bulawayo|~666,000|bulawayo
+0.66|Rotterdam|~664,000|rotterdam
+0.66|Villavicencio|~664,000|villavicencio
+0.66|Tolyatti|~663,000|tolyatti
+0.66|Makhachkala|~663,000|makhachkala
+0.66|Vancouver|~662,000|vancouver
+0.66|Catia La Mar|~662,000|catia la mar
+0.66|Jalingo|~660,000|jalingo
+0.66|Sargodha|~660,000|sargodha
+0.66|Bujumbura|~659,000|bujumbura
+0.66|Brampton|~656,000|brampton
+0.65|Durango|~655,000|durango
+0.65|Jeonju|~653,000|jeonju
+0.65|Portland|~653,000|portland
+0.65|Tlaquepaque|~650,000|tlaquepaque
+0.65|Łódź|~649,000|łódź
+0.65|Colombo|~648,000|colombo
+0.65|Guntur|~648,000|guntur
+0.64|Athens|~643,000|athens
+0.64|Las Vegas|~642,000|las vegas
+0.64|Shah Faisal Town|~642,000|shah faisal town
+0.64|Funabashi|~641,000|funabashi
+0.64|Detroit|~639,000|detroit
+0.64|Petaling Jaya|~639,000|petaling jaya
+0.64|Noida|~637,000|noida
+0.63|Memphis|~633,000|memphis
+0.63|Aracaju|~633,000|aracaju
+0.63|Bidhannagar|~632,000|bidhannagar
+0.63|Cochabamba|~632,000|cochabamba
+0.63|Benghazi|~632,000|benghazi
+0.63|Glasgow|~626,000|glasgow
+0.63|Namangan|~626,000|namangan
+0.63|Bhilai|~626,000|bhilai
+0.62|Kitwe|~625,000|kitwe
+0.62|Palermo|~625,000|palermo
+0.62|Mangaluru|~624,000|mangaluru
+0.62|Ansan|~623,000|ansan
+0.62|Mansoura|~622,000|mansoura
+0.62|Barnaul|~622,000|barnaul
+0.62|Düsseldorf|~619,000|düsseldorf
+0.62|Vilnius|~619,000|vilnius
+0.62|Helwan|~619,000|helwan
+0.62|Al Hudaydah|~618,000|al hudaydah
+0.62|Joinville|~616,000|joinville
+0.62|Izhevsk|~616,000|izhevsk
+0.62|Leipzig|~616,000|leipzig
+0.62|Khabarovsk|~616,000|khabarovsk
+0.62|Ta'izz|~615,000|ta'izz
+0.61|Bucaramanga|~615,000|bucaramanga
+0.61|Kandahar|~614,000|kandahar
+0.61|Ulyanovsk|~613,000|ulyanovsk
+0.61|Stuttgart|~609,000|stuttgart
+0.61|Kozhikode|~609,000|kozhikode
+0.61|Kuantan|~608,000|kuantan
+0.61|Gold Coast|~608,000|gold coast
+0.61|Pyeongtaek|~607,000|pyeongtaek
+0.61|Cuttack|~606,000|cuttack
+0.61|Irkutsk|~606,000|irkutsk
+0.60|Malanje|~604,000|malanje
+0.60|Kryvyi Rih|~604,000|kryvyi rih
+0.60|Djibouti|~604,000|djibouti
+0.60|Tianchang|~604,000|tianchang
+0.60|Tunis|~603,000|tunis
+0.60|Dortmund|~601,000|dortmund
+0.60|Málaga|~599,000|málaga
+0.60|Durban|~595,000|durban
+0.59|Kagoshima|~594,000|kagoshima
+0.59|Mar del Plata|~593,000|mar del plata
+0.59|Irapuato|~593,000|irapuato
+0.59|Dublin|~593,000|dublin
+0.59|El Mahalla El Kubra|~593,000|el mahalla el kubra
+0.59|Sialkot|~592,000|sialkot
+0.59|Vladivostok|~592,000|vladivostok
+0.59|Gaza City|~590,000|gaza city
+0.59|Riga|~589,000|riga
+0.59|Bremen|~588,000|bremen
+0.59|Zahedan|~588,000|zahedan
+0.59|Florianópolis|~587,000|florianópolis
+0.59|Mbale City|~586,000|mbale city
+0.58|Shah Alam|~584,000|shah alam
+0.58|Londrina|~581,000|londrina
+0.58|Ta'if|~580,000|ta'if
+0.58|Port Sudan|~580,000|port sudan
+0.58|Serra|~580,000|serra
+0.58|Tuxtla Gutiérrez|~579,000|tuxtla gutiérrez
+0.58|Dehradun|~578,000|dehradun
+0.58|Milwaukee|~577,000|milwaukee
+0.58|Manfalut|~577,000|manfalut
+0.58|Malegaon|~577,000|malegaon
+0.58|Hachiōji-shi|~576,000|hachiōji-shi
+0.57|Quebec City|~574,000|quebec city
+0.57|Puente Alto|~574,000|puente alto
+0.57|Essen|~574,000|essen
+0.57|Shibin el-Qanater|~571,000|shibin el-qanater
+0.57|Hamilton|~569,000|hamilton
+0.57|Surrey|~568,000|surrey
+0.57|Ciudad Bolívar|~568,000|ciudad bolívar
+0.57|Callao|~568,000|callao
+0.57|Dar El Salam|~568,000|dar el salam
+0.57|Genoa|~567,000|genoa
+0.57|Chișinău|~567,000|chișinău
+0.57|Durgapur|~567,000|durgapur
+0.56|Albuquerque|~565,000|albuquerque
+0.56|Asansol|~564,000|asansol
+0.56|Yaroslavl|~564,000|yaroslavl
+0.56|Dresden|~563,000|dresden
+0.56|Asyut|~562,000|asyut
+0.56|Benguela|~562,000|benguela
+0.56|El-Obeid|~560,000|el-obeid
+0.56|Ensenada|~557,000|ensenada
+0.56|Wuhai|~557,000|wuhai
+0.56|Herat|~556,000|herat
+0.56|Aparecida de Goiânia|~556,000|aparecida de goiânia
+0.55|Hamadan|~554,000|hamadan
+0.55|Rourkela|~553,000|rourkela
+0.55|Chiclayo|~553,000|chiclayo
+0.55|Meknes|~552,000|meknes
+0.55|Amravati|~549,000|amravati
+0.55|The Hague|~548,000|the hague
+0.55|Naberezhnye Chelny|~548,000|naberezhnye chelny
+0.55|Andijan|~548,000|andijan
+0.55|Nellore|~548,000|nellore
+0.55|Poznań|~547,000|poznań
+0.55|Samarkand|~546,000|samarkand
+0.55|Ibagué|~546,000|ibagué
+0.54|Tomsk|~545,000|tomsk
+0.54|Valledupar|~544,000|valledupar
+0.54|Málaga City|~543,000|málaga city
+0.54|Kemerovo|~543,000|kemerovo
+0.54|Tucson|~543,000|tucson
+0.54|Ajmer|~542,000|ajmer
+0.54|Fresno|~542,000|fresno
+0.54|Mbeya|~542,000|mbeya
+0.54|Nasiriyah|~542,000|nasiriyah
+0.54|Hillah|~541,000|hillah
+0.54|Juiz de Fora|~541,000|juiz de fora
+0.54|Sekondi-Takoradi|~540,000|sekondi-takoradi
+0.54|Sahiwal|~538,000|sahiwal
+0.54|Agadir|~538,000|agadir
+0.54|Kerman|~538,000|kerman
+0.54|Orenburg|~537,000|orenburg
+0.54|Leeds|~536,000|leeds
+0.54|Kassala|~536,000|kassala
+0.53|Gimhae|~534,000|gimhae
+0.53|Nuremberg|~531,000|nuremberg
+0.53|Beira|~531,000|beira
+0.53|Yazd|~530,000|yazd
+0.53|Touba|~529,000|touba
+0.53|Bikaner|~529,000|bikaner
+0.53|Kosti|~528,000|kosti
+0.53|Ndola|~528,000|ndola
+0.53|Mixco|~528,000|mixco
+0.53|Himeji|~528,000|himeji
+0.53|Bandar Abbas|~527,000|bandar abbas
+0.53|Santa Teresa del Tuy|~525,000|santa teresa del tuy
+0.52|Sacramento|~525,000|sacramento
+0.52|Caxias do Sul|~524,000|caxias do sul
+0.52|Hanover|~523,000|hanover
+0.52|Agartala|~523,000|agartala
+0.52|Arak|~521,000|arak
+0.52|Paju|~521,000|paju
+0.52|Pohang|~520,000|pohang
+0.52|Ryazan|~519,000|ryazan
+0.52|Campos dos Goytacazes|~519,000|campos dos goytacazes
+0.52|Lyon|~519,000|lyon
+0.52|Faiyum|~519,000|faiyum
+0.52|Utsunomiya|~518,000|utsunomiya
+0.52|Sheffield|~518,000|sheffield
+0.52|Porto Velho|~518,000|porto velho
+0.52|Makurdi|~517,000|makurdi
+0.52|Karaganda|~516,000|karaganda
+0.52|Rabat|~516,000|rabat
+0.52|Ujjain|~515,000|ujjain
+0.51|Toulouse|~515,000|toulouse
+0.51|Siheung|~514,000|siheung
+0.51|Liverpool|~513,000|liverpool
+0.51|Lalitpur|~513,000|lalitpur
+0.51|Wolaita Sodo|~512,000|wolaita sodo
+0.51|Amarah|~512,000|amarah
+0.51|Carrefour|~511,000|carrefour
+0.51|Kansas City|~508,000|kansas city
+0.51|Kenitra|~508,000|kenitra
+0.51|Jhansi|~507,000|jhansi
+0.51|Matsuyama|~507,000|matsuyama
+0.51|Raleigh|~506,000|raleigh
+0.51|Oujda|~506,000|oujda
+0.51|Ulhasnagar|~506,000|ulhasnagar
+0.51|Santiago de Cuba|~506,000|santiago de cuba
+0.51|Santa Marta|~506,000|santa marta
+0.50|Nagqu|~505,000|nagqu
+0.50|Mesa|~504,000|mesa
+0.50|São José do Rio Preto|~504,000|são josé do rio preto
+0.50|Jammu|~502,000|jammu
+0.50|Ile Ife|~502,000|ile ife
+0.50|Mazatlán|~501,000|mazatlán
+0.50|Boa Vista|~501,000|boa vista
+0.50|Duisburg|~501,000|duisburg
+0.50|Juba|~500,000|juba
+0.50|10th of Ramadan City|~500,000|10th of ramadan city
+0.50|Sukkur|~500,000|sukkur
+0.50|Gomel|~500,000|gomel
+0.50|Atlanta|~499,000|atlanta
+0.50|Matsudo|~498,000|matsudo
+0.50|Cheboksary|~497,000|cheboksary
+0.50|Niterói|~497,000|niterói
+0.50|Ichikawa|~496,000|ichikawa
+0.49|Nyala|~493,000|nyala
+0.49|Villa Nueva|~492,000|villa nueva
+0.49|Bissau|~492,000|bissau
+0.49|Kota Bharu|~491,000|kota bharu
+0.49|Higashiōsaka-shi|~491,000|higashiōsaka-shi
+0.49|Larkana|~491,000|larkana
+0.49|Karamay|~490,000|karamay
+0.49|Ajman|~490,000|ajman
+0.49|Kaliningrad|~489,000|kaliningrad
+0.49|Belgaum|~488,000|belgaum
+0.49|Edinburgh|~488,000|edinburgh
+0.49|Penza|~488,000|penza
+0.49|Gdańsk|~488,000|gdańsk
+0.49|Nishinomiya|~487,000|nishinomiya
+0.49|Windhoek|~486,000|windhoek
+0.49|Omaha|~486,000|omaha
+0.49|Sevastopol|~485,000|sevastopol
+0.48|Vellore|~485,000|vellore
+0.48|Belford Roxo|~483,000|belford roxo
+0.48|Zarqa|~481,000|zarqa
+0.48|Bratislava|~481,000|bratislava
+0.48|Bafoussam|~480,000|bafoussam
+0.48|Sylhet|~480,000|sylhet
+0.48|Colorado Springs|~479,000|colorado springs
+0.48|Ananindeua|~479,000|ananindeua
+0.48|East London|~479,000|east london
+0.48|Chiniot|~478,000|chiniot
+0.48|Ōita-shi|~477,000|ōita-shi
+0.48|Tongi|~476,000|tongi
+0.48|Kirov|~476,000|kirov
+0.47|Kurashiki|~475,000|kurashiki
+0.47|Gaya|~474,000|gaya
+0.47|Sheikhupura|~473,000|sheikhupura
+0.47|Piura|~473,000|piura
+0.47|Vila Velha|~473,000|vila velha
+0.47|Russeifa|~473,000|russeifa
+0.47|Bristol|~472,000|bristol
+0.47|Morogoro|~471,000|morogoro
+0.47|San Juan|~471,000|san juan
+0.47|Seeb|~471,000|seeb
+0.47|Mazar-i-Sharif|~469,000|mazar-i-sharif
+0.47|Kadıköy|~468,000|kadıköy
+0.47|Baqubah|~468,000|baqubah
+0.47|Tel Aviv|~468,000|tel aviv
+0.47|Burayda|~467,000|burayda
+0.47|Long Beach|~467,000|long beach
+0.47|Astrakhan|~466,000|astrakhan
+0.47|Constantine|~465,000|constantine
+0.47|Junagadh|~465,000|junagadh
+0.46|Jinchang|~464,000|jinchang
+0.46|Uijeongbu|~463,000|uijeongbu
+0.46|Esna|~463,000|esna
+0.46|Kanazawa|~462,000|kanazawa
+0.46|Asunción|~462,000|asunción
+0.46|Jalgaon|~460,000|jalgaon
+0.46|Fukuyama|~460,000|fukuyama
+0.46|Virginia Beach|~459,000|virginia beach
+0.46|Lanús|~459,000|lanús
+0.46|Kurnool|~458,000|kurnool
+0.46|Tallinn|~458,000|tallinn
+0.46|Tula|~457,000|tula
+0.46|Amagasaki|~456,000|amagasaki
+0.46|Malacca|~455,000|malacca
+0.45|Manizales|~454,000|manizales
+0.45|Kota Kinabalu|~452,000|kota kinabalu
+0.45|Udaipur|~451,000|udaipur
+0.45|Mogi das Cruzes|~451,000|mogi das cruzes
+0.45|Stavropol|~451,000|stavropol
+0.45|Laval|~451,000|laval
+0.45|Betim|~450,000|betim
+0.45|Sirajganj|~450,000|sirajganj
+0.45|Maheshtala|~448,000|maheshtala
+0.45|Eslamshahr|~448,000|eslamshahr
+0.45|Rajshahi|~448,000|rajshahi
+0.45|Ado Ekiti|~447,000|ado ekiti
+0.45|Batman|~446,000|batman
+0.44|Kahramanmaraş|~444,000|kahramanmaraş
+0.44|Xalapa|~443,000|xalapa
+0.44|Macapá|~443,000|macapá
+0.44|Tonalá|~442,000|tonalá
+0.44|São João de Meriti|~441,000|são joão de meriti
+0.44|Korhogo|~441,000|korhogo
+0.44|Oakland|~441,000|oakland
+0.44|Montes Claros|~438,000|montes claros
+0.44|Phrae|~437,000|phrae
+0.44|Sunchon|~437,000|sunchon
+0.44|Fujisawa|~437,000|fujisawa
+0.44|Sangli|~437,000|sangli
+0.44|Siguiri|~437,000|siguiri
+0.44|Lobito|~436,000|lobito
+0.44|Ulan-Ude|~435,000|ulan-ude
+0.43|Palma de Mallorca|~435,000|palma de mallorca
+0.43|Kursk|~435,000|kursk
+0.43|Machida|~434,000|machida
+0.43|Surgut|~433,000|surgut
+0.43|Dutse|~432,000|dutse
+0.43|Zanjan|~431,000|zanjan
+0.43|Khamis Mushait|~431,000|khamis mushait
+0.43|Awka|~430,000|awka
+0.43|Corrientes|~430,000|corrientes
+0.43|Minneapolis|~430,000|minneapolis
+0.43|Uyo|~430,000|uyo
+0.43|Masan|~430,000|masan
+0.43|Tanta|~430,000|tanta
+0.43|Ismailia|~429,000|ismailia
+0.43|Cusco|~428,000|cusco
+0.43|Sokoto|~428,000|sokoto
+0.43|Kashiwa|~428,000|kashiwa
+0.43|Malatya|~426,000|malatya
+0.43|Motihari|~426,000|motihari
+0.43|Aomori|~426,000|aomori
+0.43|Tepic|~426,000|tepic
+0.43|Akola|~426,000|akola
+0.42|Rajpur Sonarpur|~424,000|rajpur sonarpur
+0.42|Piracicaba|~423,000|piracicaba
+0.42|Tétouan|~423,000|tétouan
+0.42|Sumgait|~423,000|sumgait
+0.42|Skopje|~423,000|skopje
+0.42|Likasi|~423,000|likasi
+0.42|Toyota|~422,000|toyota
+0.42|Elazığ|~422,000|elazığ
+0.42|Hpa-An|~422,000|hpa-an
+0.42|Gumi|~421,000|gumi
+0.42|Rahim Yar Khan|~420,000|rahim yar khan
+0.42|Kabal|~420,000|kabal
+0.42|Manisa|~420,000|manisa
+0.42|Seremban|~420,000|seremban
+0.42|Campina Grande|~419,000|campina grande
+0.42|Santos|~419,000|santos
+0.42|Petrolina|~418,000|petrolina
+0.42|Taraz|~418,000|taraz
+0.42|Mauá|~418,000|mauá
+0.42|Takamatsu|~418,000|takamatsu
+0.42|Arusha|~416,000|arusha
+0.41|Jhang|~414,000|jhang
+0.41|Talkha|~414,000|talkha
+0.41|Tulsa|~413,000|tulsa
+0.41|Toyama|~413,000|toyama
+0.41|Tver|~413,000|tver
+0.41|Sanandaj|~413,000|sanandaj
+0.41|Tirunelveli|~411,000|tirunelveli
+0.41|Pasto|~411,000|pasto
+0.41|Ballari|~410,000|ballari
+0.41|Samannud|~410,000|samannud
+0.41|Maringá|~410,000|maringá
+0.41|Kom Ombo|~409,000|kom ombo
+0.41|Patiala|~406,000|patiala
+0.41|Đà Lạt|~406,000|đà lạt
+0.41|Carapicuíba|~405,000|carapicuíba
+0.40|Bakersfield|~403,000|bakersfield
+0.40|South Dum Dum|~403,000|south dum dum
+0.40|Qazvin|~403,000|qazvin
+0.40|Brno|~403,000|brno
+0.40|Caruaru|~402,000|caruaru
+0.40|Jundiaí|~402,000|jundiaí
+0.40|Aswan|~402,000|aswan
+0.40|Lekki|~401,000|lekki
+0.40|Bogura|~401,000|bogura
+0.40|Wah Cantonment|~401,000|wah cantonment
+0.40|Bhagalpur|~400,000|bhagalpur
+0.40|Gifu|~400,000|gifu
+0.40|Montería|~400,000|montería
+0.40|Douma|~400,000|douma
+0.40|Toyonaka|~399,000|toyonaka
+0.40|Dera Ghazi Khan|~399,000|dera ghazi khan
+0.40|Anápolis|~399,000|anápolis
+0.40|Kisumu|~398,000|kisumu
+0.40|Wichita|~398,000|wichita
+0.40|Miyazaki|~397,000|miyazaki
+0.40|Kollam|~397,000|kollam
+0.40|Hirakata|~397,000|hirakata
+0.40|Vitória da Conquista|~397,000|vitória da conquista
+0.40|Sandakan|~396,000|sandakan
+0.40|Chimbote|~395,000|chimbote
+0.40|Deir ez-Zor|~395,000|deir ez-zor
+0.39|Arlington|~394,000|arlington
+0.39|Diadema|~393,000|diadema
+0.39|Bauru|~393,000|bauru
+0.39|Yola|~393,000|yola
+0.39|Muzaffarnagar|~393,000|muzaffarnagar
+0.39|Nha Trang|~392,000|nha trang
+0.39|Sejong|~392,000|sejong
+0.39|Al Diwaniyah|~392,000|al diwaniyah
+0.39|Thiès|~391,000|thiès
+0.39|San-Pédro|~391,000|san-pédro
+0.39|Gujrat|~391,000|gujrat
+0.39|Yokosuka|~390,000|yokosuka
+0.39|Tieli|~390,000|tieli
+0.39|Hafar Al-Batin|~390,000|hafar al-batin
+0.39|Tirana|~389,000|tirana
+0.39|Aktobe|~388,000|aktobe
+0.39|Szczecin|~388,000|szczecin
+0.39|Oyo|~387,000|oyo
+0.39|Aurora|~386,000|aurora
+0.39|Bhatpara|~386,000|bhatpara
+0.39|Okazaki|~385,000|okazaki
+0.38|Tampa|~385,000|tampa
+0.38|Suita|~385,000|suita
+0.38|Arua|~385,000|arua
+0.38|Yidu|~385,000|yidu
+0.38|Kakinada|~384,000|kakinada
+0.38|Savar|~384,000|savar
+0.38|New Orleans|~384,000|new orleans
+0.38|Cardiff|~384,000|cardiff
+0.38|Christchurch|~383,000|christchurch
+0.38|Gusau|~383,000|gusau
+0.38|Hancheng|~383,000|hancheng
+0.38|Belas|~382,000|belas
+0.38|Canberra|~381,000|canberra
+0.38|Neiva|~380,000|neiva
+0.38|Jubail|~379,000|jubail
+0.38|Huancayo|~378,000|huancayo
+0.38|Ichinomiya|~378,000|ichinomiya
+0.38|Antakya|~378,000|antakya
+0.38|Iquitos|~378,000|iquitos
+0.38|Kut|~378,000|kut
+0.38|Panihati|~377,000|panihati
+0.38|Lianzhou|~377,000|lianzhou
+0.38|Pétion-Ville|~377,000|pétion-ville
+0.38|6th of October City|~376,000|6th of october city
+0.38|Cariacica|~376,000|cariacica
+0.38|İzmit|~376,000|i̇zmit
+0.38|Ponta Grossa|~376,000|ponta grossa
+0.38|Dhule|~376,000|dhule
+0.38|Osh|~375,000|osh
+0.38|Itaquaquecetuba|~375,000|itaquaquecetuba
+0.37|Cumaná|~375,000|cumaná
+0.37|Rohtak|~374,000|rohtak
+0.37|Bhawana|~374,000|bhawana
+0.37|Khorramabad|~373,000|khorramabad
+0.37|Takasaki|~373,000|takasaki
+0.37|Cleveland|~373,000|cleveland
+0.37|Bryansk|~372,000|bryansk
+0.37|Malakwal|~372,000|malakwal
+0.37|Toyohashi|~372,000|toyohashi
+0.37|Az Zubayr|~370,000|az zubayr
+0.37|Vinnytsia|~370,000|vinnytsia
+0.37|Bharatpur|~369,000|bharatpur
+0.37|Leicester|~369,000|leicester
+0.37|Nagano|~367,000|nagano
+0.37|Nampo|~367,000|nampo
+0.37|Alicante|~366,000|alicante
+0.37|Avellaneda|~366,000|avellaneda
+0.37|Bilaspur|~366,000|bilaspur
+0.37|Franca|~365,000|franca
+0.37|Iseyin|~365,000|iseyin
+0.37|Sivas|~365,000|sivas
+0.36|Hrodna|~365,000|hrodna
+0.36|Rio Branco|~365,000|rio branco
+0.36|Mardan|~364,000|mardan
+0.36|Wonsan|~363,000|wonsan
+0.36|Coventry|~363,000|coventry
+0.36|Geita|~362,000|geita
+0.36|Cuenca|~362,000|cuenca
+0.36|Blumenau|~361,000|blumenau
+0.36|Santarém|~361,000|santarém
+0.36|Florence|~361,000|florence
+0.36|Sucre|~361,000|sucre
+0.36|Bhilwara|~359,000|bhilwara
+0.36|Sinuiju|~359,000|sinuiju
+0.36|Umuahia|~359,000|umuahia
+0.36|Bochum|~359,000|bochum
+0.36|Ondo|~358,000|ondo
+0.36|Vitebsk|~358,000|vitebsk
+0.36|Nice|~358,000|nice
+0.36|Luena|~357,000|luena
+0.36|Wuppertal|~357,000|wuppertal
+0.36|Vũng Tàu|~357,000|vũng tàu
+0.36|Uberaba|~357,000|uberaba
+0.36|Kunduz|~357,000|kunduz
+0.36|Gonaïves|~356,000|gonaïves
+0.36|Ulanhot|~356,000|ulanhot
+0.36|Caucaia|~356,000|caucaia
+0.35|Al Qadarif|~355,000|al qadarif
+0.35|Kawagoe|~355,000|kawagoe
+0.35|Pokhara|~354,000|pokhara
+0.35|Wakayama|~353,000|wakayama
+0.35|Mahilyow|~353,000|mahilyow
+0.35|Gimpo|~353,000|gimpo
+0.35|Nara|~352,000|nara
+0.35|Yenegoa|~352,000|yenegoa
+0.35|Nam Định|~352,000|nam định
+0.35|Cabimas|~352,000|cabimas
+0.35|Honolulu|~351,000|honolulu
+0.35|Ibb|~351,000|ibb
+0.35|Ahilyanagar|~351,000|ahilyanagar
+0.35|Gorgan|~351,000|gorgan
+0.35|Sarıyer|~350,000|sarıyer
+0.35|Burao|~350,000|burao
+0.35|Semey|~350,000|semey
+0.35|Holguin|~350,000|holguin
+0.35|Ciudad del Este|~350,000|ciudad del este
+0.35|Olinda|~350,000|olinda
+0.35|Praia Grande|~350,000|praia grande
+0.35|São José dos Pinhais|~350,000|são josé dos pinhais
+0.35|Quelimane|~350,000|quelimane
+0.35|Bamenda|~349,000|bamenda
+0.35|Antofagasta|~349,000|antofagasta
+0.35|Cascavel|~348,000|cascavel
+0.35|Canoas|~348,000|canoas
+0.35|Takatsuki|~347,000|takatsuki
+0.35|Brest|~347,000|brest
+0.35|Anaheim|~347,000|anaheim
+0.35|Tarsus|~347,000|tarsus
+0.35|Tanchon|~346,000|tanchon
+0.35|Pelotas|~345,000|pelotas
+0.35|Belfast|~345,000|belfast
+0.34|Kadapa|~345,000|kadapa
+0.34|Maseru|~344,000|maseru
+0.34|Vitória|~343,000|vitória
+0.34|Ōtsu-shi|~343,000|ōtsu-shi
+0.34|Gómez Palacio|~342,000|gómez palacio
+0.34|Paulista|~342,000|paulista
+0.34|Rajahmundry|~342,000|rajahmundry
+0.34|Koshigaya|~342,000|koshigaya
+0.34|Vladimir|~342,000|vladimir
+0.34|Jinju|~342,000|jinju
+0.34|Alwar|~341,000|alwar
+0.34|Owo|~341,000|owo
+0.34|Yamoussoukro|~340,000|yamoussoukro
+0.34|Villahermosa|~340,000|villahermosa
+0.34|Buôn Ma Thuột|~340,000|buôn ma thuột
+0.34|Shorouk city|~340,000|shorouk city
+0.34|Malmö|~339,000|malmö
+0.34|Markham|~339,000|markham
+0.34|Al Jubayl|~338,000|al jubayl
+0.34|Chita|~337,000|chita
+0.34|Randburg|~337,000|randburg
+0.34|Merkezefendi|~337,000|merkezefendi
+0.34|Iwaki|~336,000|iwaki
+0.34|Simferopol|~335,000|simferopol
+0.33|Orlando|~335,000|orlando
+0.33|Lublin|~335,000|lublin
+0.33|Barueri|~334,000|barueri
+0.33|Muzaffarpur|~333,000|muzaffarpur
+0.33|Pavlodar|~333,000|pavlodar
+0.33|Oskemen|~333,000|oskemen
+0.33|Viña del Mar|~333,000|viña del mar
+0.33|Los Teques|~333,000|los teques
+0.33|Salalah|~332,000|salalah
+0.33|Bielefeld|~331,000|bielefeld
+0.33|Asahikawa|~331,000|asahikawa
+0.33|Wonju|~331,000|wonju
+0.33|Lafia|~331,000|lafia
+0.33|Duhok|~331,000|duhok
+0.33|San Salvador|~331,000|san salvador
+0.33|Kamarhati|~330,000|kamarhati
+0.33|São Vicente|~330,000|são vicente
+0.33|Hanam|~330,000|hanam
+0.33|Ribeirão das Neves|~330,000|ribeirão das neves
+0.33|Damanhur|~330,000|damanhur
+0.33|Ciudad Obregón|~329,000|ciudad obregón
+0.33|Ganja|~329,000|ganja
+0.33|Barishal|~328,000|barishal
+0.33|Aral|~328,000|aral
+0.33|Nizhny Tagil|~328,000|nizhny tagil
+0.33|Vijayapura|~327,000|vijayapura
+0.33|Kōriyama|~327,000|kōriyama
+0.33|Roodepoort|~326,000|roodepoort
+0.33|Pucallpa|~326,000|pucallpa
+0.33|Espoo|~326,000|espoo
+0.33|Kōchi-shi|~326,000|kōchi-shi
+0.33|Kuching|~325,000|kuching
+0.32|Kaluga|~325,000|kaluga
+0.32|Bydgoszcz|~325,000|bydgoszcz
+0.32|Adama|~324,000|adama
+0.32|Gondar|~324,000|gondar
+0.32|Mekele|~324,000|mekele
+0.32|Bonn|~324,000|bonn
+0.32|Atyrau|~323,000|atyrau
+0.32|Vaughan|~323,000|vaughan
+0.32|Lexington|~323,000|lexington
+0.32|Minna|~322,000|minna
+0.32|Camagüey|~322,000|camagüey
+0.32|Belgorod|~322,000|belgorod
+0.32|Camaçari|~322,000|camaçari
+0.32|Stockton|~321,000|stockton
+0.32|Wau|~321,000|wau
+0.32|Suzano|~320,000|suzano
+0.32|Okene|~320,000|okene
+0.32|Basyoun|~320,000|basyoun
+0.32|Asan|~320,000|asan
+0.32|Nukus|~320,000|nukus
+0.32|Kaechon|~320,000|kaechon
+0.32|Mannheim|~320,000|mannheim
+0.32|Muhanga|~319,000|muhanga
+0.32|Várzea Grande|~319,000|várzea grande
+0.32|Hafizabad|~319,000|hafizabad
+0.32|Katsina|~318,000|katsina
+0.32|Taubaté|~318,000|taubaté
+0.32|Corpus Christi|~318,000|corpus christi
+0.32|Ortahisar|~318,000|ortahisar
+0.32|Port Moresby|~317,000|port moresby
+0.32|Kira Town|~317,000|kira town
+0.32|Naha|~316,000|naha
+0.32|Thrissur|~316,000|thrissur
+0.32|Bor|~315,000|bor
+0.32|Cà Mau|~315,000|cà mau
+0.31|Riverside|~315,000|riverside
+0.31|Kasur|~315,000|kasur
+0.31|Bardhaman|~314,000|bardhaman
+0.31|Volzhsky|~313,000|volzhsky
+0.31|Jiayuguan City|~313,000|jiayuguan city
+0.31|San Salvador de Jujuy|~312,000|san salvador de jujuy
+0.31|Jhelum|~312,000|jhelum
+0.31|Gqeberha|~312,000|gqeberha
+0.31|Warri|~312,000|warri
+0.31|Newark|~312,000|newark
+0.31|Saint Paul|~312,000|saint paul
+0.31|Santiago del Estero|~311,000|santiago del estero
+0.31|Guarujá|~311,000|guarujá
+0.31|Nizamabad|~311,000|nizamabad
+0.31|Ha'il|~311,000|ha'il
+0.31|Purnia|~311,000|purnia
+0.31|Limeira|~311,000|limeira
+0.31|Smolensk|~310,000|smolensk
+0.31|Yokkaichi|~310,000|yokkaichi
+0.31|Montpellier|~310,000|montpellier
+0.31|Santa Ana|~310,000|santa ana
+0.31|Sari|~310,000|sari
+0.31|Thessaloniki|~310,000|thessaloniki
+0.31|Saransk|~309,000|saransk
+0.31|Cincinnati|~309,000|cincinnati
+0.31|Karlsruhe|~309,000|karlsruhe
+0.31|Utrecht|~309,000|utrecht
+0.31|Tabora|~309,000|tabora
+0.31|Greensboro|~309,000|greensboro
+0.31|Sariwon|~308,000|sariwon
+0.31|Irvine|~308,000|irvine
+0.31|Hisar|~307,000|hisar
+0.31|Graz|~307,000|graz
+0.31|Kasugai|~306,000|kasugai
+0.31|Münster|~306,000|münster
+0.31|Puerto La Cruz|~306,000|puerto la cruz
+0.31|Parauapebas|~306,000|parauapebas
+0.31|Durham|~306,000|durham
+0.31|Kaunas|~305,000|kaunas
+0.30|Kashan|~304,000|kashan
+0.30|Akita|~303,000|akita
+0.30|Pittsburgh|~303,000|pittsburgh
+0.30|Kurume|~303,000|kurume
+0.30|Zagazig|~303,000|zagazig
+0.30|Palmas|~303,000|palmas
+0.30|Augsburg|~302,000|augsburg
+0.30|St. Louis|~302,000|st. louis
+0.30|Armenia|~301,000|armenia
+0.30|Popayán|~301,000|popayán
+0.30|Kurgan|~301,000|kurgan
+0.30|Resistencia|~301,000|resistencia
+0.30|Newcastle upon Tyne|~300,000|newcastle upon tyne
+0.30|Hawaasa|~300,000|hawaasa`},
 {q:"A big island",u:"area",f:v=>100*(v/2.166)**0.5,d:`
 *2.166|Greenland|2.17M km²|greenland
-*0.786|New Guinea|786,000 km²|new guinea,papua
+*0.786|New Guinea|786,000 km²|new guinea,papua,papua new guinea
 *0.748|Borneo|748,000 km²|borneo
 *0.587|Madagascar|587,000 km²|madagascar
 0.507|Baffin Island|507,000 km²|baffin,baffin island
 0.473|Sumatra|473,000 km²|sumatra
 0.228|Honshu|228,000 km²|honshu,japan
-0.217|Victoria Island|217,000 km²|victoria island
+0.217|Victoria Island|217,000 km²|victoria island,ellesmere island
 *0.209|Great Britain|209,000 km²|great britain,britain,uk,england,scotland,wales
 0.196|Ellesmere Island|196,000 km²|ellesmere
 0.180|Sulawesi|180,000 km²|sulawesi,celebes
@@ -1811,28 +3139,21 @@ x|Not a city|That's a country!|uk,england`},
 0.128|Java|128,000 km²|java
 0.114|North Island (NZ)|114,000 km²|north island
 0.110|Newfoundland|110,000 km²|newfoundland
-0.105|Cuba|105,000 km²|cuba
+0.105|Cuba|105,000 km²|cuba,luzon
 *0.103|Iceland|103,000 km²|iceland
-0.084|Ireland|84,000 km²|ireland
+0.084|Ireland|84,000 km²|ireland,hokkaido,sakhalin
 0.076|Hispaniola|76,000 km²|hispaniola,haiti,dominican republic
-0.068|Tasmania|68,000 km²|tasmania
+0.068|Tasmania|68,000 km²|tasmania,taiwan
 0.065|Sri Lanka|65,000 km²|sri lanka,ceylon
 0.026|Sicily|26,000 km²|sicily
 0.011|Jamaica|11,000 km²|jamaica
-*0.0104|Hawaii (Big Island)|10,400 km²|hawaii,big island
+*0.0104|Hawaii (Big Island)|10,400 km²|hawaii,big island,cyprus,puerto rico,sardinia,corsica,crete
 0.001656|Isle of Skye|1,656 km²|skye,isle of skye
-0.00057|Isle of Man|572 km²|isle of man
+0.00057|Isle of Man|572 km²|isle of man,isle of wight,singapore,malta,bali
 *0.000059|Manhattan|59 km²|manhattan
 0.00000009|Alcatraz|0.09 km²|alcatraz
 x|Continent|That's a continent! Name an island.|australia,antarctica,africa,eurasia,europe,asia,america
 x|Fictional|Real islands only!|atlantis,skull island,jurassic park,isla nublar,neverland,themyscira
-0.786|New Guinea|786,000 km²|papua new guinea
-0.217|Victoria Island|217,000 km²|ellesmere island
-0.110|Cuba|110,000 km²|luzon
-0.084|Ireland|84,000 km²|hokkaido,sakhalin
-0.068|Tasmania|68,000 km²|taiwan
-0.011|Hawaii (Big Island)|10,400 km²|cyprus,puerto rico,sardinia,corsica,crete
-0.0016|Isle of Man|572 km²|isle of wight,singapore,malta,bali
 0.0000001|Tiny island|a few m²|desert island,my island,rock
 x|Fictional|Real islands only!|treasure island,avalon,lost island`},
 {q:"A tall tree",u:"height",f:v=>100*(v/116)**1.5,d:`
@@ -1845,23 +3166,20 @@ x|Fictional|Real islands only!|treasure island,avalon,lost island`},
 60|Quindío wax palm|~60 m|wax palm,quindio wax palm
 45|Pine|~45 m|pine,pine tree
 *45|Tāne Mahuta (kauri)|45 m|tane mahuta,kauri
-40|Oak|~40 m|oak,oak tree,beech
+40|Oak|~40 m|oak,oak tree,beech,chestnut,elm,sycamore
 35|Willow|~25 m|willow,maple,birch,ash
-*25|Baobab|~25 m|baobab
+*25|Baobab|~25 m|baobab,banyan,cedar,cypress,yew,larch
 *20|Palm tree|~20 m|palm,palm tree,coconut tree,coconut palm
 *10|Apple tree|~10 m|apple tree,fruit tree,cherry tree,orange tree,lemon tree
 3|Christmas tree|~2–3 m|christmas tree
-*0.3|Bonsai|~30 cm|bonsai
+*0.3|Bonsai|~30 cm|bonsai,bush,shrub
 x|Not a tree|Bamboo is a grass! Trees only.|bamboo
 x|Fictional|Real trees only!|world tree,yggdrasil,whomping willow,great deku tree,hometree,treebeard
 100|Coast redwood|~100 m|sequoia sempervirens,california redwood
 94.9|Giant sequoia|~95 m|sequoiadendron
 100.8|Menara|100.8 m|shorea
 80|Giant kauri / big pines|~50–80 m|sugar pine,ponderosa pine
-40|Oak|~40 m|chestnut,elm,sycamore
-45|Baobab|~25 m (but fat)|banyan,cedar,cypress,yew,larch
 50|Kapok|~70 m|kapok,ceiba,teak,mahogany
-0.5|Bonsai|~50 cm|bush,shrub
 x|Not a tree|That's a grass, not a tree!|banana tree,banana plant
 x|Fictional|Real trees only!|ent,groot,the giving tree,tree of life,home tree`},
 {q:"A big explosion",u:"energy",d:`
@@ -1912,21 +3230,16 @@ x|Fictional|Real explosions only!|the snap,big bang theory`},
 650000|Malin 1|~650,000 ly|malin 1
 240000|M87|~240,000 ly|m87,virgo a
 *220000|Andromeda|220,000 ly|andromeda,m31
-*100000|Milky Way|~100,000 ly|milky way,our galaxy,galaxy,our home galaxy
-76000|Whirlpool Galaxy|~76,000 ly|whirlpool,m51
+*100000|Milky Way|~100,000 ly|milky way,our galaxy,galaxy,our home galaxy,the milky way
+76000|Whirlpool Galaxy|~76,000 ly|whirlpool,m51,whirlpool galaxy
 60000|Triangulum|~60,000 ly|triangulum,m33
-49000|Sombrero Galaxy|~49,000 ly|sombrero,m104
-*32000|Large Magellanic Cloud|~32,000 ly|lmc,large magellanic cloud,magellanic cloud
+49000|Sombrero Galaxy|~49,000 ly|sombrero,m104,sombrero galaxy
+*32000|Large Magellanic Cloud|~32,000 ly|lmc,large magellanic cloud,magellanic cloud,magellanic clouds
 18900|Small Magellanic Cloud|~19,000 ly|smc,small magellanic cloud
 *10000|Sagittarius Dwarf|~10,000 ly|sagittarius dwarf
-3000|Dwarf galaxy|~3,000 ly|dwarf galaxy
+3000|Dwarf galaxy|~3,000 ly|dwarf galaxy,canis major dwarf
 *220|Segue 2|~220 ly|segue 2
 x|Not a galaxy|That's not a galaxy! Try again.|universe,solar system,nebula,orion nebula,star,sun,black hole,laniakea,supercluster
-100000|Milky Way|~100,000 ly|the milky way
-32000|Large Magellanic Cloud|~32,000 ly|magellanic clouds
-76000|Whirlpool Galaxy|~76,000 ly|whirlpool galaxy
-50000|Sombrero Galaxy|~50,000 ly|sombrero galaxy
-2000|Dwarf galaxy|~2,000 ly|canis major dwarf
 170000|Pinwheel Galaxy|~170,000 ly|pinwheel,pinwheel galaxy,m101
 522000|NGC 6872|~522,000 ly|ngc 6872,condor galaxy
 x|Not a galaxy|That's a cluster of galaxies!|virgo cluster,local group,coma cluster
@@ -1982,31 +3295,178 @@ x|Fictional|Real galaxies only!|a galaxy far far away,pegasus galaxy`},
 *40|BeReal|~40 million|be real`},
 {q:"A big dog breed",u:"weight",f:v=>100*(v/155)**0.7,d:`
 *155|Zorba (record English Mastiff)|155.6 kg|zorba
-*100|English Mastiff|~100 kg|mastiff,english mastiff,tibetan mastiff,bullmastiff
+*100|English Mastiff|~100 kg|mastiff,english mastiff,tibetan mastiff
 80|Saint Bernard|~80 kg|saint bernard,st bernard,beethoven
-*70|Great Dane|~70 kg|great dane,scooby doo,scooby
-65|Newfoundland|~65 kg|newfoundland
+*70|Great Dane|~70 kg|great dane,scooby doo,scooby,zeus
+65|Newfoundland|~65 kg|newfoundland,newfie
 60|Leonberger|~60 kg|leonberger
 55|Irish Wolfhound|~55 kg|irish wolfhound,wolfhound
-50|Rottweiler|~50 kg|rottweiler,bernese,bernese mountain dog,akita,cane corso
+50|Rottweiler|~50 kg|rottweiler,bernese,bernese mountain dog,akita,great pyrenees
 *35|German Shepherd|~35 kg|german shepherd,alsatian,doberman
 32|Labrador|~32 kg|labrador,lab,golden retriever,retriever,poodle
-25|Husky|~25 kg|husky,malamute,dalmatian,boxer,pitbull,pit bull
-17|Border Collie|~17 kg|border collie,collie,bulldog,staffy,staffordshire
+25|Husky|~25 kg|husky,malamute,dalmatian,pitbull,pit bull
+17|Border Collie|~17 kg|border collie,collie,staffy,staffordshire,staffie,standard poodle
 12|Corgi|~12 kg|corgi,cocker spaniel,spaniel,whippet
 *10|Beagle|~10 kg|beagle,shiba,shiba inu
-8|Pug|~8 kg|pug,dachshund,sausage dog,french bulldog,frenchie,jack russell
-*2|Chihuahua|~2 kg|chihuahua,yorkie,yorkshire terrier,pomeranian,maltese,toy poodle
+8|Pug|~8 kg|pug,dachshund,sausage dog,frenchie,jack russell
+*2|Chihuahua|~2 kg|chihuahua,yorkie,pomeranian,toy poodle,teacup dog
 x|Not a dog breed|Domestic dog breeds only!|wolf,fox,hyena,coyote,dingo,clifford,cerberus,dog
-90|Great Dane|~70–90 kg|zeus
-80|Newfoundland|~70 kg|newfie
-65|Kangal|~60 kg|kangal,anatolian shepherd,caucasian shepherd,boerboel
-50|Rottweiler|~50 kg|great pyrenees,alaskan malamute
-35|German Shepherd|~35 kg|siberian husky
-25|Border Collie|~20 kg|staffie,greyhound,standard poodle
-3|Chihuahua|~2 kg|shih tzu,teacup dog
+65|Kangal|~60 kg|kangal,caucasian shepherd,boerboel
 x|Not a breed|That's a wild animal!|dire wolf,jackal
-x|Fictional|Real breeds only!|fluffy,snoopy,pluto,goofy`},
+x|Fictional|Real breeds only!|fluffy,snoopy,pluto,goofy
+61.0|Newfoundland dog|~61 kg|newfoundland dog
+60.0|Neapolitan Mastiff|~60 kg|neapolitan mastiff
+55.0|Broholmer|~55 kg|broholmer
+52.5|Presa Canario|~52 kg|presa canario
+52.5|Anatolian Shepherd|~52 kg|anatolian shepherd
+51.2|Black Russian Terrier|~51 kg|black russian terrier
+50.0|Komondor|~50 kg|komondor
+50.0|Bullmastiff|~50 kg|bullmastiff
+49.5|Kangal Shepherd Dog|~50 kg|kangal shepherd dog
+49.2|Kuvasz|~49 kg|kuvasz
+47.5|Caucasian Shepherd Dog|~48 kg|caucasian shepherd dog
+47.5|Rafeiro do Alentejo|~48 kg|rafeiro do alentejo
+47.5|Dogue de Bordeaux|~48 kg|dogue de bordeaux
+47.0|Bloodhound|~47 kg|bloodhound
+46.2|Estrela Mountain Dog|~46 kg|estrela mountain dog
+45.4|Borzoi|~45 kg|borzoi
+45.0|Cane Corso|~45 kg|cane corso
+45.0|Central Asian Shepherd Dog|~45 kg|central asian shepherd dog
+43.0|Abruzzo-Maremma Sheepdog|~43 kg|abruzzo-maremma sheepdog
+42.0|Dogo Argentino|~42 kg|dogo argentino
+41.0|Giant Schnauzer|~41 kg|giant schnauzer
+41.0|Scottish Deerhound|~41 kg|scottish deerhound
+40.0|Fila Brasileiro|~40 kg|fila brasileiro
+40.0|Majorca Shepherd Dog|~40 kg|majorca shepherd dog
+39.0|Cimarrón Uruguayo|~39 kg|cimarrón uruguayo
+38.0|Dobermann|~38 kg|dobermann
+37.5|Yugoslavian Shepherd Dog|~38 kg|yugoslavian shepherd dog
+37.0|Slovak Cuvac|~37 kg|slovak cuvac
+36.0|Alaskan Malamute|~36 kg|alaskan malamute
+34.2|Perro de Presa Mallorquin|~34 kg|perro de presa mallorquin
+34.2|Rhodesian Ridgeback|~34 kg|rhodesian ridgeback
+34.2|Bouvier des Flandres|~34 kg|bouvier des flandres
+33.5|Karst Shepherd|~34 kg|karst shepherd
+32.5|Hanover Hound|~32 kg|hanover hound
+32.5|Portuguese Cattle Dog|~32 kg|portuguese cattle dog
+32.5|Ukrainian Vivcharka|~32 kg|ukrainian vivcharka
+32.5|Bracco Italiano|~32 kg|bracco italiano
+32.5|Weimaraner|~32 kg|weimaraner
+32.5|White Swiss Shepherd|~32 kg|white swiss shepherd
+32.0|Bergamasco Shepherd|~32 kg|bergamasco shepherd
+32.0|Basset hound|~32 kg|basset hound
+32.0|American foxhound|~32 kg|american foxhound
+31.8|Spinone Italiano|~32 kg|spinone italiano
+30.8|Chesapeake Bay Retriever|~31 kg|chesapeake bay retriever
+30.5|Old Danish Pointer|~30 kg|old danish pointer
+30.2|Drentse Patrijshond|~30 kg|drentse patrijshond
+30.0|Ariege Pointer|~30 kg|ariege pointer
+30.0|Large Münsterländer|~30 kg|large münsterländer
+30.0|German Longhaired Pointer|~30 kg|german longhaired pointer
+30.0|Flat-Coated Retriever|~30 kg|flat-coated retriever
+29.5|Clumber Spaniel|~30 kg|clumber spaniel
+29.2|Greyhound|~29 kg|greyhound
+29.0|Artois Hound|~29 kg|artois hound
+28.2|Bouvier des Ardennes|~28 kg|bouvier des ardennes
+28.0|Cesky Fousek|~28 kg|cesky fousek
+27.5|Boxer|~28 kg|boxer
+27.5|Azores Cattle Dog|~28 kg|azores cattle dog
+27.5|Continental bulldog|~28 kg|continental bulldog
+27.5|Gordon Setter|~28 kg|gordon setter
+25.0|Afghan Hound|~25 kg|afghan hound
+25.0|Transylvanian hound|~25 kg|transylvanian hound
+25.0|Mudhol Hound|~25 kg|mudhol hound
+25.0|Belgian Shepherd|~25 kg|belgian shepherd
+24.0|Bulldog|~24 kg|bulldog
+24.0|Eurasier|~24 kg|eurasier
+23.2|Smooth Collie|~23 kg|smooth collie
+23.0|Czechoslovakian Wolfdog|~23 kg|czechoslovakian wolfdog
+23.0|Bavarian Mountain Hound|~23 kg|bavarian mountain hound
+23.0|Italian Rough-haired Segugio|~23 kg|italian rough-haired segugio
+23.0|Sussex Spaniel|~23 kg|sussex spaniel
+23.0|Segugio Italiano a Pelo Raso|~23 kg|segugio italiano a pelo raso
+22.5|Chinese Chongqing Dog|~22 kg|chinese chongqing dog
+22.5|Stabijhoun|~22 kg|stabijhoun
+22.5|Karelian Bear Dog|~22 kg|karelian bear dog
+22.0|Portuguese Sheepdog|~22 kg|portuguese sheepdog
+21.8|Siberian Husky|~22 kg|siberian husky
+21.5|Canaan Dog|~22 kg|canaan dog
+21.5|German Spaniel|~22 kg|german spaniel
+21.5|Field Spaniel|~22 kg|field spaniel
+21.2|Portuguese Pointer|~21 kg|portuguese pointer
+20.5|Portuguese water dog|~20 kg|portuguese water dog
+20.2|Tarsus Çatalburun|~20 kg|tarsus çatalburun
+20.0|Barak hound|~20 kg|barak hound
+20.0|Azawakh|~20 kg|azawakh
+20.0|Nova Scotia Duck Tolling Retriever|~20 kg|nova scotia duck tolling retriever
+19.3|Soft-coated Wheaten Terrier|~19 kg|soft-coated wheaten terrier
+19.0|Large Vendeen Griffon Basset|~19 kg|large vendeen griffon basset
+18.8|Korean Jindo Dog|~19 kg|korean jindo dog
+18.5|Greek Harehound|~18 kg|greek harehound
+18.0|Spanish Water Dog|~18 kg|spanish water dog
+17.5|Slovenský kopov|~18 kg|slovenský kopov
+17.5|Basset Artésien Normand|~18 kg|basset artésien normand
+17.5|Chippiparai|~18 kg|chippiparai
+17.0|German Pinscher|~17 kg|german pinscher
+17.0|Peruvian Hairless Dog|~17 kg|peruvian hairless dog
+17.0|Standard Schnauzer|~17 kg|standard schnauzer
+16.5|Kerry Blue Terrier|~16 kg|kerry blue terrier
+16.0|Glen of Imaal Terrier|~16 kg|glen of imaal terrier
+16.0|Portuguese Podengo|~16 kg|portuguese podengo
+15.9|American Water Spaniel|~16 kg|american water spaniel
+15.0|Norwegian Buhund|~15 kg|norwegian buhund
+15.0|Formosan Mountain Dog|~15 kg|formosan mountain dog
+14.0|Staffordshire Bull Terrier|~14 kg|staffordshire bull terrier
+13.8|English Cocker Spaniel|~14 kg|english cocker spaniel
+13.5|Lagotto Romagnolo|~14 kg|lagotto romagnolo
+12.8|Puli|~13 kg|puli
+12.5|Kromfohrländer|~12 kg|kromfohrländer
+11.8|Irish Terrier|~12 kg|irish terrier
+11.5|Pumi|~12 kg|pumi
+11.3|Boston Terrier|~11 kg|boston terrier
+11.0|French Bulldog|~11 kg|french bulldog
+10.8|Mudi|~11 kg|mudi
+10.6|Dikkulak|~11 kg|dikkulak
+10.5|Cirneco dell'Etna|~10 kg|cirneco dell'etna
+10.5|Pembroke Welsh Corgi|~10 kg|pembroke welsh corgi
+10.2|Basenji|~10 kg|basenji
+10.0|Brazilian Terrier|~10 kg|brazilian terrier
+9.5|Dandie Dinmont Terrier|~10 kg|dandie dinmont terrier
+9.5|Scottish Terrier|~10 kg|scottish terrier
+9.2|Welsh Terrier|~9 kg|welsh terrier
+9.0|Bedlington Terrier|~9 kg|bedlington terrier
+9.0|Dutch Smoushond|~9 kg|dutch smoushond
+8.6|Sealyham Terrier|~9 kg|sealyham terrier
+8.2|Wire Fox Terrier|~8 kg|wire fox terrier
+8.0|Cesky Terrier|~8 kg|cesky terrier
+7.5|Smooth Fox Terrier|~8 kg|smooth fox terrier
+7.2|Lakeland Terrier|~7 kg|lakeland terrier
+6.8|Cairn Terrier|~7 kg|cairn terrier
+6.7|Cavalier King Charles Spaniel|~7 kg|cavalier king charles spaniel
+6.5|Australian Terrier|~6 kg|australian terrier
+6.5|Norwegian Lundehund|~6 kg|norwegian lundehund
+6.2|Shih Tzu|~6 kg|shih tzu
+6.1|Border Terrier|~6 kg|border terrier
+6.0|Löwchen|~6 kg|löwchen
+6.0|Miniature Schnauzer|~6 kg|miniature schnauzer
+6.0|Frenchton|~6 kg|frenchton
+5.5|Jack Russell Terrier|~6 kg|jack russell terrier
+5.5|Schipperke|~6 kg|schipperke
+5.5|Tibetan Spaniel|~5 kg|tibetan spaniel
+5.2|Pekingese|~5 kg|pekingese
+5.0|Italian Greyhound|~5 kg|italian greyhound
+5.0|Affenpinscher|~5 kg|affenpinscher
+5.0|Miniature Pinscher|~5 kg|miniature pinscher
+5.0|Bichon Frisé|~5 kg|bichon frisé
+5.0|King Charles Spaniel|~5 kg|king charles spaniel
+4.8|Griffon Bruxellois|~5 kg|griffon bruxellois
+4.6|Coton de Tulear|~5 kg|coton de tulear
+3.7|Papillon|~4 kg|papillon
+3.5|Maltese|~4 kg|maltese
+3.2|Bolognese|~3 kg|bolognese
+3.2|Yorkshire Terrier|~3 kg|yorkshire terrier
+3.1|English Toy Terrier|~3 kg|english toy terrier
+2.6|Russkiy Toy|~3 kg|russkiy toy`},
 {q:"A long war or conflict",u:"length",f:v=>100*(v/781)**0.35,d:`
 *781|Reconquista|~781 years|reconquista
 *335|Dutch–Scilly war|335 years on paper|three hundred and thirty five years war,scilly war
@@ -2033,39 +3493,34 @@ x|Fictional|Real breeds only!|fluffy,snoopy,pluto,goofy`},
 *28|Stay|#10 all-time|stay
 15|Another big hit|outside the top 10|believer,heat waves,lovely,yellow,africa,dance monkey,bohemian rhapsody,cruel summer,espresso,riptide,say you wont let go,rockstar,closer,birds of a feather,die with a smile`},
 {q:"A long bridge",u:"length",f:v=>100*(v/164.8)**0.5,d:`
-*164.8|Danyang–Kunshan Grand Bridge|164.8 km|danyang kunshan,danyang,danyang kunshan grand bridge
+*164.8|Danyang–Kunshan Grand Bridge|164.8 km|danyang kunshan,danyang,danyang kunshan grand bridge,longest bridge
 157.3|Changhua–Kaohsiung Viaduct|157.3 km|changhua kaohsiung
 113.7|Tianjin Grand Bridge|113.7 km|tianjin,tianjin grand bridge
 *55|Hong Kong–Zhuhai–Macau Bridge|55 km|hong kong zhuhai macau,hzmb,hong kong bridge
-*38.4|Lake Pontchartrain Causeway|38.4 km|lake pontchartrain,pontchartrain,pontchartrain causeway
+*38.4|Lake Pontchartrain Causeway|38.4 km|lake pontchartrain,pontchartrain,pontchartrain causeway,causeway
 26.7|Jiaozhou Bay Bridge|26.7 km|jiaozhou,jiaozhou bay
 *7.8|Øresund Bridge|7.8 km|oresund,oresund bridge,the bridge
 10.9|Seven Mile Bridge|10.9 km|seven mile bridge
 *2.7|Golden Gate Bridge|2.7 km|golden gate,golden gate bridge
-2.46|Millau Viaduct|2.46 km|millau,millau viaduct
+2.46|Millau Viaduct|2.46 km|millau,millau viaduct,forth bridge,humber bridge
 1.8|Brooklyn Bridge|1.8 km|brooklyn bridge
 1.15|Sydney Harbour Bridge|1.15 km|sydney harbour bridge,harbour bridge
-*0.27|Tower Bridge|270 m|tower bridge,london bridge
+*0.27|Tower Bridge|270 m|tower bridge,london bridge,ponte vecchio,rialto bridge,charles bridge
 0.05|Rialto Bridge|48 m|rialto
-*0.01|Footbridge|~10 m|footbridge,bridge,small bridge,plank
+*0.01|Footbridge|~10 m|footbridge,bridge,small bridge,plank,rope bridge,drawbridge
 x|Not a bridge|That's a tunnel! Bridges only.|channel tunnel,chunnel,tunnel
 x|Fictional|Real bridges only!|bifrost,rainbow bridge,bridge of khazad dum
-164.8|Danyang–Kunshan Grand Bridge|164.8 km|longest bridge
-38.4|Lake Pontchartrain Causeway|38.4 km|causeway
 36|Hangzhou Bay Bridge|36 km|hangzhou bay bridge
 17|Vasco da Gama Bridge|17 km|vasco da gama
 12.9|Confederation Bridge|12.9 km|confederation bridge
 3.9|Akashi Kaikyō Bridge|3.9 km|akashi kaikyo,akashi bridge
-2.4|Millau Viaduct|2.5 km|forth bridge,humber bridge
-0.244|Tower Bridge|244 m|ponte vecchio,rialto bridge,charles bridge
-0.005|Footbridge|a few m|rope bridge,drawbridge
 x|Not a bridge|That's a tunnel!|gotthard
 x|Fictional|Real bridges only!|bridge to terabithia`},
 {q:"A heavy element",u:"atomic number",f:v=>100*(v/118)**1.5,d:`
 *1|Hydrogen|1|hydrogen
 2|Helium|2|helium
 3|Lithium|3|lithium
-*6|Carbon|6|carbon,diamond,graphite
+*6|Carbon|6|carbon,diamond,graphite,beryllium,boron
 7|Nitrogen|7|nitrogen
 8|Oxygen|8|oxygen
 10|Neon|10|neon
@@ -2075,25 +3530,25 @@ x|Fictional|Real bridges only!|bridge to terabithia`},
 17|Chlorine|17|chlorine
 20|Calcium|20|calcium
 22|Titanium|22|titanium
-*26|Iron|26|iron,steel
+*26|Iron|26|iron,steel,fe,cobalt
 28|Nickel|28|nickel
 29|Copper|29|copper
 30|Zinc|30|zinc
-47|Silver|47|silver
+47|Silver|47|silver,ag
 50|Tin|50|tin
 53|Iodine|53|iodine
 74|Tungsten|74|tungsten,wolfram
 76|Osmium|76 (densest)|osmium
 78|Platinum|78|platinum
-*79|Gold|79|gold
-80|Mercury|80|mercury,quicksilver
-*82|Lead|82|lead
+*79|Gold|79|gold,au
+80|Mercury|80|mercury,quicksilver,hg
+*82|Lead|82|lead,pb
 86|Radon|86|radon
 88|Radium|88|radium
-*92|Uranium|92|uranium
-94|Plutonium|94|plutonium
+*92|Uranium|92|uranium,u
+94|Plutonium|94|plutonium,pu
 99|Einsteinium|99|einsteinium
-101|Mendelevium|101|mendelevium
+101|Mendelevium|101|mendelevium,nobelium,lawrencium
 106|Seaborgium|106|seaborgium
 111|Roentgenium|111|roentgenium
 113|Nihonium|113|nihonium
@@ -2104,22 +3559,13 @@ x|Fictional|Real bridges only!|bridge to terabithia`},
 *118|Oganesson|118|oganesson,element 118,ununoctium
 x|Fictional|Real elements only!|vibranium,adamantium,kryptonite,unobtanium,mithril,element 115 from call of duty,element zero
 x|Not an element|That's not an element! Try again.|water,salt,bronze,brass,neutronium,uranium 235
-92|Uranium|92|u
-94|Plutonium|94|pu
-82|Lead|82|pb
-79|Gold|79|au
-80|Mercury|80|hg
 77|Iridium|77|iridium
 95|Americium|95|americium
 98|Californium|98|californium
 100|Fermium|100|fermium
-101|Mendelevium|101|nobelium,lawrencium
 104|Rutherfordium|104|rutherfordium,dubnium,bohrium,hassium
 109|Meitnerium|109|meitnerium,darmstadtium
 112|Copernicium|112|copernicium
-47|Silver|47|ag
-26|Iron|26|fe,cobalt
-6|Carbon|6|beryllium,boron
 x|Not an element|That's a compound or alloy!|granite,titanium dioxide
 x|Fictional|Real elements only!|unobtainium,element 115 conspiracy,element x`},
 {q:"An old website or app",u:"years since launch",f:v=>100*(v/32)**1,d:`
@@ -2198,7 +3644,7 @@ x|Not a water wave|That's not an ocean wave!|wave hello`},
 *45|Llanfairpwllgwyngyll (Welsh village)|58 letters|llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch,llanfairpwll,llanfairpwllgwyngyll
 *55|Taumata… (New Zealand hill)|85 letters|taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu,taumata,taumatawhakatangihanga
 65|Lopado…pterygon (Aristophanes dish)|171 letters|lopadotemachoselachogaleokranioleipsanodrimhypotrimmatosilphioparaomelitokatakechymenokichlepikossyphophattoperisteralektryonoptekephalliokigklopeleiolagoiosiraiobaphetraganopterygon,lopadotemacho
-*100|Titin (full chemical name)|189,819 letters|titin,methionylthreonylthreonylglutaminylarginyl,methionylthreonylthreonyl,connectin
+*100|Titin (full chemical name)|189,819 letters|titin,methionylthreonylthreonylglutaminylarginyl,methionylthreonylthreonyl,connectin,methionyl
 x|Made up|Real words only!|aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,asdfghjkl,qwertyuiop,longword
 7|Cheese|6 letters|cheese,banana,orange,purple
 10|Computer|8 letters|dinosaur,computer
@@ -2207,32 +3653,26 @@ x|Made up|Real words only!|aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,asdfghjkl,qw
 23|Honorificabilitudinitatibus|27 letters|honorificabilitudinitatibus
 30|Hippopotomonstrosesquippedaliophobia|36 letters|hippopotomonstrosesquippedaliophobia,fear of long words
 25|Pseudopseudohypoparathyroidism|30 letters|pseudopseudohypoparathyroidism
-100|Titin (full chemical name)|189,819 letters|methionyl
 x|Not a word|Real words only!|keyboard smash,aaaaaa`},
 {q:"A big ship",u:"length",f:v=>100*(v/488)**1.2,d:`
 *488|Prelude FLNG|488 m|prelude,prelude flng
 *458|Seawise Giant|458 m|seawise giant,knock nevis,jahre viking,supertanker,oil tanker,tanker
 *400|Ever Given (container ship)|400 m|ever given,container ship,cargo ship,ever ace,msc
-*365|Icon of the Seas|365 m|icon of the seas,cruise ship,symphony of the seas,wonder of the seas
-345|Queen Mary 2|345 m|queen mary 2,queen mary
-*337|USS Gerald R. Ford|337 m|gerald ford,uss gerald r ford,aircraft carrier,carrier,nimitz,uss nimitz,enterprise carrier
+*365|Icon of the Seas|365 m|icon of the seas,cruise ship,symphony of the seas,wonder of the seas,oasis of the seas
+345|Queen Mary 2|345 m|queen mary 2,queen mary,qm2,ocean liner
+*337|USS Gerald R. Ford|337 m|gerald ford,uss gerald r ford,aircraft carrier,carrier,nimitz,uss nimitz,enterprise carrier,uss gerald ford
 *269|Titanic|269 m|titanic,olympic,britannic,rms titanic
-263|Yamato|263 m|yamato,battleship
+263|Yamato|263 m|yamato,battleship,uss missouri,iowa class
 251|Bismarck|251 m|bismarck
 175|Typhoon-class submarine|175 m|typhoon,typhoon class
 100|Submarine|~100 m|submarine,sub,u boat
 85|Cutty Sark|85 m|cutty sark
-*30|Mayflower|~30 m|mayflower,pirate ship,galleon,viking ship,longship
+*30|Mayflower|~30 m|mayflower,pirate ship,galleon,viking ship,longship,santa maria
 *5|Rowing boat|~5 m|rowboat,rowing boat,canoe,kayak,dinghy,boat,raft
 x|Fictional|Real ships only!|black pearl,millennium falcon,going merry,thousand sunny,flying dutchman,star destroyer,uss enterprise
 400|Ever Given|400 m|msc irina
-365|Icon of the Seas|365 m|oasis of the seas
-337|USS Gerald R. Ford|337 m|uss gerald ford
-345|Queen Mary 2|345 m|qm2,ocean liner
-263|Yamato|263 m|uss missouri,iowa class
 180|Azzam (superyacht)|180 m|azzam,yacht,superyacht
 150|Ferry|~150 m|ferry,cross channel ferry
-30|Mayflower|~30 m|santa maria
 x|Fictional|Real ships only!|enterprise,ark,noahs ark`},
 {q:"A long post or message limit",u:"characters",f:v=>100*Math.log(v/30)/Math.log(63206/30),d:`
 *63206|Facebook post|63,206|facebook
@@ -2264,24 +3704,19 @@ x|Fictional|Real ships only!|enterprise,ark,noahs ark`},
 0.9|Kalahari|0.9M km²|kalahari
 0.67|Patagonian Desert|670,000 km²|patagonia,patagonian
 0.5|Syrian Desert|500,000 km²|syrian desert
-0.49|Great Basin|490,000 km²|great basin
+0.49|Great Basin|490,000 km²|great basin,chihuahuan desert
 0.36|Chihuahuan Desert|360,000 km²|chihuahuan
-0.35|Great Victoria Desert|350,000 km²|great victoria,australian desert,outback
+0.35|Great Victoria Desert|350,000 km²|great victoria,australian desert,outback,the outback,great sandy desert,gibson
 0.28|Great Sandy Desert|280,000 km²|great sandy
 *0.27|Taklamakan|270,000 km²|taklamakan,taklimakan
-0.26|Sonoran Desert|260,000 km²|sonoran
-0.2|Thar Desert|200,000 km²|thar
+0.26|Sonoran Desert|260,000 km²|sonoran,sonoran desert,mojave desert
+0.2|Thar Desert|200,000 km²|thar,thar desert,great indian desert
 *0.105|Atacama|105,000 km²|atacama
-0.081|Namib|81,000 km²|namib
+0.081|Namib|81,000 km²|namib,namib desert
 *0.047|Mojave|47,000 km²|mojave,death valley,las vegas
 0.0007|White Sands|700 km²|white sands
 *0.0000001|Sandpit|~10 m²|sandbox,sandpit,beach,sand pit
 x|Fictional|Real deserts only!|tatooine,arrakis,dune,jakku
-0.5|Great Basin|0.5M km²|chihuahuan desert
-0.32|Sonoran Desert|0.31M km²|sonoran desert,mojave desert
-0.34|Great Victoria Desert|0.35M km²|the outback,great sandy desert,gibson
-0.2|Thar Desert|0.2M km²|thar desert,great indian desert
-0.081|Namib|0.08M km²|namib desert
 x|Fictional|Real deserts only!|desert of the real`},
 {q:"Someone from long ago",u:"years since born",f:v=>100*Math.log(v/30)/Math.log(4700/30),d:`
 *4700|Imhotep|born ~4,700 years ago|imhotep
@@ -2300,51 +3735,44 @@ x|Fictional|Real deserts only!|desert of the real`},
 *13|Titanoboa (extinct)|~13 m|titanoboa
 12|Vasuki indicus (extinct)|~11–15 m (estimate)|vasuki,vasuki indicus
 *7.7|Reticulated python|~7.7 m|reticulated python,python
-5.8|Burmese python|~5.8 m|burmese python
+5.8|Burmese python|~5.8 m|burmese python,indian python
 5.6|African rock python|~5.6 m|rock python,african rock python
 *5.5|King cobra|~5.5 m|king cobra
 5.2|Green anaconda|~5.2 m|anaconda,green anaconda
-4.5|Black mamba|~4.5 m|black mamba,mamba
+4.5|Black mamba|~4.5 m|black mamba,mamba,green mamba
 3|Boa constrictor|~3 m|boa,boa constrictor
-2.4|Rattlesnake|~2.4 m|rattlesnake,diamondback,cobra
+2.4|Rattlesnake|~2.4 m|rattlesnake,diamondback,cobra,rattler,cottonmouth,copperhead
 2|Taipan|~2 m|taipan,inland taipan
 *1.5|Grass snake|~1.5 m|grass snake,garter snake,corn snake,snake
 1|Adder|~1 m|adder,viper
-*0.1|Barbados threadsnake|~10 cm|threadsnake,barbados threadsnake,worm snake
+*0.1|Barbados threadsnake|~10 cm|threadsnake,barbados threadsnake,worm snake,smallest snake
 x|Not a snake|That's not a snake! Try again.|eel,worm,lizard,slow worm,legless lizard,glass lizard
 x|Fictional|Real snakes only!|basilisk,jormungandr,nagini,kaa,world serpent,quetzalcoatl
 7.67|Medusa (reticulated python)|~7.6 m (record)|medusa
-5|Burmese python|~5 m|indian python
-4.5|Black mamba|~4.5 m|green mamba
-2|Rattlesnake|~2 m|rattler,cottonmouth,copperhead
 1.5|Corn snake|~1.5 m|milk snake,king snake
-0.1|Barbados threadsnake|~10 cm|smallest snake
 x|Not a snake|That's a lizard!|komodo dragon
 x|Not a snake|That's a fish!|moray eel,electric eel`},
 {q:"A big plane",u:"wingspan",f:v=>100*(v/117)**1.2,d:`
-*117|Stratolaunch Roc|117 m|stratolaunch,roc
+*117|Stratolaunch Roc|117 m|stratolaunch,roc,stratolaunch roc
 *97.5|Hughes H-4 Spruce Goose|97.5 m|spruce goose,hughes h 4,h 4 hercules
 *88.4|Antonov An-225 Mriya|88.4 m|an 225,antonov 225,mriya,antonov
 *79.8|Airbus A380|79.8 m|a380,airbus a380,superjumbo
 73.3|Antonov An-124|73.3 m|an 124,ruslan
 71.8|Boeing 777X|71.8 m|777,777x,boeing 777
 68.5|Boeing 747|68.5 m|747,jumbo jet,boeing 747
-67.9|C-5 Galaxy|67.9 m|c 5,c5 galaxy,c 5 galaxy
+67.9|C-5 Galaxy|67.9 m|c 5,c5 galaxy,c 5 galaxy,c5
 56.4|B-52|56.4 m|b 52,b52
 *35.8|Boeing 737|35.8 m|737,boeing 737,a320,airbus a320,airliner,plane,airplane,passenger jet
 25.6|Concorde|25.6 m|concorde
 *13.6|F-22 Raptor|13.6 m|f 22,raptor,fighter jet,f 16,f 35,spitfire,jet fighter
-*12.3|Wright Flyer|12.3 m|wright flyer,wright brothers
+*12.3|Wright Flyer|12.3 m|wright flyer,wright brothers,glider
 11|Cessna 172|11 m|cessna,cessna 172,small plane
 *0.2|Paper plane|~20 cm|paper plane,paper airplane
 x|Not a plane|Fixed-wing aircraft only!|airship,blimp,hindenburg,zeppelin,helicopter,rocket,space shuttle,hot air balloon
-117|Stratolaunch Roc|117 m|stratolaunch roc
-68|C-5 Galaxy|67.9 m|c5
 60|Boeing 787|60 m|787,dreamliner,a350,airbus a350,a340,a330
 40|Lockheed C-130|40 m|c 130,hercules,c 17
 14|Fighter jet|~14 m|sr 71
 52.4|B-2 Spirit|52.4 m|b 2,stealth bomber
-12|Wright Flyer|12.3 m|glider
 x|Fictional|Real planes only!|air force one movie,helicarrier,quinjet`},
 {q:"A very subscribed YouTube channel",u:"followers",f:v=>100*(v/506)**0.8,d:`
 *506|MrBeast|~500 million|mrbeast,mr beast
@@ -2379,8 +3807,8 @@ x|Fictional|Real planes only!|air force one movie,helicarrier,quinjet`},
 *10|Ocarina|~10 holes|recorder,tin whistle,harmonica
 *3|Trumpet|3 valves|tuba,cornet`},
 {q:"A populous country",u:"population",f:v=>100*(v/1440)**0.5,d:`
-*1440|India|~1.44 billion|india
-*1410|China|~1.41 billion|china
+*1440|India|~1.44 billion|india,bharat
+*1410|China|~1.41 billion|china,prc
 *340|United States|~340 million|united states,usa,us,u s,u s a,america
 280|Indonesia|~280 million|indonesia
 245|Pakistan|~245 million|pakistan
@@ -2405,19 +3833,15 @@ x|Fictional|Real planes only!|air force one movie,helicarrier,quinjet`},
 52|South Korea|~52 million|south korea,korea
 48|Spain|~48 million|spain
 46|Argentina|~46 million|argentina
-41|Canada|~41 million|canada
+41|Canada|~41 million|canada,poland,ukraine
 *27|Australia|~27 million|australia
 10|Sweden|~10 million|sweden,portugal,greece
 5.3|New Zealand|~5.3 million|new zealand,nz,ireland,norway
 *0.38|Iceland|~380,000|iceland
-*0.0008|Vatican City|~800|vatican,vatican city
+*0.0008|Vatican City|~800|vatican,vatican city,monaco,tuvalu,nauru
 x|Not a country|That's not a country! Try again.|earth,world,asia,africa,europe,eu,european union,london,tokyo,ussr,soviet union
-1440|India|~1.44 billion|bharat
-1410|China|~1.41 billion|prc
 57|England|~57 million|england,south africa,colombia
-40|Canada|~41 million|poland,ukraine
 5|Ireland|~5 million|denmark,finland,scotland,singapore
-0.0008|Vatican City|~800|monaco,tuvalu,nauru
 x|Not a country|That's a continent!|north america,south america`},
 {q:"A widely spoken language",u:"total speakers",f:v=>100*(v/1500)**0.5,d:`
 *1500|English|~1.5 billion|english
@@ -2440,11 +3864,11 @@ x|Not a country|That's a continent!|north america,south america`},
 *2300|Hellas Planitia (Mars)|2,300 km|hellas,hellas planitia,hellas basin
 1550|Caloris Basin (Mercury)|1,550 km|caloris,caloris basin
 1145|Mare Imbrium (Moon)|1,145 km|imbrium,mare imbrium
-505|Rheasilvia (Vesta)|505 km|rheasilvia
+505|Rheasilvia (Vesta)|505 km|rheasilvia,vesta crater
 *300|Vredefort (Earth)|~300 km|vredefort
-180|Chicxulub|~180 km|chicxulub,dinosaur crater
+180|Chicxulub|~180 km|chicxulub,dinosaur crater,yucatan crater
 139|Herschel (Mimas)|139 km|herschel,death star crater
-100|Popigai|~100 km|popigai
+100|Popigai|~100 km|popigai,manicouagan,sudbury
 93|Copernicus (Moon)|93 km|copernicus
 *85|Tycho (Moon)|85 km|tycho
 24|Nördlinger Ries|24 km|ries,nordlinger ries
@@ -2454,9 +3878,6 @@ x|Not a crater|That's a canyon! Craters only.|grand canyon,valles marineris
 x|Not a crater|That's a volcano! Craters only.|olympus mons,volcano
 2500|South Pole–Aitken basin|~2,500 km|moon crater
 1100|Mare Imbrium|~1,100 km|sea of tranquility,mare tranquillitatis
-500|Rheasilvia (Vesta)|505 km|vesta crater
-180|Chicxulub|~180 km|yucatan crater
-100|Popigai|100 km|manicouagan,sudbury
 86|Tycho|86 km|copernicus crater,moon
 1.2|Meteor Crater|1.2 km|barringer crater
 0.07|Darvaza gas crater|~70 m|darvaza,door to hell,gates of hell
@@ -2480,22 +3901,18 @@ x|Not a crater|That's a volcanic caldera!|yellowstone,crater lake,toba,ngorongor
 350|American lion (extinct)|~350 kg|american lion,cave lion
 *306|Siberian tiger|~300 kg|tiger,siberian tiger,amur tiger
 220|Bengal tiger|~220 kg|bengal tiger
-*190|Lion|~190 kg|lion,lioness
+*190|Lion|~190 kg|lion,lioness,african lion
 100|Jaguar|~100 kg|jaguar,black panther,panther
-70|Cougar|~70 kg|cougar,puma,mountain lion
+70|Cougar|~70 kg|cougar,puma,mountain lion,clouded leopard
 *60|Leopard|~60 kg|leopard
 50|Cheetah|~50 kg|cheetah
 45|Snow leopard|~45 kg|snow leopard
 *25|Lynx|~25 kg|lynx,eurasian lynx
 16|Caracal|~16 kg|caracal,serval,bobcat,ocelot
-8|Maine Coon|~8 kg|maine coon,savannah cat
-*4.5|House cat|~4.5 kg|cat,house cat,tabby,siamese,persian,kitten
+8|Maine Coon|~8 kg|maine coon,savannah cat,ragdoll,norwegian forest cat
+*4.5|House cat|~4.5 kg|cat,house cat,tabby,siamese,persian,kitten,sphynx
 x|Fictional|Real cats only!|garfield,simba,mufasa,scar,tigger,tony the tiger,cheshire cat,aslan,shere khan,hobbes,puss in boots
 400|Smilodon populator|~400 kg (extinct)|saber tooth,sabertooth tiger
-225|Lion|~190–250 kg|african lion
-70|Cougar|~70 kg|clouded leopard
-8|Maine Coon|~8 kg|ragdoll,norwegian forest cat
-4|House cat|~4 kg|sphynx
 2|Rusty-spotted cat|~1.5 kg|rusty spotted cat,black footed cat
 x|Fictional|Real cats only!|thundercats,catdog,nyan cat`},
 {q:"A long sporting event",u:"how long it lasts",f:v=>100*Math.log(v/0.05)/Math.log(2160/0.05),d:`
@@ -2513,23 +3930,21 @@ x|Fictional|Real cats only!|thundercats,catdog,nyan cat`},
 {q:"A tall waterfall",u:"height",f:v=>100*(v/3505)**0.5,d:`
 *3505|Denmark Strait cataract (underwater)|~3,500 m|denmark strait,underwater waterfall,denmark strait cataract
 *979|Angel Falls|979 m|angel falls,kerepakupai meru,salto angel
-948|Tugela Falls|948 m|tugela
+948|Tugela Falls|948 m|tugela,tugela falls
 860|Vinnufossen|860 m|vinnufossen
 *739|Yosemite Falls|739 m|yosemite falls,yosemite
 *108|Victoria Falls|108 m|victoria falls,mosi oa tunya
-82|Iguazu Falls|82 m|iguazu,iguacu
+82|Iguazu Falls|82 m|iguazu,iguacu,iguazu falls
 60|Seljalandsfoss|60 m|seljalandsfoss,skogafoss
 *51|Niagara Falls|51 m|niagara,niagara falls,horseshoe falls
 32|Gullfoss|32 m|gullfoss
 *2|Garden waterfall|~1–2 m|waterfall,fountain,stream,garden waterfall,tap
 x|Not a waterfall|That's a dam! Waterfalls only.|hoover dam,three gorges,dam
 x|Fictional|Real waterfalls only!|reichenbach,paradise falls,wakanda falls
-948|Tugela Falls|948 m|tugela falls
 896|Tres Hermanas|~900 m|tres hermanas
 900|Olo'upena Falls|900 m|oloupena,olo upena
 580|Sutherland Falls|580 m|sutherland falls
 226|Kaieteur Falls|226 m|kaieteur
-82|Iguazu Falls|82 m|iguazu falls
 x|Fictional|Real waterfalls only!|reichenbach fictional`},
 {q:"A language with a big alphabet",u:"letters",f:v=>100*Math.log(v/8)/Math.log(74/8),d:`
 *74|Khmer|74|cambodian
@@ -2561,31 +3976,25 @@ x|Fictional|Real waterfalls only!|reichenbach fictional`},
 {q:"A big stadium",u:"capacity",f:v=>100*(v/150000)**1.3,d:`
 *150000|Circus Maximus (ancient Rome)|~150,000|circus maximus
 *132000|Narendra Modi Stadium|132,000|narendra modi,motera,narendra modi stadium
-114000|Rungrado May Day Stadium|114,000|rungrado,may day stadium
-107601|Michigan Stadium|107,601|michigan stadium,big house
-106572|Beaver Stadium|106,572|beaver stadium,penn state
+114000|Rungrado May Day Stadium|114,000|rungrado,may day stadium,may 1st stadium
+107601|Michigan Stadium|107,601|michigan stadium,big house,the big house
+106572|Beaver Stadium|106,572|beaver stadium,penn state,kyle field,neyland
 102780|Ohio Stadium|102,780|ohio stadium,the shoe
 *100024|Melbourne Cricket Ground|100,024|mcg,melbourne cricket ground
-99354|Camp Nou|~99,000|camp nou,nou camp,barcelona
-94736|FNB Stadium|94,736|fnb,soccer city
+99354|Camp Nou|~99,000|camp nou,nou camp,barcelona,spotify camp nou,barcelona stadium
+94736|FNB Stadium|94,736|fnb,soccer city,fnb stadium
 *90000|Wembley|90,000|wembley,wembley stadium
 83264|Estadio Azteca|83,264|azteca,estadio azteca
 82500|MetLife Stadium|82,500|metlife
 81365|Signal Iduna Park|81,365|signal iduna,westfalenstadion,dortmund
 78838|Maracanã|78,838|maracana
-74140|Old Trafford|74,140|old trafford,manchester united
+74140|Old Trafford|74,140|old trafford,manchester united,santiago bernabeu,bernabeu,san siro
 60704|Emirates Stadium|60,704|emirates,arsenal
 *50000|Colosseum|~50,000|colosseum,coliseum
 *10000|Local stadium|~10,000|stadium,arena
 *500|School gym|~500|gym,school gym,sports hall
 x|Not a stadium|That's a racetrack! Stadiums only.|indianapolis motor speedway,indy,speedway,racetrack
-114000|Rungrado May Day Stadium|~114,000|may 1st stadium
-107600|Michigan Stadium|107,600|the big house
-106572|Beaver Stadium|106,572|kyle field,neyland
-99354|Camp Nou|99,354|spotify camp nou,barcelona stadium
-94736|FNB Stadium|94,736|fnb stadium
 80000|Stade de France|80,000|stade de france,croke park
-74000|Old Trafford|74,000|santiago bernabeu,bernabeu,san siro
 61000|Anfield|~61,000|anfield,tottenham stadium,etihad
 50000|Colosseum (ancient)|~50,000|the colosseum,roman colosseum
 80000|AT&T Stadium|~80,000 (100k+ events)|att stadium,cowboys stadium,metlife stadium,sofi,sofi stadium
@@ -2632,33 +4041,26 @@ x|Not a telescope|That's a microscope!|microscope,electron microscope`},
 {q:"A fast land animal",u:"top speed",f:v=>100*(v/112)**1.5,d:`
 *112|Cheetah|~112 km/h|cheetah
 *88|Pronghorn|~88 km/h|pronghorn,pronghorn antelope,antelope
-88|Springbok|~88 km/h|springbok,gazelle,thomson gazelle
+88|Springbok|~88 km/h|springbok,gazelle,thomson gazelle,thomsons gazelle,blackbuck
 *88|Quarter horse|~88 km/h|quarter horse,racehorse
-80|Lion|~80 km/h|lion,wildebeest
-72|Greyhound|~72 km/h|greyhound,whippet
+80|Lion|~80 km/h|lion,wildebeest,lioness
+72|Greyhound|~72 km/h|greyhound,whippet,saluki
 *70|Ostrich|~70 km/h|ostrich,horse,zebra
 70|Kangaroo|~70 km/h|kangaroo
 64|Jackrabbit|~64 km/h|jackrabbit,hare,rabbit
-56|Grizzly bear|~56 km/h|grizzly,grizzly bear,bear,rhino,giraffe
+56|Grizzly bear|~56 km/h|grizzly,grizzly bear,bear,rhino,giraffe,brown bear,hyena,wolf
 48|House cat|~48 km/h|cat,house cat,dog
-*45|Usain Bolt|~45 km/h|usain bolt,human,me,person,sprinter
-*40|Elephant|~40 km/h|elephant,hippo
+*45|Usain Bolt|~45 km/h|usain bolt,human,me,person,sprinter,bolt,road runner
+*40|Elephant|~40 km/h|elephant,hippo,african elephant,crocodile
 25|T. rex|~20–25 km/h (estimate)|t rex,trex,tyrannosaurus
 17|Pig|~17 km/h|pig,chicken,squirrel
-*0.3|Tortoise|~0.3 km/h|tortoise,turtle,sloth,snail
+*0.3|Tortoise|~0.3 km/h|tortoise,turtle,sloth,snail,slug
 x|Not on land|That flies! Land animals only.|falcon,peregrine,peregrine falcon,eagle,bird,swift,hawk
 x|Not on land|That swims! Land animals only.|sailfish,marlin,dolphin,shark,orca,swordfish
-90|Springbok|~90 km/h|thomsons gazelle,blackbuck
-80|Lion|~80 km/h|lioness
-75|Greyhound|~72 km/h|saluki
 70|Horse|~70 km/h|thoroughbred
 65|Jaguar|~65–80 km/h|jaguar,leopard,tiger,cougar
 60|Hare|~70 km/h|coyote,fox,red fox
-50|Grizzly bear|~56 km/h|brown bear,hyena,wolf
-44|Usain Bolt|~44.7 km/h|bolt,road runner
-40|Elephant|~40 km/h|african elephant,crocodile
 20|Komodo dragon|~20 km/h|komodo dragon,iguana,lizard
-0.3|Tortoise|~0.3 km/h|slug
 x|Not on land|Land animals only!|golden eagle
 x|Fictional|Real animals only!|sonic,road runner cartoon,the flash,shadowfax`},
 {q:"A film that won lots of Oscars",u:"Oscars won",f:v=>100*(v/11)**0.8,d:`
@@ -2693,8 +4095,8 @@ x|Fictional|Real animals only!|sonic,road runner cartoon,the flash,shadowfax`},
 58000|Lake Michigan|58,000 km²|michigan,lake michigan
 32600|Lake Tanganyika|32,600 km²|tanganyika
 *31500|Lake Baikal|31,500 km²|baikal,lake baikal
-31153|Great Bear Lake|31,153 km²|great bear lake
-29600|Lake Malawi|29,600 km²|malawi,lake malawi,lake nyasa
+31153|Great Bear Lake|31,153 km²|great bear lake,great bear
+29600|Lake Malawi|29,600 km²|malawi,lake malawi,lake nyasa,nyasa
 28568|Great Slave Lake|28,568 km²|great slave
 25700|Lake Erie|25,700 km²|erie,lake erie
 19000|Lake Ontario|19,000 km²|ontario,lake ontario
@@ -2703,20 +4105,16 @@ x|Fictional|Real animals only!|sonic,road runner cartoon,the flash,shadowfax`},
 *8372|Lake Titicaca|8,372 km²|titicaca
 8502|Lake Volta (reservoir)|8,502 km²|volta,lake volta
 605|Dead Sea|605 km²|dead sea
-*581|Lake Geneva|581 km²|geneva,lake geneva,lac leman
+*581|Lake Geneva|581 km²|geneva,lake geneva,lac leman,lake constance,constance,garda,lake garda
 496|Lake Tahoe|496 km²|tahoe,lake tahoe
 146|Lake Como|146 km²|como,lake como
-*56|Loch Ness|56 km²|loch ness,loch,lake
+*56|Loch Ness|56 km²|loch ness,loch,lake,lough neagh
 *14.7|Windermere|14.7 km²|windermere,lake district
 *0.001|Pond|~1,000 m²|pond,duck pond,puddle
 x|Not a lake|That's an ocean! Lakes only.|pacific,atlantic,indian ocean,arctic ocean,ocean,mediterranean
-31153|Great Bear Lake|31,153 km²|great bear
-29600|Lake Malawi|29,600 km²|nyasa
 24400|Lake Winnipeg|24,400 km²|winnipeg
 8264|Lake Nicaragua|8,264 km²|nicaragua
 4400|Great Salt Lake|~4,400 km²|great salt lake
-580|Lake Geneva|580 km²|lake constance,constance,garda,lake garda
-56|Loch Ness|56 km²|lough neagh
 x|Not a lake|That's an ocean!|sea
 x|Fictional|Real lakes only!|lake hylia,lake town,black lake`},
 {q:"An expensive painting",u:"sale price",f:v=>100*(v/450)**0.8,d:`
@@ -2772,19 +4170,17 @@ x|Priceless|Never sold! Name a painting that's been bought.|the kiss,birth of ve
 434|Hygiea|434 km|hygiea
 *226|Psyche|226 km|psyche,16 psyche,gold asteroid,metal asteroid
 60|Ida|60 km|ida
-16.8|Eros|16.8 km|eros
+16.8|Eros|16.8 km|eros,433 eros,gaspra
 *10|Chicxulub impactor|~10 km|chicxulub,dinosaur asteroid,dinosaur killer
 1|Typical asteroid|~1 km|asteroid,space rock
 0.9|Ryugu|0.9 km|ryugu
-*0.49|Bennu|490 m|bennu
+*0.49|Bennu|490 m|bennu,itokawa
 0.37|Apophis|370 m|apophis
 0.06|Tunguska object|~60 m|tunguska
 *0.02|Chelyabinsk meteor|~20 m|chelyabinsk
 *0.001|Meteorite|~1 m|meteorite,meteor,shooting star
 x|Not an asteroid|That's not an asteroid! Try again.|moon,pluto,comet,halley,halleys comet,mars,earth,jupiter,oumuamua
 326|Interamnia|~330 km|interamnia,euphrosyne,davida
-17|Eros|~17 km|433 eros,gaspra
-0.5|Bennu|~0.5 km|itokawa
 0.16|Dimorphos|~160 m|dimorphos,didymos,dart
 x|Not an asteroid|That's a moon!|phobos,deimos,the moon
 x|Not an asteroid|That's a dwarf planet or comet!|eris,haumea,makemake
@@ -2858,36 +4254,27 @@ x|Fictional|Real rockets only!|tintin rocket,destination moon,rocket raccoon`},
 *1|Single 1|1|1,one`},
 {q:"A long-lived animal",u:"lifespan",f:v=>100*(v/11000)**0.3,d:`
 *11000|Glass sponge|~11,000 years|glass sponge,sponge,monorhaphis
-9000|Immortal jellyfish|biologically immortal (in theory)|immortal jellyfish,turritopsis,hydra
+9000|Immortal jellyfish|biologically immortal (in theory)|immortal jellyfish,turritopsis,hydra,jellyfish
 *4265|Black coral|~4,265 years|black coral,coral
-*507|Ocean quahog (Ming)|507 years|ocean quahog,quahog,ming the clam,clam
-*392|Greenland shark|~400 years|greenland shark
+*507|Ocean quahog (Ming)|507 years|ocean quahog,quahog,ming the clam,clam,ming
+*392|Greenland shark|~400 years|greenland shark,shark
 300|Tubeworm|~250+ years|tubeworm,tube worm,escarpia
 226|Koi (Hanako)|226 years|koi,hanako,carp
 211|Bowhead whale|211 years|bowhead,bowhead whale,whale
 *190|Tortoise (Jonathan)|190+ years|tortoise,giant tortoise,jonathan,turtle
-140|Lobster|~100+ years|lobster
+140|Lobster|~100+ years|lobster,sturgeon,lake sturgeon
 *122|Human|122 years (record)|human,person,me,jeanne calment
 110|Tuatara|~100+ years|tuatara
-80|Macaw|~80 years|parrot,macaw,cockatoo
-70|Elephant|~70 years|elephant
-30|Horse|~30 years|horse,donkey
-*15|Dog|~15 years|dog,cat
+80|Macaw|~80 years|parrot,macaw,cockatoo,albatross,wisdom the albatross
+70|Elephant|~70 years|elephant,asian elephant,african elephant,orca,killer whale
+30|Horse|~30 years|horse,donkey,crocodile,alligator,goldfish
+*15|Dog|~15 years|dog,cat,rabbit,pig
 2|Mouse|~2 years|mouse,hamster,rat
-*0.003|Mayfly|~1 day|mayfly,fruit fly,fly
+*0.003|Mayfly|~1 day|mayfly,fruit fly,fly,housefly,mosquito
 x|Not an animal|Animals only! Trees don't count.|tree,bristlecone,pando,methuselah tree
 x|Fictional|Real animals only!|dragon,phoenix,vampire,godzilla,highlander
-507|Ocean quahog (Ming)|507 years|ming
-400|Greenland shark|~400 years|shark
 190|Giant tortoise|~190 years|galapagos tortoise,aldabra tortoise
 205|Rougheye rockfish|~205 years|rockfish,rougheye rockfish
-100|Lobster|~100 years|sturgeon,lake sturgeon
-80|Macaw|~80 years|albatross,wisdom the albatross
-70|Elephant|~70 years|asian elephant,african elephant,orca,killer whale
-30|Horse|~30 years|crocodile,alligator,goldfish
-15|Dog|~15 years|rabbit,pig
-0.003|Mayfly|~1 day|housefly,mosquito
-1000|Immortal jellyfish|biologically immortal|jellyfish
 x|Not an animal|That's a plant!|bristlecone pine,methuselah,old tjikko,redwood
 x|Fictional|Real animals only!|unicorn,yoda`},
 {q:"A tall volcano",u:"height above sea level",f:v=>100*(v/6893)**1.5,d:`
@@ -2896,7 +4283,7 @@ x|Fictional|Real animals only!|unicorn,yoda`},
 5897|Cotopaxi|5,897 m|cotopaxi
 *5895|Kilimanjaro|5,895 m|kilimanjaro,kibo
 5642|Mount Elbrus|5,642 m|elbrus
-5636|Pico de Orizaba|5,636 m|orizaba,citlaltepetl
+5636|Pico de Orizaba|5,636 m|orizaba,citlaltepetl,pico de orizaba
 5426|Popocatépetl|5,426 m|popocatepetl,popo
 *4207|Mauna Kea|4,207 m (10 km from sea floor)|mauna kea
 4169|Mauna Loa|4,169 m|mauna loa
@@ -2912,7 +4299,6 @@ x|Fictional|Real animals only!|unicorn,yoda`},
 x|Not on Earth|That's on Mars! Earth only.|olympus mons
 x|Fictional|Real volcanoes only!|mount doom,orodruin
 6268|Chimborazo|6,263 m|chimborazo
-5636|Pico de Orizaba|5,636 m|pico de orizaba
 4392|Mount Rainier|4,392 m|rainier,mount rainier
 x|Not on Earth|Earth only!|maxwell montes
 x|Not a volcano|That's not a volcano!|mount everest,everest,k2,matterhorn,mont blanc,denali`},
@@ -2967,18 +4353,15 @@ x|Fictional|Real diamonds only!|heart of the ocean,the heart of the ocean,pink p
 34.6|Lötschberg Base Tunnel|34.6 km|lotschberg
 27.8|Northern line tunnel (London)|27.8 km|northern line,london underground,tube
 26.7|LHC tunnel|26.7 km|lhc,large hadron collider,cern
-*24.5|Lærdal Tunnel|24.5 km (road)|laerdal,laerdal tunnel
+*24.5|Lærdal Tunnel|24.5 km (road)|laerdal,laerdal tunnel,longest road tunnel
 16.9|Gotthard Road Tunnel|16.9 km|gotthard road
 11.6|Mont Blanc Tunnel|11.6 km|mont blanc tunnel
-*2.6|Holland Tunnel|2.6 km|holland tunnel,lincoln tunnel
-*0.1|Underpass|~100 m|underpass,subway,tunnel
+*2.6|Holland Tunnel|2.6 km|holland tunnel,lincoln tunnel,blackwall tunnel,dartford tunnel
+*0.1|Underpass|~100 m|underpass,subway,tunnel,rabbit hole,mole tunnel
 x|Not built|Not finished yet! Built tunnels only.|brenner base tunnel,brenner
 x|Fictional|Real tunnels only!|hogwarts tunnel,moria,mines of moria
-24.5|Lærdal Tunnel|24.5 km|longest road tunnel
 28.4|Guadarrama|28 km|guadarrama
 21|Elizabeth line tunnels|21 km|elizabeth line,crossrail
-2.6|Holland Tunnel|2.6 km|blackwall tunnel,dartford tunnel
-0.1|Underpass|~100 m|rabbit hole,mole tunnel
 x|Not a tunnel|That's a cave!|cave,krubera,mammoth cave,son doong
 x|Fictional|Real tunnels only!|tunnel of love,shawshank tunnel,the boring company tunnel to mars`},
 {q:"A valuable British coin or note",u:"face value",f:v=>100*Math.log(v/0.005)/Math.log(50/0.005),d:`
@@ -3011,15 +4394,15 @@ x|Fictional|Real tunnels only!|tunnel of love,shawshank tunnel,the boring compan
 *1|Football pitch|~100 m|football pitch,soccer field,field,pitch
 3|City|~50 km|city,london,new york,tokyo
 8|Country|~1,000s km|country,russia,usa,canada,australia,continent
-*12|Earth|12,742 km|earth,the earth,world,planet
-20|Jupiter|140,000 km|jupiter
+*12|Earth|12,742 km|earth,the earth,world,planet,planet earth,the world
+20|Jupiter|140,000 km|jupiter,saturn,saturns rings
 *25|The Sun|1.4 million km|sun,the sun
 30|Betelgeuse|~1 billion km|betelgeuse
 32|Stephenson 2-18|~3 billion km|stephenson 2 18,biggest star,uy scuti,vy canis majoris
-40|Solar system|~300 AU (heliosphere)|solar system,heliosphere
+40|Solar system|~300 AU (heliosphere)|solar system,heliosphere,our solar system,kuiper belt
 45|Oort cloud|~3 light-years|oort cloud
 55|Nebula|~25 light-years|nebula,orion nebula
-*65|Milky Way|~100,000 ly|milky way,galaxy,andromeda
+*65|Milky Way|~100,000 ly|milky way,galaxy,andromeda,our galaxy
 70|Local Group|~10 million ly|local group
 75|Porphyrion jets|~23 million ly|porphyrion
 *80|Laniakea Supercluster|~520 million ly|laniakea,supercluster,virgo supercluster
@@ -3034,14 +4417,10 @@ x|Fictional|Real tunnels only!|tunnel of love,shawshank tunnel,the boring compan
 5|Grand Canyon|~29 km|grand canyon,mountain,everest
 8|USA|~4,500 km|us,america,china,brazil
 10|Pacific Ocean|~19,000 km|pacific,pacific ocean,ocean,atlantic
-12|Earth|~12,700 km|planet earth,the world
 14|The Moon's orbit|~770,000 km|moons orbit,the moon,moon
-20|Jupiter|~140,000 km|saturn,saturns rings
 18|Neptune|~49,000 km|neptune,uranus
-40|Solar system|~280 billion km (to heliopause)|our solar system,kuiper belt
 50|Orion Nebula|~24 light-years|crab nebula,pillars of creation,eagle nebula
 58|Tarantula Nebula|~1,800 ly|tarantula nebula
-65|Milky Way|~100,000 ly|our galaxy
 68|IC 1101|~4 million ly|ic 1101,alcyoneus
 72|Virgo Cluster|~15 million ly|virgo cluster,galaxy cluster,coma cluster
 85|Big Ring|~1.3 billion ly|the big ring
@@ -3051,9 +4430,9 @@ x|Not a thing|Name a real thing!|my mom,your mom,yo mama,my waist,wide awake`},
 *7.4|Pelagornis sandersi (extinct)|~7.4 m|pelagornis,pelagornis sandersi
 7|Argentavis (extinct)|~7 m|argentavis
 *3.6|Wandering albatross|~3.5 m|wandering albatross,albatross
-3.5|Dalmatian pelican|~3.5 m|pelican,dalmatian pelican
+3.5|Dalmatian pelican|~3.5 m|pelican,dalmatian pelican,great white pelican
 3.3|Andean condor|~3.3 m|condor,andean condor,california condor
-3.2|Marabou stork|~3.2 m|marabou,stork
+3.2|Marabou stork|~3.2 m|marabou,stork,marabou stork
 2.5|Steller's sea eagle|~2.5 m|stellers sea eagle,sea eagle
 *2.3|Bald eagle|~2.3 m|eagle,bald eagle,golden eagle,harpy eagle
 2.4|Mute swan|~2.4 m|swan,mute swan
@@ -3061,13 +4440,11 @@ x|Not a thing|Name a real thing!|my mom,your mom,yo mama,my waist,wide awake`},
 1.9|Eagle owl|~1.9 m|owl,eagle owl,snowy owl
 1.4|Seagull|~1.4 m|seagull,gull,heron
 1.1|Peregrine falcon|~1.1 m|falcon,peregrine,hawk,vulture
-*0.7|Pigeon|~70 cm|pigeon,crow,duck,parrot,chicken
+*0.7|Pigeon|~70 cm|pigeon,crow,duck,parrot,chicken,raven,magpie,macaw
 0.25|Sparrow|~25 cm|sparrow,robin,finch,blue tit,budgie
 *0.1|Hummingbird|~10 cm|hummingbird,bee hummingbird
 x|Not a bird|Not a bird! Pterosaurs are reptiles.|pterodactyl,pteranodon,quetzalcoatlus,pterosaur
 x|Not a bird|Not a bird! Try again.|bat,plane,dragon,butterfly
-3.2|Marabou stork|~3.2 m|marabou stork
-3|Dalmatian pelican|~3 m|great white pelican
 3|Trumpeter swan|~3 m|trumpeter swan
 2.8|Lammergeier|~2.8 m|lammergeier,bearded vulture
 2.5|Golden eagle|~2.3 m|philippine eagle
@@ -3075,7 +4452,6 @@ x|Not a bird|Not a bird! Try again.|bat,plane,dragon,butterfly
 1.8|Heron|~1.8 m|crane,flamingo,goose,canada goose
 1.5|Owl|~1.5 m|buzzard,peregrine falcon,osprey
 1.2|Turkey|~1.3 m|turkey,peacock
-0.7|Pigeon|~0.7 m|raven,magpie,macaw
 x|Fictional|Real birds only!|phoenix,thunderbird,roc,big bird,zazu,iago,hedwig,fawkes`},
 {q:"A game with lots of pieces",u:"pieces in the box",f:v=>100*(v/361)**0.45,d:`
 *361|Go|~361 stones|go
@@ -3093,7 +4469,7 @@ x|Fictional|Real birds only!|phoenix,thunderbird,roc,big bird,zazu,iago,hedwig,f
 35|Argentinosaurus|~35 m|argentinosaurus,titanosaur,sauropod
 34|Supersaurus|~34 m|supersaurus
 *33|Seismosaurus|~33 m|seismosaurus,diplodocus hallorum
-*26|Diplodocus|~26 m|diplodocus
+*26|Diplodocus|~26 m|diplodocus,diplodocus carnegii,dippy
 22|Brachiosaurus|~22 m|brachiosaurus,giraffatitan
 22|Brontosaurus|~22 m|brontosaurus,apatosaurus,long neck,longneck
 *15|Spinosaurus|~15 m|spinosaurus
@@ -3106,7 +4482,6 @@ x|Fictional|Real birds only!|phoenix,thunderbird,roc,big bird,zazu,iago,hedwig,f
 *1|Compsognathus|~1 m|compsognathus
 x|Not a dinosaur|Not technically a dinosaur! Try again.|pterodactyl,pteranodon,mosasaurus,plesiosaur,megalodon,mammoth,dimetrodon,ichthyosaur,loch ness monster
 x|Fictional|Real dinosaurs only!|indominus rex,godzilla,barney,rex toy story,yoshi
-26|Diplodocus|~26 m|diplodocus carnegii,dippy
 26|Mamenchisaurus|~26 m|mamenchisaurus
 27|Dreadnoughtus|~26 m|dreadnoughtus
 30|Sauroposeidon|~30 m|sauroposeidon
@@ -3170,9 +4545,9 @@ x|Fictional|Real sounds only!|the wilhelm scream,godzilla roar,dragon roar,the e
 *116460|Saturn|116,460 km|saturn
 *50724|Uranus|50,724 km|uranus
 49244|Neptune|49,244 km|neptune
-*12742|Earth|12,742 km|earth,the earth,world
+*12742|Earth|12,742 km|earth,the earth,world,planet earth,our planet
 12104|Venus|12,104 km|venus
-*6779|Mars|6,779 km|mars
+*6779|Mars|6,779 km|mars,red planet
 *4879|Mercury|4,879 km|mercury
 *2377|Pluto (dwarf planet)|2,377 km|pluto
 2326|Eris (dwarf planet)|2,326 km|eris
@@ -3182,8 +4557,6 @@ x|Fictional|Real sounds only!|the wilhelm scream,godzilla roar,dragon roar,the e
 x|Not a planet|That's a moon! Planets only.|moon,the moon,ganymede,titan,europa,io,callisto
 x|Not a planet|That's a star! Planets only.|sun,the sun
 x|Not found|Not discovered yet! Try again.|planet nine,planet x,nibiru,theia
-12742|Earth|12,742 km|planet earth,our planet
-6779|Mars|6,779 km|red planet
 x|Not a planet|That's a dwarf planet!|sedna
 x|Not in the solar system|Solar system only!|kepler 22b,proxima b,trappist 1e,tatooine,pandora,arrakis,krypton`},
 {q:"A dice with lots of sides",u:"sides",f:v=>100*(v/120)**0.45,d:`
@@ -3200,22 +4573,20 @@ x|Not in the solar system|Solar system only!|kepler 22b,proxima b,trappist 1e,ta
 *14|Antarctic ice sheet|~14M km²|antarctic ice sheet,antarctica,south pole,antarctic,east antarctic ice sheet
 *1.71|Greenland ice sheet|1.71M km²|greenland,greenland ice sheet
 0.0164|Southern Patagonian Ice Field|16,400 km²|patagonian ice field,southern patagonian ice field
-*0.0077|Vatnajökull|7,700 km²|vatnajokull,iceland
+*0.0077|Vatnajökull|7,700 km²|vatnajokull,iceland,iceland glacier
 0.0007|Fedchenko Glacier|~700 km²|fedchenko
 0.0003|Columbia Icefield|~325 km²|columbia icefield
 *0.00025|Perito Moreno Glacier|250 km²|perito moreno
 0.00008|Aletsch Glacier|80 km²|aletsch,aletsch glacier
 *0.0000001|Small glacier|~0.1 km²|glacier
-*0.0000000018|Ice rink|~1,800 m²|ice rink,skating rink,frozen pond,frozen lake
+*0.0000000018|Ice rink|~1,800 m²|ice rink,skating rink,frozen pond,frozen lake,ice cube
 x|Not land ice|Sea ice doesn't count! Land ice only.|sea ice,arctic sea ice,arctic,north pole,iceberg,ice shelf
 x|Long gone|Present-day ice only!|laurentide,laurentide ice sheet,snowball earth,ice age
 14.5|Arctic sea ice (winter)|~14–15M km²|arctic ice
 0.48|Ross Ice Shelf|487,000 km²|ross ice shelf
 0.43|Ronne Ice Shelf|430,000 km²|ronne,filchner ronne,ronne ice shelf
-0.0081|Vatnajökull|7,700 km²|iceland glacier
 0.0003|Thwaites Glacier|192,000 km² (basin)|thwaites,doomsday glacier
 0.00003|Big glacier|~30 km²|mer de glace,franz josef
-0.0000001|Ice rink|~1,800 m²|ice cube
 x|Not on Earth|Earth only!|europa,enceladus,pluto,sputnik planitia,mars polar cap,mars ice cap
 x|Fictional|Real ice only!|the wall,hoth,elsas castle,arendelle`},
 {q:"A strong wind",u:"wind speed",d:`
@@ -3313,7 +4684,7 @@ x|Extinct|That's not a spider!|megarachne`},
 *4|Boiled egg|~4-6 min|egg
 *2|Microwave popcorn|~2 min|popcorn,toast`},
 {q:"Something far away",u:"distance from Earth",d:`
-*2|The Moon|384,000 km|moon,the moon
+*2|The Moon|384,000 km|moon,the moon,moon landing
 5|Mars|~225 million km|mars,venus
 *8|The Sun|150 million km|sun,the sun
 11|Neptune|~4.5 billion km|neptune,uranus
@@ -3333,7 +4704,6 @@ x|Extinct|That's not a spider!|megarachne`},
 *100|Cosmic microwave background|~46 billion light-years (oldest light)|edge of the universe,observable universe,cosmic microwave background,cmb,universe
 x|Not real|Real places only!|heaven,narnia,a galaxy far far away,tatooine,hogwarts,mordor
 1|Next town|~10 km|next town,the shops,school,work,australia,the other side of the world,new zealand
-2|The Moon|384,000 km|moon landing
 1|ISS|~400 km up|iss,international space station,space,space station
 4|Venus|~40 million km|mercury
 9|Jupiter|~600 million km|jupiter,saturn,asteroid belt
