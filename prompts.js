@@ -1265,16 +1265,6 @@ x|Not bright|That's not light!|my future,genius,einstein,a smart person,clever,m
 *20|Salsa|mild-medium|salsa,chilli con carne
 *10|Korma|mild|korma,mustard
 *3|Black pepper|barely|pepper,ginger`},
-{q:"A big meal",u:"calories",f:v=>100*(v/10000)**0.6,d:`
-*10000|Christmas Day (all day)|~6,000 kcal|christmas,christmas dinner
-*5000|Eating challenge|5,000+ kcal|food challenge,eating challenge
-*1500|Full English breakfast|~1,000-1,500 kcal|full english,fry up
-*1300|Takeaway pizza|~2,000 for a whole one|pizza,whole pizza
-*1100|Burger meal|~1,100 kcal|burger meal,mcdonalds,big mac meal
-*700|Sunday roast|~700-1,000 kcal|roast,sunday roast,roast dinner
-*500|Sandwich lunch|~500 kcal|meal deal,lunch
-*300|Bowl of cereal|~300 kcal|cereal,porridge
-*100|Salad|~100 kcal|salad`},
 {q:"A big supermarket item",u:"weight",f:v=>100*(v/25)**0.5,d:`
 *25|Sack of rice|~10-25 kg|rice sack,sack of rice
 *20|Bag of potatoes|~10-25 kg|potatoes,sack of potatoes
