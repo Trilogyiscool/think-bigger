@@ -731,38 +731,6 @@ x|Not real|Real animals only. Try again.|godzilla,kraken,dragon,king kong,leviat
 5|Basking shark|~5 t|basking shark
 6|Stegosaurus|~5–7 t|stegosaurus,triceratops,ankylosaurus
 17|Apatosaurus|~15–20 t|apatosaurus`},
-{q:"A big star",u:"radius",f:v=>10+90*Math.log10(v)/Math.log10(2150),d:`
-*0.000017|Neutron star|~12 km wide|neutron star,pulsar,magnetar
-0.008|White dwarf|~Earth-sized|white dwarf
-0.15|Proxima Centauri|0.15 × Sun|proxima,proxima centauri,red dwarf
-*1|The Sun|1 × Sun|sun,the sun,sol,our sun
-1.2|Alpha Centauri A|1.2 × Sun|alpha centauri
-1.7|Sirius|1.7 × Sun|sirius,dog star
-2.7|Vega|~2.7 × Sun|vega
-10|Blue giant|~10 × Sun|blue giant,spica
-25|Arcturus|~25 × Sun|arcturus
-45|Aldebaran|~45 × Sun|aldebaran
-46|Polaris|~46 × Sun|polaris,north star,pole star
-*79|Rigel|~79 × Sun|rigel
-100|Red giant|~100 × Sun|red giant
-680|Antares|~680 × Sun|antares
-700|Red supergiant|~700 × Sun|red supergiant,supergiant,hypergiant
-*760|Betelgeuse|~760 × Sun|betelgeuse,beetlejuice
-*909|UY Scuti|~909 × Sun|uy scuti
-972|Mu Cephei|~970 × Sun|mu cephei,garnet star
-*1420|VY Canis Majoris|~1,420 × Sun|vy canis majoris,vy cma
-1540|WOH G64|~1,540 × Sun|woh g64
-*2150|Stephenson 2-18|~2,150 × Sun|stephenson 2 18,st2 18,stephenson
-x|Not a star|That's not a star. Try again.|earth,jupiter,moon,black hole,galaxy,milky way
-1.2|Alpha Centauri A|1.2 × Sun|alpha centauri a
-1.7|Sirius|1.7 × Sun|sirius a
-2.7|Vega|2.7 × Sun|altair
-200|Deneb|~200 × Sun|deneb
-2150|Stephenson 2-18|~2,150 × Sun|biggest star
-x|Not a star|That's a planet!|saturn,mars,venus,neptune,uranus,mercury
-x|Not a star|That's a galaxy!|andromeda
-x|Not a star|That's a black hole!|ton 618,sagittarius a,sgr a,m87
-x|Fictional|Real stars only!|death star,starkiller base,patrick star`},
 {q:"A body of water",u:"area",f:v=>100*(v/165)**0.35,d:`
 *165|Pacific Ocean|165M km²|pacific,pacific ocean
 *106|Atlantic Ocean|106M km²|atlantic,atlantic ocean
@@ -1165,18 +1133,6 @@ x|Not bright|That's not light!|my future,genius,einstein,a smart person,clever,m
 *90|Rhino|up to ~90 cm+|rhinoceros
 *60|Ibex|~1 m|goat
 *20|Cow|short|bull`},
-{q:"A big horse breed",u:"weight",f:v=>100*(v/1000)**1,d:`
-*1000|Shire|~1,000 kg|shire horse
-*950|Belgian draft|~950 kg|belgian
-*900|Percheron|~900 kg|percheron
-*850|Clydesdale|~850 kg|clydesdale
-*700|Friesian|~650 kg|friesian
-*500|Thoroughbred|~500 kg|thoroughbred
-*450|Arabian|~450 kg|arab
-*400|Mustang|~400 kg|quarter horse
-*300|Connemara|~350 kg|new forest pony
-*200|Shetland pony|~200 kg|shetland,pony
-*70|Falabella|~70 kg|falabella`},
 {q:"A heavy farm animal",u:"weight",f:v=>100*(v/1000)**0.6,d:`
 *1000|Bull|~1,000 kg|ox
 *900|Horse|~900 kg draft|horse
