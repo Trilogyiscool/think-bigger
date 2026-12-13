@@ -1220,7 +1220,394 @@ x|Not bright|That's not light!|my future,genius,einstein,a smart person,clever,m
 *6.2|James Webb|~6 t|jwst,james webb space telescope
 *0.72|Voyager|~720 kg|voyager 1
 *0.3|Starlink satellite|~300 kg+|starlink
-*0.084|Sputnik 1|84 kg|sputnik`}
+*0.084|Sputnik 1|84 kg|sputnik`},
+{q:"A big pizza size",u:"diameter",f:v=>100*(v/76)**1,d:`
+*76|Party pizza|~76 cm|party,party pizza,giant pizza
+*45|Extra large|~45 cm|xl,extra large
+*40|Large|~40 cm|large
+*35|Medium|~35 cm|medium
+*25|Small|~25 cm|small
+*18|Personal|~18 cm|personal
+*5|Pizza bite|tiny|pizza roll,pizza bite`},
+{q:"A big burger",u:"weight",f:v=>100*Math.log(v/20)/Math.log(2300/20),d:`
+*2300|Restaurant challenge burger|several kg|challenge burger,giant burger
+*450|Triple stack|~450 g|triple,triple burger
+*300|Double cheeseburger|~300 g|double,double cheeseburger,big mac,whopper
+*220|Quarter pounder|~220 g|quarter pounder
+*120|Cheeseburger|~120 g|cheeseburger,hamburger
+*40|Slider|~40 g|slider,mini burger`},
+{q:"A big sandwich or sub",u:"length",f:v=>100*(v/200)**0.6,d:`
+*200|Party sub|~2 m|party sub
+*30|Footlong|~30 cm|footlong,foot long,subway
+*25|Baguette|~25 cm half|baguette,hoagie
+*18|Burrito|~18-25 cm|burrito,wrap
+*12|Sandwich|~12 cm|sandwich,toastie,blt,club sandwich
+*6|Finger sandwich|~6 cm|finger sandwich,tea sandwich`},
+{q:"A sweet treat with lots of sugar",u:"sugar per serving",f:v=>100*(v/100)**0.7,d:`
+*100|Giant milkshake|~100 g|milkshake,freakshake
+*60|Can of energy drink (large)|~60 g|monster,energy drink
+*39|Can of cola|~39 g|coke,cola,pepsi,fizzy drink,soda
+*35|Doughnut|~15-35 g|doughnut,donut
+*30|Chocolate bar|~25-30 g|chocolate,chocolate bar,mars bar,snickers
+*24|Slice of cake|~25 g|cake
+*20|Ice cream scoop|~20 g|ice cream
+*14|Cookie|~10-15 g|cookie,biscuit
+*3|Mint|~3 g|mint,polo,gum`},
+{q:"A spicy food",u:"heat",f:v=>100*(v/100)**1,d:`
+*100|Carolina Reaper dish|2M+ Scoville|carolina reaper,reaper
+*90|Ghost pepper curry|~1M Scoville|ghost pepper,bhut jolokia
+*80|Vindaloo|very hot|vindaloo,phaal
+*70|Scotch bonnet jerk|hot|jerk chicken,scotch bonnet,habanero
+*55|Buffalo wings|medium-hot|wings,buffalo wings,hot wings
+*50|Sriracha / jalapeño|medium|sriracha,jalapeno,hot sauce,tabasco
+*35|Wasabi|sharp|wasabi,horseradish
+*30|Spicy noodles|medium|spicy noodles,buldak
+*20|Salsa|mild-medium|salsa,chilli con carne
+*10|Korma|mild|korma,mustard
+*3|Black pepper|barely|pepper,ginger`},
+{q:"A big meal",u:"calories",f:v=>100*(v/10000)**0.6,d:`
+*10000|Christmas Day (all day)|~6,000 kcal|christmas,christmas dinner
+*5000|Eating challenge|5,000+ kcal|food challenge,eating challenge
+*1500|Full English breakfast|~1,000-1,500 kcal|full english,fry up
+*1300|Takeaway pizza|~2,000 for a whole one|pizza,whole pizza
+*1100|Burger meal|~1,100 kcal|burger meal,mcdonalds,big mac meal
+*700|Sunday roast|~700-1,000 kcal|roast,sunday roast,roast dinner
+*500|Sandwich lunch|~500 kcal|meal deal,lunch
+*300|Bowl of cereal|~300 kcal|cereal,porridge
+*100|Salad|~100 kcal|salad`},
+{q:"A big supermarket item",u:"weight",f:v=>100*(v/25)**0.5,d:`
+*25|Sack of rice|~10-25 kg|rice sack,sack of rice
+*20|Bag of potatoes|~10-25 kg|potatoes,sack of potatoes
+*12|Pack of bottled water|~9-12 kg|water,bottled water,crate of water
+*9|Turkey|~5-9 kg|turkey
+*8|Watermelon|~5-10 kg|watermelon
+*5|Washing powder|~5 kg|washing powder,laundry detergent
+*2|Milk (4 pints)|~2.3 kg|milk
+*1|Bag of sugar|1 kg|sugar,flour
+*0.4|Loaf of bread|~800 g|bread`},
+{q:"A big kitchen appliance",u:"size",f:v=>100*(v/190)**0.6,d:`
+*190|American fridge-freezer|~1.8 m tall|american fridge,fridge freezer
+*180|Fridge|~1.7 m|fridge,refrigerator
+*90|Range cooker / oven|~90 cm|oven,cooker,range,aga
+*85|Dishwasher|~85 cm|dishwasher,washing machine,tumble dryer
+*50|Microwave|~50 cm|microwave
+*35|Air fryer|~35 cm|air fryer,slow cooker,bread maker
+*30|Kettle|~25 cm|kettle,toaster,blender,coffee machine
+*15|Hand mixer|small|mixer,whisk`},
+{q:"A big house pet",u:"weight",f:v=>100*(v/500)**0.5,d:`
+*500|Pet horse|~500 kg|horse,pony
+*100|Pet pig|~70-150 kg|pig,pot bellied pig
+*70|Great Dane|~70 kg|great dane,big dog,mastiff
+*30|Labrador|~30 kg|labrador,lab,golden retriever,dog
+*15|Tortoise|~15 kg big|tortoise
+*5|Cat|~4-5 kg|cat,kitten,rabbit
+*1|Guinea pig|~1 kg|guinea pig,ferret,chinchilla
+*0.3|Rat|~300 g|rat,parrot
+*0.1|Hamster|~100 g|hamster,gerbil,budgie,mouse
+*0.01|Goldfish|tiny|goldfish,fish`},
+{q:"A long-living pet",u:"lifespan",f:v=>100*(v/150)**0.5,d:`
+*150|Tortoise|100+ years|tortoise
+*80|Parrot (macaw)|~60-80 years|parrot,macaw,cockatoo,african grey
+*30|Horse|~30 years|horse,pony
+*25|Koi|~25-35 years|koi,koi carp
+*20|Cat|~15-20 years|cat
+*15|Goldfish|~10-15 years|goldfish
+*13|Dog|~10-13 years|dog
+*10|Rabbit|~8-12 years|rabbit,bunny
+*7|Guinea pig|~5-7 years|guinea pig
+*3|Rat|~2-3 years|rat
+*2.5|Hamster|~2-3 years|hamster,mouse,gerbil`},
+{q:"A heavy piece of furniture",u:"weight",f:v=>100*(v/500)**0.5,d:`
+*500|Grand piano|~500 kg|grand piano,piano
+*250|Upright piano|~250 kg|upright piano
+*150|Pool table|~300 kg|pool table,snooker table
+*100|Wardrobe|~100 kg|wardrobe,closet
+*80|Sofa|~80 kg|sofa,couch,settee
+*60|Double bed|~60 kg|bed,double bed
+*40|Dining table|~40 kg|table,dining table,desk
+*20|Bookcase|~20-40 kg|bookcase,bookshelf,chest of drawers
+*7|Chair|~7 kg|chair,stool
+*2|Lamp|~2 kg|lamp,cushion`},
+{q:"A tall thing in a house",u:"height",f:v=>100*(v/5)**1,d:`
+*5|Staircase (two floors)|~5 m|stairs,staircase
+*3|Christmas tree|~2-3 m|christmas tree
+*2.4|Ceiling|~2.4 m|ceiling,wall
+*2.1|Door|~2 m|door,wardrobe
+*1.8|Fridge-freezer|~1.8 m|fridge,bookcase,curtains
+*1|Kitchen counter|~90 cm|counter,worktop,table,radiator
+*0.75|Desk|~75 cm|desk,chair,toilet,sink
+*0.45|Sofa seat|~45 cm|sofa,bed`},
+{q:"A big TV or screen",u:"size",f:v=>100*(v/250)**1,d:`
+*250|Cinema screen|huge|cinema screen,imax,cinema
+*100|Projector screen|~100 inch|projector,projector screen
+*98|Huge TV|~98 inch|98 inch tv
+*65|Big TV|~65 inch|65 inch,big tv,tv,television
+*32|Monitor or small TV|~27-32 inch|monitor,computer screen,small tv
+*15|Laptop|~13-16 inch|laptop
+*11|Tablet|~11 inch|tablet,ipad
+*6|Phone|~6 inch|phone,smartphone,iphone
+*1.5|Smartwatch|~1.5 inch|watch,smartwatch,apple watch`},
+{q:"Something with a big battery",u:"capacity",f:v=>100*Math.log(v/0.2)/Math.log(75000/0.2),d:`
+*75000|Electric car|~75 kWh|electric car,tesla,ev
+*13500|Home battery|~13.5 kWh|powerwall,home battery
+*500|E-bike|~0.5 kWh|ebike,e bike,electric scooter,scooter
+*100|Power bank|~100 Wh|power bank,portable charger
+*70|Laptop|~70 Wh|laptop,macbook
+*30|Tablet|~30 Wh|tablet,ipad
+*15|Phone|~15 Wh|phone,iphone,smartphone
+*3|AA battery|~3 Wh|aa,aa battery,battery
+*0.5|Watch battery|tiny|watch battery,smartwatch`},
+{q:"A fast way to travel",u:"top speed",f:v=>100*(v/28000)**0.6,d:`
+*28000|Space rocket|~28,000 km/h|rocket,space rocket
+*2180|Concorde|~2,180 km/h|concorde
+*900|Plane|~900 km/h|plane,aeroplane,airplane,jet,airliner
+*320|Bullet train|~320 km/h|bullet train,high speed train,shinkansen
+*300|Formula 1 car|~350 km/h|f1,formula 1,race car
+*200|Motorbike|~200 km/h|motorbike,motorcycle
+*120|Car|~120 km/h|car,taxi,bus,coach
+*40|Bicycle|~25-40 km/h|bike,bicycle,bmx
+*20|E-scooter|~25 km/h|scooter,e scooter,skateboard
+*5|Walking|~5 km/h|walk,walking,on foot`},
+{q:"A long journey you could take",u:"distance",f:v=>100*Math.log(v/1)/Math.log(40000/1),d:`
+*40000|Round the world|~40,000 km|round the world,around the world
+*17000|London to Sydney|~17,000 km|australia,london to sydney
+*5500|London to New York|~5,500 km|new york,transatlantic flight
+*4000|Coast to coast USA|~4,500 km|across america,coast to coast,route 66
+*1400|Land's End to John o' Groats|~1,400 km|lands end to john o groats
+*350|London to Paris|~350 km|paris,eurostar
+*100|Day trip|~100 km|day trip
+*10|Commute|~10 km|commute,school run
+*1|Walk to the shop|~1 km|shop,walk`},
+{q:"A busy airport",u:"passengers a year",f:v=>100*(v/108)**1,d:`
+*108|Atlanta|~108 million|atlanta,hartsfield jackson
+*92|Dubai|~92 million|dubai
+*81|Dallas Fort Worth|~81 million|dallas
+*85|Tokyo Haneda|~85 million|haneda,tokyo
+*84|London Heathrow|~84 million|heathrow,london
+*80|Chicago O'Hare|~80 million|chicago,ohare
+*75|Los Angeles|~75 million|lax,los angeles
+*70|Paris CDG|~70 million|paris,charles de gaulle
+*62|New York JFK|~62 million|jfk,new york
+*40|Gatwick|~40 million|gatwick
+*30|Manchester|~30 million|manchester`},
+{q:"A big theme park",u:"visitors a year",f:v=>100*(v/18)**0.7,d:`
+*18|Magic Kingdom|~18 million|magic kingdom,disney world,disney
+*17|Disneyland (California)|~17 million|disneyland
+*13|Tokyo Disneyland|~13 million|tokyo disneyland
+*10|Disneyland Paris|~10 million|disneyland paris,eurodisney
+*10|Universal Studios|~9-10 million|universal,universal studios
+*6|Europa-Park|~6 million|europa park
+*5|Efteling|~5 million|efteling
+*2|Alton Towers|~2 million|alton towers
+*1.5|Thorpe Park|~1.5 million|thorpe park,legoland
+*1|Blackpool Pleasure Beach|~1 million|blackpool`},
+{q:"A big stadium crowd",u:"attendance",f:v=>100*(v/200)**1.5,d:`
+*200|1950 World Cup final|~200,000|maracana,maracana 1950
+*114|Rungrado May Day|~114,000|rungrado
+*132|Narendra Modi Stadium|~132,000|narendra modi,motera
+*107|Michigan Stadium|~107,000|michigan,big house
+*100|Melbourne Cricket Ground|~100,000|mcg,melbourne
+*99|Camp Nou|~99,000|camp nou,barcelona
+*90|Wembley|90,000|wembley
+*75|Old Trafford|~75,000|old trafford,dortmund
+*60|Emirates|~60,000|emirates,arsenal
+*10|Local stadium|~10,000|local stadium`},
+{q:"A long sports match",u:"length",f:v=>100*(v/11)**0.5,d:`
+*11|Longest tennis match|11 hours|isner mahut,longest tennis match
+*8|Five-day Test match|~6 hours a day|test match,cricket
+*5|Baseball (extra innings)|~3-5 h|baseball
+*4|Golf round|~4 h|golf
+*3.5|American football game|~3 h|american football,nfl
+*3|Tennis match|~2-4 h|tennis
+*2.5|Basketball game|~2.5 h|basketball,nba
+*1.75|Football match|~1 h 45|football,soccer,rugby
+*1.5|Ice hockey game|~2.5 h|ice hockey,hockey
+*0.4|Boxing match|~45 min|boxing,ufc,mma`},
+{q:"A popular sport",u:"fans worldwide",f:v=>100*(v/4000)**0.5,d:`
+*4000|Football (soccer)|~4 billion|football,soccer
+*2500|Cricket|~2.5 billion|cricket
+*2200|Hockey|~2 billion|hockey,field hockey
+*1000|Tennis|~1 billion|tennis
+*900|Volleyball|~900 million|volleyball
+*850|Table tennis|~850 million|table tennis,ping pong
+*800|Basketball|~800 million+|basketball
+*500|Baseball|~500 million|baseball
+*450|Golf|~450 million|golf
+*400|American football|~400 million|american football,nfl
+*400|Rugby|~400 million|rugby
+*300|Formula 1|~500 million|f1,formula 1
+*200|Boxing / UFC|large|boxing,ufc,mma`},
+{q:"A big music festival",u:"crowd",f:v=>100*(v/700)**0.6,d:`
+*700|Mawazine|~700,000+ across days|mawazine
+*400|Coachella|~250,000 over two weekends|coachella
+*400|Tomorrowland|~400,000 over two weekends|tomorrowland
+*200|Glastonbury|~210,000|glastonbury
+*150|Rock in Rio|~100,000 a day|rock in rio
+*100|Lollapalooza|~100,000 a day|lollapalooza
+*80|Reading & Leeds|~90,000|reading,leeds,reading and leeds
+*50|Download Festival|~110,000|download
+*10|Local festival|thousands|local festival`},
+{q:"A big concert crowd",u:"attendance",f:v=>100*Math.log(v/10)/Math.log(3500000/10),d:`
+*3500000|Rod Stewart, Copacabana|~3.5 million (1994)|rod stewart
+*1600000|Madonna, Copacabana|~1.6 million (2024)|madonna
+*1000000|Jean-Michel Jarre|~1-3 million|jean michel jarre
+*500000|Woodstock|~400,000|woodstock
+*100000|Stadium show|~90,000|stadium,taylor swift,eras tour,coldplay
+*20000|Arena gig|~20,000|arena,o2,arena gig
+*2000|Theatre gig|~2,000|theatre,academy
+*200|Pub gig|~200|pub gig,pub,open mic`},
+{q:"A big band or group",u:"members",f:v=>100*(v/30)**0.6,d:`
+*30|Polyphonic Spree|~20-30|polyphonic spree
+*12|Wu-Tang Clan|~10|wu tang,wu tang clan
+*9|Slipknot|9|slipknot,twice,seventeen
+*7|BTS|7|bts,blackpink,little mix,stray kids
+*5|One Direction|5 (then 4)|one direction,1d,spice girls,backstreet boys,coldplay,maroon 5
+*4|The Beatles|4|beatles,the beatles,queen,abba,metallica,u2
+*3|Nirvana / Green Day|3|nirvana,green day,muse,blink 182,destinys child
+*2|Daft Punk / The White Stripes|2|daft punk,white stripes,twenty one pilots,the chainsmokers,simon and garfunkel`},
+{q:"A big gaming franchise",u:"total sales",f:v=>100*(v/900)**0.5,d:`
+*900|Mario|~900 million+|mario,super mario,mario kart
+*480|Pokémon|~480 million+ games|pokemon
+*450|Call of Duty|~500 million|call of duty,cod
+*440|Grand Theft Auto|~440 million|gta,grand theft auto
+*350|Minecraft|~350 million|minecraft
+*500|Tetris|~500 million|tetris
+*300|FIFA / EA Sports FC|~325 million|fifa,ea fc,ea sports fc
+*180|Sonic|~180 million+|sonic
+*200|The Sims|~200 million|the sims,sims
+*150|Zelda|~150 million|zelda
+*100|Fortnite|free to play|fortnite,roblox,among us`},
+{q:"A big online game",u:"monthly players",f:v=>100*(v/380)**0.5,d:`
+*380|Roblox|~380 million|roblox
+*200|Minecraft|~200 million|minecraft
+*100|Fortnite|~100 million+|fortnite
+*100|PUBG Mobile|~100 million|pubg
+*100|League of Legends|~100 million|league of legends,lol
+*30|Counter-Strike 2|~30 million|cs2,counter strike,csgo
+*40|Valorant|~25 million|valorant
+*35|Call of Duty: Warzone|~40 million|warzone,call of duty
+*30|Among Us|~30 million|among us
+*25|Apex Legends|~20 million|apex,apex legends
+*10|Rocket League|~10 million|rocket league`},
+{q:"A popular streaming service",u:"subscribers",f:v=>100*(v/400)**0.6,d:`
+*400|YouTube (incl. free)|billions use it|youtube
+*300|Netflix|~300 million|netflix
+*260|Amazon Prime Video|~200 million+|prime,prime video,amazon prime
+*270|Spotify|~270 million paid|spotify
+*150|Disney+|~130 million|disney plus,disney+,disney
+*125|HBO Max|~125 million|hbo,hbo max,max
+*100|Apple Music|~100 million|apple music,apple tv
+*80|Paramount+|~80 million|paramount plus
+*50|Crunchyroll|~15 million|crunchyroll
+*35|Twitch|~35 million daily|twitch`},
+{q:"A big kids' cartoon character",u:"height",f:v=>100*(v/10)**0.7,d:`
+*10|Clifford the Big Red Dog|house-sized|clifford
+*6|Totoro|~2-6 m|totoro
+*3|Shrek|~2.5 m|shrek
+*2|Scooby-Doo|~2 m standing|scooby doo,scooby
+*1.8|Homer Simpson|~1.8 m|homer,homer simpson
+*1|Bluey|~1 m|bluey,peppa pig,peppa
+*0.5|Mickey Mouse|~0.6-1 m|mickey,mickey mouse,minnie
+*0.3|Pikachu|40 cm|pikachu
+*0.1|Smurf|tiny|smurf,smurfs`},
+{q:"A famous rich person",u:"net worth",f:v=>100*(v/450)**0.5,d:`
+*450|Elon Musk|~$400+ billion|elon musk,musk,elon
+*250|Larry Ellison|~$250 billion|larry ellison,ellison
+*240|Mark Zuckerberg|~$240 billion|zuckerberg,mark zuckerberg
+*230|Jeff Bezos|~$230 billion|bezos,jeff bezos
+*150|Bernard Arnault|~$150 billion|arnault,bernard arnault
+*140|Warren Buffett|~$140 billion|buffett,warren buffett
+*110|Bill Gates|~$110 billion|bill gates,gates
+*1.5|Kylie / Rihanna|~$1-2 billion|rihanna,kylie jenner
+*1.6|Taylor Swift|~$1.6 billion|taylor swift
+*2.5|Jay-Z|~$2.5 billion|jay z
+*1|Cristiano Ronaldo|~$1 billion+|ronaldo,messi,lebron`},
+{q:"A highly paid athlete",u:"annual earnings",f:v=>100*(v/275)**0.6,d:`
+*275|Cristiano Ronaldo|~$275 million|ronaldo,cristiano ronaldo,cr7
+*155|Stephen Curry|~$150 million|steph curry,stephen curry,curry
+*135|LeBron James|~$130 million|lebron,lebron james
+*130|Lionel Messi|~$130 million|messi
+*120|Tyson Fury / Canelo|~$100+ million|tyson fury,canelo,boxing
+*100|Lewis Hamilton / Verstappen|~$75-100 million|hamilton,verstappen,f1
+*80|Mbappé|~$90 million|mbappe
+*70|Patrick Mahomes|~$60-80 million|mahomes
+*35|Carlos Alcaraz|~$40 million|alcaraz,djokovic,sinner`},
+{q:"A big fast-food chain",u:"number of restaurants",f:v=>100*(v/43)**0.5,d:`
+*37|Subway|~37,000|subway
+*43|McDonald's|~43,000|mcdonalds,maccies
+*40|Starbucks|~40,000|starbucks
+*31|KFC|~30,000|kfc
+*20|Burger King|~19,000|burger king,bk
+*19|Domino's|~21,000|dominos
+*19|Pizza Hut|~19,000|pizza hut
+*14|Dunkin'|~14,000|dunkin,dunkin donuts
+*8|Taco Bell|~8,500|taco bell
+*6|Wendy's|~7,000|wendys
+*2.5|Greggs|~2,500|greggs
+*1|Five Guys / Nando's|~1,700|five guys,nandos`},
+{q:"A big event watched on TV",u:"viewers",f:v=>100*(v/1500)**0.4,d:`
+*1500|World Cup final|~1.5 billion|world cup,world cup final
+*1000|Olympics opening ceremony|~1 billion|olympics,olympic opening ceremony
+*1000|Royal wedding / funeral|~1 billion|royal wedding,queen funeral,royal funeral
+*650|Moon landing|~650 million|moon landing
+*1500|Live Aid|~1.5 billion claimed|live aid
+*400|Champions League final|~400 million|champions league final
+*180|Eurovision|~160-180 million|eurovision
+*125|Super Bowl|~125 million|super bowl
+*25|Oscars|~20 million|oscars,the oscars
+*20|Big soap episode|~20 million|soap,eastenders,coronation street`},
+{q:"A big holiday or celebration",u:"people celebrating",f:v=>100*(v/7000)**0.5,d:`
+*7000|New Year|almost everyone|new year,new years eve,new years
+*2400|Christmas|~2+ billion|christmas,xmas
+*2000|Eid|~2 billion|eid,ramadan
+*1500|Chinese New Year|~1.5+ billion|chinese new year,lunar new year
+*1200|Diwali|~1 billion|diwali
+*1000|Birthday|everyone yearly|birthday
+*800|Halloween|hundreds of millions|halloween
+*600|Valentine's Day|hundreds of millions|valentines day,valentines
+*2000|Easter|~2 billion|easter
+*100|Thanksgiving|~300 million|thanksgiving
+*50|St Patrick's Day|millions|st patricks day,paddys day`},
+{q:"A popular girl's or boy's name",u:"babies a year (England & Wales)",f:v=>100*(v/4600)**0.8,d:`
+*4600|Muhammad|~4,600|muhammad,mohammed
+*3400|Noah|~3,400|noah
+*3300|Olivia|~3,300|olivia
+*3000|Oliver|~3,000|oliver
+*2900|Amelia|~2,900|amelia,lily
+*2600|George|~2,600|george,arthur,leo
+*2500|Isla|~2,500|isla,ava,freya
+*2000|Jack|~2,000|jack,harry,theo,oscar
+*1500|Sophia|~1,500|sophia,emily,grace,mia
+*50|Rare name|a few|rare name`},
+{q:"A big school or class",u:"pupils",f:v=>100*(v/55000)**0.6,d:`
+*55000|City Montessori School|~55,000 pupils|city montessori,cms lucknow
+*5000|Huge secondary school|~5,000|big school
+*1500|Secondary school|~1,000-1,500|secondary school,high school
+*400|Primary school|~200-400|primary school,elementary school
+*30|Class|~30 pupils|class,classroom
+*12|Sixth-form set|~12|small class,sixth form
+*1|Home school|1|homeschool,home school,tutor`},
+{q:"A tall amusement ride",u:"height",f:v=>100*(v/190)**1,d:`
+*190|Tallest coaster / drop tower|~190 m|drop tower,falcons flight,tallest coaster
+*135|Giant Ferris wheel|~135-250 m|ferris wheel,london eye,big wheel
+*100|Giant swing ride|~100 m|starflyer,swing ride
+*60|Big roller coaster|~60 m|roller coaster,rollercoaster,the big one
+*40|Log flume drop|~15-40 m|log flume,water ride,splash mountain
+*25|Pirate ship|~20 m|pirate ship
+*15|Helter skelter|~12 m|helter skelter
+*10|Carousel|~8 m|carousel,merry go round
+*5|Bumper cars|ground level|bumper cars,dodgems
+*3|Teacups|ground level|teacups,spinning cups`},
+{q:"A big party or dance",u:"guests",f:v=>100*(v/1000000)**0.5,d:`
+*1000000|Rio Carnival|~2 million a day|rio carnival,carnival
+*1000000|Notting Hill Carnival|~1 million+|notting hill carnival
+*100000|Rave or festival|~100,000|rave,festival
+*3000|Big wedding|hundreds to thousands|big wedding,indian wedding
+*500|Prom|~200-500|prom,school dance
+*150|Wedding|~100-150|wedding
+*50|House party|~50|house party,party
+*15|Birthday party|~15|birthday party,sleepover
+*2|Date night|2|date`}
 ],
 daily:[
 {q:"Something cold",u:"temperature",d:`
