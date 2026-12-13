@@ -1700,1429 +1700,1426 @@ x|Absolute zero|Absolute zero can't be reached! Name something real.|absolute ze
 x|Impossible|Nothing can be colder than absolute zero! Try the closest thing.|below absolute zero,colder than absolute zero
 x|Not cold|That's not a temperature!|my ex,my exs heart,my heart,ice cold,the cold shoulder,cold war,a cold
 x|Fictional|Real things only!|hoth,elsa,frozen,winterfell,the wall,white walkers,mr freeze,sub zero,iceman`},
-{q:"A big city",u:"population",f:v=>100*(v/42)**0.5,d:`
-*42|Jakarta|~42 million (UN 2025)|jakarta
-37|Dhaka|~37 million|dhaka
-*33|Tokyo|~33 million|tokyo,greater tokyo,tokyo yokohama
-30.2|New Delhi|~30 million|delhi,new delhi
-29.6|Shanghai|~30 million|shanghai
-27.6|Guangzhou|~28 million|guangzhou,canton
-25.6|Cairo|~26 million|cairo
-24.7|Manila|~25 million|manila
-22.8|São Paulo|~23 million|sao paulo,cdmx
-22.7|Mexico City|~23 million|mexico city
-*22.6|Beijing|~23 million|beijing,peking
-22.5|Seoul|~22 million|seoul
-22.5|Kolkata|~22 million|kolkata,calcutta
-21.7|Mumbai|~22 million|mumbai,bombay
-*19|New York|~19 million (metro)|new york,new york city,nyc
-18|Karachi|~18 million|karachi
-17.8|Kinshasa|~18 million|kinshasa
-17|Lagos|~17 million|lagos
-16|Istanbul|~16 million|istanbul,constantinople
-15.6|Buenos Aires|~16 million|buenos aires
-13.8|Rio de Janeiro|~14 million|rio,rio de janeiro
-12.7|Moscow|~13 million|moscow
-12.5|Los Angeles|~12.5 million|los angeles,la
-11.4|Bangkok|~11 million|bangkok
-11.3|Paris|~11 million|paris
-*9.8|London|~10 million|london
-8.9|Chicago|~9 million|chicago
-7.7|Hong Kong|~7.7 million|hong kong
-6.8|Madrid|~6.8 million|madrid
-6.5|Toronto|~6.5 million|toronto
-6|Singapore|~6 million|singapore
-5.2|Sydney|~5.2 million|sydney
-4.3|Rome|~4.3 million|rome
-3.6|Berlin|~3.6 million|berlin
-3.6|Dubai|~3.6 million|dubai
-*1|Small city|~1 million|city,small city
-*0.0008|Vatican City|~800 people|vatican,vatican city
+{q:"A big city",u:"population inside city limits",f:v=>100*(v/32.0542)**0.5,d:`
+*32.0542|Chongqing|~32.1 million|chongqing
+26.4950|Delhi|~26.5 million|delhi,new delhi
+24.8709|Shanghai|~24.9 million|shanghai
+21.8931|Beijing|~21.9 million|beijing,peking
+20.9378|Chengdu|~20.9 million|chengdu
+18.6766|Guangzhou|~18.7 million|guangzhou,canton
+17.4944|Shenzhen|~17.5 million|shenzhen
+16.8000|Dhaka|~16.8 million|dhaka
+15.6559|Istanbul|~15.7 million|istanbul,constantinople
+15.4143|Mumbai|~15.4 million|mumbai,bombay
+15.0700|Lagos|~15.1 million|lagos
+14.9104|Karachi|~14.9 million|karachi
+14.5657|Kinshasa|~14.6 million|kinshasa
+*14.2648|Tokyo|~14.3 million|tokyo,greater tokyo,tokyo yokohama
+14.0026|Ho Chi Minh City|~14.0 million|ho chi minh city
+13.8660|Tianjin|~13.9 million|tianjin
+13.2743|Moscow|~13.3 million|moscow
+12.9529|Xi'an|~13.0 million|xi'an
+12.7483|Suzhou|~12.7 million|suzhou
+12.6006|Zhengzhou|~12.6 million|zhengzhou
+12.3270|Bengaluru|~12.3 million|bengaluru
+12.3265|Wuhan|~12.3 million|wuhan
+11.9360|Hangzhou|~11.9 million|hangzhou
+11.5440|Baoding|~11.5 million|baoding
+11.4520|São Paulo|~11.5 million|são paulo,sao paulo
+11.1352|Jakarta|~11.1 million|jakarta
+11.1263|Lahore|~11.1 million|lahore
+10.6405|Shijiazhuang|~10.6 million|shijiazhuang
+10.4666|Dongguan|~10.5 million|dongguan
+10.0717|Qingdao|~10.1 million|qingdao
+10.0479|Changsha|~10.0 million|changsha
+10.0099|Harbin|~10.0 million|harbin
+9.9438|Lima|~9.9 million|lima
+9.8015|Cairo|~9.8 million|cairo
+9.7131|Nanyang|~9.7 million|nanyang
+9.6685|Seoul|~9.7 million|seoul
+9.5729|Wenzhou|~9.6 million|wenzhou
+9.4989|Foshan|~9.5 million|foshan
+9.4043|Ningbo|~9.4 million|ningbo
+9.3867|Weifang|~9.4 million|weifang
+9.3699|Hefei|~9.4 million|hefei
+9.3147|Nanjing|~9.3 million|nanjing
+9.2099|Mexico City|~9.2 million|mexico city,cdmx
+9.2024|Jinan|~9.2 million|jinan
+9.1910|Hyderabad|~9.2 million|hyderabad
+9.0838|Xuzhou|~9.1 million|xuzhou
+9.0701|Shenyang|~9.1 million|shenyang
+9.0669|Changchun|~9.1 million|changchun
+9.0003|Kuala Lumpur|~9.0 million|kuala lumpur
+8.9700|Ganzhou|~9.0 million|ganzhou
+*8.8042|New York City|~8.8 million|new york city,new york,nyc,big apple,manhattan
+*8.7997|London|~8.8 million|london
+8.7823|Quanzhou|~8.8 million|quanzhou
+8.7416|Nanning|~8.7 million|nanning
+8.7176|Hanoi|~8.7 million|hanoi
+8.6937|Tehran|~8.7 million|tehran
+8.4601|Kunming|~8.5 million|kunming
+8.3579|Jining|~8.4 million|jining
+8.2913|Fuzhou|~8.3 million|fuzhou
+8.2003|Fuyang|~8.2 million|fuyang
+8.1268|Baghdad|~8.1 million|baghdad
+8.0626|Veracruz|~8.1 million|veracruz
+8.0346|Bogotá|~8.0 million|bogotá
+7.8168|Shangqiu|~7.8 million|shangqiu
+7.7266|Nantong|~7.7 million|nantong
+7.7180|Tangshan|~7.7 million|tangshan
+7.6450|Ahmedabad|~7.6 million|ahmedabad
+7.4621|Wuxi|~7.5 million|wuxi
+7.4508|Dalian|~7.5 million|dalian
+7.4131|Hong Kong|~7.4 million|hong kong
+7.3008|Cangzhou|~7.3 million|cangzhou
+7.1021|Yantai|~7.1 million|yantai
+7.0567|Luoyang|~7.1 million|luoyang
+7.0507|Jinhua|~7.1 million|jinhua
+6.9812|Zhanjiang|~7.0 million|zhanjiang
+6.8996|Bijie|~6.9 million|bijie
+6.8740|Yangon|~6.9 million|yangon
+6.7096|Yancheng|~6.7 million|yancheng
+6.6452|Hengyang|~6.6 million|hengyang
+6.6229|Taizhou|~6.6 million|taizhou
+6.6067|Zunyi|~6.6 million|zunyi
+6.5635|Shaoyang|~6.6 million|shaoyang
+6.3330|Huanggang|~6.3 million|huanggang
+6.2575|Santiago|~6.3 million|santiago
+6.2550|Nanchang|~6.3 million|nanchang
+6.2519|Xinxiang|~6.3 million|xinxiang
+6.2344|Xinyang|~6.2 million|xinyang
+6.2112|Rio de Janeiro|~6.2 million|rio de janeiro,rio
+6.2000|Pune|~6.2 million|pune
+6.1741|Maoming|~6.2 million|maoming
+6.0429|Huizhou|~6.0 million|huizhou
+5.9870|Guiyang|~6.0 million|guiyang
+5.9544|Prayagraj|~6.0 million|prayagraj
+5.9521|Liaocheng|~6.0 million|liaocheng
+5.9350|Surat|~5.9 million|surat
+5.8661|Singapore|~5.9 million|singapore
+5.8497|Yulin|~5.8 million|yulin
+5.8272|Changde|~5.8 million|changde
+5.8035|Ankara|~5.8 million|ankara
+5.7971|Yueyang|~5.8 million|yueyang
+5.7658|Qujing|~5.8 million|qujing
+5.7040|Addis Ababa|~5.7 million|addis ababa
+5.6800|Xiangyang|~5.7 million|xiangyang
+5.6766|Bangkok|~5.7 million|bangkok
+5.6529|Saint Petersburg|~5.7 million|saint petersburg
+5.6166|Abidjan|~5.6 million|abidjan
+5.6112|Dezhou|~5.6 million|dezhou
+5.6076|Nanchong|~5.6 million|nanchong
+5.5778|Jieyang|~5.6 million|jieyang
+5.5701|Jingzhou|~5.6 million|jingzhou
+5.5450|Nairobi|~5.5 million|nairobi
+5.5020|Shantou|~5.5 million|shantou
+5.4776|Anyang|~5.5 million|anyang
+5.4722|Tai'an|~5.5 million|tai'an
+5.4681|Dazhou|~5.5 million|dazhou
+5.4641|Langfang|~5.5 million|langfang
+5.4505|Sydney|~5.5 million|sydney
+5.4182|Suihua|~5.4 million|suihua
+5.4009|Jiaxing|~5.4 million|jiaxing
+5.3670|Qiqihar|~5.4 million|qiqihar
+5.3625|Alexandria|~5.4 million|alexandria
+5.3507|Melbourne|~5.4 million|melbourne
+5.3450|Khartoum|~5.3 million|khartoum
+5.3333|Kabul|~5.3 million|kabul
+5.3041|Taiyuan|~5.3 million|taiyuan
+5.2898|Yongzhou|~5.3 million|yongzhou
+5.2781|Changzhou|~5.3 million|changzhou
+5.2710|Shaoxing|~5.3 million|shaoxing
+5.1640|Xiamen|~5.2 million|xiamen
+5.0926|Zhaotong|~5.1 million|zhaotong
+5.0855|Guilin|~5.1 million|guilin
+5.0543|Zhangzhou|~5.1 million|zhangzhou
+4.9871|Pingdingshan|~5.0 million|pingdingshan
+4.9862|Suqian|~5.0 million|suqian
+4.9796|Huaihua|~5.0 million|huaihua
+4.9210|Xiaogan|~4.9 million|xiaogan
+4.8872|Yibin|~4.9 million|yibin
+4.8682|Mianyang|~4.9 million|mianyang
+4.8240|Kaifeng|~4.8 million|kaifeng
+4.8033|Johannesburg|~4.8 million|johannesburg
+4.7981|Jiangmen|~4.8 million|jiangmen
+4.7445|Chenzhou|~4.7 million|chenzhou
+4.7150|Dar es Salaam|~4.7 million|dar es salaam
+4.7041|Zibo|~4.7 million|zibo
+4.6970|Jeddah|~4.7 million|jeddah
+4.6887|Weinan|~4.7 million|weinan
+4.6003|Jiujiang|~4.6 million|jiujiang
+4.5994|Lianyungang|~4.6 million|lianyungang
+4.5813|Kanpur|~4.6 million|kanpur
+4.5598|Yangzhou|~4.6 million|yangzhou
+4.5562|Huai'an|~4.6 million|huai'an
+4.4967|Kolkata|~4.5 million|kolkata,calcutta
+4.4720|Hengshui|~4.5 million|hengshui
+4.4581|Giza|~4.5 million|giza
+4.4181|Zhongshan|~4.4 million|zhongshan
+4.4138|Yiyang|~4.4 million|yiyang
+4.4132|Jilin City|~4.4 million|jilin city
+4.4092|Guigang|~4.4 million|guigang
+4.3937|Lu'an|~4.4 million|lu'an
+4.3800|Xuchang|~4.4 million|xuchang
+4.3594|Lanzhou|~4.4 million|lanzhou
+4.3480|Kano|~4.3 million|kano
+4.3455|Zhangjiakou|~4.3 million|zhangjiakou
+4.3412|Chifeng|~4.3 million|chifeng
+4.2276|Bamako|~4.2 million|bamako
+4.1653|Anqing|~4.2 million|anqing
+4.1579|Liuzhou|~4.2 million|liuzhou
+4.1241|Guang'an|~4.1 million|guang'an
+4.1136|Zhaoqing|~4.1 million|zhaoqing
+4.0544|Ürümqi|~4.1 million|ürümqi
+4.0460|New Taipei City|~4.0 million|new taipei city
+4.0208|Zhuzhou|~4.0 million|zhuzhou
+4.0176|Yichang|~4.0 million|yichang
+4.0075|Amman|~4.0 million|amman
+3.9871|Chuzhou|~4.0 million|chuzhou
+3.9695|Qingyuan|~4.0 million|qingyuan
+3.9598|Xianyang|~4.0 million|xianyang
+3.9448|Dubai|~3.9 million|dubai
+3.9318|Loudi|~3.9 million|loudi
+3.9035|Kumasi|~3.9 million|kumasi
+3.8987|Los Angeles|~3.9 million|los angeles,la
+3.8770|Deyang|~3.9 million|deyang
+3.8732|Meizhou|~3.9 million|meizhou
+3.8556|Zaozhuang|~3.9 million|zaozhuang
+3.7763|Cape Town|~3.8 million|cape town
+3.7721|Puyang|~3.8 million|puyang
+3.7028|Neijiang|~3.7 million|neijiang
+3.7006|Berlin|~3.7 million|berlin
+3.6444|Wuhu|~3.6 million|wuhu
+3.5907|Jiaozuo|~3.6 million|jiaozuo
+3.5067|Madrid|~3.5 million|madrid
+3.4800|Port Harcourt|~3.5 million|port harcourt
+3.4732|Chengde|~3.5 million|chengde
+3.4532|Busan|~3.5 million|busan
+3.4461|Hohhot|~3.4 million|hohhot
+3.3980|Shiyan|~3.4 million|shiyan
+3.3852|Siping|~3.4 million|siping
+3.3820|Lucknow|~3.4 million|lucknow
+3.3795|Jinzhong|~3.4 million|jinzhong
+3.3676|Huzhou|~3.4 million|huzhou
+3.3346|Changzhi|~3.3 million|changzhi
+3.3320|Madrid city|~3.3 million|madrid city
+3.3254|Anshan|~3.3 million|anshan
+3.3219|Baoji|~3.3 million|baoji
+3.3181|Datong|~3.3 million|datong
+3.3044|Qinzhou|~3.3 million|qinzhou
+3.2985|Tongren|~3.3 million|tongren
+3.2964|Bengbu|~3.3 million|bengbu
+3.2831|Bazhong|~3.3 million|bazhong
+3.2526|Suining|~3.3 million|suining
+3.2358|Leshan|~3.2 million|leshan
+3.2159|Casablanca|~3.2 million|casablanca
+3.2115|Hanzhong|~3.2 million|hanzhong
+3.2107|Putian|~3.2 million|putian
+3.2104|Zhenjiang|~3.2 million|zhenjiang
+3.2070|Cần Thơ|~3.2 million|cần thơ
+3.2038|Faisalabad|~3.2 million|faisalabad
+3.1468|Ningde|~3.1 million|ningde
+3.1392|Tongliao|~3.1 million|tongliao
+3.1369|Qinhuangdao|~3.1 million|qinhuangdao
+3.1265|Jinzhou|~3.1 million|jinzhou
+3.1226|Santa Cruz de la Sierra|~3.1 million|santa cruz de la sierra
+3.1217|Buenos Aires|~3.1 million|buenos aires
+3.1003|Vadodara|~3.1 million|vadodara
+3.0734|Jaipur|~3.1 million|jaipur
+3.0611|Wuzhou|~3.1 million|wuzhou
+3.0339|Taichung|~3.0 million|taichung
+3.0335|Huainan|~3.0 million|huainan
+3.0316|Liupanshui|~3.0 million|liupanshui
+2.9969|Brasília|~3.0 million|brasília
+2.9890|Kuwait City|~3.0 million|kuwait city
+2.9847|Tianshui|~3.0 million|tianshui
+2.9684|Rizhao|~3.0 million|rizhao
+2.9570|Sanaa|~3.0 million|sanaa
+2.9564|Tashkent|~3.0 million|tashkent
+2.9065|Weihai|~2.9 million|weihai
+2.9045|Daqing|~2.9 million|daqing
+2.9014|Bursa|~2.9 million|bursa
+2.8975|Jingmen|~2.9 million|jingmen
+2.8734|Haikou|~2.9 million|haikou
+2.8729|Chaoyang|~2.9 million|chaoyang
+2.8648|Xiangtan|~2.9 million|xiangtan
+2.8630|Pyongyang|~2.9 million|pyongyang
+2.8591|Yinchuan|~2.9 million|yinchuan
+2.8551|Shaoguan|~2.9 million|shaoguan
+2.8377|Heyuan|~2.8 million|heyuan
+2.8223|San Luis Potosí|~2.8 million|san luis potosí
+2.8199|Da Nang|~2.8 million|da nang
+2.8054|Omdurman|~2.8 million|omdurman
+2.7987|Mudanjiang|~2.8 million|mudanjiang
+2.7944|Toronto|~2.8 million|toronto
+2.7684|Douala|~2.8 million|douala
+2.7519|Osaka|~2.8 million|osaka
+2.7464|Chicago|~2.7 million|chicago
+2.7439|Rome|~2.7 million|rome
+2.7385|Shanwei|~2.7 million|shanwei
+2.7236|Longyan|~2.7 million|longyan
+2.7177|Tieling|~2.7 million|tieling
+2.7094|Baotou|~2.7 million|baotou
+2.7070|Brisbane|~2.7 million|brisbane
+2.6986|Dingxi|~2.7 million|dingxi
+2.6854|Damascus|~2.7 million|damascus
+2.6806|Nanping|~2.7 million|nanping
+2.6789|Zigong|~2.7 million|zigong
+2.6777|Gazipur|~2.7 million|gazipur
+2.6583|Xianning|~2.7 million|xianning
+2.6503|Guayaquil|~2.7 million|guayaquil
+2.6235|Huludao|~2.6 million|huludao
+2.6030|Yangjiang|~2.6 million|yangjiang
+2.5938|Ziyang|~2.6 million|ziyang
+2.5684|Chaozhou|~2.6 million|chaozhou
+2.5599|Ibadan|~2.6 million|ibadan
+2.5521|Jiamusi|~2.6 million|jiamusi
+2.5294|Medellín|~2.5 million|medellín
+2.4926|Havana|~2.5 million|havana
+2.4874|Luanda|~2.5 million|luanda
+2.4865|Sanming|~2.5 million|sanming
+2.4841|Guangyuan|~2.5 million|guangyuan
+2.4717|Huangshi|~2.5 million|huangshi
+2.4715|Cali|~2.5 million|cali
+2.4706|Anshun|~2.5 million|anshun
+2.4680|Xining|~2.5 million|xining
+2.4676|Lusaka|~2.5 million|lusaka
+2.4535|Ouagadougou|~2.5 million|ouagadougou
+2.4447|Dandong|~2.4 million|dandong
+2.4444|Daegu|~2.4 million|daegu
+2.4430|Taipei|~2.4 million|taipei
+2.4405|Yaoundé|~2.4 million|yaoundé
+2.4396|Zhuhai|~2.4 million|zhuhai
+2.4312|Baoshan|~2.4 million|baoshan
+2.4285|Yingkou|~2.4 million|yingkou
+2.4264|Antalya|~2.4 million|antalya
+2.4214|Beirut|~2.4 million|beirut
+2.4073|Longnan|~2.4 million|longnan
+2.4057|Nagpur|~2.4 million|nagpur
+2.4050|Pu'er City|~2.4 million|pu'er city
+2.3834|Yunfu|~2.4 million|yunfu
+2.3758|Ghaziabad|~2.4 million|ghaziabad
+2.3675|Luohe|~2.4 million|luohe
+2.3642|Algiers|~2.4 million|algiers
+2.3568|Taoyuan|~2.4 million|taoyuan
+2.3307|Mogadishu|~2.3 million|mogadishu
+2.3268|Nagoya|~2.3 million|nagoya
+2.3156|Belo Horizonte|~2.3 million|belo horizonte
+2.3046|Houston|~2.3 million|houston
+2.3037|Manaus|~2.3 million|manaus
+2.3005|Baku|~2.3 million|baku
+2.2826|Yan'an|~2.3 million|yan'an
+2.2762|Quzhou|~2.3 million|quzhou
+2.2580|Lincang|~2.3 million|lincang
+2.2457|Caracas|~2.2 million|caracas
+2.2324|Konya|~2.2 million|konya
+2.2287|Almaty|~2.2 million|almaty
+2.2112|Qingyang|~2.2 million|qingyang
+2.2019|Santo Domingo|~2.2 million|santo domingo
+2.1945|Jincheng|~2.2 million|jincheng
+2.1935|Dongying|~2.2 million|dongying
+2.1884|Lomé|~2.2 million|lomé
+2.1599|Ma'anshan|~2.2 million|ma'anshan
+2.1500|Harare|~2.1 million|harare
+2.1458|Brazzaville|~2.1 million|brazzaville
+2.1418|Perth|~2.1 million|perth
+2.1294|Phnom Penh|~2.1 million|phnom penh
+2.1245|Haiphong|~2.1 million|haiphong
+*2.1038|Paris|~2.1 million|paris
+2.0982|Rawalpindi|~2.1 million|rawalpindi
+2.0680|Pingliang|~2.1 million|pingliang
+2.0430|Rajkot|~2.0 million|rajkot
+2.0412|Shangluo|~2.0 million|shangluo
+2.0359|Visakhapatnam|~2.0 million|visakhapatnam
+2.0349|Sanmenxia|~2.0 million|sanmenxia
+2.0283|Vienna|~2.0 million|vienna
+2.0270|Gujranwala|~2.0 million|gujranwala
+2.0037|Aleppo|~2.0 million|aleppo
+1.9986|Puning|~2.0 million|puning
+1.9951|Minsk|~2.0 million|minsk
+1.9944|Indore|~2.0 million|indore
+1.9858|Şanlıurfa|~2.0 million|şanlıurfa
+1.9717|Kananga|~2.0 million|kananga
+1.9703|Huaibei|~2.0 million|huaibei
+1.9700|Peshawar|~2.0 million|peshawar
+1.9648|Tijuana|~2.0 million|tijuana
+1.9613|Isfahan|~2.0 million|isfahan
+1.9593|Sapporo|~2.0 million|sapporo
+1.9116|Irbid|~1.9 million|irbid
+1.9026|Manila|~1.9 million|manila
+1.8952|Montreal|~1.9 million|montreal
+1.8869|Thane|~1.9 million|thane
+1.8747|Tainan|~1.9 million|tainan
+1.8718|Multan|~1.9 million|multan
+1.8695|Hamburg|~1.9 million|hamburg
+1.8624|Warsaw|~1.9 million|warsaw
+1.8622|Jixi|~1.9 million|jixi
+1.8614|Fushun|~1.9 million|fushun
+1.8588|Liaoyang|~1.9 million|liaoyang
+1.8532|Beihai|~1.9 million|beihai
+1.8193|Fuxin|~1.8 million|fuxin
+1.8151|Wuwei|~1.8 million|wuwei
+1.8048|Pingxiang|~1.8 million|pingxiang
+1.7982|Bhopal|~1.8 million|bhopal
+1.7920|Mosul|~1.8 million|mosul
+1.7864|Lubumbashi|~1.8 million|lubumbashi
+1.7821|Accra|~1.8 million|accra
+1.7800|Benin City|~1.8 million|benin city
+1.7737|Curitiba|~1.8 million|curitiba
+1.7660|Adana|~1.8 million|adana
+1.7633|Quito|~1.8 million|quito
+1.7610|Monrovia|~1.8 million|monrovia
+1.7500|Garoua|~1.8 million|garoua
+1.7456|Kigali|~1.7 million|kigali
+1.7324|Diyarbakır|~1.7 million|diyarbakır
+1.7172|Barcelona|~1.7 million|barcelona
+1.7170|Bucharest|~1.7 million|bucharest
+1.7149|Shuozhou|~1.7 million|shuozhou
+1.7095|Benxi|~1.7 million|benxi
+1.7088|Baiyin|~1.7 million|baiyin
+1.6934|Abuja|~1.7 million|abuja
+1.6842|Patna|~1.7 million|patna
+1.6807|Gaziantep|~1.7 million|gaziantep
+1.6806|Kampala|~1.7 million|kampala
+1.6739|Heihe|~1.7 million|heihe
+1.6679|Conakry|~1.7 million|conakry
+1.6385|Masvingo|~1.6 million|masvingo
+1.6373|Novosibirsk|~1.6 million|novosibirsk
+1.6190|Jingdezhen|~1.6 million|jingdezhen
+1.6189|Ludhiana|~1.6 million|ludhiana
+1.6081|Phoenix|~1.6 million|phoenix
+1.6038|Philadelphia|~1.6 million|philadelphia
+1.6030|Fukuoka|~1.6 million|fukuoka
+1.5857|Agra|~1.6 million|agra
+1.5798|León|~1.6 million|león
+1.5714|Meerut|~1.6 million|meerut
+1.5700|Abu Dhabi|~1.6 million|abu dhabi
+1.5692|Hebi|~1.6 million|hebi
+1.5611|Madurai|~1.6 million|madurai
+1.5580|Jamshedpur|~1.6 million|jamshedpur
+1.5515|Maracaibo|~1.6 million|maracaibo
+1.5400|Panama City|~1.5 million|panama city
+1.5379|Zhangjiajie|~1.5 million|zhangjiajie
+1.5217|Kobe|~1.5 million|kobe
+1.5204|Rui'an|~1.5 million|rui'an
+1.5110|Guiping|~1.5 million|guiping
+1.5073|Ya'an|~1.5 million|ya'an
+1.5050|Munich|~1.5 million|munich
+1.5016|Ciudad Juárez|~1.5 million|ciudad juárez
+1.5000|New Cairo|~1.5 million|new cairo
+1.4963|Niamey|~1.5 million|niamey
+1.4901|Gwangju|~1.5 million|gwangju
+1.4889|Recife|~1.5 million|recife
+1.4861|Nashik|~1.5 million|nashik
+1.4844|Valencia|~1.5 million|valencia
+1.4830|Onitsha|~1.5 million|onitsha
+1.4752|Daejeon|~1.5 million|daejeon
+1.4701|Auckland|~1.5 million|auckland
+1.4688|Yekaterinburg|~1.5 million|yekaterinburg
+1.4637|Kyoto|~1.5 million|kyoto
+1.4626|Shuangyashan|~1.5 million|shuangyashan
+1.4527|Yueqing|~1.5 million|yueqing
+1.4468|Nouakchott|~1.4 million|nouakchott
+1.4387|Dakar|~1.4 million|dakar
+1.4374|Goiânia|~1.4 million|goiânia
+1.4346|San Antonio|~1.4 million|san antonio
+1.4260|Guyuan|~1.4 million|guyuan
+1.4214|Muscat|~1.4 million|muscat
+1.4206|Pointe-Noire|~1.4 million|pointe-noire
+1.4162|Wenling|~1.4 million|wenling
+1.4116|Medina|~1.4 million|medina
+1.4047|Faridabad|~1.4 million|faridabad
+1.3979|Prague|~1.4 million|prague
+1.3963|Ulaanbaatar|~1.4 million|ulaanbaatar
+1.3925|Panjin|~1.4 million|panjin
+1.3897|Kayseri|~1.4 million|kayseri
+1.3888|Porto Alegre|~1.4 million|porto alegre
+1.3873|Adelaide|~1.4 million|adelaide
+1.3869|San Diego|~1.4 million|san diego
+1.3856|Guadalajara|~1.4 million|guadalajara
+1.3827|Wuzhong|~1.4 million|wuzhong
+1.3685|Samsun|~1.4 million|samsun
+1.3660|Kisangani|~1.4 million|kisangani
+1.3631|Milan|~1.4 million|milan
+1.3315|Tbilisi|~1.3 million|tbilisi
+1.3306|Huangshan|~1.3 million|huangshan
+1.3298|Kazan|~1.3 million|kazan
+1.3287|Gaozhou|~1.3 million|gaozhou
+1.3266|Barranquilla|~1.3 million|barranquilla
+1.3266|Basra|~1.3 million|basra
+1.3258|Saitama|~1.3 million|saitama
+1.3248|Guarulhos|~1.3 million|guarulhos
+1.3185|Yangquan|~1.3 million|yangquan
+1.3117|Tongling|~1.3 million|tongling
+1.3081|Taguig|~1.3 million|taguig
+1.3068|Calgary|~1.3 million|calgary
+1.3044|Dallas|~1.3 million|dallas
+1.3034|Belém|~1.3 million|belém
+1.3030|Montevideo|~1.3 million|montevideo
+1.2977|Nova Iguaçu|~1.3 million|nova iguaçu
+1.2930|Tripoli|~1.3 million|tripoli
+1.2792|East Berlin|~1.3 million|east berlin
+1.2754|Tangier|~1.3 million|tangier
+1.2752|Antananarivo|~1.3 million|antananarivo
+1.2716|Soweto|~1.3 million|soweto
+1.2676|Jabalpur|~1.3 million|jabalpur
+1.2575|Zapopan|~1.3 million|zapopan
+1.2564|Yongcheng|~1.3 million|yongcheng
+1.2540|Yuyao City|~1.3 million|yuyao city
+1.2539|Lijiang|~1.3 million|lijiang
+1.2506|Balıkesir|~1.3 million|balıkesir
+1.2477|Sharjah|~1.2 million|sharjah
+1.2364|Huế|~1.2 million|huế
+1.2358|Lufeng|~1.2 million|lufeng
+1.2343|Suwon|~1.2 million|suwon
+1.2276|Hargeisa|~1.2 million|hargeisa
+1.2255|Mandalay|~1.2 million|mandalay
+1.2224|Vasai-Virar|~1.2 million|vasai-virar
+1.2141|Panzhihua|~1.2 million|panzhihua
+1.2138|Campinas|~1.2 million|campinas
+1.2131|Sofia|~1.2 million|sofia
+1.2116|Beiliu|~1.2 million|beiliu
+1.2083|Mombasa|~1.2 million|mombasa
+1.2025|Xinyu|~1.2 million|xinyu
+1.1995|Zhangye|~1.2 million|zhangye
+1.1985|Varanasi|~1.2 million|varanasi
+1.1982|Nizhny Novgorod|~1.2 million|nizhny novgorod
+1.1980|Hiroshima|~1.2 million|hiroshima
+1.1980|Chiang Mai|~1.2 million|chiang mai
+1.1977|Belgrade|~1.2 million|belgrade
+1.1975|Maiduguri|~1.2 million|maiduguri
+1.1919|Shymkent|~1.2 million|shymkent
+1.1910|Bishkek|~1.2 million|bishkek
+1.1848|Ahvaz|~1.2 million|ahvaz
+1.1806|Srinagar|~1.2 million|srinagar
+1.1751|Aurangabad|~1.2 million|aurangabad
+1.1678|Fez|~1.2 million|fez
+1.1602|Naypyidaw|~1.2 million|naypyidaw
+1.1600|Aba|~1.2 million|aba
+1.1592|Amritsar|~1.2 million|amritsar
+1.1578|Zhoushan|~1.2 million|zhoushan
+1.1549|Krasnodar|~1.2 million|krasnodar
+1.1544|Aden|~1.2 million|aden
+1.1542|Samara|~1.2 million|samara
+1.1542|Yingtan|~1.2 million|yingtan
+1.1516|Leiyang|~1.2 million|leiyang
+1.1481|Yichun|~1.1 million|yichun
+1.1431|Rostov-on-Don|~1.1 million|rostov-on-don
+1.1430|Monterrey|~1.1 million|monterrey
+1.1371|Birmingham|~1.1 million|birmingham
+1.1332|Maputo|~1.1 million|maputo
+1.1276|Van|~1.1 million|van
+1.1276|Ulsan|~1.1 million|ulsan
+1.1208|Quilamba Quiaxi|~1.1 million|quilamba quiaxi
+1.1195|Navi Mumbai|~1.1 million|navi mumbai
+1.1163|Guwahati|~1.1 million|guwahati
+1.1063|Yerevan|~1.1 million|yerevan
+1.1040|Biên Hòa|~1.1 million|biên hòa
+1.1021|Maracay|~1.1 million|maracay
+1.1014|Omsk|~1.1 million|omsk
+1.0959|Jiuquan|~1.1 million|jiuquan
+1.0929|Krasnoyarsk|~1.1 million|krasnoyarsk
+1.0927|Gongzhuling|~1.1 million|gongzhuling
+1.0921|N'Djamena|~1.1 million|n'djamena
+1.0800|Mexicali|~1.1 million|mexicali
+1.0794|Ezhou|~1.1 million|ezhou
+1.0784|Astana|~1.1 million|astana
+1.0734|Ranchi|~1.1 million|ranchi
+1.0693|Gwalior|~1.1 million|gwalior
+1.0673|Zhongwei|~1.1 million|zhongwei
+1.0670|Bosaso|~1.1 million|bosaso
+1.0619|Goyang|~1.1 million|goyang
+1.0591|Barquisimeto|~1.1 million|barquisimeto
+1.0587|Hegang|~1.1 million|hegang
+1.0557|Tegucigalpa|~1.1 million|tegucigalpa
+1.0554|Chandigarh|~1.1 million|chandigarh
+1.0502|Jerusalem|~1.1 million|jerusalem
+1.0482|Vijayawada|~1.0 million|vijayawada
+1.0461|Fangchenggang|~1.0 million|fangchenggang
+1.0417|Voronezh|~1.0 million|voronezh
+1.0405|Mersin|~1.0 million|mersin
+1.0378|São Luís|~1.0 million|são luís
+1.0339|Jodhpur|~1.0 million|jodhpur
+1.0322|Matola|~1.0 million|matola
+1.0320|Ogbomosho|~1.0 million|ogbomosho
+1.0301|Ashgabat|~1.0 million|ashgabat
+1.0294|Enugu|~1.0 million|enugu
+1.0278|Denizli|~1.0 million|denizli
+1.0275|Perm|~1.0 million|perm
+1.0256|Shobra Elkhema|~1.0 million|shobra elkhema
+1.0255|Cologne|~1.0 million|cologne
+1.0174|Ottawa|~1.0 million|ottawa
+1.0148|Islamabad|~1.0 million|islamabad
+1.0138|Thủ Đức|~1.0 million|thủ đức
+1.0132|San Jose|~1.0 million|san jose
+1.0122|Volgograd|~1.0 million|volgograd
+1.0109|Edmonton|~1.0 million|edmonton
+1.0101|Raipur|~1.0 million|raipur
+1.0083|Arequipa|~1.0 million|arequipa
+1.0027|Marrakech|~1.0 million|marrakech
+1.0017|Kota|~1.0 million|kota
+1.0012|Quetta|~1.0 million|quetta
+1.0000|Bareilly|~1.0 million|bareilly
+0.9949|Guatemala City|~995,000|guatemala city
+0.9893|Lilongwe|~989,000|lilongwe
+0.9873|Port-au-Prince|~987,000|port-au-prince
+0.9847|Stockholm|~985,000|stockholm
+0.9750|Chiba|~975,000|chiba
+0.9750|Kirkuk|~975,000|kirkuk
+0.9745|Ruzhou|~975,000|ruzhou
+0.9685|Dnipro|~969,000|dnipro
+0.9680|Narayanganj|~968,000|narayanganj
+0.9648|Charlotte|~965,000|charlotte
+0.9630|Asmara|~963,000|asmara
+0.9629|Campo Grande|~963,000|campo grande
+0.9619|Austin|~962,000|austin
+0.9598|Coimbatore|~960,000|coimbatore
+0.9543|Danzhou|~954,000|danzhou
+0.9516|Solapur|~952,000|solapur
+0.9510|Freetown|~951,000|freetown
+0.9488|Seongnam|~949,000|seongnam
+0.9485|Vientiane|~948,000|vientiane
+0.9483|Dushanbe|~948,000|dushanbe
+0.9467|Kermanshah|~947,000|kermanshah
+0.9451|Salé|~945,000|salé
+0.9413|Yingde|~941,000|yingde
+0.9377|Kingston|~938,000|kingston
+0.9369|Luoding|~937,000|luoding
+0.9363|Khartoum North|~936,000|khartoum north
+0.9351|Kitakyūshū|~935,000|kitakyūshū
+0.9344|Aguascalientes|~934,000|aguascalientes
+0.9289|Khulna|~929,000|khulna
+0.9258|Chihuahua City|~926,000|chihuahua city
+0.9215|Amsterdam|~921,000|amsterdam
+0.9205|Mysore|~921,000|mysore
+0.9205|Qitaihe|~920,000|qitaihe
+0.9199|Trujillo|~920,000|trujillo
+0.9189|Fort Worth|~919,000|fort worth
+0.9169|Tiruchirappalli|~917,000|tiruchirappalli
+0.9146|Cartagena|~915,000|cartagena
+0.9081|Owerri|~908,000|owerri
+0.9057|Columbus|~906,000|columbus
+0.9039|Bobo-Dioulasso|~904,000|bobo-dioulasso
+0.9036|Lubango|~904,000|lubango
+0.9033|Dammam|~903,000|dammam
+0.9017|Naples|~902,000|naples
+0.9016|Donetsk|~902,000|donetsk
+0.8990|Libreville|~899,000|libreville
+0.8967|São Gonçalo|~897,000|são gonçalo
+0.8924|Mérida|~892,000|mérida
+0.8892|Bangui|~889,000|bangui
+0.8889|Abeokuta|~889,000|abeokuta
+0.8888|Cancún|~889,000|cancún
+0.8879|Moradabad|~888,000|moradabad
+0.8876|Indianapolis|~888,000|indianapolis
+0.8869|Duque de Caxias|~887,000|duque de caxias
+0.8860|Marseille|~886,000|marseille
+0.8860|Tabuk|~886,000|tabuk
+0.8850|El Alto|~885,000|el alto
+0.8781|Sulaymaniyah|~878,000|sulaymaniyah
+0.8780|Klang|~878,000|klang
+0.8770|Jamnagar|~877,000|jamnagar
+0.8768|Gurgaon|~877,000|gurgaon
+0.8759|Yangchun|~876,000|yangchun
+0.8745|Ramadi|~875,000|ramadi
+0.8744|Aligarh|~874,000|aligarh
+0.8740|San Francisco|~874,000|san francisco
+0.8740|Barinas|~874,000|barinas
+0.8737|Jalandhar|~874,000|jalandhar
+0.8712|Eskişehir|~871,000|eskişehir
+0.8681|Teresina|~868,000|teresina
+0.8679|Lhasa|~868,000|lhasa
+0.8668|Ipoh|~867,000|ipoh
+0.8659|Viana|~866,000|viana
+0.8644|Saltillo|~864,000|saltillo
+0.8613|Ikeja|~861,000|ikeja
+0.8561|Turin|~856,000|turin
+0.8556|Hermosillo|~856,000|hermosillo
+0.8480|Cheongju|~848,000|cheongju
+0.8479|Akure|~848,000|akure
+0.8476|Ilorin|~848,000|ilorin
+0.8460|Erbil|~846,000|erbil
+0.8458|Kathmandu|~846,000|kathmandu
+0.8440|Huambo|~844,000|huambo
+0.8380|Saratov|~838,000|saratov
+0.8377|Bhubaneswar|~838,000|bhubaneswar
+0.8344|Tongchuan|~834,000|tongchuan
+0.8339|João Pessoa|~834,000|joão pessoa
+0.8273|Sakai|~827,000|sakai
+0.8244|Trabzon|~824,000|trabzon
+0.8230|Cazenga|~823,000|cazenga
+0.8216|Jos|~822,000|jos
+0.8158|Seberang Perai|~816,000|seberang perai
+0.8147|Mira-Bhayandar|~815,000|mira-bhayandar
+0.8107|São Bernardo do Campo|~811,000|são bernardo do campo
+0.8084|Culiacán|~808,000|culiacán
+0.8042|Kraków|~804,000|kraków
+0.8033|Oran|~803,000|oran
+0.8003|Bandar Lampung|~800,000|bandar lampung
+0.8003|Blantyre|~800,000|blantyre
+0.7982|Shigatse|~798,000|shigatse
+0.7963|Bordeaux Métropole|~796,000|bordeaux métropole
+0.7950|Laiyang|~795,000|laiyang
+0.7948|Querétaro|~795,000|querétaro
+0.7943|George Town|~794,000|george town
+0.7917|Port Said|~792,000|port said
+0.7906|Niigata|~791,000|niigata
+0.7882|Hamamatsu|~788,000|hamamatsu
+0.7852|Gongyi|~785,000|gongyi
+0.7827|Kashgar|~783,000|kashgar
+0.7800|Cotonou|~780,000|cotonou
+0.7794|Xingning|~779,000|xingning
+0.7754|Homs|~775,000|homs
+0.7691|City of Valencia|~769,000|city of valencia
+0.7686|Hamhung|~769,000|hamhung
+0.7678|Erzurum|~768,000|erzurum
+0.7671|Zagreb|~767,000|zagreb
+0.7669|Al Ain|~767,000|al ain
+0.7660|Zaria|~766,000|zaria
+0.7646|Pikine|~765,000|pikine
+0.7621|Bahawalpur|~762,000|bahawalpur
+0.7618|Uberlândia|~762,000|uberlândia
+0.7610|Chamdo|~761,000|chamdo
+0.7607|Frankfurt|~761,000|frankfurt
+0.7601|Kaduna|~760,000|kaduna
+0.7557|La Paz|~756,000|la paz
+0.7533|Maturín|~753,000|maturín
+0.7514|Shizuishan|~751,000|shizuishan
+0.7513|Ciudad Guayana|~751,000|ciudad guayana
+0.7513|Natal|~751,000|natal
+0.7496|Winnipeg|~750,000|winnipeg
+0.7489|Santo André|~749,000|santo andré
+0.7437|Thiruvananthapuram|~744,000|thiruvananthapuram
+0.7430|Nampula|~743,000|nampula
+0.7417|Pretoria|~742,000|pretoria
+0.7410|Calabar|~741,000|calabar
+0.7400|Bouaké|~740,000|bouaké
+0.7392|Cabinda|~739,000|cabinda
+0.7384|Kumamoto|~738,000|kumamoto
+0.7373|São José dos Campos|~737,000|são josé dos campos
+0.7370|Seattle|~737,000|seattle
+0.7362|Urmia|~736,000|urmia
+0.7346|Dispur|~735,000|dispur
+0.7324|Namyangju|~732,000|namyangju
+0.7316|Ribeirão Preto|~732,000|ribeirão preto
+0.7310|Osogbo|~731,000|osogbo
+0.7298|Tamale|~730,000|tamale
+0.7273|Jiyuan|~727,000|jiyuan
+0.7257|Sagamihara|~726,000|sagamihara
+0.7247|Najaf|~725,000|najaf
+0.7236|Sorocaba|~724,000|sorocaba
+0.7200|Okayama|~720,000|okayama
+0.7191|San Pedro Sula|~719,000|san pedro sula
+0.7180|Mississauga|~718,000|mississauga
+0.7173|Lviv|~717,000|lviv
+0.7170|Shihezi|~717,000|shihezi
+0.7165|Suez|~716,000|suez
+0.7155|Denver|~716,000|denver
+0.7113|Jaboatão dos Guararapes|~711,000|jaboatão dos guararapes
+0.7101|Zaporizhzhia|~710,000|zaporizhzhia
+0.7098|Zanzibar City|~710,000|zanzibar city
+0.7097|Bhiwandi|~710,000|bhiwandi
+0.7090|Latakia|~709,000|latakia
+0.7083|Subang Jaya|~708,000|subang jaya
+0.7065|Mwanza|~706,000|mwanza
+0.7055|Saharanpur|~705,000|saharanpur
+0.7046|Warangal|~705,000|warangal
+0.7000|Parachinar|~700,000|parachinar
+0.6984|Jeju|~698,000|jeju
+0.6969|Hama|~697,000|hama
+0.6944|Helsinki|~694,000|helsinki
+0.6940|Turpan|~694,000|turpan
+0.6937|Bauchi|~694,000|bauchi
+0.6932|Salem|~693,000|salem
+0.6927|Sinnuris|~693,000|sinnuris
+0.6921|Lokoja|~692,000|lokoja
+0.6919|Guadalupe|~692,000|guadalupe
+0.6919|Cuiabá|~692,000|cuiabá
+0.6916|Reynosa|~692,000|reynosa
+0.6902|Torreón|~690,000|torreón
+0.6901|Karbala|~690,000|karbala
+0.6895|Washington, D.C.|~690,000|washington d.c.
+0.6894|Nashville|~689,000|nashville
+0.6856|Shizuoka|~686,000|shizuoka
+0.6840|Seville city|~684,000|seville city
+0.6821|Macau|~682,000|macau
+0.6811|Oklahoma City|~681,000|oklahoma city
+0.6808|Dairut|~681,000|dairut
+0.6800|Rasht|~680,000|rasht
+0.6788|El Paso|~679,000|el paso
+0.6774|Kochi|~677,000|kochi
+0.6756|Boston|~676,000|boston
+0.6745|Gothenburg|~675,000|gothenburg
+0.6738|Contagem|~674,000|contagem
+0.6735|Acapulco|~673,000|acapulco
+0.6734|Gorakhpur|~673,000|gorakhpur
+0.6686|Vitarte|~669,000|vitarte
+0.6679|Chongjin|~668,000|chongjin
+0.6671|Copenhagen|~667,000|copenhagen
+0.6669|Zaragoza|~667,000|zaragoza
+0.6659|Bulawayo|~666,000|bulawayo
+0.6643|Rotterdam|~664,000|rotterdam
+0.6641|Villavicencio|~664,000|villavicencio
+0.6627|Tolyatti|~663,000|tolyatti
+0.6627|Makhachkala|~663,000|makhachkala
+0.6622|Vancouver|~662,000|vancouver
+0.6619|Catia La Mar|~662,000|catia la mar
+0.6602|Jalingo|~660,000|jalingo
+0.6599|Sargodha|~660,000|sargodha
+0.6589|Bujumbura|~659,000|bujumbura
+0.6565|Brampton|~656,000|brampton
+0.6549|Durango|~655,000|durango
+0.6531|Jeonju|~653,000|jeonju
+0.6525|Portland|~653,000|portland
+0.6501|Tlaquepaque|~650,000|tlaquepaque
+0.6487|Łódź|~649,000|łódź
+0.6476|Colombo|~648,000|colombo
+0.6475|Guntur|~648,000|guntur
+0.6435|Athens|~643,000|athens
+0.6419|Las Vegas|~642,000|las vegas
+0.6419|Shah Faisal Town|~642,000|shah faisal town
+0.6415|Funabashi|~641,000|funabashi
+0.6391|Detroit|~639,000|detroit
+0.6385|Petaling Jaya|~639,000|petaling jaya
+0.6373|Noida|~637,000|noida
+0.6331|Memphis|~633,000|memphis
+0.6327|Aracaju|~633,000|aracaju
+0.6321|Bidhannagar|~632,000|bidhannagar
+0.6320|Cochabamba|~632,000|cochabamba
+0.6316|Benghazi|~632,000|benghazi
+0.6264|Glasgow|~626,000|glasgow
+0.6261|Namangan|~626,000|namangan
+0.6257|Bhilai|~626,000|bhilai
+0.6250|Kitwe|~625,000|kitwe
+0.6246|Palermo|~625,000|palermo
+0.6238|Mangaluru|~624,000|mangaluru
+0.6233|Ansan|~623,000|ansan
+0.6220|Mansoura|~622,000|mansoura
+0.6216|Barnaul|~622,000|barnaul
+0.6194|Düsseldorf|~619,000|düsseldorf
+0.6194|Vilnius|~619,000|vilnius
+0.6193|Helwan|~619,000|helwan
+0.6179|Al Hudaydah|~618,000|al hudaydah
+0.6163|Joinville|~616,000|joinville
+0.6163|Izhevsk|~616,000|izhevsk
+0.6159|Leipzig|~616,000|leipzig
+0.6156|Khabarovsk|~616,000|khabarovsk
+0.6155|Ta'izz|~615,000|ta'izz
+0.6149|Bucaramanga|~615,000|bucaramanga
+0.6143|Kandahar|~614,000|kandahar
+0.6125|Ulyanovsk|~613,000|ulyanovsk
+0.6094|Stuttgart|~609,000|stuttgart
+0.6092|Kozhikode|~609,000|kozhikode
+0.6078|Kuantan|~608,000|kuantan
+0.6077|Gold Coast|~608,000|gold coast
+0.6074|Pyeongtaek|~607,000|pyeongtaek
+0.6060|Cuttack|~606,000|cuttack
+0.6057|Irkutsk|~606,000|irkutsk
+0.6042|Malanje|~604,000|malanje
+0.6039|Kryvyi Rih|~604,000|kryvyi rih
+0.6039|Djibouti|~604,000|djibouti
+0.6038|Tianchang|~604,000|tianchang
+0.6026|Tunis|~603,000|tunis
+0.6009|Dortmund|~601,000|dortmund
+0.5991|Málaga|~599,000|málaga
+0.5951|Durban|~595,000|durban
+0.5938|Kagoshima|~594,000|kagoshima
+0.5933|Mar del Plata|~593,000|mar del plata
+0.5930|Irapuato|~593,000|irapuato
+0.5927|Dublin|~593,000|dublin
+0.5926|El Mahalla El Kubra|~593,000|el mahalla el kubra
+0.5917|Sialkot|~592,000|sialkot
+0.5916|Vladivostok|~592,000|vladivostok
+0.5905|Gaza City|~590,000|gaza city
+0.5889|Riga|~589,000|riga
+0.5884|Bremen|~588,000|bremen
+0.5877|Zahedan|~588,000|zahedan
+0.5875|Florianópolis|~587,000|florianópolis
+0.5863|Mbale City|~586,000|mbale city
+0.5843|Shah Alam|~584,000|shah alam
+0.5814|Londrina|~581,000|londrina
+0.5800|Ta'if|~580,000|ta'if
+0.5799|Port Sudan|~580,000|port sudan
+0.5797|Serra|~580,000|serra
+0.5788|Tuxtla Gutiérrez|~579,000|tuxtla gutiérrez
+0.5784|Dehradun|~578,000|dehradun
+0.5772|Milwaukee|~577,000|milwaukee
+0.5770|Manfalut|~577,000|manfalut
+0.5766|Malegaon|~577,000|malegaon
+0.5757|Hachiōji-shi|~576,000|hachiōji-shi
+0.5745|Quebec City|~574,000|quebec city
+0.5739|Puente Alto|~574,000|puente alto
+0.5736|Essen|~574,000|essen
+0.5709|Shibin el-Qanater|~571,000|shibin el-qanater
+0.5694|Hamilton|~569,000|hamilton
+0.5683|Surrey|~568,000|surrey
+0.5680|Ciudad Bolívar|~568,000|ciudad bolívar
+0.5677|Callao|~568,000|callao
+0.5675|Dar El Salam|~568,000|dar el salam
+0.5674|Genoa|~567,000|genoa
+0.5670|Chișinău|~567,000|chișinău
+0.5665|Durgapur|~567,000|durgapur
+0.5646|Albuquerque|~565,000|albuquerque
+0.5639|Asansol|~564,000|asansol
+0.5637|Yaroslavl|~564,000|yaroslavl
+0.5628|Dresden|~563,000|dresden
+0.5621|Asyut|~562,000|asyut
+0.5618|Benguela|~562,000|benguela
+0.5605|El-Obeid|~560,000|el-obeid
+0.5574|Ensenada|~557,000|ensenada
+0.5566|Wuhai|~557,000|wuhai
+0.5562|Herat|~556,000|herat
+0.5560|Aparecida de Goiânia|~556,000|aparecida de goiânia
+0.5544|Hamadan|~554,000|hamadan
+0.5530|Rourkela|~553,000|rourkela
+0.5525|Chiclayo|~553,000|chiclayo
+0.5515|Meknes|~552,000|meknes
+0.5494|Amravati|~549,000|amravati
+0.5483|The Hague|~548,000|the hague
+0.5482|Naberezhnye Chelny|~548,000|naberezhnye chelny
+0.5478|Andijan|~548,000|andijan
+*0.5476|Manchester|~548,000|manchester
+0.5476|Nellore|~548,000|nellore
+0.5469|Poznań|~547,000|poznań
+0.5463|Samarkand|~546,000|samarkand
+0.5460|Ibagué|~546,000|ibagué
+0.5446|Tomsk|~545,000|tomsk
+0.5441|Valledupar|~544,000|valledupar
+0.5434|Málaga City|~543,000|málaga city
+0.5429|Kemerovo|~543,000|kemerovo
+0.5426|Tucson|~543,000|tucson
+0.5423|Ajmer|~542,000|ajmer
+0.5421|Fresno|~542,000|fresno
+0.5416|Mbeya|~542,000|mbeya
+0.5416|Nasiriyah|~542,000|nasiriyah
+0.5410|Hillah|~541,000|hillah
+0.5408|Juiz de Fora|~541,000|juiz de fora
+0.5395|Sekondi-Takoradi|~540,000|sekondi-takoradi
+0.5383|Sahiwal|~538,000|sahiwal
+0.5380|Agadir|~538,000|agadir
+0.5377|Kerman|~538,000|kerman
+0.5365|Orenburg|~537,000|orenburg
+0.5363|Leeds|~536,000|leeds
+0.5360|Kassala|~536,000|kassala
+0.5341|Gimhae|~534,000|gimhae
+0.5312|Nuremberg|~531,000|nuremberg
+0.5306|Beira|~531,000|beira
+0.5297|Yazd|~530,000|yazd
+0.5292|Touba|~529,000|touba
+0.5290|Bikaner|~529,000|bikaner
+0.5285|Kosti|~528,000|kosti
+0.5283|Ndola|~528,000|ndola
+0.5278|Mixco|~528,000|mixco
+0.5276|Himeji|~528,000|himeji
+0.5266|Bandar Abbas|~527,000|bandar abbas
+0.5253|Santa Teresa del Tuy|~525,000|santa teresa del tuy
+0.5249|Sacramento|~525,000|sacramento
+0.5237|Caxias do Sul|~524,000|caxias do sul
+0.5228|Hanover|~523,000|hanover
+0.5226|Agartala|~523,000|agartala
+0.5209|Arak|~521,000|arak
+0.5208|Paju|~521,000|paju
+0.5203|Pohang|~520,000|pohang
+0.5193|Ryazan|~519,000|ryazan
+0.5193|Campos dos Goytacazes|~519,000|campos dos goytacazes
+0.5191|Lyon|~519,000|lyon
+0.5190|Faiyum|~519,000|faiyum
+0.5182|Utsunomiya|~518,000|utsunomiya
+0.5181|Sheffield|~518,000|sheffield
+0.5177|Porto Velho|~518,000|porto velho
+0.5173|Makurdi|~517,000|makurdi
+0.5156|Karaganda|~516,000|karaganda
+0.5156|Rabat|~516,000|rabat
+0.5152|Ujjain|~515,000|ujjain
+0.5148|Toulouse|~515,000|toulouse
+0.5143|Siheung|~514,000|siheung
+0.5134|Liverpool|~513,000|liverpool
+0.5132|Lalitpur|~513,000|lalitpur
+0.5125|Wolaita Sodo|~512,000|wolaita sodo
+0.5115|Amarah|~512,000|amarah
+0.5113|Carrefour|~511,000|carrefour
+0.5081|Kansas City|~508,000|kansas city
+0.5077|Kenitra|~508,000|kenitra
+0.5070|Jhansi|~507,000|jhansi
+0.5067|Matsuyama|~507,000|matsuyama
+0.5063|Raleigh|~506,000|raleigh
+0.5062|Oujda|~506,000|oujda
+0.5061|Ulhasnagar|~506,000|ulhasnagar
+0.5060|Santiago de Cuba|~506,000|santiago de cuba
+0.5059|Santa Marta|~506,000|santa marta
+0.5048|Nagqu|~505,000|nagqu
+0.5043|Mesa|~504,000|mesa
+0.5042|São José do Rio Preto|~504,000|são josé do rio preto
+0.5022|Jammu|~502,000|jammu
+0.5020|Ile Ife|~502,000|ile ife
+0.5014|Mazatlán|~501,000|mazatlán
+0.5010|Boa Vista|~501,000|boa vista
+0.5008|Duisburg|~501,000|duisburg
+0.5001|Juba|~500,000|juba
+0.5000|10th of Ramadan City|~500,000|10th of ramadan city
+0.4999|Sukkur|~500,000|sukkur
+0.4999|Gomel|~500,000|gomel
+0.4987|Atlanta|~499,000|atlanta
+0.4975|Matsudo|~498,000|matsudo
+0.4971|Cheboksary|~497,000|cheboksary
+0.4967|Niterói|~497,000|niterói
+0.4958|Ichikawa|~496,000|ichikawa
+0.4930|Nyala|~493,000|nyala
+0.4925|Villa Nueva|~492,000|villa nueva
+0.4920|Bissau|~492,000|bissau
+0.4912|Kota Bharu|~491,000|kota bharu
+0.4908|Higashiōsaka-shi|~491,000|higashiōsaka-shi
+0.4905|Larkana|~491,000|larkana
+0.4903|Karamay|~490,000|karamay
+0.4900|Ajman|~490,000|ajman
+0.4887|Kaliningrad|~489,000|kaliningrad
+0.4882|Belgaum|~488,000|belgaum
+0.4880|Edinburgh|~488,000|edinburgh
+0.4880|Penza|~488,000|penza
+0.4878|Gdańsk|~488,000|gdańsk
+0.4870|Nishinomiya|~487,000|nishinomiya
+0.4862|Windhoek|~486,000|windhoek
+0.4861|Omaha|~486,000|omaha
+0.4854|Sevastopol|~485,000|sevastopol
+0.4847|Vellore|~485,000|vellore
+0.4831|Belford Roxo|~483,000|belford roxo
+0.4813|Zarqa|~481,000|zarqa
+0.4809|Bratislava|~481,000|bratislava
+0.4800|Bafoussam|~480,000|bafoussam
+0.4798|Sylhet|~480,000|sylhet
+0.4790|Colorado Springs|~479,000|colorado springs
+0.4788|Ananindeua|~479,000|ananindeua
+0.4787|East London|~479,000|east london
+0.4778|Chiniot|~478,000|chiniot
+0.4772|Ōita-shi|~477,000|ōita-shi
+0.4763|Tongi|~476,000|tongi
+0.4759|Kirov|~476,000|kirov
+0.4749|Kurashiki|~475,000|kurashiki
+0.4741|Gaya|~474,000|gaya
+0.4731|Sheikhupura|~473,000|sheikhupura
+0.4730|Piura|~473,000|piura
+0.4728|Vila Velha|~473,000|vila velha
+0.4726|Russeifa|~473,000|russeifa
+0.4725|Bristol|~472,000|bristol
+0.4714|Morogoro|~471,000|morogoro
+0.4714|San Juan|~471,000|san juan
+0.4709|Seeb|~471,000|seeb
+0.4692|Mazar-i-Sharif|~469,000|mazar-i-sharif
+0.4679|Kadıköy|~468,000|kadıköy
+0.4679|Baqubah|~468,000|baqubah
+0.4679|Tel Aviv|~468,000|tel aviv
+0.4674|Burayda|~467,000|burayda
+0.4667|Long Beach|~467,000|long beach
+0.4660|Astrakhan|~466,000|astrakhan
+0.4651|Constantine|~465,000|constantine
+0.4650|Junagadh|~465,000|junagadh
+0.4641|Jinchang|~464,000|jinchang
+0.4633|Uijeongbu|~463,000|uijeongbu
+0.4628|Esna|~463,000|esna
+0.4625|Kanazawa|~462,000|kanazawa
+0.4622|Asunción|~462,000|asunción
+0.4605|Jalgaon|~460,000|jalgaon
+0.4596|Fukuyama|~460,000|fukuyama
+0.4595|Virginia Beach|~459,000|virginia beach
+0.4593|Lanús|~459,000|lanús
+0.4576|Kurnool|~458,000|kurnool
+0.4576|Tallinn|~458,000|tallinn
+0.4568|Tula|~457,000|tula
+0.4556|Amagasaki|~456,000|amagasaki
+0.4553|Malacca|~455,000|malacca
+0.4545|Manizales|~454,000|manizales
+0.4521|Kota Kinabalu|~452,000|kota kinabalu
+0.4511|Udaipur|~451,000|udaipur
+0.4508|Mogi das Cruzes|~451,000|mogi das cruzes
+0.4507|Stavropol|~451,000|stavropol
+0.4506|Laval|~451,000|laval
+0.4500|Betim|~450,000|betim
+0.4500|Sirajganj|~450,000|sirajganj
+0.4483|Maheshtala|~448,000|maheshtala
+0.4481|Eslamshahr|~448,000|eslamshahr
+0.4481|Rajshahi|~448,000|rajshahi
+0.4467|Ado Ekiti|~447,000|ado ekiti
+0.4459|Batman|~446,000|batman
+0.4436|Kahramanmaraş|~444,000|kahramanmaraş
+0.4431|Xalapa|~443,000|xalapa
+0.4429|Macapá|~443,000|macapá
+0.4424|Tonalá|~442,000|tonalá
+0.4410|São João de Meriti|~441,000|são joão de meriti
+0.4409|Korhogo|~441,000|korhogo
+0.4406|Oakland|~441,000|oakland
+0.4376|Montes Claros|~438,000|montes claros
+0.4374|Phrae|~437,000|phrae
+0.4370|Sunchon|~437,000|sunchon
+0.4367|Fujisawa|~437,000|fujisawa
+0.4366|Sangli|~437,000|sangli
+0.4366|Siguiri|~437,000|siguiri
+0.4365|Lobito|~436,000|lobito
+0.4351|Ulan-Ude|~435,000|ulan-ude
+0.4348|Palma de Mallorca|~435,000|palma de mallorca
+0.4347|Kursk|~435,000|kursk
+0.4344|Machida|~434,000|machida
+0.4329|Surgut|~433,000|surgut
+0.4318|Dutse|~432,000|dutse
+0.4309|Zanjan|~431,000|zanjan
+0.4308|Khamis Mushait|~431,000|khamis mushait
+0.4302|Awka|~430,000|awka
+0.4302|Corrientes|~430,000|corrientes
+0.4300|Minneapolis|~430,000|minneapolis
+0.4299|Uyo|~430,000|uyo
+0.4296|Masan|~430,000|masan
+0.4295|Tanta|~430,000|tanta
+0.4295|Ismailia|~429,000|ismailia
+0.4284|Cusco|~428,000|cusco
+0.4278|Sokoto|~428,000|sokoto
+0.4276|Kashiwa|~428,000|kashiwa
+0.4264|Malatya|~426,000|malatya
+0.4262|Motihari|~426,000|motihari
+0.4260|Aomori|~426,000|aomori
+0.4259|Tepic|~426,000|tepic
+0.4258|Akola|~426,000|akola
+0.4244|Rajpur Sonarpur|~424,000|rajpur sonarpur
+0.4233|Piracicaba|~423,000|piracicaba
+0.4228|Tétouan|~423,000|tétouan
+0.4226|Sumgait|~423,000|sumgait
+0.4225|Skopje|~423,000|skopje
+0.4225|Likasi|~423,000|likasi
+0.4221|Toyota|~422,000|toyota
+0.4217|Elazığ|~422,000|elazığ
+0.4215|Hpa-An|~422,000|hpa-an
+0.4211|Gumi|~421,000|gumi
+0.4204|Rahim Yar Khan|~420,000|rahim yar khan
+0.4204|Kabal|~420,000|kabal
+0.4200|Manisa|~420,000|manisa
+0.4195|Seremban|~420,000|seremban
+0.4194|Campina Grande|~419,000|campina grande
+0.4186|Santos|~419,000|santos
+0.4184|Petrolina|~418,000|petrolina
+0.4184|Taraz|~418,000|taraz
+0.4183|Mauá|~418,000|mauá
+0.4178|Takamatsu|~418,000|takamatsu
+0.4164|Arusha|~416,000|arusha
+0.4141|Jhang|~414,000|jhang
+0.4136|Talkha|~414,000|talkha
+0.4131|Tulsa|~413,000|tulsa
+0.4130|Toyama|~413,000|toyama
+0.4128|Tver|~413,000|tver
+0.4128|Sanandaj|~413,000|sanandaj
+0.4113|Tirunelveli|~411,000|tirunelveli
+0.4108|Pasto|~411,000|pasto
+0.4104|Ballari|~410,000|ballari
+0.4104|Samannud|~410,000|samannud
+0.4097|Maringá|~410,000|maringá
+0.4093|Kom Ombo|~409,000|kom ombo
+0.4062|Patiala|~406,000|patiala
+0.4061|Đà Lạt|~406,000|đà lạt
+0.4054|Carapicuíba|~405,000|carapicuíba
+0.4035|Bakersfield|~403,000|bakersfield
+0.4033|South Dum Dum|~403,000|south dum dum
+0.4027|Qazvin|~403,000|qazvin
+0.4027|Brno|~403,000|brno
+0.4023|Caruaru|~402,000|caruaru
+0.4019|Jundiaí|~402,000|jundiaí
+0.4019|Aswan|~402,000|aswan
+0.4013|Lekki|~401,000|lekki
+0.4010|Bogura|~401,000|bogura
+0.4007|Wah Cantonment|~401,000|wah cantonment
+0.4001|Bhagalpur|~400,000|bhagalpur
+0.4001|Gifu|~400,000|gifu
+0.4000|Montería|~400,000|montería
+0.4000|Douma|~400,000|douma
+0.3993|Toyonaka|~399,000|toyonaka
+0.3991|Dera Ghazi Khan|~399,000|dera ghazi khan
+0.3989|Anápolis|~399,000|anápolis
+0.3980|Kisumu|~398,000|kisumu
+0.3975|Wichita|~398,000|wichita
+0.3975|Miyazaki|~397,000|miyazaki
+0.3974|Kollam|~397,000|kollam
+0.3967|Hirakata|~397,000|hirakata
+0.3966|Vitória da Conquista|~397,000|vitória da conquista
+0.3963|Sandakan|~396,000|sandakan
+0.3951|Chimbote|~395,000|chimbote
+0.3950|Deir ez-Zor|~395,000|deir ez-zor
+0.3943|Arlington|~394,000|arlington
+0.3932|Diadema|~393,000|diadema
+0.3929|Bauru|~393,000|bauru
+0.3929|Yola|~393,000|yola
+0.3928|Muzaffarnagar|~393,000|muzaffarnagar
+0.3923|Nha Trang|~392,000|nha trang
+0.3920|Sejong|~392,000|sejong
+0.3916|Al Diwaniyah|~392,000|al diwaniyah
+0.3913|Thiès|~391,000|thiès
+0.3907|San-Pédro|~391,000|san-pédro
+0.3905|Gujrat|~391,000|gujrat
+0.3903|Yokosuka|~390,000|yokosuka
+0.3900|Tieli|~390,000|tieli
+0.3900|Hafar Al-Batin|~390,000|hafar al-batin
+0.3893|Tirana|~389,000|tirana
+0.3878|Aktobe|~388,000|aktobe
+0.3877|Szczecin|~388,000|szczecin
+0.3867|Oyo|~387,000|oyo
+0.3863|Aurora|~386,000|aurora
+0.3860|Bhatpara|~386,000|bhatpara
+0.3854|Okazaki|~385,000|okazaki
+0.3850|Tampa|~385,000|tampa
+0.3850|Suita|~385,000|suita
+0.3847|Arua|~385,000|arua
+0.3846|Yidu|~385,000|yidu
+0.3842|Kakinada|~384,000|kakinada
+0.3841|Savar|~384,000|savar
+0.3840|New Orleans|~384,000|new orleans
+0.3835|Cardiff|~384,000|cardiff
+0.3832|Christchurch|~383,000|christchurch
+0.3832|Gusau|~383,000|gusau
+0.3831|Hancheng|~383,000|hancheng
+0.3819|Belas|~382,000|belas
+0.3815|Canberra|~381,000|canberra
+0.3800|Neiva|~380,000|neiva
+0.3789|Jubail|~379,000|jubail
+0.3782|Huancayo|~378,000|huancayo
+0.3781|Ichinomiya|~378,000|ichinomiya
+0.3778|Antakya|~378,000|antakya
+0.3776|Iquitos|~378,000|iquitos
+0.3776|Kut|~378,000|kut
+0.3773|Panihati|~377,000|panihati
+0.3772|Lianzhou|~377,000|lianzhou
+0.3768|Pétion-Ville|~377,000|pétion-ville
+0.3763|6th of October City|~376,000|6th of october city
+0.3762|Cariacica|~376,000|cariacica
+0.3761|İzmit|~376,000|i̇zmit
+0.3756|Ponta Grossa|~376,000|ponta grossa
+0.3756|Dhule|~376,000|dhule
+0.3754|Osh|~375,000|osh
+0.3750|Itaquaquecetuba|~375,000|itaquaquecetuba
+0.3747|Cumaná|~375,000|cumaná
+0.3743|Rohtak|~374,000|rohtak
+0.3738|Bhawana|~374,000|bhawana
+0.3734|Khorramabad|~373,000|khorramabad
+0.3726|Takasaki|~373,000|takasaki
+0.3726|Cleveland|~373,000|cleveland
+0.3721|Bryansk|~372,000|bryansk
+0.3719|Malakwal|~372,000|malakwal
+0.3715|Toyohashi|~372,000|toyohashi
+0.3700|Az Zubayr|~370,000|az zubayr
+0.3697|Vinnytsia|~370,000|vinnytsia
+0.3694|Bharatpur|~369,000|bharatpur
+0.3686|Leicester|~369,000|leicester
+0.3672|Nagano|~367,000|nagano
+0.3668|Nampo|~367,000|nampo
+0.3662|Alicante|~366,000|alicante
+0.3661|Avellaneda|~366,000|avellaneda
+0.3656|Bilaspur|~366,000|bilaspur
+0.3655|Franca|~365,000|franca
+0.3653|Iseyin|~365,000|iseyin
+0.3653|Sivas|~365,000|sivas
+0.3649|Hrodna|~365,000|hrodna
+0.3648|Rio Branco|~365,000|rio branco
+0.3638|Mardan|~364,000|mardan
+0.3631|Wonsan|~363,000|wonsan
+0.3627|Coventry|~363,000|coventry
+0.3617|Geita|~362,000|geita
+0.3615|Cuenca|~362,000|cuenca
+0.3613|Blumenau|~361,000|blumenau
+0.3609|Santarém|~361,000|santarém
+0.3606|Florence|~361,000|florence
+0.3605|Sucre|~361,000|sucre
+0.3595|Bhilwara|~359,000|bhilwara
+0.3593|Sinuiju|~359,000|sinuiju
+0.3592|Umuahia|~359,000|umuahia
+0.3589|Bochum|~359,000|bochum
+0.3584|Ondo|~358,000|ondo
+0.3579|Vitebsk|~358,000|vitebsk
+0.3577|Nice|~358,000|nice
+0.3574|Luena|~357,000|luena
+0.3572|Wuppertal|~357,000|wuppertal
+0.3571|Vũng Tàu|~357,000|vũng tàu
+0.3568|Uberaba|~357,000|uberaba
+0.3565|Kunduz|~357,000|kunduz
+0.3563|Gonaïves|~356,000|gonaïves
+0.3560|Ulanhot|~356,000|ulanhot
+0.3557|Caucaia|~356,000|caucaia
+0.3549|Al Qadarif|~355,000|al qadarif
+0.3546|Kawagoe|~355,000|kawagoe
+0.3538|Pokhara|~354,000|pokhara
+0.3533|Wakayama|~353,000|wakayama
+0.3529|Mahilyow|~353,000|mahilyow
+0.3527|Gimpo|~353,000|gimpo
+0.3524|Nara|~352,000|nara
+0.3523|Yenegoa|~352,000|yenegoa
+0.3521|Nam Định|~352,000|nam định
+0.3517|Cabimas|~352,000|cabimas
+0.3510|Honolulu|~351,000|honolulu
+0.3509|Ibb|~351,000|ibb
+0.3509|Ahilyanagar|~351,000|ahilyanagar
+0.3507|Gorgan|~351,000|gorgan
+0.3505|Sarıyer|~350,000|sarıyer
+0.3502|Burao|~350,000|burao
+0.3502|Semey|~350,000|semey
+0.3502|Holguin|~350,000|holguin
+0.3500|Ciudad del Este|~350,000|ciudad del este
+0.3500|Olinda|~350,000|olinda
+0.3499|Praia Grande|~350,000|praia grande
+0.3499|São José dos Pinhais|~350,000|são josé dos pinhais
+0.3498|Quelimane|~350,000|quelimane
+0.3488|Bamenda|~349,000|bamenda
+0.3485|Antofagasta|~349,000|antofagasta
+0.3481|Cascavel|~348,000|cascavel
+0.3477|Canoas|~348,000|canoas
+0.3475|Takatsuki|~347,000|takatsuki
+0.3471|Brest|~347,000|brest
+0.3468|Anaheim|~347,000|anaheim
+0.3467|Tarsus|~347,000|tarsus
+0.3459|Tanchon|~346,000|tanchon
+0.3452|Pelotas|~345,000|pelotas
+0.3450|Belfast|~345,000|belfast
+0.3449|Kadapa|~345,000|kadapa
+0.3435|Maseru|~344,000|maseru
+0.3434|Vitória|~343,000|vitória
+0.3426|Ōtsu-shi|~343,000|ōtsu-shi
+0.3423|Gómez Palacio|~342,000|gómez palacio
+0.3422|Paulista|~342,000|paulista
+0.3418|Rajahmundry|~342,000|rajahmundry
+0.3418|Koshigaya|~342,000|koshigaya
+0.3416|Vladimir|~342,000|vladimir
+0.3415|Jinju|~342,000|jinju
+0.3414|Alwar|~341,000|alwar
+0.3414|Owo|~341,000|owo
+0.3402|Yamoussoukro|~340,000|yamoussoukro
+0.3401|Villahermosa|~340,000|villahermosa
+0.3400|Buôn Ma Thuột|~340,000|buôn ma thuột
+0.3400|Shorouk city|~340,000|shorouk city
+0.3393|Malmö|~339,000|malmö
+0.3385|Markham|~339,000|markham
+0.3378|Al Jubayl|~338,000|al jubayl
+0.3371|Chita|~337,000|chita
+0.3371|Randburg|~337,000|randburg
+0.3368|Merkezefendi|~337,000|merkezefendi
+0.3361|Iwaki|~336,000|iwaki
+0.3350|Simferopol|~335,000|simferopol
+0.3349|Orlando|~335,000|orlando
+0.3347|Lublin|~335,000|lublin
+0.3337|Barueri|~334,000|barueri
+0.3332|Muzaffarpur|~333,000|muzaffarpur
+0.3332|Pavlodar|~333,000|pavlodar
+0.3331|Oskemen|~333,000|oskemen
+0.3329|Viña del Mar|~333,000|viña del mar
+0.3327|Los Teques|~333,000|los teques
+0.3319|Salalah|~332,000|salalah
+0.3314|Bielefeld|~331,000|bielefeld
+0.3314|Asahikawa|~331,000|asahikawa
+0.3309|Wonju|~331,000|wonju
+0.3307|Lafia|~331,000|lafia
+0.3306|Duhok|~331,000|duhok
+0.3305|San Salvador|~331,000|san salvador
+0.3302|Kamarhati|~330,000|kamarhati
+0.3299|São Vicente|~330,000|são vicente
+0.3298|Hanam|~330,000|hanam
+0.3298|Ribeirão das Neves|~330,000|ribeirão das neves
+0.3296|Damanhur|~330,000|damanhur
+0.3294|Ciudad Obregón|~329,000|ciudad obregón
+0.3288|Ganja|~329,000|ganja
+0.3283|Barishal|~328,000|barishal
+0.3282|Aral|~328,000|aral
+0.3282|Nizhny Tagil|~328,000|nizhny tagil
+0.3274|Vijayapura|~327,000|vijayapura
+0.3270|Kōriyama|~327,000|kōriyama
+0.3264|Roodepoort|~326,000|roodepoort
+0.3260|Pucallpa|~326,000|pucallpa
+0.3257|Espoo|~326,000|espoo
+0.3255|Kōchi-shi|~326,000|kōchi-shi
+0.3251|Kuching|~325,000|kuching
+0.3250|Kaluga|~325,000|kaluga
+0.3250|Bydgoszcz|~325,000|bydgoszcz
+0.3240|Adama|~324,000|adama
+0.3239|Gondar|~324,000|gondar
+0.3237|Mekele|~324,000|mekele
+0.3236|Bonn|~324,000|bonn
+0.3233|Atyrau|~323,000|atyrau
+0.3231|Vaughan|~323,000|vaughan
+0.3226|Lexington|~323,000|lexington
+0.3222|Minna|~322,000|minna
+0.3220|Camagüey|~322,000|camagüey
+0.3218|Belgorod|~322,000|belgorod
+0.3216|Camaçari|~322,000|camaçari
+0.3208|Stockton|~321,000|stockton
+0.3208|Wau|~321,000|wau
+0.3203|Suzano|~320,000|suzano
+0.3203|Okene|~320,000|okene
+0.3201|Basyoun|~320,000|basyoun
+0.3199|Asan|~320,000|asan
+0.3196|Nukus|~320,000|nukus
+0.3196|Kaechon|~320,000|kaechon
+0.3195|Mannheim|~320,000|mannheim
+0.3191|Muhanga|~319,000|muhanga
+0.3189|Várzea Grande|~319,000|várzea grande
+0.3186|Hafizabad|~319,000|hafizabad
+0.3185|Katsina|~318,000|katsina
+0.3179|Taubaté|~318,000|taubaté
+0.3179|Corpus Christi|~318,000|corpus christi
+0.3175|Ortahisar|~318,000|ortahisar
+0.3174|Port Moresby|~317,000|port moresby
+0.3172|Kira Town|~317,000|kira town
+0.3160|Naha|~316,000|naha
+0.3156|Thrissur|~316,000|thrissur
+0.3154|Bor|~315,000|bor
+0.3153|Cà Mau|~315,000|cà mau
+0.3150|Riverside|~315,000|riverside
+0.3146|Kasur|~315,000|kasur
+0.3143|Bardhaman|~314,000|bardhaman
+0.3130|Volzhsky|~313,000|volzhsky
+0.3127|Jiayuguan City|~313,000|jiayuguan city
+0.3124|San Salvador de Jujuy|~312,000|san salvador de jujuy
+0.3124|Jhelum|~312,000|jhelum
+0.3124|Gqeberha|~312,000|gqeberha
+0.3120|Warri|~312,000|warri
+0.3115|Newark|~312,000|newark
+0.3115|Saint Paul|~312,000|saint paul
+0.3115|Santiago del Estero|~311,000|santiago del estero
+0.3112|Guarujá|~311,000|guarujá
+0.3112|Nizamabad|~311,000|nizamabad
+0.3109|Ha'il|~311,000|ha'il
+0.3108|Purnia|~311,000|purnia
+0.3108|Limeira|~311,000|limeira
+0.3105|Smolensk|~310,000|smolensk
+0.3103|Yokkaichi|~310,000|yokkaichi
+0.3102|Montpellier|~310,000|montpellier
+0.3102|Santa Ana|~310,000|santa ana
+0.3098|Sari|~310,000|sari
+0.3096|Thessaloniki|~310,000|thessaloniki
+0.3093|Saransk|~309,000|saransk
+0.3093|Cincinnati|~309,000|cincinnati
+0.3092|Karlsruhe|~309,000|karlsruhe
+0.3090|Utrecht|~309,000|utrecht
+0.3087|Tabora|~309,000|tabora
+0.3087|Greensboro|~309,000|greensboro
+0.3078|Sariwon|~308,000|sariwon
+0.3077|Irvine|~308,000|irvine
+0.3070|Hisar|~307,000|hisar
+0.3070|Graz|~307,000|graz
+0.3064|Kasugai|~306,000|kasugai
+0.3064|Münster|~306,000|münster
+0.3063|Puerto La Cruz|~306,000|puerto la cruz
+0.3058|Parauapebas|~306,000|parauapebas
+0.3056|Durham|~306,000|durham
+0.3051|Kaunas|~305,000|kaunas
+0.3045|Kashan|~304,000|kashan
+0.3030|Akita|~303,000|akita
+0.3030|Pittsburgh|~303,000|pittsburgh
+0.3029|Kurume|~303,000|kurume
+0.3028|Zagazig|~303,000|zagazig
+0.3027|Palmas|~303,000|palmas
+0.3018|Augsburg|~302,000|augsburg
+0.3016|St. Louis|~302,000|st. louis
+0.3012|Armenia|~301,000|armenia
+0.3008|Popayán|~301,000|popayán
+0.3008|Kurgan|~301,000|kurgan
+0.3006|Resistencia|~301,000|resistencia
+0.3002|Newcastle upon Tyne|~300,000|newcastle upon tyne
+0.3001|Hawaasa|~300,000|hawaasa
+*0.0008|Vatican City|~800|vatican city,vatican
 x|Not a city|That's a country! Name a city.|china,india,usa,japan,russia,brazil,indonesia
 x|Fictional|Real cities only!|gotham,metropolis,atlantis,el dorado,springfield,zion
-19|New York City|~19 million (metro)|big apple,manhattan
-1|Smaller city|~1 million|manchester
-0.01|Town|~10,000|town,village,my town,my city,hometown
 x|Fictional|Real cities only!|coruscant,bikini bottom,minas tirith,wakanda
-x|Not a city|That's a country!|uk,england
-32.00|Chongqing|~32.1 million|chongqing
-20.94|Chengdu|~20.9 million|chengdu
-17.49|Shenzhen|~17.5 million|shenzhen
-14.00|Ho Chi Minh City|~14.0 million|ho chi minh city
-13.87|Tianjin|~13.9 million|tianjin
-12.95|Xi'an|~13.0 million|xi'an
-12.75|Suzhou|~12.7 million|suzhou
-12.60|Zhengzhou|~12.6 million|zhengzhou
-12.33|Bengaluru|~12.3 million|bengaluru
-12.33|Wuhan|~12.3 million|wuhan
-11.94|Hangzhou|~11.9 million|hangzhou
-11.54|Baoding|~11.5 million|baoding
-11.13|Lahore|~11.1 million|lahore
-10.64|Shijiazhuang|~10.6 million|shijiazhuang
-10.47|Dongguan|~10.5 million|dongguan
-10.07|Qingdao|~10.1 million|qingdao
-10.05|Changsha|~10.0 million|changsha
-10.01|Harbin|~10.0 million|harbin
-9.94|Lima|~9.9 million|lima
-9.71|Nanyang|~9.7 million|nanyang
-9.57|Wenzhou|~9.6 million|wenzhou
-9.50|Foshan|~9.5 million|foshan
-9.40|Ningbo|~9.4 million|ningbo
-9.39|Weifang|~9.4 million|weifang
-9.37|Hefei|~9.4 million|hefei
-9.31|Nanjing|~9.3 million|nanjing
-9.20|Jinan|~9.2 million|jinan
-9.19|Hyderabad|~9.2 million|hyderabad
-9.08|Xuzhou|~9.1 million|xuzhou
-9.07|Shenyang|~9.1 million|shenyang
-9.07|Changchun|~9.1 million|changchun
-9.00|Kuala Lumpur|~9.0 million|kuala lumpur
-8.97|Ganzhou|~9.0 million|ganzhou
-8.78|Quanzhou|~8.8 million|quanzhou
-8.74|Nanning|~8.7 million|nanning
-8.72|Hanoi|~8.7 million|hanoi
-8.69|Tehran|~8.7 million|tehran
-8.46|Kunming|~8.5 million|kunming
-8.36|Jining|~8.4 million|jining
-8.29|Fuzhou|~8.3 million|fuzhou
-8.20|Fuyang|~8.2 million|fuyang
-8.13|Baghdad|~8.1 million|baghdad
-8.06|Veracruz|~8.1 million|veracruz
-8.03|Bogotá|~8.0 million|bogotá
-7.82|Shangqiu|~7.8 million|shangqiu
-7.73|Nantong|~7.7 million|nantong
-7.72|Tangshan|~7.7 million|tangshan
-7.64|Ahmedabad|~7.6 million|ahmedabad
-7.46|Wuxi|~7.5 million|wuxi
-7.45|Dalian|~7.5 million|dalian
-7.30|Cangzhou|~7.3 million|cangzhou
-7.10|Yantai|~7.1 million|yantai
-7.06|Luoyang|~7.1 million|luoyang
-7.05|Jinhua|~7.1 million|jinhua
-6.98|Zhanjiang|~7.0 million|zhanjiang
-6.90|Bijie|~6.9 million|bijie
-6.87|Yangon|~6.9 million|yangon
-6.71|Yancheng|~6.7 million|yancheng
-6.65|Hengyang|~6.6 million|hengyang
-6.62|Taizhou|~6.6 million|taizhou
-6.61|Zunyi|~6.6 million|zunyi
-6.56|Shaoyang|~6.6 million|shaoyang
-6.33|Huanggang|~6.3 million|huanggang
-6.26|Santiago|~6.3 million|santiago
-6.26|Nanchang|~6.3 million|nanchang
-6.25|Xinxiang|~6.3 million|xinxiang
-6.23|Xinyang|~6.2 million|xinyang
-6.20|Pune|~6.2 million|pune
-6.17|Maoming|~6.2 million|maoming
-6.04|Huizhou|~6.0 million|huizhou
-5.99|Guiyang|~6.0 million|guiyang
-5.95|Prayagraj|~6.0 million|prayagraj
-5.95|Liaocheng|~6.0 million|liaocheng
-5.93|Surat|~5.9 million|surat
-5.85|Yulin|~5.8 million|yulin
-5.83|Changde|~5.8 million|changde
-5.80|Ankara|~5.8 million|ankara
-5.80|Yueyang|~5.8 million|yueyang
-5.77|Qujing|~5.8 million|qujing
-5.70|Addis Ababa|~5.7 million|addis ababa
-5.68|Xiangyang|~5.7 million|xiangyang
-5.65|Saint Petersburg|~5.7 million|saint petersburg
-5.62|Abidjan|~5.6 million|abidjan
-5.61|Dezhou|~5.6 million|dezhou
-5.61|Nanchong|~5.6 million|nanchong
-5.58|Jieyang|~5.6 million|jieyang
-5.57|Jingzhou|~5.6 million|jingzhou
-5.54|Nairobi|~5.5 million|nairobi
-5.50|Shantou|~5.5 million|shantou
-5.48|Anyang|~5.5 million|anyang
-5.47|Tai'an|~5.5 million|tai'an
-5.47|Dazhou|~5.5 million|dazhou
-5.46|Langfang|~5.5 million|langfang
-5.42|Suihua|~5.4 million|suihua
-5.40|Jiaxing|~5.4 million|jiaxing
-5.37|Qiqihar|~5.4 million|qiqihar
-5.36|Alexandria|~5.4 million|alexandria
-5.35|Melbourne|~5.4 million|melbourne
-5.34|Khartoum|~5.3 million|khartoum
-5.33|Kabul|~5.3 million|kabul
-5.30|Taiyuan|~5.3 million|taiyuan
-5.29|Yongzhou|~5.3 million|yongzhou
-5.28|Changzhou|~5.3 million|changzhou
-5.27|Shaoxing|~5.3 million|shaoxing
-5.16|Xiamen|~5.2 million|xiamen
-5.09|Zhaotong|~5.1 million|zhaotong
-5.09|Guilin|~5.1 million|guilin
-5.05|Zhangzhou|~5.1 million|zhangzhou
-4.99|Pingdingshan|~5.0 million|pingdingshan
-4.99|Suqian|~5.0 million|suqian
-4.98|Huaihua|~5.0 million|huaihua
-4.92|Xiaogan|~4.9 million|xiaogan
-4.89|Yibin|~4.9 million|yibin
-4.87|Mianyang|~4.9 million|mianyang
-4.82|Kaifeng|~4.8 million|kaifeng
-4.80|Johannesburg|~4.8 million|johannesburg
-4.80|Jiangmen|~4.8 million|jiangmen
-4.74|Chenzhou|~4.7 million|chenzhou
-4.71|Dar es Salaam|~4.7 million|dar es salaam
-4.70|Zibo|~4.7 million|zibo
-4.70|Jeddah|~4.7 million|jeddah
-4.69|Weinan|~4.7 million|weinan
-4.60|Jiujiang|~4.6 million|jiujiang
-4.60|Lianyungang|~4.6 million|lianyungang
-4.58|Kanpur|~4.6 million|kanpur
-4.56|Yangzhou|~4.6 million|yangzhou
-4.56|Huai'an|~4.6 million|huai'an
-4.47|Hengshui|~4.5 million|hengshui
-4.46|Giza|~4.5 million|giza
-4.42|Zhongshan|~4.4 million|zhongshan
-4.41|Yiyang|~4.4 million|yiyang
-4.41|Jilin City|~4.4 million|jilin city
-4.41|Guigang|~4.4 million|guigang
-4.39|Lu'an|~4.4 million|lu'an
-4.38|Xuchang|~4.4 million|xuchang
-4.36|Lanzhou|~4.4 million|lanzhou
-4.35|Kano|~4.3 million|kano
-4.35|Zhangjiakou|~4.3 million|zhangjiakou
-4.34|Chifeng|~4.3 million|chifeng
-4.23|Bamako|~4.2 million|bamako
-4.17|Anqing|~4.2 million|anqing
-4.16|Liuzhou|~4.2 million|liuzhou
-4.12|Guang'an|~4.1 million|guang'an
-4.11|Zhaoqing|~4.1 million|zhaoqing
-4.05|Ürümqi|~4.1 million|ürümqi
-4.05|New Taipei City|~4.0 million|new taipei city
-4.02|Zhuzhou|~4.0 million|zhuzhou
-4.02|Yichang|~4.0 million|yichang
-4.01|Amman|~4.0 million|amman
-3.99|Chuzhou|~4.0 million|chuzhou
-3.97|Qingyuan|~4.0 million|qingyuan
-3.96|Xianyang|~4.0 million|xianyang
-3.93|Loudi|~3.9 million|loudi
-3.90|Kumasi|~3.9 million|kumasi
-3.88|Deyang|~3.9 million|deyang
-3.87|Meizhou|~3.9 million|meizhou
-3.86|Zaozhuang|~3.9 million|zaozhuang
-3.78|Cape Town|~3.8 million|cape town
-3.77|Puyang|~3.8 million|puyang
-3.70|Neijiang|~3.7 million|neijiang
-3.64|Wuhu|~3.6 million|wuhu
-3.59|Jiaozuo|~3.6 million|jiaozuo
-3.48|Port Harcourt|~3.5 million|port harcourt
-3.47|Chengde|~3.5 million|chengde
-3.45|Busan|~3.5 million|busan
-3.45|Hohhot|~3.4 million|hohhot
-3.40|Shiyan|~3.4 million|shiyan
-3.39|Siping|~3.4 million|siping
-3.38|Lucknow|~3.4 million|lucknow
-3.38|Jinzhong|~3.4 million|jinzhong
-3.37|Huzhou|~3.4 million|huzhou
-3.33|Changzhi|~3.3 million|changzhi
-3.33|Madrid city|~3.3 million|madrid city
-3.33|Anshan|~3.3 million|anshan
-3.32|Baoji|~3.3 million|baoji
-3.32|Datong|~3.3 million|datong
-3.30|Qinzhou|~3.3 million|qinzhou
-3.30|Tongren|~3.3 million|tongren
-3.30|Bengbu|~3.3 million|bengbu
-3.28|Bazhong|~3.3 million|bazhong
-3.25|Suining|~3.3 million|suining
-3.24|Leshan|~3.2 million|leshan
-3.22|Casablanca|~3.2 million|casablanca
-3.21|Hanzhong|~3.2 million|hanzhong
-3.21|Putian|~3.2 million|putian
-3.21|Zhenjiang|~3.2 million|zhenjiang
-3.21|Cần Thơ|~3.2 million|cần thơ
-3.20|Faisalabad|~3.2 million|faisalabad
-3.15|Ningde|~3.1 million|ningde
-3.14|Tongliao|~3.1 million|tongliao
-3.14|Qinhuangdao|~3.1 million|qinhuangdao
-3.13|Jinzhou|~3.1 million|jinzhou
-3.12|Santa Cruz de la Sierra|~3.1 million|santa cruz de la sierra
-3.10|Vadodara|~3.1 million|vadodara
-3.07|Jaipur|~3.1 million|jaipur
-3.06|Wuzhou|~3.1 million|wuzhou
-3.03|Taichung|~3.0 million|taichung
-3.03|Huainan|~3.0 million|huainan
-3.03|Liupanshui|~3.0 million|liupanshui
-3.00|Brasília|~3.0 million|brasília
-2.99|Kuwait City|~3.0 million|kuwait city
-2.98|Tianshui|~3.0 million|tianshui
-2.97|Rizhao|~3.0 million|rizhao
-2.96|Sanaa|~3.0 million|sanaa
-2.96|Tashkent|~3.0 million|tashkent
-2.91|Weihai|~2.9 million|weihai
-2.90|Daqing|~2.9 million|daqing
-2.90|Bursa|~2.9 million|bursa
-2.90|Jingmen|~2.9 million|jingmen
-2.87|Haikou|~2.9 million|haikou
-2.87|Chaoyang|~2.9 million|chaoyang
-2.86|Xiangtan|~2.9 million|xiangtan
-2.86|Pyongyang|~2.9 million|pyongyang
-2.86|Yinchuan|~2.9 million|yinchuan
-2.86|Shaoguan|~2.9 million|shaoguan
-2.84|Heyuan|~2.8 million|heyuan
-2.82|San Luis Potosí|~2.8 million|san luis potosí
-2.82|Da Nang|~2.8 million|da nang
-2.81|Omdurman|~2.8 million|omdurman
-2.80|Mudanjiang|~2.8 million|mudanjiang
-2.77|Douala|~2.8 million|douala
-2.75|Osaka|~2.8 million|osaka
-2.74|Shanwei|~2.7 million|shanwei
-2.72|Longyan|~2.7 million|longyan
-2.72|Tieling|~2.7 million|tieling
-2.71|Baotou|~2.7 million|baotou
-2.71|Brisbane|~2.7 million|brisbane
-2.70|Dingxi|~2.7 million|dingxi
-2.69|Damascus|~2.7 million|damascus
-2.68|Nanping|~2.7 million|nanping
-2.68|Zigong|~2.7 million|zigong
-2.68|Gazipur|~2.7 million|gazipur
-2.66|Xianning|~2.7 million|xianning
-2.65|Guayaquil|~2.7 million|guayaquil
-2.62|Huludao|~2.6 million|huludao
-2.60|Yangjiang|~2.6 million|yangjiang
-2.59|Ziyang|~2.6 million|ziyang
-2.57|Chaozhou|~2.6 million|chaozhou
-2.56|Ibadan|~2.6 million|ibadan
-2.55|Jiamusi|~2.6 million|jiamusi
-2.53|Medellín|~2.5 million|medellín
-2.49|Havana|~2.5 million|havana
-2.49|Luanda|~2.5 million|luanda
-2.49|Sanming|~2.5 million|sanming
-2.48|Guangyuan|~2.5 million|guangyuan
-2.47|Huangshi|~2.5 million|huangshi
-2.47|Cali|~2.5 million|cali
-2.47|Anshun|~2.5 million|anshun
-2.47|Xining|~2.5 million|xining
-2.47|Lusaka|~2.5 million|lusaka
-2.45|Ouagadougou|~2.5 million|ouagadougou
-2.44|Dandong|~2.4 million|dandong
-2.44|Daegu|~2.4 million|daegu
-2.44|Taipei|~2.4 million|taipei
-2.44|Yaoundé|~2.4 million|yaoundé
-2.44|Zhuhai|~2.4 million|zhuhai
-2.43|Baoshan|~2.4 million|baoshan
-2.43|Yingkou|~2.4 million|yingkou
-2.43|Antalya|~2.4 million|antalya
-2.42|Beirut|~2.4 million|beirut
-2.41|Longnan|~2.4 million|longnan
-2.41|Nagpur|~2.4 million|nagpur
-2.40|Pu'er City|~2.4 million|pu'er city
-2.38|Yunfu|~2.4 million|yunfu
-2.38|Ghaziabad|~2.4 million|ghaziabad
-2.37|Luohe|~2.4 million|luohe
-2.36|Algiers|~2.4 million|algiers
-2.36|Taoyuan|~2.4 million|taoyuan
-2.33|Mogadishu|~2.3 million|mogadishu
-2.33|Nagoya|~2.3 million|nagoya
-2.32|Belo Horizonte|~2.3 million|belo horizonte
-2.30|Houston|~2.3 million|houston
-2.30|Manaus|~2.3 million|manaus
-2.30|Baku|~2.3 million|baku
-2.28|Yan'an|~2.3 million|yan'an
-2.28|Quzhou|~2.3 million|quzhou
-2.26|Lincang|~2.3 million|lincang
-2.25|Caracas|~2.2 million|caracas
-2.23|Konya|~2.2 million|konya
-2.23|Almaty|~2.2 million|almaty
-2.21|Qingyang|~2.2 million|qingyang
-2.20|Santo Domingo|~2.2 million|santo domingo
-2.19|Jincheng|~2.2 million|jincheng
-2.19|Dongying|~2.2 million|dongying
-2.19|Lomé|~2.2 million|lomé
-2.16|Ma'anshan|~2.2 million|ma'anshan
-2.15|Harare|~2.1 million|harare
-2.15|Brazzaville|~2.1 million|brazzaville
-2.14|Perth|~2.1 million|perth
-2.13|Phnom Penh|~2.1 million|phnom penh
-2.12|Haiphong|~2.1 million|haiphong
-2.10|Rawalpindi|~2.1 million|rawalpindi
-2.07|Pingliang|~2.1 million|pingliang
-2.04|Rajkot|~2.0 million|rajkot
-2.04|Shangluo|~2.0 million|shangluo
-2.04|Visakhapatnam|~2.0 million|visakhapatnam
-2.03|Sanmenxia|~2.0 million|sanmenxia
-2.03|Vienna|~2.0 million|vienna
-2.03|Gujranwala|~2.0 million|gujranwala
-2.00|Aleppo|~2.0 million|aleppo
-2.00|Puning|~2.0 million|puning
-2.00|Minsk|~2.0 million|minsk
-1.99|Indore|~2.0 million|indore
-1.99|Şanlıurfa|~2.0 million|şanlıurfa
-1.97|Kananga|~2.0 million|kananga
-1.97|Huaibei|~2.0 million|huaibei
-1.97|Peshawar|~2.0 million|peshawar
-1.96|Tijuana|~2.0 million|tijuana
-1.96|Isfahan|~2.0 million|isfahan
-1.96|Sapporo|~2.0 million|sapporo
-1.91|Irbid|~1.9 million|irbid
-1.90|Montreal|~1.9 million|montreal
-1.89|Thane|~1.9 million|thane
-1.87|Tainan|~1.9 million|tainan
-1.87|Multan|~1.9 million|multan
-1.87|Hamburg|~1.9 million|hamburg
-1.86|Warsaw|~1.9 million|warsaw
-1.86|Jixi|~1.9 million|jixi
-1.86|Fushun|~1.9 million|fushun
-1.86|Liaoyang|~1.9 million|liaoyang
-1.85|Beihai|~1.9 million|beihai
-1.82|Fuxin|~1.8 million|fuxin
-1.82|Wuwei|~1.8 million|wuwei
-1.80|Pingxiang|~1.8 million|pingxiang
-1.80|Bhopal|~1.8 million|bhopal
-1.79|Mosul|~1.8 million|mosul
-1.79|Lubumbashi|~1.8 million|lubumbashi
-1.78|Accra|~1.8 million|accra
-1.78|Benin City|~1.8 million|benin city
-1.77|Curitiba|~1.8 million|curitiba
-1.77|Adana|~1.8 million|adana
-1.76|Quito|~1.8 million|quito
-1.76|Monrovia|~1.8 million|monrovia
-1.75|Garoua|~1.8 million|garoua
-1.75|Kigali|~1.7 million|kigali
-1.73|Diyarbakır|~1.7 million|diyarbakır
-1.72|Barcelona|~1.7 million|barcelona
-1.72|Bucharest|~1.7 million|bucharest
-1.71|Shuozhou|~1.7 million|shuozhou
-1.71|Benxi|~1.7 million|benxi
-1.71|Baiyin|~1.7 million|baiyin
-1.69|Abuja|~1.7 million|abuja
-1.68|Patna|~1.7 million|patna
-1.68|Gaziantep|~1.7 million|gaziantep
-1.68|Kampala|~1.7 million|kampala
-1.67|Heihe|~1.7 million|heihe
-1.67|Conakry|~1.7 million|conakry
-1.64|Masvingo|~1.6 million|masvingo
-1.64|Novosibirsk|~1.6 million|novosibirsk
-1.62|Jingdezhen|~1.6 million|jingdezhen
-1.62|Ludhiana|~1.6 million|ludhiana
-1.61|Phoenix|~1.6 million|phoenix
-1.60|Philadelphia|~1.6 million|philadelphia
-1.60|Fukuoka|~1.6 million|fukuoka
-1.59|Agra|~1.6 million|agra
-1.58|León|~1.6 million|león
-1.57|Meerut|~1.6 million|meerut
-1.57|Abu Dhabi|~1.6 million|abu dhabi
-1.57|Hebi|~1.6 million|hebi
-1.56|Madurai|~1.6 million|madurai
-1.56|Jamshedpur|~1.6 million|jamshedpur
-1.55|Maracaibo|~1.6 million|maracaibo
-1.54|Panama City|~1.5 million|panama city
-1.54|Zhangjiajie|~1.5 million|zhangjiajie
-1.52|Kobe|~1.5 million|kobe
-1.52|Rui'an|~1.5 million|rui'an
-1.51|Guiping|~1.5 million|guiping
-1.51|Ya'an|~1.5 million|ya'an
-1.51|Munich|~1.5 million|munich
-1.50|Ciudad Juárez|~1.5 million|ciudad juárez
-1.50|New Cairo|~1.5 million|new cairo
-1.50|Niamey|~1.5 million|niamey
-1.49|Gwangju|~1.5 million|gwangju
-1.49|Recife|~1.5 million|recife
-1.49|Nashik|~1.5 million|nashik
-1.48|Valencia|~1.5 million|valencia
-1.48|Onitsha|~1.5 million|onitsha
-1.48|Daejeon|~1.5 million|daejeon
-1.47|Auckland|~1.5 million|auckland
-1.47|Yekaterinburg|~1.5 million|yekaterinburg
-1.46|Kyoto|~1.5 million|kyoto
-1.46|Shuangyashan|~1.5 million|shuangyashan
-1.45|Yueqing|~1.5 million|yueqing
-1.45|Nouakchott|~1.4 million|nouakchott
-1.44|Dakar|~1.4 million|dakar
-1.44|Goiânia|~1.4 million|goiânia
-1.43|San Antonio|~1.4 million|san antonio
-1.43|Guyuan|~1.4 million|guyuan
-1.42|Muscat|~1.4 million|muscat
-1.42|Pointe-Noire|~1.4 million|pointe-noire
-1.42|Wenling|~1.4 million|wenling
-1.41|Medina|~1.4 million|medina
-1.40|Faridabad|~1.4 million|faridabad
-1.40|Prague|~1.4 million|prague
-1.40|Ulaanbaatar|~1.4 million|ulaanbaatar
-1.39|Panjin|~1.4 million|panjin
-1.39|Kayseri|~1.4 million|kayseri
-1.39|Porto Alegre|~1.4 million|porto alegre
-1.39|Adelaide|~1.4 million|adelaide
-1.39|San Diego|~1.4 million|san diego
-1.39|Guadalajara|~1.4 million|guadalajara
-1.38|Wuzhong|~1.4 million|wuzhong
-1.37|Samsun|~1.4 million|samsun
-1.37|Kisangani|~1.4 million|kisangani
-1.36|Milan|~1.4 million|milan
-1.33|Tbilisi|~1.3 million|tbilisi
-1.33|Huangshan|~1.3 million|huangshan
-1.33|Kazan|~1.3 million|kazan
-1.33|Gaozhou|~1.3 million|gaozhou
-1.33|Barranquilla|~1.3 million|barranquilla
-1.33|Basra|~1.3 million|basra
-1.33|Saitama|~1.3 million|saitama
-1.32|Guarulhos|~1.3 million|guarulhos
-1.32|Yangquan|~1.3 million|yangquan
-1.31|Tongling|~1.3 million|tongling
-1.31|Taguig|~1.3 million|taguig
-1.31|Calgary|~1.3 million|calgary
-1.30|Dallas|~1.3 million|dallas
-1.30|Belém|~1.3 million|belém
-1.30|Montevideo|~1.3 million|montevideo
-1.30|Nova Iguaçu|~1.3 million|nova iguaçu
-1.29|Tripoli|~1.3 million|tripoli
-1.28|East Berlin|~1.3 million|east berlin
-1.28|Tangier|~1.3 million|tangier
-1.28|Antananarivo|~1.3 million|antananarivo
-1.27|Soweto|~1.3 million|soweto
-1.27|Jabalpur|~1.3 million|jabalpur
-1.26|Zapopan|~1.3 million|zapopan
-1.26|Yongcheng|~1.3 million|yongcheng
-1.25|Yuyao City|~1.3 million|yuyao city
-1.25|Lijiang|~1.3 million|lijiang
-1.25|Balıkesir|~1.3 million|balıkesir
-1.25|Sharjah|~1.2 million|sharjah
-1.24|Huế|~1.2 million|huế
-1.24|Lufeng|~1.2 million|lufeng
-1.23|Suwon|~1.2 million|suwon
-1.23|Hargeisa|~1.2 million|hargeisa
-1.23|Mandalay|~1.2 million|mandalay
-1.22|Vasai-Virar|~1.2 million|vasai-virar
-1.21|Panzhihua|~1.2 million|panzhihua
-1.21|Campinas|~1.2 million|campinas
-1.21|Sofia|~1.2 million|sofia
-1.21|Beiliu|~1.2 million|beiliu
-1.21|Mombasa|~1.2 million|mombasa
-1.20|Xinyu|~1.2 million|xinyu
-1.20|Zhangye|~1.2 million|zhangye
-1.20|Varanasi|~1.2 million|varanasi
-1.20|Nizhny Novgorod|~1.2 million|nizhny novgorod
-1.20|Hiroshima|~1.2 million|hiroshima
-1.20|Chiang Mai|~1.2 million|chiang mai
-1.20|Belgrade|~1.2 million|belgrade
-1.20|Maiduguri|~1.2 million|maiduguri
-1.19|Shymkent|~1.2 million|shymkent
-1.19|Bishkek|~1.2 million|bishkek
-1.18|Ahvaz|~1.2 million|ahvaz
-1.18|Srinagar|~1.2 million|srinagar
-1.18|Aurangabad|~1.2 million|aurangabad
-1.17|Fez|~1.2 million|fez
-1.16|Naypyidaw|~1.2 million|naypyidaw
-1.16|Aba|~1.2 million|aba
-1.16|Amritsar|~1.2 million|amritsar
-1.16|Zhoushan|~1.2 million|zhoushan
-1.15|Krasnodar|~1.2 million|krasnodar
-1.15|Aden|~1.2 million|aden
-1.15|Samara|~1.2 million|samara
-1.15|Yingtan|~1.2 million|yingtan
-1.15|Leiyang|~1.2 million|leiyang
-1.15|Yichun|~1.1 million|yichun
-1.14|Rostov-on-Don|~1.1 million|rostov-on-don
-1.14|Monterrey|~1.1 million|monterrey
-1.14|Birmingham|~1.1 million|birmingham
-1.13|Maputo|~1.1 million|maputo
-1.13|Van|~1.1 million|van
-1.13|Ulsan|~1.1 million|ulsan
-1.12|Quilamba Quiaxi|~1.1 million|quilamba quiaxi
-1.12|Navi Mumbai|~1.1 million|navi mumbai
-1.12|Guwahati|~1.1 million|guwahati
-1.11|Yerevan|~1.1 million|yerevan
-1.10|Biên Hòa|~1.1 million|biên hòa
-1.10|Maracay|~1.1 million|maracay
-1.10|Omsk|~1.1 million|omsk
-1.10|Jiuquan|~1.1 million|jiuquan
-1.09|Krasnoyarsk|~1.1 million|krasnoyarsk
-1.09|Gongzhuling|~1.1 million|gongzhuling
-1.09|N'Djamena|~1.1 million|n'djamena
-1.08|Mexicali|~1.1 million|mexicali
-1.08|Ezhou|~1.1 million|ezhou
-1.08|Astana|~1.1 million|astana
-1.07|Ranchi|~1.1 million|ranchi
-1.07|Gwalior|~1.1 million|gwalior
-1.07|Zhongwei|~1.1 million|zhongwei
-1.07|Bosaso|~1.1 million|bosaso
-1.06|Goyang|~1.1 million|goyang
-1.06|Barquisimeto|~1.1 million|barquisimeto
-1.06|Hegang|~1.1 million|hegang
-1.06|Tegucigalpa|~1.1 million|tegucigalpa
-1.06|Chandigarh|~1.1 million|chandigarh
-1.05|Jerusalem|~1.1 million|jerusalem
-1.05|Vijayawada|~1.0 million|vijayawada
-1.05|Fangchenggang|~1.0 million|fangchenggang
-1.04|Voronezh|~1.0 million|voronezh
-1.04|Mersin|~1.0 million|mersin
-1.04|São Luís|~1.0 million|são luís
-1.03|Jodhpur|~1.0 million|jodhpur
-1.03|Matola|~1.0 million|matola
-1.03|Ogbomosho|~1.0 million|ogbomosho
-1.03|Ashgabat|~1.0 million|ashgabat
-1.03|Enugu|~1.0 million|enugu
-1.03|Denizli|~1.0 million|denizli
-1.03|Perm|~1.0 million|perm
-1.03|Shobra Elkhema|~1.0 million|shobra elkhema
-1.03|Cologne|~1.0 million|cologne
-1.02|Ottawa|~1.0 million|ottawa
-1.01|Islamabad|~1.0 million|islamabad
-1.01|Thủ Đức|~1.0 million|thủ đức
-1.01|San Jose|~1.0 million|san jose
-1.01|Volgograd|~1.0 million|volgograd
-1.01|Edmonton|~1.0 million|edmonton
-1.01|Raipur|~1.0 million|raipur
-1.01|Arequipa|~1.0 million|arequipa
-1.00|Marrakech|~1.0 million|marrakech
-1.00|Kota|~1.0 million|kota
-1.00|Quetta|~1.0 million|quetta
-1.00|Bareilly|~1.0 million|bareilly
-0.99|Guatemala City|~995,000|guatemala city
-0.99|Lilongwe|~989,000|lilongwe
-0.99|Port-au-Prince|~987,000|port-au-prince
-0.98|Stockholm|~985,000|stockholm
-0.98|Chiba|~975,000|chiba
-0.97|Kirkuk|~975,000|kirkuk
-0.97|Ruzhou|~975,000|ruzhou
-0.97|Dnipro|~969,000|dnipro
-0.97|Narayanganj|~968,000|narayanganj
-0.96|Charlotte|~965,000|charlotte
-0.96|Asmara|~963,000|asmara
-0.96|Campo Grande|~963,000|campo grande
-0.96|Austin|~962,000|austin
-0.96|Coimbatore|~960,000|coimbatore
-0.95|Danzhou|~954,000|danzhou
-0.95|Solapur|~952,000|solapur
-0.95|Freetown|~951,000|freetown
-0.95|Seongnam|~949,000|seongnam
-0.95|Vientiane|~948,000|vientiane
-0.95|Dushanbe|~948,000|dushanbe
-0.95|Kermanshah|~947,000|kermanshah
-0.95|Salé|~945,000|salé
-0.94|Yingde|~941,000|yingde
-0.94|Kingston|~938,000|kingston
-0.94|Luoding|~937,000|luoding
-0.94|Khartoum North|~936,000|khartoum north
-0.94|Kitakyūshū|~935,000|kitakyūshū
-0.93|Aguascalientes|~934,000|aguascalientes
-0.93|Khulna|~929,000|khulna
-0.93|Chihuahua City|~926,000|chihuahua city
-0.92|Amsterdam|~921,000|amsterdam
-0.92|Mysore|~921,000|mysore
-0.92|Qitaihe|~920,000|qitaihe
-0.92|Trujillo|~920,000|trujillo
-0.92|Fort Worth|~919,000|fort worth
-0.92|Tiruchirappalli|~917,000|tiruchirappalli
-0.91|Cartagena|~915,000|cartagena
-0.91|Owerri|~908,000|owerri
-0.91|Columbus|~906,000|columbus
-0.90|Bobo-Dioulasso|~904,000|bobo-dioulasso
-0.90|Lubango|~904,000|lubango
-0.90|Dammam|~903,000|dammam
-0.90|Naples|~902,000|naples
-0.90|Donetsk|~902,000|donetsk
-0.90|Libreville|~899,000|libreville
-0.90|São Gonçalo|~897,000|são gonçalo
-0.89|Mérida|~892,000|mérida
-0.89|Bangui|~889,000|bangui
-0.89|Abeokuta|~889,000|abeokuta
-0.89|Cancún|~889,000|cancún
-0.89|Moradabad|~888,000|moradabad
-0.89|Indianapolis|~888,000|indianapolis
-0.89|Duque de Caxias|~887,000|duque de caxias
-0.89|Marseille|~886,000|marseille
-0.89|Tabuk|~886,000|tabuk
-0.89|El Alto|~885,000|el alto
-0.88|Sulaymaniyah|~878,000|sulaymaniyah
-0.88|Klang|~878,000|klang
-0.88|Jamnagar|~877,000|jamnagar
-0.88|Gurgaon|~877,000|gurgaon
-0.88|Yangchun|~876,000|yangchun
-0.87|Ramadi|~875,000|ramadi
-0.87|Aligarh|~874,000|aligarh
-0.87|San Francisco|~874,000|san francisco
-0.87|Barinas|~874,000|barinas
-0.87|Jalandhar|~874,000|jalandhar
-0.87|Eskişehir|~871,000|eskişehir
-0.87|Teresina|~868,000|teresina
-0.87|Lhasa|~868,000|lhasa
-0.87|Ipoh|~867,000|ipoh
-0.87|Viana|~866,000|viana
-0.86|Saltillo|~864,000|saltillo
-0.86|Ikeja|~861,000|ikeja
-0.86|Turin|~856,000|turin
-0.86|Hermosillo|~856,000|hermosillo
-0.85|Cheongju|~848,000|cheongju
-0.85|Akure|~848,000|akure
-0.85|Ilorin|~848,000|ilorin
-0.85|Erbil|~846,000|erbil
-0.85|Kathmandu|~846,000|kathmandu
-0.84|Huambo|~844,000|huambo
-0.84|Saratov|~838,000|saratov
-0.84|Bhubaneswar|~838,000|bhubaneswar
-0.83|Tongchuan|~834,000|tongchuan
-0.83|João Pessoa|~834,000|joão pessoa
-0.83|Sakai|~827,000|sakai
-0.82|Trabzon|~824,000|trabzon
-0.82|Cazenga|~823,000|cazenga
-0.82|Jos|~822,000|jos
-0.82|Seberang Perai|~816,000|seberang perai
-0.81|Mira-Bhayandar|~815,000|mira-bhayandar
-0.81|São Bernardo do Campo|~811,000|são bernardo do campo
-0.81|Culiacán|~808,000|culiacán
-0.80|Kraków|~804,000|kraków
-0.80|Oran|~803,000|oran
-0.80|Bandar Lampung|~800,000|bandar lampung
-0.80|Blantyre|~800,000|blantyre
-0.80|Shigatse|~798,000|shigatse
-0.80|Bordeaux Métropole|~796,000|bordeaux métropole
-0.79|Laiyang|~795,000|laiyang
-0.79|Querétaro|~795,000|querétaro
-0.79|George Town|~794,000|george town
-0.79|Port Said|~792,000|port said
-0.79|Niigata|~791,000|niigata
-0.79|Hamamatsu|~788,000|hamamatsu
-0.79|Gongyi|~785,000|gongyi
-0.78|Kashgar|~783,000|kashgar
-0.78|Cotonou|~780,000|cotonou
-0.78|Xingning|~779,000|xingning
-0.78|Homs|~775,000|homs
-0.77|City of Valencia|~769,000|city of valencia
-0.77|Hamhung|~769,000|hamhung
-0.77|Erzurum|~768,000|erzurum
-0.77|Zagreb|~767,000|zagreb
-0.77|Al Ain|~767,000|al ain
-0.77|Zaria|~766,000|zaria
-0.76|Pikine|~765,000|pikine
-0.76|Bahawalpur|~762,000|bahawalpur
-0.76|Uberlândia|~762,000|uberlândia
-0.76|Chamdo|~761,000|chamdo
-0.76|Frankfurt|~761,000|frankfurt
-0.76|Kaduna|~760,000|kaduna
-0.76|La Paz|~756,000|la paz
-0.75|Maturín|~753,000|maturín
-0.75|Shizuishan|~751,000|shizuishan
-0.75|Ciudad Guayana|~751,000|ciudad guayana
-0.75|Natal|~751,000|natal
-0.75|Winnipeg|~750,000|winnipeg
-0.75|Santo André|~749,000|santo andré
-0.74|Thiruvananthapuram|~744,000|thiruvananthapuram
-0.74|Nampula|~743,000|nampula
-0.74|Pretoria|~742,000|pretoria
-0.74|Calabar|~741,000|calabar
-0.74|Bouaké|~740,000|bouaké
-0.74|Cabinda|~739,000|cabinda
-0.74|Kumamoto|~738,000|kumamoto
-0.74|São José dos Campos|~737,000|são josé dos campos
-0.74|Seattle|~737,000|seattle
-0.74|Urmia|~736,000|urmia
-0.73|Dispur|~735,000|dispur
-0.73|Namyangju|~732,000|namyangju
-0.73|Ribeirão Preto|~732,000|ribeirão preto
-0.73|Osogbo|~731,000|osogbo
-0.73|Tamale|~730,000|tamale
-0.73|Jiyuan|~727,000|jiyuan
-0.73|Sagamihara|~726,000|sagamihara
-0.72|Najaf|~725,000|najaf
-0.72|Sorocaba|~724,000|sorocaba
-0.72|Okayama|~720,000|okayama
-0.72|San Pedro Sula|~719,000|san pedro sula
-0.72|Mississauga|~718,000|mississauga
-0.72|Lviv|~717,000|lviv
-0.72|Shihezi|~717,000|shihezi
-0.72|Suez|~716,000|suez
-0.72|Denver|~716,000|denver
-0.71|Jaboatão dos Guararapes|~711,000|jaboatão dos guararapes
-0.71|Zaporizhzhia|~710,000|zaporizhzhia
-0.71|Zanzibar City|~710,000|zanzibar city
-0.71|Bhiwandi|~710,000|bhiwandi
-0.71|Latakia|~709,000|latakia
-0.71|Subang Jaya|~708,000|subang jaya
-0.71|Mwanza|~706,000|mwanza
-0.71|Saharanpur|~705,000|saharanpur
-0.70|Warangal|~705,000|warangal
-0.70|Parachinar|~700,000|parachinar
-0.70|Jeju|~698,000|jeju
-0.70|Hama|~697,000|hama
-0.69|Helsinki|~694,000|helsinki
-0.69|Turpan|~694,000|turpan
-0.69|Bauchi|~694,000|bauchi
-0.69|Salem|~693,000|salem
-0.69|Sinnuris|~693,000|sinnuris
-0.69|Lokoja|~692,000|lokoja
-0.69|Guadalupe|~692,000|guadalupe
-0.69|Cuiabá|~692,000|cuiabá
-0.69|Reynosa|~692,000|reynosa
-0.69|Torreón|~690,000|torreón
-0.69|Karbala|~690,000|karbala
-0.69|Washington, D.C.|~690,000|washington d.c.
-0.69|Nashville|~689,000|nashville
-0.69|Shizuoka|~686,000|shizuoka
-0.68|Seville city|~684,000|seville city
-0.68|Macau|~682,000|macau
-0.68|Oklahoma City|~681,000|oklahoma city
-0.68|Dairut|~681,000|dairut
-0.68|Rasht|~680,000|rasht
-0.68|El Paso|~679,000|el paso
-0.68|Kochi|~677,000|kochi
-0.68|Boston|~676,000|boston
-0.67|Gothenburg|~675,000|gothenburg
-0.67|Contagem|~674,000|contagem
-0.67|Acapulco|~673,000|acapulco
-0.67|Gorakhpur|~673,000|gorakhpur
-0.67|Vitarte|~669,000|vitarte
-0.67|Chongjin|~668,000|chongjin
-0.67|Copenhagen|~667,000|copenhagen
-0.67|Zaragoza|~667,000|zaragoza
-0.67|Bulawayo|~666,000|bulawayo
-0.66|Rotterdam|~664,000|rotterdam
-0.66|Villavicencio|~664,000|villavicencio
-0.66|Tolyatti|~663,000|tolyatti
-0.66|Makhachkala|~663,000|makhachkala
-0.66|Vancouver|~662,000|vancouver
-0.66|Catia La Mar|~662,000|catia la mar
-0.66|Jalingo|~660,000|jalingo
-0.66|Sargodha|~660,000|sargodha
-0.66|Bujumbura|~659,000|bujumbura
-0.66|Brampton|~656,000|brampton
-0.65|Durango|~655,000|durango
-0.65|Jeonju|~653,000|jeonju
-0.65|Portland|~653,000|portland
-0.65|Tlaquepaque|~650,000|tlaquepaque
-0.65|Łódź|~649,000|łódź
-0.65|Colombo|~648,000|colombo
-0.65|Guntur|~648,000|guntur
-0.64|Athens|~643,000|athens
-0.64|Las Vegas|~642,000|las vegas
-0.64|Shah Faisal Town|~642,000|shah faisal town
-0.64|Funabashi|~641,000|funabashi
-0.64|Detroit|~639,000|detroit
-0.64|Petaling Jaya|~639,000|petaling jaya
-0.64|Noida|~637,000|noida
-0.63|Memphis|~633,000|memphis
-0.63|Aracaju|~633,000|aracaju
-0.63|Bidhannagar|~632,000|bidhannagar
-0.63|Cochabamba|~632,000|cochabamba
-0.63|Benghazi|~632,000|benghazi
-0.63|Glasgow|~626,000|glasgow
-0.63|Namangan|~626,000|namangan
-0.63|Bhilai|~626,000|bhilai
-0.62|Kitwe|~625,000|kitwe
-0.62|Palermo|~625,000|palermo
-0.62|Mangaluru|~624,000|mangaluru
-0.62|Ansan|~623,000|ansan
-0.62|Mansoura|~622,000|mansoura
-0.62|Barnaul|~622,000|barnaul
-0.62|Düsseldorf|~619,000|düsseldorf
-0.62|Vilnius|~619,000|vilnius
-0.62|Helwan|~619,000|helwan
-0.62|Al Hudaydah|~618,000|al hudaydah
-0.62|Joinville|~616,000|joinville
-0.62|Izhevsk|~616,000|izhevsk
-0.62|Leipzig|~616,000|leipzig
-0.62|Khabarovsk|~616,000|khabarovsk
-0.62|Ta'izz|~615,000|ta'izz
-0.61|Bucaramanga|~615,000|bucaramanga
-0.61|Kandahar|~614,000|kandahar
-0.61|Ulyanovsk|~613,000|ulyanovsk
-0.61|Stuttgart|~609,000|stuttgart
-0.61|Kozhikode|~609,000|kozhikode
-0.61|Kuantan|~608,000|kuantan
-0.61|Gold Coast|~608,000|gold coast
-0.61|Pyeongtaek|~607,000|pyeongtaek
-0.61|Cuttack|~606,000|cuttack
-0.61|Irkutsk|~606,000|irkutsk
-0.60|Malanje|~604,000|malanje
-0.60|Kryvyi Rih|~604,000|kryvyi rih
-0.60|Djibouti|~604,000|djibouti
-0.60|Tianchang|~604,000|tianchang
-0.60|Tunis|~603,000|tunis
-0.60|Dortmund|~601,000|dortmund
-0.60|Málaga|~599,000|málaga
-0.60|Durban|~595,000|durban
-0.59|Kagoshima|~594,000|kagoshima
-0.59|Mar del Plata|~593,000|mar del plata
-0.59|Irapuato|~593,000|irapuato
-0.59|Dublin|~593,000|dublin
-0.59|El Mahalla El Kubra|~593,000|el mahalla el kubra
-0.59|Sialkot|~592,000|sialkot
-0.59|Vladivostok|~592,000|vladivostok
-0.59|Gaza City|~590,000|gaza city
-0.59|Riga|~589,000|riga
-0.59|Bremen|~588,000|bremen
-0.59|Zahedan|~588,000|zahedan
-0.59|Florianópolis|~587,000|florianópolis
-0.59|Mbale City|~586,000|mbale city
-0.58|Shah Alam|~584,000|shah alam
-0.58|Londrina|~581,000|londrina
-0.58|Ta'if|~580,000|ta'if
-0.58|Port Sudan|~580,000|port sudan
-0.58|Serra|~580,000|serra
-0.58|Tuxtla Gutiérrez|~579,000|tuxtla gutiérrez
-0.58|Dehradun|~578,000|dehradun
-0.58|Milwaukee|~577,000|milwaukee
-0.58|Manfalut|~577,000|manfalut
-0.58|Malegaon|~577,000|malegaon
-0.58|Hachiōji-shi|~576,000|hachiōji-shi
-0.57|Quebec City|~574,000|quebec city
-0.57|Puente Alto|~574,000|puente alto
-0.57|Essen|~574,000|essen
-0.57|Shibin el-Qanater|~571,000|shibin el-qanater
-0.57|Hamilton|~569,000|hamilton
-0.57|Surrey|~568,000|surrey
-0.57|Ciudad Bolívar|~568,000|ciudad bolívar
-0.57|Callao|~568,000|callao
-0.57|Dar El Salam|~568,000|dar el salam
-0.57|Genoa|~567,000|genoa
-0.57|Chișinău|~567,000|chișinău
-0.57|Durgapur|~567,000|durgapur
-0.56|Albuquerque|~565,000|albuquerque
-0.56|Asansol|~564,000|asansol
-0.56|Yaroslavl|~564,000|yaroslavl
-0.56|Dresden|~563,000|dresden
-0.56|Asyut|~562,000|asyut
-0.56|Benguela|~562,000|benguela
-0.56|El-Obeid|~560,000|el-obeid
-0.56|Ensenada|~557,000|ensenada
-0.56|Wuhai|~557,000|wuhai
-0.56|Herat|~556,000|herat
-0.56|Aparecida de Goiânia|~556,000|aparecida de goiânia
-0.55|Hamadan|~554,000|hamadan
-0.55|Rourkela|~553,000|rourkela
-0.55|Chiclayo|~553,000|chiclayo
-0.55|Meknes|~552,000|meknes
-0.55|Amravati|~549,000|amravati
-0.55|The Hague|~548,000|the hague
-0.55|Naberezhnye Chelny|~548,000|naberezhnye chelny
-0.55|Andijan|~548,000|andijan
-0.55|Nellore|~548,000|nellore
-0.55|Poznań|~547,000|poznań
-0.55|Samarkand|~546,000|samarkand
-0.55|Ibagué|~546,000|ibagué
-0.54|Tomsk|~545,000|tomsk
-0.54|Valledupar|~544,000|valledupar
-0.54|Málaga City|~543,000|málaga city
-0.54|Kemerovo|~543,000|kemerovo
-0.54|Tucson|~543,000|tucson
-0.54|Ajmer|~542,000|ajmer
-0.54|Fresno|~542,000|fresno
-0.54|Mbeya|~542,000|mbeya
-0.54|Nasiriyah|~542,000|nasiriyah
-0.54|Hillah|~541,000|hillah
-0.54|Juiz de Fora|~541,000|juiz de fora
-0.54|Sekondi-Takoradi|~540,000|sekondi-takoradi
-0.54|Sahiwal|~538,000|sahiwal
-0.54|Agadir|~538,000|agadir
-0.54|Kerman|~538,000|kerman
-0.54|Orenburg|~537,000|orenburg
-0.54|Leeds|~536,000|leeds
-0.54|Kassala|~536,000|kassala
-0.53|Gimhae|~534,000|gimhae
-0.53|Nuremberg|~531,000|nuremberg
-0.53|Beira|~531,000|beira
-0.53|Yazd|~530,000|yazd
-0.53|Touba|~529,000|touba
-0.53|Bikaner|~529,000|bikaner
-0.53|Kosti|~528,000|kosti
-0.53|Ndola|~528,000|ndola
-0.53|Mixco|~528,000|mixco
-0.53|Himeji|~528,000|himeji
-0.53|Bandar Abbas|~527,000|bandar abbas
-0.53|Santa Teresa del Tuy|~525,000|santa teresa del tuy
-0.52|Sacramento|~525,000|sacramento
-0.52|Caxias do Sul|~524,000|caxias do sul
-0.52|Hanover|~523,000|hanover
-0.52|Agartala|~523,000|agartala
-0.52|Arak|~521,000|arak
-0.52|Paju|~521,000|paju
-0.52|Pohang|~520,000|pohang
-0.52|Ryazan|~519,000|ryazan
-0.52|Campos dos Goytacazes|~519,000|campos dos goytacazes
-0.52|Lyon|~519,000|lyon
-0.52|Faiyum|~519,000|faiyum
-0.52|Utsunomiya|~518,000|utsunomiya
-0.52|Sheffield|~518,000|sheffield
-0.52|Porto Velho|~518,000|porto velho
-0.52|Makurdi|~517,000|makurdi
-0.52|Karaganda|~516,000|karaganda
-0.52|Rabat|~516,000|rabat
-0.52|Ujjain|~515,000|ujjain
-0.51|Toulouse|~515,000|toulouse
-0.51|Siheung|~514,000|siheung
-0.51|Liverpool|~513,000|liverpool
-0.51|Lalitpur|~513,000|lalitpur
-0.51|Wolaita Sodo|~512,000|wolaita sodo
-0.51|Amarah|~512,000|amarah
-0.51|Carrefour|~511,000|carrefour
-0.51|Kansas City|~508,000|kansas city
-0.51|Kenitra|~508,000|kenitra
-0.51|Jhansi|~507,000|jhansi
-0.51|Matsuyama|~507,000|matsuyama
-0.51|Raleigh|~506,000|raleigh
-0.51|Oujda|~506,000|oujda
-0.51|Ulhasnagar|~506,000|ulhasnagar
-0.51|Santiago de Cuba|~506,000|santiago de cuba
-0.51|Santa Marta|~506,000|santa marta
-0.50|Nagqu|~505,000|nagqu
-0.50|Mesa|~504,000|mesa
-0.50|São José do Rio Preto|~504,000|são josé do rio preto
-0.50|Jammu|~502,000|jammu
-0.50|Ile Ife|~502,000|ile ife
-0.50|Mazatlán|~501,000|mazatlán
-0.50|Boa Vista|~501,000|boa vista
-0.50|Duisburg|~501,000|duisburg
-0.50|Juba|~500,000|juba
-0.50|10th of Ramadan City|~500,000|10th of ramadan city
-0.50|Sukkur|~500,000|sukkur
-0.50|Gomel|~500,000|gomel
-0.50|Atlanta|~499,000|atlanta
-0.50|Matsudo|~498,000|matsudo
-0.50|Cheboksary|~497,000|cheboksary
-0.50|Niterói|~497,000|niterói
-0.50|Ichikawa|~496,000|ichikawa
-0.49|Nyala|~493,000|nyala
-0.49|Villa Nueva|~492,000|villa nueva
-0.49|Bissau|~492,000|bissau
-0.49|Kota Bharu|~491,000|kota bharu
-0.49|Higashiōsaka-shi|~491,000|higashiōsaka-shi
-0.49|Larkana|~491,000|larkana
-0.49|Karamay|~490,000|karamay
-0.49|Ajman|~490,000|ajman
-0.49|Kaliningrad|~489,000|kaliningrad
-0.49|Belgaum|~488,000|belgaum
-0.49|Edinburgh|~488,000|edinburgh
-0.49|Penza|~488,000|penza
-0.49|Gdańsk|~488,000|gdańsk
-0.49|Nishinomiya|~487,000|nishinomiya
-0.49|Windhoek|~486,000|windhoek
-0.49|Omaha|~486,000|omaha
-0.49|Sevastopol|~485,000|sevastopol
-0.48|Vellore|~485,000|vellore
-0.48|Belford Roxo|~483,000|belford roxo
-0.48|Zarqa|~481,000|zarqa
-0.48|Bratislava|~481,000|bratislava
-0.48|Bafoussam|~480,000|bafoussam
-0.48|Sylhet|~480,000|sylhet
-0.48|Colorado Springs|~479,000|colorado springs
-0.48|Ananindeua|~479,000|ananindeua
-0.48|East London|~479,000|east london
-0.48|Chiniot|~478,000|chiniot
-0.48|Ōita-shi|~477,000|ōita-shi
-0.48|Tongi|~476,000|tongi
-0.48|Kirov|~476,000|kirov
-0.47|Kurashiki|~475,000|kurashiki
-0.47|Gaya|~474,000|gaya
-0.47|Sheikhupura|~473,000|sheikhupura
-0.47|Piura|~473,000|piura
-0.47|Vila Velha|~473,000|vila velha
-0.47|Russeifa|~473,000|russeifa
-0.47|Bristol|~472,000|bristol
-0.47|Morogoro|~471,000|morogoro
-0.47|San Juan|~471,000|san juan
-0.47|Seeb|~471,000|seeb
-0.47|Mazar-i-Sharif|~469,000|mazar-i-sharif
-0.47|Kadıköy|~468,000|kadıköy
-0.47|Baqubah|~468,000|baqubah
-0.47|Tel Aviv|~468,000|tel aviv
-0.47|Burayda|~467,000|burayda
-0.47|Long Beach|~467,000|long beach
-0.47|Astrakhan|~466,000|astrakhan
-0.47|Constantine|~465,000|constantine
-0.47|Junagadh|~465,000|junagadh
-0.46|Jinchang|~464,000|jinchang
-0.46|Uijeongbu|~463,000|uijeongbu
-0.46|Esna|~463,000|esna
-0.46|Kanazawa|~462,000|kanazawa
-0.46|Asunción|~462,000|asunción
-0.46|Jalgaon|~460,000|jalgaon
-0.46|Fukuyama|~460,000|fukuyama
-0.46|Virginia Beach|~459,000|virginia beach
-0.46|Lanús|~459,000|lanús
-0.46|Kurnool|~458,000|kurnool
-0.46|Tallinn|~458,000|tallinn
-0.46|Tula|~457,000|tula
-0.46|Amagasaki|~456,000|amagasaki
-0.46|Malacca|~455,000|malacca
-0.45|Manizales|~454,000|manizales
-0.45|Kota Kinabalu|~452,000|kota kinabalu
-0.45|Udaipur|~451,000|udaipur
-0.45|Mogi das Cruzes|~451,000|mogi das cruzes
-0.45|Stavropol|~451,000|stavropol
-0.45|Laval|~451,000|laval
-0.45|Betim|~450,000|betim
-0.45|Sirajganj|~450,000|sirajganj
-0.45|Maheshtala|~448,000|maheshtala
-0.45|Eslamshahr|~448,000|eslamshahr
-0.45|Rajshahi|~448,000|rajshahi
-0.45|Ado Ekiti|~447,000|ado ekiti
-0.45|Batman|~446,000|batman
-0.44|Kahramanmaraş|~444,000|kahramanmaraş
-0.44|Xalapa|~443,000|xalapa
-0.44|Macapá|~443,000|macapá
-0.44|Tonalá|~442,000|tonalá
-0.44|São João de Meriti|~441,000|são joão de meriti
-0.44|Korhogo|~441,000|korhogo
-0.44|Oakland|~441,000|oakland
-0.44|Montes Claros|~438,000|montes claros
-0.44|Phrae|~437,000|phrae
-0.44|Sunchon|~437,000|sunchon
-0.44|Fujisawa|~437,000|fujisawa
-0.44|Sangli|~437,000|sangli
-0.44|Siguiri|~437,000|siguiri
-0.44|Lobito|~436,000|lobito
-0.44|Ulan-Ude|~435,000|ulan-ude
-0.43|Palma de Mallorca|~435,000|palma de mallorca
-0.43|Kursk|~435,000|kursk
-0.43|Machida|~434,000|machida
-0.43|Surgut|~433,000|surgut
-0.43|Dutse|~432,000|dutse
-0.43|Zanjan|~431,000|zanjan
-0.43|Khamis Mushait|~431,000|khamis mushait
-0.43|Awka|~430,000|awka
-0.43|Corrientes|~430,000|corrientes
-0.43|Minneapolis|~430,000|minneapolis
-0.43|Uyo|~430,000|uyo
-0.43|Masan|~430,000|masan
-0.43|Tanta|~430,000|tanta
-0.43|Ismailia|~429,000|ismailia
-0.43|Cusco|~428,000|cusco
-0.43|Sokoto|~428,000|sokoto
-0.43|Kashiwa|~428,000|kashiwa
-0.43|Malatya|~426,000|malatya
-0.43|Motihari|~426,000|motihari
-0.43|Aomori|~426,000|aomori
-0.43|Tepic|~426,000|tepic
-0.43|Akola|~426,000|akola
-0.42|Rajpur Sonarpur|~424,000|rajpur sonarpur
-0.42|Piracicaba|~423,000|piracicaba
-0.42|Tétouan|~423,000|tétouan
-0.42|Sumgait|~423,000|sumgait
-0.42|Skopje|~423,000|skopje
-0.42|Likasi|~423,000|likasi
-0.42|Toyota|~422,000|toyota
-0.42|Elazığ|~422,000|elazığ
-0.42|Hpa-An|~422,000|hpa-an
-0.42|Gumi|~421,000|gumi
-0.42|Rahim Yar Khan|~420,000|rahim yar khan
-0.42|Kabal|~420,000|kabal
-0.42|Manisa|~420,000|manisa
-0.42|Seremban|~420,000|seremban
-0.42|Campina Grande|~419,000|campina grande
-0.42|Santos|~419,000|santos
-0.42|Petrolina|~418,000|petrolina
-0.42|Taraz|~418,000|taraz
-0.42|Mauá|~418,000|mauá
-0.42|Takamatsu|~418,000|takamatsu
-0.42|Arusha|~416,000|arusha
-0.41|Jhang|~414,000|jhang
-0.41|Talkha|~414,000|talkha
-0.41|Tulsa|~413,000|tulsa
-0.41|Toyama|~413,000|toyama
-0.41|Tver|~413,000|tver
-0.41|Sanandaj|~413,000|sanandaj
-0.41|Tirunelveli|~411,000|tirunelveli
-0.41|Pasto|~411,000|pasto
-0.41|Ballari|~410,000|ballari
-0.41|Samannud|~410,000|samannud
-0.41|Maringá|~410,000|maringá
-0.41|Kom Ombo|~409,000|kom ombo
-0.41|Patiala|~406,000|patiala
-0.41|Đà Lạt|~406,000|đà lạt
-0.41|Carapicuíba|~405,000|carapicuíba
-0.40|Bakersfield|~403,000|bakersfield
-0.40|South Dum Dum|~403,000|south dum dum
-0.40|Qazvin|~403,000|qazvin
-0.40|Brno|~403,000|brno
-0.40|Caruaru|~402,000|caruaru
-0.40|Jundiaí|~402,000|jundiaí
-0.40|Aswan|~402,000|aswan
-0.40|Lekki|~401,000|lekki
-0.40|Bogura|~401,000|bogura
-0.40|Wah Cantonment|~401,000|wah cantonment
-0.40|Bhagalpur|~400,000|bhagalpur
-0.40|Gifu|~400,000|gifu
-0.40|Montería|~400,000|montería
-0.40|Douma|~400,000|douma
-0.40|Toyonaka|~399,000|toyonaka
-0.40|Dera Ghazi Khan|~399,000|dera ghazi khan
-0.40|Anápolis|~399,000|anápolis
-0.40|Kisumu|~398,000|kisumu
-0.40|Wichita|~398,000|wichita
-0.40|Miyazaki|~397,000|miyazaki
-0.40|Kollam|~397,000|kollam
-0.40|Hirakata|~397,000|hirakata
-0.40|Vitória da Conquista|~397,000|vitória da conquista
-0.40|Sandakan|~396,000|sandakan
-0.40|Chimbote|~395,000|chimbote
-0.40|Deir ez-Zor|~395,000|deir ez-zor
-0.39|Arlington|~394,000|arlington
-0.39|Diadema|~393,000|diadema
-0.39|Bauru|~393,000|bauru
-0.39|Yola|~393,000|yola
-0.39|Muzaffarnagar|~393,000|muzaffarnagar
-0.39|Nha Trang|~392,000|nha trang
-0.39|Sejong|~392,000|sejong
-0.39|Al Diwaniyah|~392,000|al diwaniyah
-0.39|Thiès|~391,000|thiès
-0.39|San-Pédro|~391,000|san-pédro
-0.39|Gujrat|~391,000|gujrat
-0.39|Yokosuka|~390,000|yokosuka
-0.39|Tieli|~390,000|tieli
-0.39|Hafar Al-Batin|~390,000|hafar al-batin
-0.39|Tirana|~389,000|tirana
-0.39|Aktobe|~388,000|aktobe
-0.39|Szczecin|~388,000|szczecin
-0.39|Oyo|~387,000|oyo
-0.39|Aurora|~386,000|aurora
-0.39|Bhatpara|~386,000|bhatpara
-0.39|Okazaki|~385,000|okazaki
-0.38|Tampa|~385,000|tampa
-0.38|Suita|~385,000|suita
-0.38|Arua|~385,000|arua
-0.38|Yidu|~385,000|yidu
-0.38|Kakinada|~384,000|kakinada
-0.38|Savar|~384,000|savar
-0.38|New Orleans|~384,000|new orleans
-0.38|Cardiff|~384,000|cardiff
-0.38|Christchurch|~383,000|christchurch
-0.38|Gusau|~383,000|gusau
-0.38|Hancheng|~383,000|hancheng
-0.38|Belas|~382,000|belas
-0.38|Canberra|~381,000|canberra
-0.38|Neiva|~380,000|neiva
-0.38|Jubail|~379,000|jubail
-0.38|Huancayo|~378,000|huancayo
-0.38|Ichinomiya|~378,000|ichinomiya
-0.38|Antakya|~378,000|antakya
-0.38|Iquitos|~378,000|iquitos
-0.38|Kut|~378,000|kut
-0.38|Panihati|~377,000|panihati
-0.38|Lianzhou|~377,000|lianzhou
-0.38|Pétion-Ville|~377,000|pétion-ville
-0.38|6th of October City|~376,000|6th of october city
-0.38|Cariacica|~376,000|cariacica
-0.38|İzmit|~376,000|i̇zmit
-0.38|Ponta Grossa|~376,000|ponta grossa
-0.38|Dhule|~376,000|dhule
-0.38|Osh|~375,000|osh
-0.38|Itaquaquecetuba|~375,000|itaquaquecetuba
-0.37|Cumaná|~375,000|cumaná
-0.37|Rohtak|~374,000|rohtak
-0.37|Bhawana|~374,000|bhawana
-0.37|Khorramabad|~373,000|khorramabad
-0.37|Takasaki|~373,000|takasaki
-0.37|Cleveland|~373,000|cleveland
-0.37|Bryansk|~372,000|bryansk
-0.37|Malakwal|~372,000|malakwal
-0.37|Toyohashi|~372,000|toyohashi
-0.37|Az Zubayr|~370,000|az zubayr
-0.37|Vinnytsia|~370,000|vinnytsia
-0.37|Bharatpur|~369,000|bharatpur
-0.37|Leicester|~369,000|leicester
-0.37|Nagano|~367,000|nagano
-0.37|Nampo|~367,000|nampo
-0.37|Alicante|~366,000|alicante
-0.37|Avellaneda|~366,000|avellaneda
-0.37|Bilaspur|~366,000|bilaspur
-0.37|Franca|~365,000|franca
-0.37|Iseyin|~365,000|iseyin
-0.37|Sivas|~365,000|sivas
-0.36|Hrodna|~365,000|hrodna
-0.36|Rio Branco|~365,000|rio branco
-0.36|Mardan|~364,000|mardan
-0.36|Wonsan|~363,000|wonsan
-0.36|Coventry|~363,000|coventry
-0.36|Geita|~362,000|geita
-0.36|Cuenca|~362,000|cuenca
-0.36|Blumenau|~361,000|blumenau
-0.36|Santarém|~361,000|santarém
-0.36|Florence|~361,000|florence
-0.36|Sucre|~361,000|sucre
-0.36|Bhilwara|~359,000|bhilwara
-0.36|Sinuiju|~359,000|sinuiju
-0.36|Umuahia|~359,000|umuahia
-0.36|Bochum|~359,000|bochum
-0.36|Ondo|~358,000|ondo
-0.36|Vitebsk|~358,000|vitebsk
-0.36|Nice|~358,000|nice
-0.36|Luena|~357,000|luena
-0.36|Wuppertal|~357,000|wuppertal
-0.36|Vũng Tàu|~357,000|vũng tàu
-0.36|Uberaba|~357,000|uberaba
-0.36|Kunduz|~357,000|kunduz
-0.36|Gonaïves|~356,000|gonaïves
-0.36|Ulanhot|~356,000|ulanhot
-0.36|Caucaia|~356,000|caucaia
-0.35|Al Qadarif|~355,000|al qadarif
-0.35|Kawagoe|~355,000|kawagoe
-0.35|Pokhara|~354,000|pokhara
-0.35|Wakayama|~353,000|wakayama
-0.35|Mahilyow|~353,000|mahilyow
-0.35|Gimpo|~353,000|gimpo
-0.35|Nara|~352,000|nara
-0.35|Yenegoa|~352,000|yenegoa
-0.35|Nam Định|~352,000|nam định
-0.35|Cabimas|~352,000|cabimas
-0.35|Honolulu|~351,000|honolulu
-0.35|Ibb|~351,000|ibb
-0.35|Ahilyanagar|~351,000|ahilyanagar
-0.35|Gorgan|~351,000|gorgan
-0.35|Sarıyer|~350,000|sarıyer
-0.35|Burao|~350,000|burao
-0.35|Semey|~350,000|semey
-0.35|Holguin|~350,000|holguin
-0.35|Ciudad del Este|~350,000|ciudad del este
-0.35|Olinda|~350,000|olinda
-0.35|Praia Grande|~350,000|praia grande
-0.35|São José dos Pinhais|~350,000|são josé dos pinhais
-0.35|Quelimane|~350,000|quelimane
-0.35|Bamenda|~349,000|bamenda
-0.35|Antofagasta|~349,000|antofagasta
-0.35|Cascavel|~348,000|cascavel
-0.35|Canoas|~348,000|canoas
-0.35|Takatsuki|~347,000|takatsuki
-0.35|Brest|~347,000|brest
-0.35|Anaheim|~347,000|anaheim
-0.35|Tarsus|~347,000|tarsus
-0.35|Tanchon|~346,000|tanchon
-0.35|Pelotas|~345,000|pelotas
-0.35|Belfast|~345,000|belfast
-0.34|Kadapa|~345,000|kadapa
-0.34|Maseru|~344,000|maseru
-0.34|Vitória|~343,000|vitória
-0.34|Ōtsu-shi|~343,000|ōtsu-shi
-0.34|Gómez Palacio|~342,000|gómez palacio
-0.34|Paulista|~342,000|paulista
-0.34|Rajahmundry|~342,000|rajahmundry
-0.34|Koshigaya|~342,000|koshigaya
-0.34|Vladimir|~342,000|vladimir
-0.34|Jinju|~342,000|jinju
-0.34|Alwar|~341,000|alwar
-0.34|Owo|~341,000|owo
-0.34|Yamoussoukro|~340,000|yamoussoukro
-0.34|Villahermosa|~340,000|villahermosa
-0.34|Buôn Ma Thuột|~340,000|buôn ma thuột
-0.34|Shorouk city|~340,000|shorouk city
-0.34|Malmö|~339,000|malmö
-0.34|Markham|~339,000|markham
-0.34|Al Jubayl|~338,000|al jubayl
-0.34|Chita|~337,000|chita
-0.34|Randburg|~337,000|randburg
-0.34|Merkezefendi|~337,000|merkezefendi
-0.34|Iwaki|~336,000|iwaki
-0.34|Simferopol|~335,000|simferopol
-0.33|Orlando|~335,000|orlando
-0.33|Lublin|~335,000|lublin
-0.33|Barueri|~334,000|barueri
-0.33|Muzaffarpur|~333,000|muzaffarpur
-0.33|Pavlodar|~333,000|pavlodar
-0.33|Oskemen|~333,000|oskemen
-0.33|Viña del Mar|~333,000|viña del mar
-0.33|Los Teques|~333,000|los teques
-0.33|Salalah|~332,000|salalah
-0.33|Bielefeld|~331,000|bielefeld
-0.33|Asahikawa|~331,000|asahikawa
-0.33|Wonju|~331,000|wonju
-0.33|Lafia|~331,000|lafia
-0.33|Duhok|~331,000|duhok
-0.33|San Salvador|~331,000|san salvador
-0.33|Kamarhati|~330,000|kamarhati
-0.33|São Vicente|~330,000|são vicente
-0.33|Hanam|~330,000|hanam
-0.33|Ribeirão das Neves|~330,000|ribeirão das neves
-0.33|Damanhur|~330,000|damanhur
-0.33|Ciudad Obregón|~329,000|ciudad obregón
-0.33|Ganja|~329,000|ganja
-0.33|Barishal|~328,000|barishal
-0.33|Aral|~328,000|aral
-0.33|Nizhny Tagil|~328,000|nizhny tagil
-0.33|Vijayapura|~327,000|vijayapura
-0.33|Kōriyama|~327,000|kōriyama
-0.33|Roodepoort|~326,000|roodepoort
-0.33|Pucallpa|~326,000|pucallpa
-0.33|Espoo|~326,000|espoo
-0.33|Kōchi-shi|~326,000|kōchi-shi
-0.33|Kuching|~325,000|kuching
-0.32|Kaluga|~325,000|kaluga
-0.32|Bydgoszcz|~325,000|bydgoszcz
-0.32|Adama|~324,000|adama
-0.32|Gondar|~324,000|gondar
-0.32|Mekele|~324,000|mekele
-0.32|Bonn|~324,000|bonn
-0.32|Atyrau|~323,000|atyrau
-0.32|Vaughan|~323,000|vaughan
-0.32|Lexington|~323,000|lexington
-0.32|Minna|~322,000|minna
-0.32|Camagüey|~322,000|camagüey
-0.32|Belgorod|~322,000|belgorod
-0.32|Camaçari|~322,000|camaçari
-0.32|Stockton|~321,000|stockton
-0.32|Wau|~321,000|wau
-0.32|Suzano|~320,000|suzano
-0.32|Okene|~320,000|okene
-0.32|Basyoun|~320,000|basyoun
-0.32|Asan|~320,000|asan
-0.32|Nukus|~320,000|nukus
-0.32|Kaechon|~320,000|kaechon
-0.32|Mannheim|~320,000|mannheim
-0.32|Muhanga|~319,000|muhanga
-0.32|Várzea Grande|~319,000|várzea grande
-0.32|Hafizabad|~319,000|hafizabad
-0.32|Katsina|~318,000|katsina
-0.32|Taubaté|~318,000|taubaté
-0.32|Corpus Christi|~318,000|corpus christi
-0.32|Ortahisar|~318,000|ortahisar
-0.32|Port Moresby|~317,000|port moresby
-0.32|Kira Town|~317,000|kira town
-0.32|Naha|~316,000|naha
-0.32|Thrissur|~316,000|thrissur
-0.32|Bor|~315,000|bor
-0.32|Cà Mau|~315,000|cà mau
-0.31|Riverside|~315,000|riverside
-0.31|Kasur|~315,000|kasur
-0.31|Bardhaman|~314,000|bardhaman
-0.31|Volzhsky|~313,000|volzhsky
-0.31|Jiayuguan City|~313,000|jiayuguan city
-0.31|San Salvador de Jujuy|~312,000|san salvador de jujuy
-0.31|Jhelum|~312,000|jhelum
-0.31|Gqeberha|~312,000|gqeberha
-0.31|Warri|~312,000|warri
-0.31|Newark|~312,000|newark
-0.31|Saint Paul|~312,000|saint paul
-0.31|Santiago del Estero|~311,000|santiago del estero
-0.31|Guarujá|~311,000|guarujá
-0.31|Nizamabad|~311,000|nizamabad
-0.31|Ha'il|~311,000|ha'il
-0.31|Purnia|~311,000|purnia
-0.31|Limeira|~311,000|limeira
-0.31|Smolensk|~310,000|smolensk
-0.31|Yokkaichi|~310,000|yokkaichi
-0.31|Montpellier|~310,000|montpellier
-0.31|Santa Ana|~310,000|santa ana
-0.31|Sari|~310,000|sari
-0.31|Thessaloniki|~310,000|thessaloniki
-0.31|Saransk|~309,000|saransk
-0.31|Cincinnati|~309,000|cincinnati
-0.31|Karlsruhe|~309,000|karlsruhe
-0.31|Utrecht|~309,000|utrecht
-0.31|Tabora|~309,000|tabora
-0.31|Greensboro|~309,000|greensboro
-0.31|Sariwon|~308,000|sariwon
-0.31|Irvine|~308,000|irvine
-0.31|Hisar|~307,000|hisar
-0.31|Graz|~307,000|graz
-0.31|Kasugai|~306,000|kasugai
-0.31|Münster|~306,000|münster
-0.31|Puerto La Cruz|~306,000|puerto la cruz
-0.31|Parauapebas|~306,000|parauapebas
-0.31|Durham|~306,000|durham
-0.31|Kaunas|~305,000|kaunas
-0.30|Kashan|~304,000|kashan
-0.30|Akita|~303,000|akita
-0.30|Pittsburgh|~303,000|pittsburgh
-0.30|Kurume|~303,000|kurume
-0.30|Zagazig|~303,000|zagazig
-0.30|Palmas|~303,000|palmas
-0.30|Augsburg|~302,000|augsburg
-0.30|St. Louis|~302,000|st. louis
-0.30|Armenia|~301,000|armenia
-0.30|Popayán|~301,000|popayán
-0.30|Kurgan|~301,000|kurgan
-0.30|Resistencia|~301,000|resistencia
-0.30|Newcastle upon Tyne|~300,000|newcastle upon tyne
-0.30|Hawaasa|~300,000|hawaasa`},
+x|Not a city|That's a country!|uk,england`},
 {q:"A big island",u:"area",f:v=>100*(v/2.166)**0.5,d:`
 *2.166|Greenland|2.17M km²|greenland
 *0.786|New Guinea|786,000 km²|new guinea,papua,papua new guinea
