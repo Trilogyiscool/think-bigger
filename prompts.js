@@ -1517,18 +1517,6 @@ x|Not bright|That's not light!|my future,genius,einstein,a smart person,clever,m
 *4|Quadruplets|4 babies|quadruplets,quads
 *3|Triplets|3 babies|triplets
 *2|Twins|2 babies|twins`},
-{q:"A shape with lots of sides",u:"sides",f:v=>100*(v/20)**.6,d:`
-*20|Icosagon|20 sides|icosagon
-*12|Dodecagon|12 sides|dodecagon
-*11|Hendecagon|11 sides|hendecagon
-*10|Decagon|10 sides|decagon
-*9|Nonagon|9 sides|nonagon
-*8|Octagon|8 sides|octagon
-*7|Heptagon|7 sides|heptagon
-*6|Hexagon|6 sides|hexagon
-*5|Pentagon|5 sides|pentagon
-*4|Square|4 sides|square,rectangle,quadrilateral,rhombus
-*3|Triangle|3 sides|triangle`},
 {q:"A wide angle",u:"degrees",f:v=>100*(v/360)**.7,d:`
 *360|Full turn|360 degrees|full turn,revolution,circle
 *270|Three quarter turn|270 degrees|three quarter turn,reflex angle,reflex
@@ -1966,17 +1954,18 @@ x|Fictional|Real galaxies only!|a galaxy far far away,pegasus galaxy`},
 *28|Future|#19 all-time|future
 *24|Juice WRLD|#20 all-time|juice wrld,juice world
 10|Another big artist|outside the top 20|dua lipa,harry styles,sza,olivia rodrigo,adele,sabrina carpenter,imagine dragons,shakira,beyonce,khalid,lana del rey,doja cat,one direction,queen,michael jackson,the beatles,beatles`},
-{q:"A big musical group",u:"number of players",f:v=>100*Math.log(v/0.9)/Math.log(100/0.9),d:`
-*100|Orchestra|~80-100|symphony orchestra
-*60|Brass or marching band|often 50+|marching band,brass band,concert band
-*40|Choir|~40|choir
-*17|Big band|~17|jazz band
-*8|Octet|8|octet
-*5|Quintet|5|boy band,girl group
-*4|Quartet|4|string quartet,rock band,band
-*3|Trio|3|trio
-*2|Duo|2|duet
-*1|Solo act|1|solo,soloist,busker`},
+{q:"A shape with lots of sides",u:"sides",f:v=>100*(v/20)**.6,d:`
+*20|Icosagon|20 sides|icosagon
+*12|Dodecagon|12 sides|dodecagon
+*11|Hendecagon|11 sides|hendecagon
+*10|Decagon|10 sides|decagon
+*9|Nonagon|9 sides|nonagon
+*8|Octagon|8 sides|octagon
+*7|Heptagon|7 sides|heptagon
+*6|Hexagon|6 sides|hexagon
+*5|Pentagon|5 sides|pentagon
+*4|Square|4 sides|square,rectangle,quadrilateral,rhombus
+*3|Triangle|3 sides|triangle`},
 {q:"A big social media app",u:"monthly users",f:v=>100*(v/3070)**0.6,d:`
 *3070|Facebook|~3 billion|fb
 *3000|WhatsApp|~3 billion|whatsapp
