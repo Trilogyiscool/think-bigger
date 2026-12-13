@@ -255,7 +255,7 @@ function show(id){for(const s of['title','play','done'])$(s).hidden=s!==id;windo
 
 function menu(){
   dayInfo=today();
-  const saved=store.get('tb:d2:'+dayInfo.key);
+  const saved=store.get('tb:d3:'+dayInfo.key);
   $('dayline').textContent=`DAILY #${dayInfo.ix+1} · ${fmtDate(dayInfo.d).toUpperCase()}${isRerun(dayInfo.ix)?' · RERUN':''}`;
   $('bDaily').textContent=saved&&saved.log.length>=5?'See result':saved&&saved.log.length?'Continue daily':'Play daily';
   show('title');
@@ -263,7 +263,7 @@ function menu(){
 function startDaily(){
   dayInfo=today();mode='daily';
   set=dailySet(dayInfo.ix);
-  const saved=store.get('tb:d2:'+dayInfo.key),qs=set.map(k=>P[k].q);
+  const saved=store.get('tb:d3:'+dayInfo.key),qs=set.map(k=>P[k].q);
   log=saved&&saved.qs&&saved.qs+''===qs+''?saved.log.map(x=>({...x,p:P.findIndex(p=>p.q===x.q)})):[];
   i=log.length;
   if(i>=5)return end();
@@ -308,7 +308,7 @@ function ladder(p,you){
   $('rows').offsetWidth;
   for(const b of $('rows').querySelectorAll('.bar i'))b.style.width=b.dataset.w+'%';
 }
-function save(){if(mode==='daily')store.set('tb:d2:'+dayInfo.key,{qs:set.map(k=>P[k].q),log})}
+function save(){if(mode==='daily')store.set('tb:d3:'+dayInfo.key,{qs:set.map(k=>P[k].q),log})}
 function reveal(p,v,ans){
   log.push({p:set[i],q:p.q,ans,name:v.name,measure:v.measure,score:v.score});save();
   $('f').hidden=true;$('skip').hidden=true;$('res').hidden=false;$('msg').textContent='';
