@@ -1557,12 +1557,11 @@ x|Not bright|That's not light!|my future,genius,einstein,a smart person,clever,m
 *25|Oscars|~20 million|oscars,the oscars
 *20|Big soap episode|~20 million|soap,eastenders,coronation street`},
 {q:"A big holiday or celebration",u:"people celebrating",f:v=>100*(v/7000)**0.5,d:`
-*7000|New Year|almost everyone|new year,new years eve,new years
+*7000|New Year|almost everyone|new year,new years eve,new years,birthday,birthdays
 *2400|Christmas|~2+ billion|christmas,xmas
 *2000|Eid|~2 billion|eid,ramadan
 *1500|Chinese New Year|~1.5+ billion|chinese new year,lunar new year
 *1200|Diwali|~1 billion|diwali
-*1000|Birthday|everyone yearly|birthday
 *800|Halloween|hundreds of millions|halloween
 *600|Valentine's Day|hundreds of millions|valentines day,valentines
 *2000|Easter|~2 billion|easter
