@@ -1469,7 +1469,329 @@ x|Not bright|That's not light!|my future,genius,einstein,a smart person,clever,m
 *286|Sunita Williams|286 days|suni williams,sunita williams,butch wilmore
 *199|Tim Peake|186 days|tim peake,peake
 *8|Neil Armstrong|8 days|armstrong,buzz aldrin
-*0.075|Yuri Gagarin|108 minutes|gagarin`}
+*0.075|Yuri Gagarin|108 minutes|gagarin`},
+{q:"A big musical group",u:"number of players",f:v=>100*Math.log(v/0.9)/Math.log(100/0.9),d:`
+*100|Orchestra|~80-100|symphony orchestra
+*60|Brass or marching band|often 50+|marching band,brass band,concert band
+*40|Choir|~40|choir
+*17|Big band|~17|jazz band
+*8|Octet|8|octet
+*5|Quintet|5|boy band,girl group
+*4|Quartet|4|string quartet,rock band,band
+*3|Trio|3|trio
+*2|Duo|2|duet
+*1|Solo act|1|solo,soloist,busker`},
+{q:"A fast musical tempo",u:"beats per minute",f:v=>100*(v/200)**1,d:`
+*200|Prestissimo|200+ bpm|prestissimo
+*180|Presto|~180 bpm|presto
+*140|Vivace|~140 bpm|vivace
+*130|Allegro|~130 bpm|allegro
+*110|Moderato|~110 bpm|moderato
+*90|Andante|~90 bpm|andante
+*70|Adagio|~70 bpm|adagio
+*50|Lento|~50 bpm|lento
+*40|Largo|~40 bpm|largo
+*25|Grave|~25-40 bpm|grave`},
+{q:"A long musical note",u:"beats in 4/4",f:v=>100*Math.log(v/0.05)/Math.log(16/0.05),d:`
+*16|Longa|16 beats|longa
+*8|Breve|8 beats|double whole note
+*4|Semibreve|4 beats|whole note
+*2|Minim|2 beats|half note
+*1|Crotchet|1 beat|quarter note
+*0.5|Quaver|half a beat|eighth note
+*0.25|Semiquaver|quarter beat|sixteenth note
+*0.125|Demisemiquaver|1/8 beat|demisemiquaver`},
+{q:"An instrument with lots of keys or buttons",u:"number",f:v=>100*(v/300)**0.6,d:`
+*300|Pipe organ|hundreds|organ,church organ
+*120|Accordion|up to 120 bass buttons|accordion
+*88|Piano|88 keys|grand piano
+*61|Keyboard / synth|~61 keys|keyboard,synthesizer,synth,harpsichord
+*37|Xylophone|~37 bars|marimba,glockenspiel
+*23|Clarinet or saxophone|~17-24 keys|clarinet,saxophone,sax,oboe,flute,bassoon
+*10|Ocarina|~10 holes|recorder,tin whistle,harmonica
+*3|Trumpet|3 valves|tuba,cornet`},
+{q:"A long sporting event",u:"how long it lasts",f:v=>100*Math.log(v/0.05)/Math.log(2160/0.05),d:`
+*2160|Round-the-world yacht race|~3 months or more|vendee globe,ocean race,round the world yacht race,sailing race
+*504|Tour de France|3 weeks|giro d italia,vuelta,cycling grand tour
+*384|Olympic Games|~16 days|olympics,world cup
+*336|Wimbledon|2 weeks|tennis grand slam,tennis tournament
+*120|Test match|up to 5 days|cricket,test cricket
+*96|Golf major|4 days|golf,golf tournament,the masters
+*24|Le Mans 24 Hours|24 h|le mans
+*6|Ironman|~8-17 h|triathlon
+*2|Marathon|~2-6 h|marathon
+*1.5|Football match|90 min|football,soccer,rugby
+*0.0028|100 m sprint|~10 s|100m,sprint`},
+{q:"Something high you aim at in sport",u:"height",f:v=>100*(v/16)**0.6,d:`
+*16|Rugby posts|often 10-16 m+|rugby,goal posts
+*6.2|Pole vault bar|~6 m|pole vault
+*3.05|Basketball hoop|3.05 m|basketball,netball,hoop,netball post
+*2.45|High jump bar|~2.45 m record|high jump
+*2.44|Football crossbar|2.44 m|football goal,crossbar,soccer,football
+*2.43|Volleyball net|2.43 m|volleyball
+*1.73|Dartboard bullseye|1.73 m|darts,dartboard
+*1.55|Badminton net|1.55 m|badminton
+*0.91|Tennis net|~0.9 m|tennis
+*0.15|Table tennis net|15 cm|ping pong,table tennis`},
+{q:"A long piece of sports equipment",u:"length",f:v=>100*(v/500)**0.5,d:`
+*500|Pole vault pole|~5 m|pole vault,pole
+*365|Rowing oar / sweep|~3.7 m|oar,rowing,surfboard,paddle
+*270|Javelin|~2.7 m|javelin
+*200|Skis|~2 m|ski
+*145|Snooker cue|~1.45 m|cue,pool cue
+*120|Golf club|~1.2 m|golf,driver,hockey stick
+*96|Cricket bat|~96 cm|cricket
+*107|Baseball bat|up to ~107 cm|baseball
+*68|Tennis racket|~68 cm|tennis,racket,badminton racket
+*26|Table tennis bat|~26 cm|ping pong bat,table tennis`},
+{q:"A high-scoring dart",u:"points",f:v=>100*(v/60)**1,d:`
+*60|Treble 20|60|treble twenty,t20
+*57|Treble 19|57|treble 19
+*54|Treble 18|54|treble 18
+*50|Bullseye|50|bull,inner bull
+*40|Double 20|40|double 20
+*25|Outer bull|25|outer bull
+*20|Single 20|20|20,twenty
+*1|Single 1|1|1,one`},
+{q:"A valuable chess piece",u:"points",f:v=>100*(v/100)**0.8,d:`
+*100|King|priceless|king
+*9|Queen|9|queen
+*5|Rook|5|castle
+*3.2|Bishop|3|bishop
+*3|Knight|3|horse
+*1|Pawn|1|pawn`},
+{q:"A game with lots of pieces",u:"pieces in the box",f:v=>100*(v/361)**0.45,d:`
+*361|Go|~361 stones|go
+*144|Mahjong|144 tiles|mahjong
+*100|Scrabble|100 tiles|scrabble
+*54|Jenga|54 blocks|jenga
+*52|Deck of cards|52|cards,playing cards,poker
+*40|Draughts|24-40|checkers,draughts
+*32|Chess|32|chess
+*28|Dominoes|28|dominoes
+*15|Backgammon|30 counters|backgammon
+*4|Snakes and ladders|a few|ludo`},
+{q:"A dice with lots of sides",u:"sides",f:v=>100*(v/120)**0.45,d:`
+*120|d120|120|disdyakis triacontahedron
+*100|d100|100|d100
+*20|d20|20|icosahedron
+*12|d12|12|dodecahedron
+*10|d10|10|d10
+*8|d8|8|octahedron
+*6|d6|6|cube,normal dice,dice
+*4|d4|4|tetrahedron
+*2|Coin|2|coin flip`},
+{q:"A long film series",u:"number of films",f:v=>100*Math.log(v/0.8)/Math.log(35/0.8),d:`
+*35|Marvel Cinematic Universe|35+|marvel,mcu
+*30|Godzilla|30+|godzilla
+*31|Carry On|31|carry on films
+*25|James Bond|25|bond,007
+*13|Star Wars|~12 in cinemas|star wars
+*12|Friday the 13th|12|friday the 13th
+*11|Fast & Furious|11|fast and furious
+*9|Halloween / Saw|~10-13|halloween,saw
+*8|Harry Potter|8|harry potter
+*5|Toy Story|5|jurassic park,pirates of the caribbean,shrek
+*3|Lord of the Rings|3|back to the future,godfather`},
+{q:"A long-running stage show",u:"years running",f:v=>100*(v/74)**0.7,d:`
+*74|The Mousetrap|since 1952|mousetrap
+*40|Les Misérables|since 1985|les mis,les miserables
+*39|The Phantom of the Opera|since 1986|phantom of the opera,phantom
+*29|The Lion King|since 1997|lion king
+*29|Chicago|1996 revival|chicago
+*27|Mamma Mia!|since 1999|mamma mia
+*20|Wicked|since 2006 in London|wicked
+*9|Hamilton|since 2015|hamilton`},
+{q:"A long book series",u:"number of books",f:v=>100*Math.log(v/0.8)/Math.log(200/0.8),d:`
+*200|Nancy Drew / Goosebumps|100s of books|nancy drew,hardy boys,goosebumps,babysitters club
+*100|Magic Tree House / Beast Quest|100+|beast quest,rainbow magic
+*41|Discworld|41|discworld
+*21|Famous Five|21|famous five,the famous five
+*14|Wheel of Time|14|wheel of time
+*13|A Series of Unfortunate Events|13|a series of unfortunate events
+*7|Harry Potter|7|narnia,chronicles of narnia
+*5|Percy Jackson|5|percy jackson
+*3|Lord of the Rings|3|hunger games,his dark materials`},
+{q:"An old invention",u:"how long ago",f:v=>100*Math.log(v/10)/Math.log(1000000/10),d:`
+*1000000|Controlled fire|~1 million years|fire
+*70000|Bow and arrow|~70,000 years|bow and arrow
+*12000|Farming|~12,000 years|agriculture
+*9000|Pottery, bread and beer|~9,000+ years|beer,bread,pottery
+*5500|Wheel|~5,500 years|wheel
+*5200|Writing|~5,200 years|writing
+*2000|Paper|~2,000 years|paper
+*600|Printing press|~575 years|printing press
+*200|Photography|~200 years|camera
+*150|Telephone|~150 years|phone
+*100|Television|~100 years|tv
+*35|World Wide Web|~35 years|internet,web
+*19|Smartphone|~19-30 years|iphone`},
+{q:"A long war or conflict",u:"length",f:v=>100*(v/781)**0.35,d:`
+*781|Reconquista|~781 years|reconquista
+*335|Dutch–Scilly war|335 years on paper|three hundred and thirty five years war,scilly war
+*116|Hundred Years' War|116 years|hundred years war
+*45|Cold War|~45 years|cold war
+*32|Wars of the Roses|~32 years|wars of the roses
+*30|Thirty Years' War|30 years|thirty years war
+*20|Vietnam War|~20 years|vietnam war
+*9|American Revolutionary War|~8 years|american revolution
+*6|Second World War|6 years|ww2,world war 2,world war ii,second world war
+*4|First World War|4 years|ww1,world war 1,first world war
+*3|Korean War|3 years|korean war
+*0.01|Six-Day War|6 days|six-day war`},
+{q:"A big empire",u:"peak size",f:v=>100*(v/35.5)**0.5,d:`
+*35.5|British Empire|~35 million km²|british
+*24|Mongol Empire|~24 million km²|mongol,mongols
+*22.8|Russian Empire|~23 million km²|russian
+*14.7|Qing Empire|~14.7 million km²|qing,china
+*13.7|Spanish Empire|~13.7 million km²|spanish
+*11.5|French Empire|~11.5 million km²|french
+*5.5|Persian Empire|~5.5 million km²|persian,achaemenid
+*5.2|Ottoman Empire|~5 million km²|ottoman
+*5|Roman Empire|~5 million km²|roman,rome
+*2|Inca Empire|~2 million km²|inca
+*0.2|Aztec Empire|~200,000 km²|aztec`},
+{q:"Someone from long ago",u:"years since born",f:v=>100*Math.log(v/30)/Math.log(4700/30),d:`
+*4700|Imhotep|born ~4,700 years ago|imhotep
+*3360|Tutankhamun|~3,350 years|king tut
+*2600|Buddha|~2,500 years|buddha
+*2400|Socrates / Plato|~2,400 years|socrates,plato,aristotle
+*2100|Julius Caesar|~2,100 years|caesar,cleopatra
+*2030|Jesus|~2,030 years|jesus christ
+*1280|Charlemagne|~1,280 years|charlemagne
+*860|Genghis Khan|~860 years|genghis khan
+*570|Leonardo da Vinci|~575 years|da vinci
+*460|Shakespeare|~460 years|shakespeare
+*250|Mozart / Jane Austen|~250-270 years|mozart,beethoven,jane austen,napoleon
+*147|Einstein|~147 years|einstein`},
+{q:"A widely spoken language",u:"total speakers",f:v=>100*(v/1500)**0.5,d:`
+*1500|English|~1.5 billion|english
+*1100|Mandarin Chinese|~1.1 billion|mandarin,chinese
+*610|Hindi|~600 million|hindi
+*560|Spanish|~560 million|spanish
+*310|French|~310 million|french
+*275|Arabic|~275 million+|arabic
+*270|Bengali|~270 million|bengali
+*265|Portuguese|~265 million|portuguese
+*255|Russian|~255 million|russian
+*135|German|~135 million|german
+*125|Japanese|~125 million|japanese
+*65|Italian|~65 million|italian
+*2|Welsh|under 1-2 million|welsh
+*0.001|Latin|almost none|latin`},
+{q:"A language with a big alphabet",u:"letters",f:v=>100*Math.log(v/8)/Math.log(74/8),d:`
+*74|Khmer|74|cambodian
+*46|Japanese kana|46 each|japanese,hiragana,katakana
+*44|Thai|44 consonants|thai
+*39|Armenian|39|armenian
+*33|Russian|33|russian
+*29|Swedish|29|norwegian,danish,finnish
+*28|Arabic|28|arabic
+*26|English|26|french,german
+*24|Greek|24|greek
+*22|Hebrew|22|hebrew
+*21|Italian|21|italian
+*13|Hawaiian|~13|hawaiian`},
+{q:"A vehicle that carries lots of people",u:"passengers",f:v=>100*Math.log(v/0.8)/Math.log(7600/0.8),d:`
+*7600|Cruise ship|up to ~7,600|ship
+*2000|Ferry|~2,000|ferry
+*1300|Commuter train|1,000+|train,tube,metro,subway
+*853|Airbus A380|up to 853|a380,plane,aeroplane,airplane,jumbo jet
+*250|Tram|~250|tram
+*90|Double-decker bus|~90|bus,coach
+*16|Minibus|~16|van
+*7|People carrier|7|mpv,limo
+*5|Car|5|taxi
+*2|Tandem bike|2|tandem,motorbike
+*1|Unicycle|1|bicycle,bike`},
+{q:"A big bed size",u:"width",f:v=>100*(v/215)**2,d:`
+*215|Emperor|~215 cm|emperor bed
+*200|Caesar|~200 cm|caesar bed
+*183|Super king|~180 cm|super king size,california king
+*150|King|~150 cm|king size
+*135|Double|135 cm|full
+*120|Small double|120 cm|queen
+*90|Single|90 cm|twin,bunk bed
+*70|Cot|~60-70 cm|crib`},
+{q:"A big clothing size",u:"size label",f:v=>100*(v/10)**1,d:`
+*10|XXXXL|4XL|4xl
+*9|XXXL|3XL|3xl
+*8|XXL|2XL|2xl
+*7|XL|extra large|extra large
+*6|L|large|large
+*5|M|medium|medium
+*4|S|small|small
+*3|XS|extra small|extra small
+*2|XXS|2XS|2xs`},
+{q:"A valuable British coin or note",u:"face value",f:v=>100*Math.log(v/0.005)/Math.log(50/0.005),d:`
+*50|Fifty pound note|£50|50 pound note,£50
+*20|Twenty pound note|£20|20 pound note
+*10|Tenner|£10|10 pound note,ten pound note
+*5|Fiver|£5|5 pound note,five pound note
+*2|Two pound coin|£2|2 pound coin,two pounds
+*1|Pound coin|£1|pound,1 pound
+*0.5|50p|50p|fifty pence
+*0.2|20p|20p|twenty pence
+*0.1|10p|10p|ten pence
+*0.05|5p|5p|five pence
+*0.01|Penny|1p|1p,one penny`},
+{q:"A strong alcoholic drink",u:"alcohol by volume",f:v=>100*(v/96)**0.7,d:`
+*96|Spirytus|~96%|everclear
+*75|Overproof rum / absinthe|up to ~75-90%|absinthe,overproof rum
+*50|Cask strength whisky|~50-60%|cask strength whisky
+*40|Vodka|~40%|whisky,whiskey,gin,rum,tequila,brandy
+*20|Port or sherry|~20%|port,sherry,liqueur,baileys
+*13|Wine|~13%|champagne,prosecco
+*5|Beer|~5%|lager,cider,ale`},
+{q:"A food that keeps a long time",u:"shelf life",f:v=>100*Math.log(v/0.005)/Math.log(3000/0.005),d:`
+*3000|Honey|millennia|honey
+*100|Salt or sugar|indefinitely|salt,sugar
+*30|White rice|~30 years|rice
+*5|Tinned food|years|tin,can,canned food,beans
+*2|Dried pasta|~2 years|pasta
+*0.5|Hard cheese|months|cheese
+*0.1|Eggs|~5 weeks|egg
+*0.02|Bread|~a week|bread
+*0.01|Fresh fish|1-2 days|fish`},
+{q:"A long cooking time",u:"time needed",f:v=>100*Math.log(v/1)/Math.log(43200/1),d:`
+*43200|Century egg|weeks to months|century egg
+*2880|72-hour sous vide|3 days|sous vide
+*720|Brisket|~12 h|brisket
+*480|Slow-cooker stew|~8 h|stew,pulled pork
+*270|Turkey|~4 h|turkey
+*90|Roast chicken|~90 min|chicken
+*60|Jacket potato|~1 h|baked potato
+*25|Pizza or cake|~25 min|cake,pizza
+*10|Pasta|~10 min|pasta
+*4|Boiled egg|~4-6 min|egg
+*2|Microwave popcorn|~2 min|popcorn,toast`},
+{q:"A big coffee or drink size",u:"volume",f:v=>100*(v/2000)**0.5,d:`
+*2000|Two-litre bottle|2 L|2 litre bottle
+*1000|Stein|~1 L|beer stein
+*890|Trenta|~890 ml|trenta
+*590|Venti|~590 ml|venti
+*568|Pint|568 ml|pint
+*470|Grande|~470 ml|grande
+*350|Tall / can|~330-350 ml|tall,can
+*250|Mug|~250 ml|cup
+*30|Espresso shot|30 ml|espresso,shot`},
+{q:"A major world religion",u:"followers",f:v=>100*(v/2400)**0.4,d:`
+*2400|Christianity|~2.4 billion|christian
+*2000|Islam|~2 billion|muslim
+*1200|Hinduism|~1.2 billion|hindu
+*500|Buddhism|~500 million|buddhist
+*30|Sikhism|~30 million|sikh
+*15|Judaism|~15 million|jewish
+*7|Bahá'í|~7 million|bahai
+*4|Jainism|~4 million|jain`},
+{q:"A long dance or party",u:"how long",f:v=>100*Math.log(v/0.05)/Math.log(1000/0.05),d:`
+*1000|Dance marathon|weeks|dance marathon
+*72|Music festival|~3-5 days|festival,glastonbury
+*36|Indian wedding|days|wedding,indian wedding
+*10|Rave|all night|rave
+*4|Prom|~4 h|ball
+*2|Kids party|~2 h|birthday party,party
+*0.06|Song|~3-4 min|dance,a song`}
 ],
 daily:[
 {q:"Something cold",u:"temperature",d:`
