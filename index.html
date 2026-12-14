@@ -163,7 +163,7 @@ const STOP=new Set(['a','an','the','my','some','our','that','this']);
 const toks=s=>{const t=String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/['’`]/g,'').replace(/[^a-z0-9]+/g,' ').trim().split(' ').filter(Boolean).map(sing);while(t.length>1&&STOP.has(t[0]))t.shift();return t};
 // grouped answers (e.g. pitbull listed under Husky) are shown as what was meant, not the group's name
 const title=s=>s.replace(/(^|[ -])([a-z])/g,(m,a,c)=>a+c.toUpperCase());
-const shown=(e,j)=>toks(e.n).join(' ').includes(e.al[j])?e.n:title(e.raw[j]);
+const shown=(e,j)=>e.al[j].length<=4||toks(e.n).join(' ').includes(e.al[j])?e.n:title(e.raw[j]);
 for(const p of P){
   p.l=p.d.trim().split('\n').map(line=>{
     let [v,n,m,al]=line.split('|');const rung=v[0]==='*';if(rung)v=v.slice(1);

@@ -450,99 +450,6 @@ x|Not on Earth|Places on Earth only!|black hole,space,hell,mariana trench on mar
 80|Lower mantle|~660–2,900 km|lower mantle
 x|Fictional|Real places only!|the underworld,journey to the center of the earth,hollow earth,moria,the upside down,bikini bottom,atlantis
 x|Not on Earth|Earth only!|mars,europa`},
-{q:"A long river",u:"length",f:v=>100*(v/6650)**1.3,d:`
-*6650|Nile|6,650 km|nile,river nile
-*6400|Amazon|~6,400 km|amazon,amazon river
-*6300|Yangtze|6,300 km|yangtze,chang jiang,yangtze river,changjiang
-6275|Mississippi–Missouri|6,275 km|mississippi missouri,missouri mississippi
-5539|Yenisei|5,539 km|yenisei,yenisei river
-5464|Yellow River|5,464 km|yellow river,huang he
-5410|Ob–Irtysh|5,410 km|ob,ob irtysh,irtysh
-4880|Paraná|4,880 km|parana,rio de la plata
-*4700|Congo|4,700 km|congo,congo river,zaire
-4444|Amur|4,444 km|amur
-4400|Lena|4,400 km|lena
-4350|Mekong|4,350 km|mekong,mekong river
-4241|Mackenzie|4,241 km|mackenzie
-4180|Niger|4,180 km|niger,niger river
-3767|Missouri|3,767 km|missouri
-*3730|Mississippi|3,730 km|mississippi
-3530|Volga|3,530 km|volga,volga river
-3190|Yukon|3,190 km|yukon
-3180|Indus|3,180 km|indus,indus river
-3058|St. Lawrence|3,058 km|st lawrence,saint lawrence
-3051|Rio Grande|3,051 km|rio grande,rio grande river
-2900|Brahmaputra|~2,900 km|brahmaputra
-*2850|Danube|2,850 km|danube,danube river,the danube,blue danube
-2800|Euphrates|2,800 km|euphrates
-2574|Zambezi|2,574 km|zambezi,zambezi river
-2525|Ganges|2,525 km|ganges,ganga,ganges river
-2508|Murray|2,508 km|murray
-2330|Colorado|2,330 km|colorado,colorado river,grand canyon river
-2140|Orinoco|2,140 km|orinoco
-1850|Tigris|1,850 km|tigris
-*1230|Rhine|1,230 km|rhine,rhine river
-1094|Elbe|1,094 km|elbe,vistula,oder,ebro,tagus,douro,po,rhone,garonne
-1012|Loire|1,012 km|loire
-777|Seine|777 km|seine
-507|Hudson|507 km|hudson
-406|Tiber|406 km|tiber
-*346|Thames|346 km|thames,river thames,the thames
-2000|Columbia|2,000 km|columbia river,snake river,ohio river,tennessee river,arkansas river
-354|Severn|354 km|river severn,shannon
-5|Stream|a few km|stream,creek,brook
-x|Not a river|That's not a river!|amazon rainforest,gulf stream,ocean current,river song,river phoenix
-x|Fictional|Real rivers only!|river styx,styx,the river styx,anduin`},
-{q:"A big country",u:"area",f:v=>100*Math.sqrt(v/17.1),d:`
-*17.1|Russia|17.1M km²|russia,russian federation,russland
-*9.98|Canada|9.98M km²|canada
-*9.83|United States|9.83M km²|united states,usa,us,u s,u s a,america,united states of america,the us,the usa,the states
-9.6|China|9.6M km²|china,prc,peoples republic of china
-8.5|Brazil|8.5M km²|brazil
-*7.7|Australia|7.7M km²|australia
-*3.29|India|3.29M km²|india
-2.78|Argentina|2.78M km²|argentina
-2.72|Kazakhstan|2.72M km²|kazakhstan
-2.38|Algeria|2.38M km²|algeria
-2.34|DR Congo|2.34M km²|dr congo,drc,democratic republic of the congo,congo
-2.17|Greenland|2.17M km² (Danish territory)|greenland
-2.15|Saudi Arabia|2.15M km²|saudi arabia,saudi
-1.96|Mexico|1.96M km²|mexico
-1.9|Indonesia|1.9M km²|indonesia
-1.88|Sudan|1.88M km²|sudan
-1.65|Iran|1.65M km²|iran
-1.56|Mongolia|1.56M km²|mongolia
-1.29|Peru|1.29M km²|peru,bolivia
-1.22|South Africa|1.22M km²|south africa
-1.14|Colombia|1.14M km²|colombia
-1.1|Ethiopia|1.1M km²|ethiopia
-*1.0|Egypt|1.0M km²|egypt
-0.92|Nigeria|0.92M km²|nigeria
-0.88|Pakistan|0.88M km²|pakistan
-0.78|Turkey|0.78M km²|turkey,turkiye
-0.64|France|0.64M km²|france
-0.6|Ukraine|0.6M km²|ukraine
-0.5|Spain|0.5M km²|spain
-0.45|Sweden|0.45M km²|sweden
-0.38|Japan|0.38M km²|japan
-0.36|Germany|0.36M km²|germany,deutschland
-0.3|Italy|0.3M km²|italy,philippines
-0.27|New Zealand|0.27M km²|new zealand,nz
-*0.244|United Kingdom|0.24M km²|united kingdom,uk,britain,great britain
-0.13|England|130,000 km²|england,greece
-0.1|South Korea|100,000 km²|south korea,korea,portugal,north korea,iceland,cuba
-0.07|Ireland|70,000 km²|ireland,scotland
-0.043|Denmark|43,000 km²|denmark,netherlands,switzerland
-0.03|Belgium|30,000 km²|belgium,wales
-0.022|Israel|22,000 km²|israel
-0.011|Jamaica|11,000 km²|jamaica
-0.0007|Singapore|734 km²|singapore
-0.000002|Monaco|2 km²|monaco
-*0.00000044|Vatican City|0.44 km²|vatican,vatican city,holy see,the vatican,smallest country
-x|Not a country|That's not a country. Try again.|antarctica,africa,asia,europe,north america,south america,earth,world,soviet union,ussr,mongol empire,british empire
-0.04|Netherlands|~0.04M km²|holland
-x|Not a country|That's a continent!|oceania,the americas
-x|Not a country|Countries only!|the world,the moon,siberia,texas,alaska,california,eu,european union`},
 {q:"A tall building or structure",u:"height",f:v=>100*(v/828)**1.2,d:`
 *828|Burj Khalifa|828 m|burj khalifa,burj,khalifa,burj dubai
 *679|Merdeka 118|679 m|merdeka,merdeka 118
@@ -576,44 +483,6 @@ x|Not a building|Built things only. Try again.|everest,mountain,tree,redwood,gir
 50|Tower block|~50 m|apartment,flats,block of flats,tower block,skyscraper,building,office building,cathedral
 646|Warsaw Radio Mast (fell 1991)|646 m|warsaw radio mast
 x|Not built|Real built structures only!|tower of babel,barad dur,orthanc,avengers tower,stark tower,beanstalk,space elevator,minas tirith`},
-{q:"A high mountain on Earth",u:"height above sea level",f:v=>100*(v/8849)**1.5,d:`
-*8849|Mount Everest|8,849 m|everest,mount everest,mt everest,sagarmatha,chomolungma
-*8611|K2|8,611 m|k2,k 2,godwin austen,mount k2
-8586|Kangchenjunga|8,586 m|kangchenjunga,kanchenjunga
-8516|Lhotse|8,516 m|lhotse
-8485|Makalu|8,485 m|makalu
-8188|Cho Oyu|8,188 m|cho oyu
-8167|Dhaulagiri|8,167 m|dhaulagiri
-8163|Manaslu|8,163 m|manaslu
-8126|Nanga Parbat|8,126 m|nanga parbat
-8091|Annapurna|8,091 m|annapurna
-*6961|Aconcagua|6,961 m|aconcagua
-6768|Huascarán|6,768 m|huascaran
-6263|Chimborazo|6,263 m|chimborazo
-*6190|Denali|6,190 m|denali,mount mckinley,mckinley
-5895|Kilimanjaro|5,895 m|kilimanjaro,mount kilimanjaro,kili
-5642|Mount Elbrus|5,642 m|elbrus,mount elbrus
-5199|Mount Kenya|5,199 m|mount kenya
-5137|Mount Ararat|5,137 m|ararat,mount ararat
-4892|Mount Vinson|4,892 m|vinson,mount vinson,vinson massif
-*4806|Mont Blanc|4,806 m|mont blanc,monte bianco
-4478|Matterhorn|4,478 m|matterhorn
-4421|Mount Whitney|4,421 m|whitney,mount whitney
-4392|Mount Rainier|4,392 m|rainier,mount rainier
-4207|Mauna Kea|4,207 m above sea level|mauna kea
-*3776|Mount Fuji|3,776 m|fuji,mount fuji,fujiyama,fuji san,fujisan
-3724|Aoraki / Mount Cook|3,724 m|aoraki,mount cook
-3357|Mount Etna|3,357 m|etna,mount etna
-2917|Mount Olympus|2,917 m|olympus,mount olympus
-2228|Mount Kosciuszko|2,228 m|kosciuszko
-*1345|Ben Nevis|1,345 m|ben nevis
-1085|Snowdon|1,085 m|snowdon,yr wyddfa,scafell pike
-x|Not on Earth|That's on Mars. Earth only!|olympus mons
-x|Not on Earth|Earth only!|maxwell montes,rheasilvia
-4884|Puncak Jaya|4,884 m|puncak jaya,carstensz pyramid
-2228|Kosciuszko|2,228 m|mount kosciuszko
-x|Not on Earth|Earth only!|mons huygens
-x|Not one mountain|That's a whole range! Name one peak.|himalayas,the himalayas,alps,the alps,andes,rocky mountains,rockies`},
 {q:"Something tiny",u:"smallness",d:`
 1|Pebble|~1 cm|pebble,coin,pea,ladybug
 *2|Grain of sand|~1 mm|sand,grain of sand,grain of rice,rice,salt,grain of salt
@@ -777,75 +646,6 @@ x|Not real|Real things only. Try again.|god,heaven,the light
 100|GRB 221009A (the BOAT)|brightest burst ever seen|brightest of all time,grb 080319b
 x|Fictional|Real things only!|lightsaber,the eye of sauron,the arkenstone,phial of galadriel
 x|Not bright|That's not light!|my future,genius,einstein,a smart person,clever,my brain`},
-{q:"A big country in Africa",u:"area",f:v=>100*(v/2382)**0.7,d:`
-*2382|Algeria|2.38M km²|algeria
-*2345|DR Congo|2.35M km²|congo,democratic republic of the congo
-*1886|Sudan|1.89M km²|sudan
-*1760|Libya|1.76M km²|libya
-*1284|Chad|1.28M km²|chad
-*1267|Niger|1.27M km²|niger
-*1221|South Africa|1.22M km²|south africa
-*1002|Egypt|1.0M km²|egypt
-*924|Nigeria|924,000 km²|nigeria
-*580|Kenya|580,000 km²|kenya
-*447|Morocco|447,000 km²|morocco
-*26|Rwanda|26,000 km²|rwanda
-*0.46|Seychelles|459 km²|seychelles`},
-{q:"A big country in Europe",u:"area",f:v=>100*(v/603)**0.7,d:`
-*603|Ukraine|604,000 km²|ukraine
-*552|France|552,000 km² (mainland)|france
-*506|Spain|506,000 km²|spain
-*450|Sweden|450,000 km²|sweden
-*357|Germany|357,000 km²|germany
-*338|Finland|338,000 km²|finland
-*324|Norway|324,000 km²|norway
-*313|Poland|313,000 km²|poland
-*301|Italy|301,000 km²|italy
-*244|United Kingdom|244,000 km²|uk,britain,great britain
-*92|Portugal|92,000 km²|portugal
-*41|Switzerland|41,000 km²|switzerland
-*0.3|Malta|316 km²|malta`},
-{q:"A big country in Asia",u:"area",f:v=>100*(v/9600)**0.6,d:`
-*9600|China|9.6M km²|china
-*3287|India|3.29M km²|india
-*2725|Kazakhstan|2.72M km²|kazakhstan
-*2150|Saudi Arabia|2.15M km²|saudi arabia
-*1905|Indonesia|1.9M km²|indonesia
-*1648|Iran|1.65M km²|iran
-*1564|Mongolia|1.56M km²|mongolia
-*881|Pakistan|881,000 km²|pakistan
-*784|Turkey|784,000 km²|turkiye
-*513|Thailand|513,000 km²|thailand
-*378|Japan|378,000 km²|japan
-*100|South Korea|100,000 km²|korea
-*0.73|Singapore|730 km²|singapore`},
-{q:"A big country in South America",u:"area",f:v=>100*(v/8515)**0.6,d:`
-*8515|Brazil|8.5M km²|brazil
-*2780|Argentina|2.78M km²|argentina
-*1285|Peru|1.29M km²|peru
-*1141|Colombia|1.14M km²|colombia
-*1099|Bolivia|1.1M km²|bolivia
-*916|Venezuela|916,000 km²|venezuela
-*756|Chile|756,000 km²|chile
-*407|Paraguay|407,000 km²|paraguay
-*283|Ecuador|283,000 km²|ecuador
-*215|Guyana|215,000 km²|guyana
-*176|Uruguay|176,000 km²|uruguay
-*164|Suriname|164,000 km²|suriname`},
-{q:"A populous US state",u:"population",f:v=>100*(v/39)**0.6,d:`
-*39|California|~39 million|california
-*31|Texas|~31 million|texas
-*23|Florida|~23 million|florida
-*20|New York|~20 million|new york
-*13|Pennsylvania|~13 million|pennsylvania
-*12.7|Illinois|~12.7 million|illinois
-*11.8|Ohio|~11.8 million|ohio
-*11|Georgia|~11 million|georgia
-*10|Michigan|~10 million|michigan
-*7.8|Washington|~8 million|washington
-*5.9|Colorado|~6 million|colorado
-*1.4|Hawaii|~1.4 million|hawaii
-*0.58|Wyoming|~580,000|wyoming`},
 {q:"A big UK city",u:"city population",f:v=>100*(v/8.9)**0.45,d:`
 *8.9|London|~8.9 million|london
 *1.14|Birmingham|~1.1 million|birmingham
@@ -1667,7 +1467,594 @@ x|Not bright|That's not light!|my future,genius,einstein,a smart person,clever,m
 *1903|Aeroplane|1903 |aeroplane,airplane,plane
 *1876|Telephone|1876 |telephone
 *1804|Steam locomotive|1804 |steam locomotive,train,steam train
-*1440|Printing press|1440 |printing press`}
+*1440|Printing press|1440 |printing press`},
+{q:"A big wave",u:"height",d:`
+*1|Ripple|cm|ripple,splash,puddle
+*3|Wave pool|~2 m|wave pool
+*10|Ocean wave|~2–5 m|wave,ocean wave,sea wave,storm wave
+*20|Big surf wave|~10–15 m|big wave,pipeline,jaws,mavericks,teahupoo,peahi
+33|Draupner rogue wave|25.6 m|draupner,rogue wave,freak wave
+*35|Nazaré record wave|~26 m surfed|nazare,biggest wave surfed
+40|2004 Indian Ocean tsunami|~30 m (51 m run-up)|2004 tsunami,boxing day tsunami,indian ocean tsunami,tsunami
+42|Tōhoku tsunami (2011)|~40 m run-up|tohoku,japan tsunami,2011 tsunami,fukushima
+*90|Lituya Bay megatsunami (1958)|524 m run-up|lituya bay,lituya,megatsunami
+*100|Chicxulub impact tsunami|~1.5 km|chicxulub,chicxulub tsunami,dinosaur tsunami,asteroid tsunami
+x|Not a water wave|Water waves only!|sound wave,radio wave,microwave,mexican wave,heat wave,gravitational wave,new wave
+2|Boat wake|~1 m|boat wake,wake,bath wave,cannonball
+8|Storm surf|~5 m|storm,swell
+15|Big wave surfing|~15–20 m|surfing wave
+22|Tsunami (typical)|~10 m|tidal wave
+30|Rogue wave|~25 m|monster wave
+36|Hurricane wave|~30 m|hurricane wave,typhoon wave
+38|Krakatoa tsunami (1883)|~30–40 m|krakatoa,krakatoa tsunami
+30|Storegga Slide tsunami|~20 m (prehistoric)|storegga,storegga slide
+50|Lake Vajont (1963)|~250 m|vajont,vajont dam
+55|Hunga Tonga tsunami|~90 m locally|hunga tonga,tonga
+60|Taan Fjord (2015)|193 m|taan fjord
+65|Greenland fjord (2023)|~200 m (seiche)|dickson fjord,greenland tsunami
+x|Not a water wave|That's not an ocean wave!|wave hello`},
+{q:"A long post or message limit",u:"characters",f:v=>100*Math.log(v/30)/Math.log(63206/30),d:`
+*63206|Facebook post|63,206|facebook
+*40000|Reddit post|40,000|reddit
+*4000|TikTok caption|~4,000|tiktok,tik tok
+*3000|LinkedIn post|3,000|linkedin
+*2200|Instagram caption|2,200|instagram,insta
+*2000|Discord message|2,000|discord
+*500|Threads post|500|threads
+*300|Bluesky post|300|bluesky
+*280|Tweet|280|tweet,twitter,x
+*160|Text message|160|sms,text,text message
+*80|TikTok bio|80|bio`},
+{q:"Someone from long ago",u:"years since born",f:v=>100*Math.log(v/30)/Math.log(4700/30),d:`
+*4700|Imhotep|born ~4,700 years ago|imhotep
+*3360|Tutankhamun|~3,350 years|king tut
+*2600|Buddha|~2,500 years|buddha
+*2400|Socrates / Plato|~2,400 years|socrates,plato,aristotle
+*2100|Julius Caesar|~2,100 years|caesar,cleopatra
+*2030|Jesus|~2,030 years|jesus christ
+*1280|Charlemagne|~1,280 years|charlemagne
+*860|Genghis Khan|~860 years|genghis khan
+*570|Leonardo da Vinci|~575 years|da vinci
+*460|Shakespeare|~460 years|shakespeare
+*250|Mozart / Jane Austen|~250-270 years|mozart,beethoven,jane austen,napoleon
+*147|Einstein|~147 years|einstein`},
+{q:"An old internet meme",u:"years ago",f:v=>100*(v/30)**0.6,d:`
+*30|Dancing Baby|1996|dancing baby
+*25|All your base|~2001|all your base are belong to us
+*19|Rickroll|2007|rickrolling,rick roll,keyboard cat
+*15|Nyan Cat|2011|nyan cat,trollface
+*13|Doge / Harlem Shake|2013|doge,harlem shake
+*12|Ice Bucket Challenge|2014|ice bucket
+*11|The Dress|2015|the dress
+*9|Distracted boyfriend|2017|distracted boyfriend
+*7|Baby Yoda|2019|baby yoda,grogu
+*3|Skibidi Toilet|2023|skibidi
+*1|6 7|2025|67,six seven`},
+{q:"A long sporting event",u:"how long it lasts",f:v=>100*Math.log(v/0.05)/Math.log(2160/0.05),d:`
+*2160|Round-the-world yacht race|~3 months or more|vendee globe,ocean race,round the world yacht race,sailing race
+*504|Tour de France|3 weeks|giro d italia,vuelta,cycling grand tour
+*384|Olympic Games|~16 days|olympics,world cup
+*336|Wimbledon|2 weeks|tennis grand slam,tennis tournament
+*120|Test match|up to 5 days|cricket,test cricket
+*96|Golf major|4 days|golf,golf tournament,the masters
+*24|Le Mans 24 Hours|24 h|le mans
+*6|Ironman|~8-17 h|triathlon
+*2|Marathon|~2-6 h|marathon
+*1.5|Football match|90 min|football,soccer,rugby
+*0.0028|100 m sprint|~10 s|100m,sprint`},
+{q:"Something high you aim at in sport",u:"height",f:v=>100*(v/16)**0.6,d:`
+*16|Rugby posts|often 10-16 m+|rugby,goal posts
+*6.2|Pole vault bar|~6 m|pole vault
+*3.05|Basketball hoop|3.05 m|basketball,netball,hoop,netball post
+*2.45|High jump bar|~2.45 m record|high jump
+*2.44|Football crossbar|2.44 m|football goal,crossbar,soccer,football
+*2.43|Volleyball net|2.43 m|volleyball
+*1.73|Dartboard bullseye|1.73 m|darts,dartboard
+*1.55|Badminton net|1.55 m|badminton
+*0.91|Tennis net|~0.9 m|tennis
+*0.15|Table tennis net|15 cm|ping pong,table tennis`},
+{q:"A vehicle that carries lots of people",u:"passengers",f:v=>100*Math.log(v/0.8)/Math.log(7600/0.8),d:`
+*7600|Cruise ship|up to ~7,600|ship
+*2000|Ferry|~2,000|ferry
+*1300|Commuter train|1,000+|train,tube,metro,subway
+*853|Airbus A380|up to 853|a380,plane,aeroplane,airplane,jumbo jet
+*250|Tram|~250|tram
+*90|Double-decker bus|~90|bus,coach
+*16|Minibus|~16|van
+*7|People carrier|7|mpv,limo
+*5|Car|5|taxi
+*2|Tandem bike|2|tandem,motorbike
+*1|Unicycle|1|bicycle,bike`},
+{q:"A long piece of sports equipment",u:"length",f:v=>100*(v/500)**0.5,d:`
+*500|Pole vault pole|~5 m|pole vault,pole
+*365|Rowing oar / sweep|~3.7 m|oar,rowing,surfboard,paddle
+*270|Javelin|~2.7 m|javelin
+*200|Skis|~2 m|ski
+*145|Snooker cue|~1.45 m|cue,pool cue
+*120|Golf club|~1.2 m|golf,driver,hockey stick
+*96|Cricket bat|~96 cm|cricket
+*107|Baseball bat|up to ~107 cm|baseball
+*68|Tennis racket|~68 cm|tennis,racket,badminton racket
+*26|Table tennis bat|~26 cm|ping pong bat,table tennis`},
+{q:"A big storm",u:"size",d:`
+*2|Tornado|~0.5 km|tornado,twister,waterspout,dust devil
+*8|Thunderstorm|~20 km|thunderstorm,storm,rainstorm,hailstorm,blizzard,snowstorm
+*25|Hurricane|~500 km|hurricane,cyclone,typhoon,katrina,sandy,hurricane katrina
+*40|Typhoon Tip (1979)|2,220 km|typhoon tip,tip
+45|Dust storm|~1,000s km|dust storm,sandstorm,haboob
+*70|Neptune's Great Dark Spot|~13,000 km|great dark spot,neptune storm
+*75|Jupiter's Great Red Spot|~16,000 km|great red spot,red spot,jupiter storm,jupiter
+82|Mars global dust storm|whole planet|mars dust storm,martian dust storm,global dust storm,mars
+88|Saturn's hexagon|~29,000 km|saturn hexagon,hexagon
+*92|Saturn's Great White Spot (2010)|wrapped round Saturn|great white spot,saturn storm,saturn
+*100|Coronal mass ejection|millions of km|coronal mass ejection,cme,solar storm,geomagnetic storm,solar wind
+x|Not a storm|That's not a storm! Try again.|brainstorm,storm from x men,perfect storm movie
+3|Supercell|~20 km|supercell,lightning storm
+5|Blizzard|hundreds of km|winter storm,ice storm
+10|Monsoon|regional|monsoon,derecho
+15|Nor'easter|~1,000 km|noreaster,bomb cyclone,extratropical cyclone
+25|Hurricane Katrina|~650 km wide|hurricane sandy,hurricane andrew,hurricane harvey,hurricane maria,haiyan
+30|Superstorm Sandy|~1,800 km wide|superstorm sandy
+45|Haboob|huge dust storm|sahara dust storm
+60|Uranus storms|thousands of km|uranus storm,uranus
+95|Solar storm|huge|carrington event,solar flare
+x|Fictional|Real storms only!|the storm,sharknado`},
+{q:"A big movie monster or giant",u:"height",f:v=>100*(v/120)**0.5,d:`
+*120|Godzilla|~120 m|godzilla
+*102|King Kong|~100 m|kong,king kong
+*80|Pacific Rim Jaeger|~80 m|jaeger,pacific rim
+*34|Stay Puft Marshmallow Man|~34 m|stay puft,marshmallow man
+*15|The Iron Giant|~15 m|iron giant
+*9|Optimus Prime|~9 m|optimus,transformer
+*6|T. rex (Jurassic Park)|~6 m|t rex,jurassic park
+*4|Hagrid|~3.5-7 m|hagrid,bfg
+*2.4|Shrek / Hulk|~2.5 m|shrek,hulk`},
+{q:"A big diamond",u:"size",d:`
+*1|Engagement ring|~1 carat|ring,engagement ring,diamond ring,wedding ring,diamond
+*10|Hope Diamond|45.5 carats|hope,hope diamond
+15|Koh-i-Noor|105.6 carats|koh i noor,kohinoor
+24|Cullinan I (Great Star of Africa)|530 carats|cullinan i,great star of africa,star of africa
+*25|Golden Jubilee|545.7 carats|golden jubilee
+35|Lesedi La Rona|1,109 carats|lesedi la rona
+40|Sewelô|1,758 carats|sewelo
+*45|Cullinan (rough)|3,106 carats|cullinan,cullinan diamond
+*80|55 Cancri e ("diamond planet")|maybe ⅓ carbon (disputed)|55 cancri e,diamond planet,janssen
+*100|Lucy (BPM 37093)|~10³⁴ carats|lucy,bpm 37093,diamond star,crystallized white dwarf,white dwarf
+x|Fake|Real diamonds only!|cubic zirconia,moissanite,glass,crystal,rhinestone
+2|Big engagement ring|~5 carats|big diamond ring,5 carat diamond
+11|Pink Star|59.6 carats|pink star,pink diamond
+5|Oppenheimer Blue|14.6 carats|oppenheimer blue,blue diamond
+16|Regent Diamond|141 carats|regent,regent diamond
+18|Orlov|189 carats|orlov,orlov diamond
+18|Great Mogul|~280 carats|great mogul
+19|Millennium Star|203 carats|millennium star
+22|Centenary Diamond|273 carats|centenary diamond
+34|Excelsior|995 carats (rough)|excelsior,excelsior diamond
+42|Lucara (2024)|2,492 carats|lucara,karowe diamond,botswana diamond 2024
+46|Sergio (carbonado)|3,167 carats|sergio,carbonado,black diamond
+90|White dwarf core|a crystallised star core|crystallized star
+x|Fictional|Real diamonds only!|heart of the ocean,the heart of the ocean,pink panther,arkenstone,diamond pickaxe,minecraft diamond`},
+{q:"Something wide",u:"width",d:`
+*1|Football pitch|~100 m|football pitch,soccer field,field,pitch
+3|City|~50 km|city,london,new york,tokyo
+8|Country|~1,000s km|country,russia,usa,canada,australia,continent
+*12|Earth|12,742 km|earth,the earth,world,planet,planet earth,the world
+20|Jupiter|140,000 km|jupiter,saturn,saturns rings
+*25|The Sun|1.4 million km|sun,the sun
+30|Betelgeuse|~1 billion km|betelgeuse
+32|Stephenson 2-18|~3 billion km|stephenson 2 18,biggest star,uy scuti,vy canis majoris
+40|Solar system|~300 AU (heliosphere)|solar system,heliosphere,our solar system,kuiper belt
+45|Oort cloud|~3 light-years|oort cloud
+55|Nebula|~25 light-years|nebula,orion nebula
+*65|Milky Way|~100,000 ly|milky way,galaxy,andromeda,our galaxy
+70|Local Group|~10 million ly|local group
+75|Porphyrion jets|~23 million ly|porphyrion
+*80|Laniakea Supercluster|~520 million ly|laniakea,supercluster,virgo supercluster
+85|Sloan Great Wall|~1.4 billion ly|sloan great wall
+88|Giant Arc|~3.3 billion ly|giant arc,big ring
+90|Huge-LQG|~4 billion ly|huge lqg,large quasar group
+*93|Hercules–Corona Borealis Great Wall|~10 billion ly|hercules corona borealis great wall,hercules corona borealis,great wall
+*100|Observable universe|~93 billion ly|universe,observable universe,the universe,cosmos
+2|Great Wall of China|21,000 km long (but thin!)|great wall of china
+1|Road|~10 m|road,motorway,highway,river,football field,soccer pitch,house
+3|London|~50 km|mexico city
+5|Grand Canyon|~29 km|grand canyon,mountain,everest
+8|USA|~4,500 km|us,america,china,brazil
+10|Pacific Ocean|~19,000 km|pacific,pacific ocean,ocean,atlantic
+14|The Moon's orbit|~770,000 km|moons orbit,the moon,moon
+18|Neptune|~49,000 km|neptune,uranus
+50|Orion Nebula|~24 light-years|crab nebula,pillars of creation,eagle nebula
+58|Tarantula Nebula|~1,800 ly|tarantula nebula
+68|IC 1101|~4 million ly|ic 1101,alcyoneus
+72|Virgo Cluster|~15 million ly|virgo cluster,galaxy cluster,coma cluster
+85|Big Ring|~1.3 billion ly|the big ring
+100|The universe|~93 billion ly|everything
+x|Not a thing|Name a real thing!|my mom,your mom,yo mama,my waist,wide awake`},
+{q:"A loud sound",u:"loudness",d:`
+*1|Whisper|30 dB|whisper,breathing,leaves,rustling,mouse
+*5|Conversation|60 dB|talking,conversation,voice,laugh,laughing
+8|Lawnmower|90 dB|lawnmower,blender,hairdryer,vacuum,vacuum cleaner,traffic,motorbike
+*12|Rock concert|~115 dB|concert,rock concert,speaker,nightclub,stadium crowd,crowd,scream,screaming,baby crying
+15|Chainsaw|~120 dB|chainsaw
+18|Thunder|~120 dB|thunder,lightning,thunderclap
+*25|Jet engine|~140 dB|jet engine,jet,plane,airplane,fighter jet
+30|Gunshot|~150 dB|gun,gunshot,firework,fireworks,cannon
+33|Blue whale call|~188 dB (in water)|blue whale,whale call,whale
+35|Pistol shrimp snap|~200 dB (in water)|pistol shrimp,snapping shrimp
+*60|Saturn V launch|~204 dB|saturn v,rocket launch,rocket,starship launch,space shuttle launch
+45|Sperm whale click|~230 dB (in water)|sperm whale
+*70|Tsar Bomba|~224 dB (estimate)|tsar bomba,nuke,nuclear bomb,atomic bomb,h bomb
+*100|Krakatoa eruption (1883)|heard 4,800 km away|krakatoa,krakatau
+x|No sound|There's no sound in space! Try again.|big bang,supernova,black hole,space
+5|Normal talking|~60 dB|speech,dog bark,barking
+10|Train|~100 dB|train,subway,motorcycle,car horn,horn,crying baby
+12|Concert|~110 dB|club,headphones,stereo
+14|Siren|~120 dB|siren,ambulance,police siren,air horn,vuvuzela
+25|Fighter jet|~140 dB|f 35
+22|Stadium crowd|~142 dB (record)|arrowhead stadium
+28|Shotgun|~160 dB|shotgun,rifle
+50|Volcanic eruption|~200 dB+|volcano,volcanic eruption,eruption
+55|Rocket launch|~170–200 dB|space shuttle,starship
+90|Hunga Tonga eruption (2022)|heard 10,000 km away|hunga tonga,tonga,tonga eruption
+55|Chelyabinsk meteor|shockwave|chelyabinsk,meteor,sonic boom
+65|Nuclear bomb|~250 dB|hiroshima,hydrogen bomb
+75|Tunguska event|~300 dB|tunguska
+100|Chicxulub impact|beyond any scale|chicxulub,asteroid impact,dinosaur asteroid
+x|Not a sound|Sound can't travel through space!|the sun,black hole merger
+x|Fictional|Real sounds only!|the wilhelm scream,godzilla roar,dragon roar,the end of the world`},
+{q:"A big sheet of ice",u:"area",f:v=>100*(v/14)**0.5,d:`
+*14|Antarctic ice sheet|~14M km²|antarctic ice sheet,antarctica,south pole,antarctic,east antarctic ice sheet
+*1.71|Greenland ice sheet|1.71M km²|greenland,greenland ice sheet
+0.0164|Southern Patagonian Ice Field|16,400 km²|patagonian ice field,southern patagonian ice field
+*0.0077|Vatnajökull|7,700 km²|vatnajokull,iceland,iceland glacier
+0.0007|Fedchenko Glacier|~700 km²|fedchenko
+0.0003|Columbia Icefield|~325 km²|columbia icefield
+*0.00025|Perito Moreno Glacier|250 km²|perito moreno
+0.00008|Aletsch Glacier|80 km²|aletsch,aletsch glacier
+*0.0000001|Small glacier|~0.1 km²|glacier
+*0.0000000018|Ice rink|~1,800 m²|ice rink,skating rink,frozen pond,frozen lake,ice cube
+x|Not land ice|Sea ice doesn't count! Land ice only.|sea ice,arctic sea ice,arctic,north pole,iceberg,ice shelf
+x|Long gone|Present-day ice only!|laurentide,laurentide ice sheet,snowball earth,ice age
+14.5|Arctic sea ice (winter)|~14–15M km²|arctic ice
+0.48|Ross Ice Shelf|487,000 km²|ross ice shelf
+0.43|Ronne Ice Shelf|430,000 km²|ronne,filchner ronne,ronne ice shelf
+0.0003|Thwaites Glacier|192,000 km² (basin)|thwaites,doomsday glacier
+0.00003|Big glacier|~30 km²|mer de glace,franz josef
+x|Not on Earth|Earth only!|europa,enceladus,pluto,sputnik planitia,mars polar cap,mars ice cap
+x|Fictional|Real ice only!|the wall,hoth,elsas castle,arendelle`},
+{q:"A strong wind",u:"wind speed",d:`
+*2|Breeze|~10 km/h|breeze,wind,draft,draught
+*10|Gale|~75 km/h|gale,storm,windstorm
+*25|Category 5 hurricane|250+ km/h|hurricane,cyclone,typhoon,category 5,cat 5
+*32|Cyclone Olivia (record gust)|408 km/h|olivia,cyclone olivia,barrow island
+*35|Bridge Creek tornado (1999)|~484 km/h|tornado,bridge creek,twister,moore tornado,el reno
+40|Jupiter's winds|~600 km/h|jupiter,great red spot
+50|Saturn's winds|~1,800 km/h|saturn
+*52|Neptune's winds|~2,100 km/h|neptune
+75|HD 189733b|~8,700 km/h|hd 189733b
+*90|WASP-127b|~33,000 km/h|wasp 127b
+*100|Solar wind|~1.4 million km/h|solar wind,the sun,sun,coronal mass ejection,cme
+x|Not wind|Real wind only!|fart,blowing,the flash
+1|Light breeze|~5 km/h|light breeze,air,fan,desk fan,hair dryer,hairdryer,sneeze,cough
+4|Strong wind|~50 km/h|strong wind,windy day,mistral,sirocco,chinook
+15|Storm|~100 km/h|thunderstorm,blizzard,nor'easter,derecho,downburst,microburst
+22|Hurricane|~150 km/h|hurricane katrina,katrina,hurricane andrew,haiyan,typhoon haiyan
+28|Mount Washington gust (1934)|372 km/h|mount washington
+22|Jet stream|~400 km/h|jet stream
+33|Tornado|~300–480 km/h|f5 tornado,ef5,ef5 tornado,el reno tornado,joplin tornado
+30|Venus upper winds|~360 km/h|venus
+45|Uranus winds|~900 km/h|uranus
+8|Mars dust storm|~100 km/h (thin air)|mars
+100|Stellar wind|~2,000+ km/s|stellar wind,wolf rayet wind
+100|Pulsar wind|near light speed|pulsar wind,pulsar,crab nebula wind
+x|Not wind|Real wind only!|the wind beneath my wings,wind of change,second wind
+x|Not real|Real wind only!|gust of wind spell,wind from avatar`},
+{q:"A long cooking time",u:"time needed",f:v=>100*Math.log(v/1)/Math.log(43200/1),d:`
+*43200|Century egg|weeks to months|century egg
+*2880|72-hour sous vide|3 days|sous vide
+*720|Brisket|~12 h|brisket
+*480|Slow-cooker stew|~8 h|stew,pulled pork
+*270|Turkey|~4 h|turkey
+*90|Roast chicken|~90 min|chicken
+*60|Jacket potato|~1 h|baked potato
+*25|Pizza or cake|~25 min|cake,pizza
+*10|Pasta|~10 min|pasta
+*4|Boiled egg|~4-6 min|egg
+*2|Microwave popcorn|~2 min|popcorn,toast`},
+{q:"Something far away",u:"distance from Earth",d:`
+*2|The Moon|384,000 km|moon,the moon,moon landing
+5|Mars|~225 million km|mars,venus
+*8|The Sun|150 million km|sun,the sun
+11|Neptune|~4.5 billion km|neptune,uranus
+12|Pluto|~5.9 billion km|pluto
+13|New Horizons|~9 billion km|new horizons
+19|Voyager 2|~21 billion km|voyager 2
+*20|Voyager 1|~25 billion km|voyager 1,voyager,farthest spacecraft
+*30|Proxima Centauri|4.24 light-years|proxima,proxima centauri,alpha centauri,nearest star,star
+32|Sirius|8.6 light-years|sirius
+40|Betelgeuse|~550 light-years|betelgeuse,rigel,polaris
+*50|Centre of the Milky Way|~26,000 light-years|galactic center,center of the galaxy,centre of the galaxy,sagittarius a,sgr a,milky way
+*60|Andromeda|2.5 million light-years|andromeda,m31
+70|M87|~53 million light-years|m87,virgo cluster
+75|A quasar|billions of light-years|quasar,ton 618,3c 273
+85|GN-z11|~32 billion light-years (now)|gn z11
+*90|MoM-z14 (most distant galaxy)|~33+ billion light-years (now)|mom z14,jades gs z14 0,most distant galaxy
+*100|Cosmic microwave background|~46 billion light-years (oldest light)|edge of the universe,observable universe,cosmic microwave background,cmb,universe
+x|Not real|Real places only!|heaven,narnia,a galaxy far far away,tatooine,hogwarts,mordor
+1|Next town|~10 km|next town,the shops,school,work,australia,the other side of the world,new zealand
+1|ISS|~400 km up|iss,international space station,space,space station
+4|Venus|~40 million km|mercury
+9|Jupiter|~600 million km|jupiter,saturn,asteroid belt
+14|Kuiper Belt|~5–8 billion km|kuiper belt,eris,sedna,arrokoth
+22|Oort Cloud|~1–2 light-years|oort cloud
+33|Barnard's Star|6 light-years|barnards star,wolf 359,trappist 1,trappist,exoplanet
+39|Pleiades|444 light-years|pleiades,seven sisters,north star,deneb
+42|Orion Nebula|1,344 light-years|orion nebula,pillars of creation,crab nebula,nebula
+55|Large Magellanic Cloud|160,000 light-years|large magellanic cloud,lmc,magellanic clouds
+62|Triangulum|2.7 million light-years|triangulum
+72|Laniakea|~250 million light-years|laniakea,great attractor
+89|JADES-GS-z14-0|~34 billion light-years (now)|jades
+x|Fictional|Real places only!|neverland,oz,wonderland,far far away`},
+{q:"A big coffee or drink size",u:"volume",f:v=>100*(v/2000)**0.5,d:`
+*2000|Two-litre bottle|2 L|2 litre bottle
+*1000|Stein|~1 L|beer stein
+*890|Trenta|~890 ml|trenta
+*590|Venti|~590 ml|venti
+*568|Pint|568 ml|pint
+*470|Grande|~470 ml|grande
+*350|Tall / can|~330-350 ml|tall,can
+*250|Mug|~250 ml|cup
+*30|Espresso shot|30 ml|espresso,shot`},
+{q:"A long-distance migration",u:"distance per year",f:v=>100*(v/90000)**0.5,d:`
+*90000|Arctic tern|~70,000–90,000 km|arctic tern,tern
+*64000|Sooty shearwater|~64,000 km|sooty shearwater,shearwater
+*20000|Grey whale|~20,000 km|grey whale,gray whale
+16000|Humpback whale|~16,000 km|humpback,humpback whale,whale
+16000|Leatherback turtle|~16,000 km|leatherback,turtle,sea turtle
+*13560|Bar-tailed godwit (nonstop)|13,560 km nonstop|bar tailed godwit,godwit
+10000|Swallow|~10,000 km|swallow,barn swallow,stork
+6000|European eel|~6,000 km|eel,european eel
+5000|Caribou|~5,000 km|caribou,reindeer,goose
+*4800|Monarch butterfly|~4,800 km|monarch,monarch butterfly,butterfly
+3000|Salmon|~3,000 km|salmon
+*1600|Wildebeest|~1,600 km|wildebeest,great migration,zebra
+*1|Commute|~1 km|commute,me,human`},
+{q:"An old invention",u:"how long ago",f:v=>100*Math.log(v/10)/Math.log(1000000/10),d:`
+*1000000|Controlled fire|~1 million years|fire
+*70000|Bow and arrow|~70,000 years|bow and arrow
+*12000|Farming|~12,000 years|agriculture
+*9000|Pottery, bread and beer|~9,000+ years|beer,bread,pottery
+*5500|Wheel|~5,500 years|wheel
+*5200|Writing|~5,200 years|writing
+*2000|Paper|~2,000 years|paper
+*600|Printing press|~575 years|printing press
+*200|Photography|~200 years|camera
+*150|Telephone|~150 years|phone
+*100|Television|~100 years|tv
+*35|World Wide Web|~35 years|internet,web
+*19|Smartphone|~19-30 years|iphone`},
+{q:"An expensive thing",u:"price",d:`
+*1|Cup of coffee|~$3|coffee,candy,chocolate,sandwich,pizza
+*5|Smartphone|~$1,000|iphone,phone,smartphone,laptop,computer,tv
+*10|Car|~$30,000|car,tesla
+*15|House|~$400,000|house,home,apartment,flat
+*35|La Voiture Noire (Bugatti)|~$19 million|la voiture noire,bugatti,supercar
+37|Rolls-Royce Boat Tail|~$28 million|boat tail,rolls royce
+40|Private jet|~$70 million|private jet,gulfstream
+*50|Salvator Mundi|$450 million|salvator mundi,painting
+55|Superyacht (Azzam)|~$600 million|yacht,superyacht,azzam
+58|Burj Khalifa|~$1.5 billion|burj khalifa,skyscraper
+60|Antilia (house)|~$2 billion|antilia,mansion,most expensive house
+62|B-2 Spirit bomber|~$2 billion|b 2,b2,stealth bomber
+68|Large Hadron Collider|~$5 billion|lhc,large hadron collider
+72|James Webb Space Telescope|~$10 billion|james webb,jwst,webb
+*75|USS Gerald R. Ford|~$13 billion|aircraft carrier,carrier,gerald ford
+*100|International Space Station|~$150 billion|iss,international space station,space station
+x|Priceless|Name something with a price tag!|love,friendship,happiness,time,life,earth,the moon,the sun,mona lisa,my family,family
+6|Designer handbag|~$5,000|handbag,designer bag,birkin,rolex,watch,diamond ring,ring,engagement ring,gold
+12|Gold bar|~$100,000+|gold bar,gaming pc,pc
+14|Lamborghini|~$400,000|lamborghini,ferrari,bentley,mclaren
+30|Mansion|~$10 million|castle,penthouse,island,private island
+40|Pink Star diamond|$71 million|pink star,diamond,hope diamond,koh i noor
+60|Sports team|~$1–7 billion|football club,sports team,dallas cowboys,real madrid,man utd,manchester united
+50|Hollywood blockbuster|~$400 million|movie,avengers endgame,star wars movie
+60|Cruise ship|~$2 billion|cruise ship,icon of the seas
+68|Stadium|~$5 billion|stadium,sofi stadium
+100|Apollo program|~$25 billion ($250B today)|apollo,apollo program,moon landing,space shuttle,space shuttle program
+100|A big company|~$1 trillion+|apple,microsoft,nvidia,google,amazon,company
+x|Not for sale|Name something with a price tag!|the universe,a planet`},
+{q:"Something that spins fast",u:"spins per minute",f:v=>100*Math.log10(v)/Math.log10(6e10),d:`
+*6e10|Spinning nanoparticle (lab record)|~60 billion rpm|nanoparticle,nanorotor,fastest spinning object
+*400000|Dental drill|~400,000 rpm|dental drill,dentist drill,drill
+*150000|Ultracentrifuge|~150,000 rpm|ultracentrifuge,centrifuge
+*43000|Fastest pulsar|~43,000 rpm|pulsar,psr j1748 2446ad,neutron star
+20000|Blender|~20,000 rpm|blender
+*15000|F1 engine|~15,000 rpm|f1 engine,formula 1 engine
+10000|Jet engine|~10,000 rpm|jet engine,turbine
+7200|Hard drive|7,200 rpm|hard drive,hdd
+6000|Car engine|~6,000 rpm|car engine,engine
+3000|Fidget spinner|~3,000 rpm|fidget spinner,spinning top,beyblade
+1400|Washing machine|1,400 rpm|washing machine
+500|CD|~500 rpm|cd,dvd,compact disc
+200|Ceiling fan|~200 rpm|ceiling fan,fan
+*33|Vinyl record|33 rpm|record,vinyl,record player,turntable
+5|Merry-go-round|~5 rpm|merry go round,carousel,ferris wheel
+*0.0007|Earth|1 turn a day|earth,the earth,planet
+x|Fictional|Real things only!|tardis,the flash,sonic,taz
+x|Not real|Real things only!|my head,my room,dizzy,the room`},
+{q:"Something sweet",u:"sweetness vs sugar",f:v=>100*Math.log10(v*10)/Math.log10(3000000),d:`
+*300000|Lugduname|~300,000× sugar|lugduname
+*20000|Advantame|~20,000× sugar|advantame
+*8000|Neotame|~8,000× sugar|neotame
+3000|Thaumatin|~2,000–3,000× sugar|thaumatin,katemfe
+*600|Sucralose|~600× sugar|sucralose,splenda
+400|Saccharin|~400× sugar|saccharin,sweet n low
+300|Stevia|~300× sugar|stevia
+*200|Aspartame|~200× sugar|aspartame,diet coke,diet soda,coke zero,nutrasweet
+1.7|Fructose|1.7× sugar|fructose,fruit sugar
+1.4|Agave syrup|~1.4× sugar|agave
+1.1|Honey|~1.1× sugar|honey
+*1|Sugar|1× (the baseline)|sugar,sucrose,candy,cake,chocolate,sweets,cotton candy,syrup,maple syrup
+*0.3|Lactose|~0.3× sugar|lactose,milk
+*0.05|Carrot|a little|carrot,apple,fruit,vegetable
+x|Not food|That's not edible!|antifreeze,ethylene glycol,lead acetate
+x|Not sweet|That's not sweet!|salt,lemon,coffee,bitter,vinegar,my girlfriend,my boyfriend,you,cute`},
+{q:"Something acidic",u:"acidity",d:`
+*1|Pure water|pH 7|water,pure water
+3|Milk|pH 6.7|milk
+5|Rain|pH 5.6|rain
+*8|Coffee|pH 5|coffee,beer,tomato
+15|Orange juice|pH 3.5|orange,orange juice
+*22|Cola|pH 2.5|cola,coke,pepsi,soda,fizzy drink
+24|Vinegar|pH 2.5|vinegar
+*28|Lemon juice|pH 2|lemon,lemon juice,lime
+*35|Stomach acid|pH 1–2|stomach acid,gastric acid
+45|Battery acid|pH ~0.8|battery acid,car battery acid,sulfuric acid,sulphuric acid
+55|Concentrated hydrochloric acid|pH ~−1|hydrochloric acid,hcl,muriatic acid
+60|Richmond Mine water|pH −3.6|richmond mine,iron mountain mine,acid mine drainage
+*70|Triflic acid|H₀ ≈ −14|triflic acid,trifluoromethanesulfonic acid,superacid
+80|Magic acid|H₀ ≈ −19|magic acid
+*100|Fluoroantimonic acid|H₀ ≈ −28|fluoroantimonic acid,fluoroantimonic
+x|Not acidic|That's a base (alkaline)!|bleach,soap,baking soda,ammonia,lye
+x|Fictional|Real acids only!|xenomorph blood,alien blood
+8|Black coffee|pH ~5|black coffee,tea,wine,tomato juice
+15|Apple|pH ~3.5|apple,grapes,strawberry,pineapple,sour candy,sour sweets,warheads
+20|Sprite|pH ~3|sprite,7up,energy drink,red bull,monster
+28|Lime juice|pH ~2|lime juice,citric acid,vitamin c
+35|Gastric acid|pH ~1|stomach
+66|Sulfuric acid (100%)|H₀ ≈ −12|concentrated sulfuric acid,acid,acid rain
+52|Nitric acid|very strong|nitric acid,aqua regia
+40|Hydrofluoric acid|weak but deadly|hydrofluoric acid,hf
+68|Perchloric acid|very strong|perchloric acid
+78|Carborane acid|H₀ ≈ −18|carborane acid,carborane
+72|Fluorosulfuric acid|H₀ ≈ −15|fluorosulfuric acid
+x|Not acidic|That's a base (alkaline)!|sodium hydroxide,milk of magnesia
+x|Fictional|Real acids only!|acid from alien`},
+{q:"A big ring",u:"width",d:`
+*1|Finger ring|~2 cm|ring,wedding ring,engagement ring
+*3|Hula hoop|~1 m|hula hoop,hoop
+10|Stonehenge|~33 m|stonehenge
+*25|LHC ring|~8.6 km|lhc,large hadron collider,cern
+*45|Jupiter's rings|~250,000 km|jupiter rings,jupiter
+50|Uranus's rings|~100,000 km|uranus
+*55|Saturn's main rings|~280,000 km|saturn,saturns rings,saturn rings
+*70|Saturn's Phoebe ring|~25 million km|phoebe ring
+*80|J1407b's rings|~180 million km|j1407b,j1407,super saturn
+95|Giant Arc (almost a ring)|~3.3 billion ly long|giant arc
+*100|The Big Ring|~1.3 billion ly|big ring,the big ring
+x|Fictional|Real rings only!|the one ring,one ring,ringworld,halo,halo ring
+1|Bracelet|~6 cm|bracelet,bangle,necklace,donut,doughnut,bagel,tyre,tire
+5|Ferris wheel|~100 m+|ferris wheel,london eye,ring road,circle line
+8|Stadium bowl|~250 m|stadium,colosseum
+10|Fairy ring|up to ~600 m|fairy ring,mushroom ring
+22|Particle accelerator|several km|particle accelerator,synchrotron,tevatron
+30|Crater ring|hundreds of km|crater,meteor crater
+48|Neptune's rings|~100,000 km|neptune
+60|Saturn's E ring|~1 million km|e ring
+85|Einstein ring|light bent in a ring|einstein ring
+88|Hoag's Object|~100,000 ly|hoags object,ring galaxy,cartwheel galaxy
+x|Fictional|Real rings only!|lord of the rings,ring of power,green lantern ring,sonic ring,the ring film`},
+{q:"A big volcanic eruption",u:"material blasted out",f:v=>100*(v/5000)**0.3,d:`
+*5000|La Garita Caldera|~5,000 km³|la garita,fish canyon tuff
+*2800|Toba (74,000 years ago)|~2,800 km³|toba,lake toba
+*2450|Yellowstone (Huckleberry Ridge)|~2,450 km³|yellowstone,huckleberry ridge,supervolcano
+1170|Taupō (Oruanui)|~1,170 km³|taupo,oruanui
+*160|Tambora (1815)|~160 km³|tambora
+*20|Krakatoa (1883)|~20 km³|krakatoa,krakatau
+10|Pinatubo (1991)|~10 km³|pinatubo
+6.5|Hunga Tonga (2022)|~6.5 km³|hunga tonga,tonga
+*4|Vesuvius (79 AD)|~4 km³|vesuvius,pompeii
+*1|Mount St. Helens (1980)|~1 km³|st helens,mount st helens
+0.25|Eyjafjallajökull (2010)|~0.25 km³|eyjafjallajokull,iceland volcano
+*0.00001|Small lava fountain|tiny|lava,volcano,eruption,lava fountain
+x|Not on Earth|Earth only!|olympus mons,io,loki patera
+x|Fictional|Real eruptions only!|dantes peak,volcano movie,mount doom`},
+{q:"A heavy fruit or vegetable",u:"weight",f:v=>100*(v/1247)**0.4,d:`
+*1247|Record giant pumpkin|1,247 kg|giant pumpkin,record pumpkin,atlantic giant
+*159|Record watermelon|159 kg|record watermelon,giant watermelon
+113|Record marrow|113 kg|record marrow,giant marrow
+*62.7|Record cabbage|62.7 kg|record cabbage,giant cabbage
+*50|Jackfruit|up to ~50 kg|jackfruit
+10|Watermelon|~10 kg|watermelon
+5|Pumpkin|~5 kg|pumpkin,squash,marrow
+3|Durian|~3 kg|durian
+1.4|Coconut|~1.4 kg|coconut
+1|Pineapple|~1 kg|pineapple,melon,cantaloupe,cabbage
+*0.2|Apple|~200 g|apple,orange,banana,potato,tomato,pear,carrot
+*0.005|Grape|~5 g|grape,blueberry,cherry,pea,raspberry,strawberry
+x|Not a fruit or veg|Plants we eat only!|egg,cake,pizza,steak
+x|Fictional|Real produce only!|giant peach,james and the giant peach,forbidden fruit`},
+{q:"A big seed",u:"weight",f:v=>100*Math.log(v/1e-06)/Math.log(25/1e-06),d:`
+*25|Coco de mer|~25 kg|coco de mer
+*1.4|Coconut|~1.4 kg|coconut
+*0.2|Avocado stone|~100-200 g|avocado,avocado seed,avocado pit
+*0.025|Brazil nut / conker|~25 g|brazil nut,conker,horse chestnut,chestnut,mango seed,walnut
+*0.001|Peanut / almond|~1 g|peanut,almond,bean,pumpkin seed,cashew
+*0.0001|Sunflower seed|~0.1 g|sunflower seed,apple seed,rice,corn
+*0.000002|Poppy / mustard seed|~1-2 mg|mustard seed,poppy seed,sesame seed,orchid seed
+x|Not a seed|That's not a seed!|egg,potato`},
+{q:"A big leaf",u:"length",f:v=>100*(v/25)**0.5,d:`
+*25|Raffia palm|~25 m|raffia palm,raffia
+*3|Giant water lily|~3 m pad|giant water lily,victoria amazonica,water lily,victoria boliviana
+*2.5|Gunnera|~2.5 m|gunnera,banana,banana leaf,elephant ear
+*1|Fern frond|~1 m|fern frond,fern
+*0.3|Maple leaf|~15-30 cm|maple,maple leaf,sycamore,fig leaf
+*0.1|Oak leaf|~10 cm|oak,oak leaf,leaf,birch
+*0.005|Duckweed|~5 mm|duckweed`},
+{q:"An old monument",u:"age",f:v=>100*Math.log(v/100)/Math.log(11500/100),d:`
+*11500|Göbekli Tepe|~11,500 years|gobekli tepe,gobekli
+*10000|Tower of Jericho|~10,000 years|tower of jericho,jericho
+*5200|Newgrange|~5,200 years|newgrange
+*5000|Stonehenge|~5,000 years|stonehenge
+*4600|Great Pyramid of Giza|~4,600 years|great pyramid,pyramid,pyramids,pyramid of giza
+*4500|Sphinx|~4,500 years|sphinx
+*2470|Parthenon|~2,470 years|parthenon,acropolis
+*1945|Colosseum|~1,950 years|colosseum,coliseum
+600|Machu Picchu|~575 years|machu picchu
+*375|Taj Mahal|~375 years|taj mahal
+*137|Eiffel Tower|~137 years|eiffel tower`},
+{q:"A high school year or stage",u:"age",f:v=>100*(v/22)**1,d:`
+*22|University final year|~21+|university,uni,degree
+*18|Year 13|17-18|year 13,sixth form,12th grade
+*16|Year 11|15-16|year 11,gcse
+*14|Year 9|13-14|year 9
+*12|Year 7|11-12|year 7,secondary school
+*11|Year 6|10-11|year 6
+*7|Year 2|6-7|year 2,primary school
+*5|Reception|4-5|reception,kindergarten
+*3|Nursery|3|nursery,preschool`},
+{q:"A big ball",u:"size",f:v=>100*(v/100)**0.6,d:`
+*100|Zorb or gym giant ball|1-3 m|zorb,zorb ball
+*65|Exercise ball|~65 cm|exercise ball,yoga ball,gym ball,space hopper
+*40|Beach ball|~40 cm|beach ball
+*24|Basketball|~24 cm|basketball
+*22|Football|~22 cm|football,soccer ball,bowling ball
+*21|Volleyball|~21 cm|volleyball,netball,rugby ball
+*10|Softball|~10 cm|softball
+*7|Tennis ball|~7 cm|tennis ball,baseball,cricket ball
+*4|Golf ball|~4 cm|golf ball,table tennis ball,ping pong ball
+*1.6|Marble|~1.6 cm|marble`},
+{q:"A big pet or farm egg",u:"size",f:v=>100*(v/1500)**0.6,d:`
+*1500|Ostrich egg|~1.4 kg|ostrich
+*700|Emu egg|~700 g|emu
+*150|Goose egg|~150 g|goose
+*90|Turkey egg|~90 g|turkey
+*80|Duck egg|~80 g|duck
+*60|Chicken egg|~60 g|chicken,hen
+*20|Pigeon egg|~15 g|pigeon
+*10|Quail egg|~10 g|quail
+*3|Budgie egg|~2 g|budgie,canary,hummingbird`},
+{q:"A long walk or run",u:"distance",f:v=>100*(v/5000)**0.4,d:`
+*5000|Walk across a continent|thousands of km|across america,across australia,across europe,walk across america
+*1400|Land's End to John o' Groats|~1,400 km|lands end to john o groats
+*800|Camino de Santiago|~800 km|camino,camino de santiago
+*300|Coast to Coast walk|~300 km|coast to coast
+*100|Ultramarathon|100 km|ultramarathon,ultra
+*42|Marathon|42 km|marathon,london marathon
+*21|Half marathon|21 km|half marathon
+*10|10K|10 km|10k
+*5|Parkrun|5 km|parkrun,5k
+*1|Stroll|~1 km|stroll,dog walk,walk`}
 ],
 daily:[
 {q:"Something cold",u:"temperature",d:`
@@ -3128,23 +3515,23 @@ x|Not a city|That's a country!|uk,england`},
 0.507|Baffin Island|507,000 km²|baffin,baffin island
 0.473|Sumatra|473,000 km²|sumatra
 0.228|Honshu|228,000 km²|honshu,japan
-0.217|Victoria Island|217,000 km²|victoria island,ellesmere island
+0.217|Victoria Island|217,000 km²|victoria island
 *0.209|Great Britain|209,000 km²|great britain,britain,uk,england,scotland,wales
 0.196|Ellesmere Island|196,000 km²|ellesmere
 0.180|Sulawesi|180,000 km²|sulawesi,celebes
-0.150|South Island (NZ)|150,000 km²|south island,new zealand
+0.150|South Island (NZ)|150,000 km²|new zealand
 0.128|Java|128,000 km²|java
-0.114|North Island (NZ)|114,000 km²|north island
+0.114|North Island (NZ)|114,000 km²|
 0.110|Newfoundland|110,000 km²|newfoundland
-0.105|Cuba|105,000 km²|cuba,luzon
+0.105|Cuba|105,000 km²|cuba
 *0.103|Iceland|103,000 km²|iceland
-0.084|Ireland|84,000 km²|ireland,hokkaido,sakhalin
+0.084|Ireland|84,000 km²|ireland,hokkaido
 0.076|Hispaniola|76,000 km²|hispaniola,haiti,dominican republic
 0.068|Tasmania|68,000 km²|tasmania,taiwan
 0.065|Sri Lanka|65,000 km²|sri lanka,ceylon
 0.026|Sicily|26,000 km²|sicily
 0.011|Jamaica|11,000 km²|jamaica
-*0.0104|Hawaii (Big Island)|10,400 km²|hawaii,big island,cyprus,puerto rico,sardinia,corsica,crete
+*0.0104|Hawaii (Big Island)|10,400 km²|hawaii,big island,cyprus,puerto rico,corsica,crete
 0.001656|Isle of Skye|1,656 km²|skye,isle of skye
 0.00057|Isle of Man|572 km²|isle of man,isle of wight,singapore,malta,bali
 *0.000059|Manhattan|59 km²|manhattan
@@ -3152,7 +3539,75 @@ x|Not a city|That's a country!|uk,england`},
 x|Continent|That's a continent! Name an island.|australia,antarctica,africa,eurasia,europe,asia,america
 x|Fictional|Real islands only!|atlantis,skull island,jurassic park,isla nublar,neverland,themyscira
 0.0000001|Tiny island|a few m²|desert island,my island,rock
-x|Fictional|Real islands only!|treasure island,avalon,lost island`},
+x|Fictional|Real islands only!|treasure island,avalon,lost island
+0.150437|South Island|150,437 km²|south island
+0.141864|Socorro Island|141,864 km²|socorro island
+0.113729|North Island|113,729 km²|north island
+0.109965|Luzon|109,965 km²|luzon
+0.09753|Mindanao|97,530 km²|mindanao
+0.0805161|Buru Island|80,516 km²|buru island
+0.0747183|Sakhalin|74,718 km²|sakhalin
+0.0703696|Seram|70,370 km²|seram
+0.070028|Banks Island|70,028 km²|banks island
+0.055247|Devon Island|55,247 km²|devon island
+0.04907|Alexander Island|49,070 km²|alexander island
+0.047992|Isla Grande de Tierra del Fuego|47,992 km²|isla grande de tierra del fuego
+0.047079|Severny Island|47,079 km²|severny island
+0.043178|Axel Heiberg Island|43,178 km²|axel heiberg island
+0.042149|Melville Island|42,149 km²|melville island
+0.041214|Southampton Island|41,214 km²|southampton island
+0.0404712|Madura Island|40,471 km²|madura island
+0.0401|Marajó|40,100 km²|marajó
+0.039044|Spitsbergen|39,044 km²|spitsbergen
+0.0367821|Kyushu|36,782 km²|kyushu
+0.03652|New Britain|36,520 km²|new britain
+0.035883|Taiwan Island|35,883 km²|taiwan island
+0.033339|Prince of Wales Island|33,339 km²|prince of wales island
+0.033275|Yuzhny Island|33,275 km²|yuzhny island
+0.03321|Hainan Island|33,210 km²|hainan island
+0.032134|Vancouver Island|32,134 km²|vancouver island
+0.0308121|Siberut Island|30,812 km²|siberut island
+0.030777|Timor|30,777 km²|timor
+0.0302536|Yamdena Island|30,254 km²|yamdena island
+0.024786|Somerset Island|24,786 km²|somerset island
+0.023813|Sardinia|23,813 km²|sardinia
+0.0232|Kotelny Island|23,200 km²|kotelny island
+0.0206097|Wetar Island|20,610 km²|wetar island
+0.02046|Obimayor Island|20,460 km²|obimayor island
+0.02027|Morotai Island|20,270 km²|morotai island
+0.0202658|Yapen Island|20,266 km²|yapen island
+0.0201125|Alor Island|20,112 km²|alor island
+0.019162|Bananal Island|19,162 km²|bananal island
+0.0182973|Shikoku|18,297 km²|shikoku
+0.01778|Halmahera Island|17,780 km²|halmahera island
+0.016648|Grande Terre|16,648 km²|grande terre
+0.016042|Bathurst Island|16,042 km²|bathurst island
+0.015848|Prince Patrick Island|15,848 km²|prince patrick island
+0.0157|Thurston Island|15,700 km²|thurston island
+0.014467|Nordaustlandet|14,467 km²|nordaustlandet
+0.014386|Sumbawa Island|14,386 km²|sumbawa island
+0.014204|October Revolution Island|14,204 km²|october revolution island
+0.01354|Flores Island|13,540 km²|flores island
+0.0134288|Samar Island|13,429 km²|samar island
+0.013111|King William Island|13,111 km²|king william island
+0.013075|Negros|13,075 km²|negros
+0.012189|Palawan|12,189 km²|palawan
+0.012011|Panay|12,011 km²|panay
+0.01185|Tupinambarana|11,850 km²|tupinambarana
+0.011742|Kolepom Island|11,742 km²|kolepom island
+0.011413|Bangka Island|11,413 km²|bangka island
+0.011295|Ellef Ringnes Island|11,295 km²|ellef ringnes island
+0.011206|Bolshevik Island|11,206 km²|bolshevik island
+0.011067|Bylot Island|11,067 km²|bylot island
+0.0108961|Biak Island|10,896 km²|biak island
+0.0108068|Bacan Island|10,807 km²|bacan island
+0.010711|Sumba Island|10,711 km²|sumba island
+0.010572|Mindoro|10,572 km²|mindoro
+0.010531|Viti Levu|10,531 km²|viti levu
+0.0103748|Tebing Tinggi Island|10,375 km²|tebing tinggi island
+0.010311|Cape Breton Island|10,311 km²|cape breton island
+0.0101072|Padang Island|10,107 km²|padang island
+0.0100026|Maya Island|10,003 km²|maya island`},
 {q:"A tall tree",u:"height",f:v=>100*(v/116)**1.5,d:`
 *116|Hyperion (coast redwood)|116 m|hyperion,coast redwood,redwood,tallest tree
 100.8|Centurion (mountain ash)|100.8 m|centurion,mountain ash,eucalyptus regnans,eucalyptus
@@ -3464,6 +3919,1800 @@ x|Fictional|Real breeds only!|fluffy,snoopy,pluto,goofy
 3.2|Yorkshire Terrier|~3 kg|yorkshire terrier
 3.1|English Toy Terrier|~3 kg|english toy terrier
 2.6|Russkiy Toy|~3 kg|russkiy toy`},
+{q:"A populous country",u:"population",f:v=>100*(v/1440)**0.5,d:`
+*1440|India|~1.44 billion|india,bharat
+*1410|China|~1.41 billion|china,prc
+*340|United States|~340 million|united states,usa,us,u s,u s a,america
+280|Indonesia|~280 million|indonesia
+245|Pakistan|~245 million|pakistan
+230|Nigeria|~230 million|nigeria
+*215|Brazil|~215 million|brazil
+175|Bangladesh|~175 million|bangladesh
+*145|Russia|~145 million|russia
+130|Mexico|~130 million|mexico
+128|Ethiopia|~128 million|ethiopia
+*124|Japan|~124 million|japan
+115|Philippines|~115 million|philippines
+115|Egypt|~115 million|egypt
+105|DR Congo|~105 million|dr congo,drc
+100|Vietnam|~100 million|vietnam
+90|Iran|~90 million|iran
+85|Turkey|~85 million|turkey,turkiye
+*84|Germany|~84 million|germany
+72|Thailand|~72 million|thailand
+*69|United Kingdom|~69 million|united kingdom,uk,britain,great britain
+68|France|~68 million|france
+59|Italy|~59 million|italy
+52|South Korea|~52 million|south korea,korea
+48|Spain|~48 million|spain
+46|Argentina|~46 million|argentina
+41|Canada|~41 million|canada
+*27|Australia|~27 million|australia
+10|Sweden|~10 million|sweden
+5.3|New Zealand|~5.3 million|new zealand,nz
+*0.38|Iceland|~380,000|iceland
+*0.0008|Vatican City|~800|vatican,vatican city
+x|Not a country|That's not a country! Try again.|earth,world,asia,africa,europe,eu,european union,london,tokyo,ussr,soviet union
+57|England|~57 million|england
+5|Ireland|~5 million|scotland
+x|Not a country|That's a continent!|north america,south america
+105.79|Democratic Republic of the Congo|~105.8 million|democratic republic of the congo
+62.0275|South Africa|~62.0 million|south africa
+57.31|Tanzania|~57.3 million|tanzania
+53.3706|Myanmar|~53.4 million|myanmar
+52.3212|Colombia|~52.3 million|colombia
+48.4681|Kenya|~48.5 million|kenya
+47.1235|Uganda|~47.1 million|uganda
+46.1642|Algeria|~46.2 million|algeria
+41.4548|Afghanistan|~41.5 million|afghanistan
+41.1673|Ukraine|~41.2 million|ukraine
+40.5333|Sudan|~40.5 million|sudan
+38.2746|Iraq|~38.3 million|iraq
+37.5631|Poland|~37.6 million|poland
+36.8283|Morocco|~36.8 million|morocco
+36.7499|Angola|~36.7 million|angola
+34.9151|Uzbekistan|~34.9 million|uzbekistan
+34.2317|Malaysia|~34.2 million|malaysia
+34.1577|Peru|~34.2 million|peru
+33|Saudi Arabia|~33.0 million|saudi arabia
+32.833|Ghana|~32.8 million|ghana
+31.965|Madagascar|~32.0 million|madagascar
+31.2503|Venezuela|~31.3 million|venezuela
+31.1657|Ivory Coast|~31.2 million|ivory coast
+29.6688|Mozambique|~29.7 million|mozambique
+29.1646|Nepal|~29.2 million|nepal
+28.3727|Cameroon|~28.4 million|cameroon
+28.2504|Yemen|~28.3 million|yemen
+26.4182|North Korea|~26.4 million|north korea
+23.8654|Syria|~23.9 million|syria
+23.2625|Taiwan|~23.3 million|taiwan
+23.0258|Burkina Faso|~23.0 million|burkina faso
+22.3955|Mali|~22.4 million|mali
+21.4773|Niger|~21.5 million|niger
+21.444|Sri Lanka|~21.4 million|sri lanka
+20.1399|Kazakhstan|~20.1 million|kazakhstan
+19.6108|Zambia|~19.6 million|zambia
+19.458|Chile|~19.5 million|chile
+19.3191|Chad|~19.3 million|chad
+19.0538|Romania|~19.1 million|romania
+17.5637|Malawi|~17.6 million|malawi
+17.5212|Guinea|~17.5 million|guinea
+17.4239|Cambodia|~17.4 million|cambodia
+17.2632|Guatemala|~17.3 million|guatemala
+17.1007|Netherlands|~17.1 million|netherlands,kingdom of the netherlands
+16.939|Ecuador|~16.9 million|ecuador
+16.8767|Senegal|~16.9 million|senegal
+15.179|Zimbabwe|~15.2 million|zimbabwe
+14.5693|Rwanda|~14.6 million|rwanda
+14.111|Benin|~14.1 million|benin
+13.6895|Burundi|~13.7 million|burundi
+12.5757|South Sudan|~12.6 million|south sudan
+12.2442|Bolivia|~12.2 million|bolivia
+11.8256|Belgium|~11.8 million|belgium
+11.5652|Tunisia|~11.6 million|tunisia
+11.0314|Somalia|~11.0 million|somalia
+10.986|Cuba|~11.0 million|cuba
+10.9812|Haiti|~11.0 million|haiti
+10.9095|Czech Republic|~10.9 million|czech republic
+10.76|Dominican Republic|~10.8 million|dominican republic
+10.4825|Greece|~10.5 million|greece
+10.4282|Jordan|~10.4 million|jordan
+10.3479|Portugal|~10.3 million|portugal
+10.1808|Azerbaijan|~10.2 million|azerbaijan
+9.8904|United Arab Emirates|~9.9 million|united arab emirates
+9.84|Israel|~9.8 million|israel
+9.60363|Hungary|~9.6 million|hungary
+9.504|Tajikistan|~9.5 million|tajikistan
+9.10406|Switzerland|~9.1 million|switzerland
+9.05608|Belarus|~9.1 million|belarus
+8.97989|Austria|~9.0 million|austria
+8.935|Papua New Guinea|~8.9 million|papua new guinea
+8.30377|Honduras|~8.3 million|honduras
+7.79769|Togo|~7.8 million|togo
+7.55721|Sierra Leone|~7.6 million|sierra leone
+7.38102|Libya|~7.4 million|libya
+7.2818|Kyrgyzstan|~7.3 million|kyrgyzstan
+6.85816|Laos|~6.9 million|laos
+6.8113|Paraguay|~6.8 million|paraguay
+6.60517|Serbia|~6.6 million|serbia
+6.42321|Bulgaria|~6.4 million|bulgaria
+6.14218|Congo|~6.1 million|congo,republic of the congo
+6.11793|Turkmenistan|~6.1 million|turkmenistan
+6.10008|Lebanon|~6.1 million|lebanon
+6.02998|El Salvador|~6.0 million|el salvador
+5.93099|Denmark|~5.9 million|denmark,kingdom of denmark
+5.86614|Singapore|~5.9 million|singapore
+5.65288|Finland|~5.7 million|finland
+5.6274|Norway|~5.6 million|norway
+5.40941|Slovakia|~5.4 million|slovakia
+5.26558|Costa Rica|~5.3 million|costa rica
+5.22719|Palestine|~5.2 million|palestine
+5.21403|Liberia|~5.2 million|liberia
+5.15242|Central African Republic|~5.2 million|central african republic
+5.1421|Nicaragua|~5.1 million|nicaragua
+4.82948|Oman|~4.8 million|oman
+4.73614|Mauritania|~4.7 million|mauritania
+4.57013|Panama|~4.6 million|panama
+4.464|Kuwait|~4.5 million|kuwait
+3.92958|Georgia|~3.9 million|georgia
+3.87183|Croatia|~3.9 million|croatia
+3.81646|Bosnia and Herzegovina|~3.8 million|bosnia and herzegovina
+3.497|Eritrea|~3.5 million|eritrea
+3.44426|Uruguay|~3.4 million|uruguay
+3.40994|Mongolia|~3.4 million|mongolia
+2.93045|Armenia|~2.9 million|armenia
+2.86|Lithuania|~2.9 million|lithuania
+2.81166|Albania|~2.8 million|albania
+2.69798|Jamaica|~2.7 million|jamaica
+2.63992|The Gambia|~2.6 million|the gambia
+2.63921|Qatar|~2.6 million|qatar
+2.53379|Namibia|~2.5 million|namibia
+2.48024|Botswana|~2.5 million|botswana
+2.40921|Moldova|~2.4 million|moldova
+2.06688|Slovenia|~2.1 million|slovenia
+2.02514|Gabon|~2.0 million|gabon
+2.0072|Lesotho|~2.0 million|lesotho
+1.86128|Guinea-Bissau|~1.9 million|guinea-bissau
+1.84755|Equatorial Guinea|~1.8 million|equatorial guinea
+1.8451|Latvia|~1.8 million|latvia
+1.83671|North Macedonia|~1.8 million|north macedonia
+1.58666|Kosovo|~1.6 million|kosovo
+1.56967|Bahrain|~1.6 million|bahrain
+1.40064|Timor-Leste|~1.4 million|timor-leste
+1.37|Estonia|~1.4 million|estonia
+1.36912|Trinidad and Tobago|~1.4 million|trinidad and tobago
+1.34498|Cyprus|~1.3 million|cyprus
+1.26461|Mauritius|~1.3 million|mauritius
+1.23051|Eswatini|~1.2 million|eswatini
+1.15294|Djibouti|~1.2 million|djibouti
+0.926276|Fiji|~926,000|fiji
+0.902348|Comoros|~902,000|comoros
+0.878674|Guyana|~879,000|guyana
+0.787424|Bhutan|~787,000|bhutan
+0.690959|Luxembourg|~691,000|luxembourg
+0.617213|Montenegro|~617,000|montenegro
+0.611343|Solomon Islands|~611,000|solomon islands
+0.563402|Suriname|~563,000|suriname
+0.555988|Cape Verde|~556,000|cape verde
+0.553214|Malta|~553,000|malta
+0.458949|Brunei|~459,000|brunei
+0.43633|Maldives|~436,000|maldives
+0.411106|Belize|~411,000|belize
+0.39944|The Bahamas|~399,000|the bahamas
+0.303431|Barbados|~303,000|barbados
+0.300019|Vanuatu|~300,000|vanuatu
+0.204327|São Tomé and Príncipe|~204,000|são tomé and príncipe
+0.20001|Samoa|~200,000|samoa
+0.167591|Saint Lucia|~168,000|saint lucia
+0.134518|Kiribati|~135,000|kiribati
+0.119773|Seychelles|~120,000|seychelles
+0.114299|Grenada|~114,000|grenada
+0.109296|Saint Vincent and the Grenadines|~109,000|saint vincent and the grenadines
+0.10802|Tonga|~108,000|tonga
+0.101489|Antigua and Barbuda|~101,000|antigua and barbuda
+0.089752|Andorra|~90,000|andorra
+0.075817|Federated States of Micronesia|~76,000|federated states of micronesia
+0.074656|Dominica|~75,000|dominica
+0.053127|Marshall Islands|~53,000|marshall islands
+0.046922|Saint Kitts and Nevis|~47,000|saint kitts and nevis
+0.038857|Monaco|~39,000|monaco
+0.037922|Liechtenstein|~38,000|liechtenstein
+0.034167|San Marino|~34,000|san marino
+0.021729|Palau|~22,000|palau
+0.01365|Nauru|~14,000|nauru
+0.010643|Tuvalu|~11,000|tuvalu`},
+{q:"A rich country",u:"GDP (US$)",f:v=>100*(v/2.8751e+13)**0.4,d:`
+*2.8751e+13|United States|$28.8 trillion|united states,usa,us,america,united states of america
+*1.79632e+13|China|$18.0 trillion|china,prc
+*4.23114e+12|Japan|$4.2 trillion|japan
+4.1212e+12|Germany|$4.1 trillion|germany
+3.38509e+12|India|$3.4 trillion|india
+3.07067e+12|United Kingdom|$3.1 trillion|united kingdom,uk,britain,great britain
+2.78291e+12|France|$2.8 trillion|france
+2.24042e+12|Russia|$2.2 trillion|russia,russian federation
+2.20676e+12|Canada|$2.2 trillion|canada
+2.01043e+12|Italy|$2.0 trillion|italy
+1.9201e+12|Brazil|$1.9 trillion|brazil
+1.75702e+12|Australia|$1.8 trillion|australia
+1.66525e+12|South Korea|$1.7 trillion|south korea
+1.41419e+12|Mexico|$1.4 trillion|mexico
+1.39751e+12|Spain|$1.4 trillion|spain
+1.3191e+12|Indonesia|$1.3 trillion|indonesia
+1.10815e+12|Saudi Arabia|$1.1 trillion|saudi arabia
+9.05988e+11|Turkey|$906 billion|turkey
+8.07706e+11|Switzerland|$808 billion|switzerland
+6.88177e+11|Poland|$688 billion|poland
+6.46075e+11|Argentina|$646 billion|argentina
+6.44783e+11|Belgium|$645 billion|belgium
+5.85939e+11|Sweden|$586 billion|sweden
+5.79267e+11|Norway|$579 billion|norway
+5.29245e+11|Ireland|$529 billion|ireland
+5.207e+11|Israel|$521 billion|israel
+5.1413e+11|United Arab Emirates|$514 billion|united arab emirates
+5.11685e+11|Austria|$512 billion|austria
+4.95341e+11|Thailand|$495 billion|thailand
+4.77386e+11|Nigeria|$477 billion|nigeria
+*4.76748e+11|Egypt|$477 billion|egypt
+4.66789e+11|Singapore|$467 billion|singapore
+4.56319e+11|Bangladesh|$456 billion|bangladesh
+4.08802e+11|Vietnam|$409 billion|vietnam
+4.06306e+11|Malaysia|$406 billion|malaysia
+4.0587e+11|South Africa|$406 billion|south africa
+4.04284e+11|Philippines|$404 billion|philippines
+3.88544e+11|Iran|$389 billion|iran
+3.76533e+11|Pakistan|$377 billion|pakistan
+3.43939e+11|Colombia|$344 billion|colombia
+3.01262e+11|Romania|$301 billion|romania
+3.01025e+11|Chile|$301 billion|chile
+2.80826e+11|Finland|$281 billion|finland
+2.64182e+11|Iraq|$264 billion|iraq
+2.51945e+11|Portugal|$252 billion|portugal
+2.50681e+11|Czech Republic|$251 billion|czech republic
+2.47234e+11|New Zealand|$247 billion|new zealand
+2.4649e+11|Hungary|$246 billion|hungary
+2.42632e+11|Peru|$243 billion|peru
+2.37296e+11|Qatar|$237 billion|qatar
+2.20623e+11|Kazakhstan|$221 billion|kazakhstan
+2.19066e+11|Greece|$219 billion|greece
+1.91913e+11|Algeria|$192 billion|algeria
+1.84558e+11|Kuwait|$185 billion|kuwait
+1.60503e+11|Ukraine|$161 billion|ukraine
+1.34182e+11|Morocco|$134 billion|morocco
+1.26783e+11|Ethiopia|$127 billion|ethiopia
+1.15469e+11|Slovakia|$115 billion|slovakia
+1.15049e+11|Ecuador|$115 billion|ecuador
+1.14667e+11|Oman|$115 billion|oman
+*1.13642e+11|Dominican Republic|$114 billion|dominican republic
+1.1342e+11|Kenya|$113 billion|kenya
+1.02408e+11|Bulgaria|$102 billion|bulgaria
+9.50033e+10|Guatemala|$95 billion|guatemala
+8.48247e+10|Angola|$85 billion|angola
+8.22748e+10|Luxembourg|$82 billion|luxembourg
+7.65225e+10|Panama|$77 billion|panama
+7.57093e+10|Tanzania|$76 billion|tanzania
+7.44036e+10|Sri Lanka|$74 billion|sri lanka
+7.28388e+10|Ghana|$73 billion|ghana
+7.23562e+10|Azerbaijan|$72 billion|azerbaijan
+7.18574e+10|Belarus|$72 billion|belarus
+7.11771e+10|Uruguay|$71 billion|uruguay
+7.09646e+10|Croatia|$71 billion|croatia
+7.03343e+10|Lithuania|$70 billion|lithuania
+7.00187e+10|Ivory Coast|$70 billion|ivory coast
+6.92389e+10|Uzbekistan|$69 billion|uzbekistan
+6.83808e+10|Costa Rica|$68 billion|costa rica
+6.35017e+10|Serbia|$64 billion|serbia
+6.21178e+10|Slovenia|$62 billion|slovenia
+5.93644e+10|Myanmar|$59 billion|myanmar
+5.8066e+10|Democratic Republic of the Congo|$58 billion|democratic republic of the congo
+5.16622e+10|Sudan|$52 billion|sudan
+4.74515e+10|Jordan|$47 billion|jordan
+4.66649e+10|Tunisia|$47 billion|tunisia
+4.57523e+10|Libya|$46 billion|libya
+4.55592e+10|Uganda|$46 billion|uganda
+4.43908e+10|Bahrain|$44 billion|bahrain
+4.43416e+10|Cameroon|$44 billion|cameroon
+4.30689e+10|Bolivia|$43 billion|bolivia
+*4.17223e+10|Paraguay|$42 billion|paraguay
+4.11539e+10|Latvia|$41 billion|latvia
+4.08282e+10|Nepal|$41 billion|nepal
+3.81008e+10|Estonia|$38 billion|estonia
+3.24887e+10|El Salvador|$32 billion|el salvador
+3.17177e+10|Honduras|$32 billion|honduras
+3.06334e+10|Papua New Guinea|$31 billion|papua new guinea
+2.99568e+10|Cambodia|$30 billion|cambodia
+2.97845e+10|Zambia|$30 billion|zambia
+2.84391e+10|Cyprus|$28 billion|cyprus
+2.78991e+10|Trinidad and Tobago|$28 billion|trinidad and tobago
+2.78416e+10|Iceland|$28 billion|iceland
+2.76844e+10|Senegal|$28 billion|senegal
+2.75148e+10|Bosnia and Herzegovina|$28 billion|bosnia and herzegovina
+2.56e+10|Guinea|$26 billion|guinea
+2.46054e+10|Georgia|$25 billion|georgia
+2.40857e+10|Armenia|$24 billion|armenia
+2.35472e+10|Albania|$24 billion|albania
+2.31319e+10|Lebanon|$23 billion|lebanon
+2.06781e+10|Zimbabwe|$21 billion|zimbabwe
+2.03523e+10|Botswana|$20 billion|botswana
+2.03246e+10|Burkina Faso|$20 billion|burkina faso
+2.02536e+10|Haiti|$20 billion|haiti
+1.9676e+10|Benin|$20 billion|benin
+1.91119e+10|Palestine|$19 billion|palestine
+1.88272e+10|Mali|$19 billion|mali
+1.78515e+10|Mozambique|$18 billion|mozambique
+1.77785e+10|Afghanistan|$18 billion|afghanistan
+1.77653e+10|Malta|$18 billion|malta
+1.70978e+10|Jamaica|$17 billion|jamaica
+*1.68109e+10|Mongolia|$17 billion|mongolia
+1.66815e+10|Brunei|$17 billion|brunei
+1.57244e+10|Laos|$16 billion|laos
+1.56716e+10|Nicaragua|$16 billion|nicaragua
+1.53575e+10|Guyana|$15 billion|guyana
+1.4955e+10|Madagascar|$15 billion|madagascar
+1.46155e+10|Congo|$15 billion|congo
+1.44209e+10|Moldova|$14 billion|moldova
+1.43385e+10|The Bahamas|$14 billion|the bahamas
+1.42516e+10|Rwanda|$14 billion|rwanda
+1.39696e+10|Niger|$14 billion|niger
+1.35631e+10|North Macedonia|$14 billion|north macedonia
+1.31647e+10|Malawi|$13 billion|malawi
+1.28983e+10|Mauritius|$13 billion|mauritius
+1.27041e+10|Chad|$13 billion|chad
+1.26074e+10|Namibia|$13 billion|namibia
+1.18139e+10|Equatorial Guinea|$12 billion|equatorial guinea
+1.09306e+10|Kyrgyzstan|$11 billion|kyrgyzstan
+1.04921e+10|Tajikistan|$10 billion|tajikistan
+1.03755e+10|Mauritania|$10 billion|mauritania
+9.93e+09|Togo|$10 billion|togo
+9.42916e+09|Kosovo|$9 billion|kosovo
+8.59616e+09|Monaco|$9 billion|monaco
+8.12611e+09|Somalia|$8 billion|somalia
+7.18643e+09|Liechtenstein|$7 billion|liechtenstein
+6.18987e+09|Maldives|$6 billion|maldives
+6.09598e+09|Montenegro|$6 billion|montenegro
+5.63791e+09|Barbados|$6 billion|barbados
+4.94325e+09|Fiji|$5 billion|fiji
+4.85417e+09|Eswatini|$5 billion|eswatini
+*4.00105e+09|Liberia|$4 billion|liberia
+3.97034e+09|Sierra Leone|$4 billion|sierra leone
+3.62066e+09|Suriname|$4 billion|suriname
+3.57932e+09|Bhutan|$4 billion|bhutan
+3.51511e+09|Djibouti|$4 billion|djibouti
+3.35203e+09|Andorra|$3 billion|andorra
+3.16332e+09|Timor-Leste|$3 billion|timor-leste
+3.06685e+09|Belize|$3 billion|belize
+2.64216e+09|Burundi|$3 billion|burundi
+2.55346e+09|Lesotho|$3 billion|lesotho
+2.39611e+09|The Gambia|$2 billion|the gambia
+2.38262e+09|Central African Republic|$2 billion|central african republic
+2.31482e+09|Cape Verde|$2 billion|cape verde
+2.06503e+09|Saint Lucia|$2 billion|saint lucia
+1.85538e+09|San Marino|$2 billion|san marino
+1.7576e+09|Antigua and Barbuda|$2 billion|antigua and barbuda
+1.63356e+09|Guinea-Bissau|$2 billion|guinea-bissau
+1.59571e+09|Solomon Islands|$2 billion|solomon islands
+1.58841e+09|Seychelles|$2 billion|seychelles
+1.25641e+09|Grenada|$1 billion|grenada
+1.24252e+09|Comoros|$1 billion|comoros
+9.83583e+08|Vanuatu|$984 million|vanuatu
+9.61563e+08|Saint Kitts and Nevis|$962 million|saint kitts and nevis
+9.48559e+08|Saint Vincent and the Grenadines|$949 million|saint vincent and the grenadines
+8.32422e+08|Samoa|$832 million|samoa
+6.12048e+08|Dominica|$612 million|dominica
+5.4668e+08|São Tomé and Príncipe|$547 million|são tomé and príncipe
+4.69228e+08|Tonga|$469 million|tonga
+4.27094e+08|Federated States of Micronesia|$427 million|federated states of micronesia
+2.79668e+08|Marshall Islands|$280 million|marshall islands
+*2.23353e+08|Kiribati|$223 million|kiribati
+2.178e+08|Palau|$218 million|palau
+1.50922e+08|Nauru|$151 million|nauru
+*6.03494e+07|Tuvalu|$60 million|tuvalu
+x|Not a country|Countries only!|eu,european union,the world,california,texas,london`},
+{q:"A heavy element",u:"atomic number",f:v=>100*(v/118)**1.5,d:`
+*1|Hydrogen|1|hydrogen
+2|Helium|2|helium
+3|Lithium|3|lithium
+*6|Carbon|6|carbon,diamond,graphite
+7|Nitrogen|7|nitrogen
+8|Oxygen|8|oxygen
+10|Neon|10|neon
+11|Sodium|11|sodium
+13|Aluminium|13|aluminium,aluminum
+14|Silicon|14|silicon
+17|Chlorine|17|chlorine
+20|Calcium|20|calcium
+22|Titanium|22|titanium
+*26|Iron|26|iron,steel,fe
+28|Nickel|28|nickel
+29|Copper|29|copper
+30|Zinc|30|zinc
+47|Silver|47|silver,ag
+50|Tin|50|tin
+53|Iodine|53|iodine
+74|Tungsten|74|tungsten,wolfram
+76|Osmium|76 (densest)|osmium
+78|Platinum|78|platinum
+*79|Gold|79|gold,au
+80|Mercury|80|mercury,quicksilver,hg
+*82|Lead|82|lead,pb
+86|Radon|86|radon
+88|Radium|88|radium
+*92|Uranium|92|uranium,u
+94|Plutonium|94|plutonium,pu
+99|Einsteinium|99|einsteinium
+101|Mendelevium|101|mendelevium
+106|Seaborgium|106|seaborgium
+111|Roentgenium|111|roentgenium
+113|Nihonium|113|nihonium
+114|Flerovium|114|flerovium
+115|Moscovium|115|moscovium
+116|Livermorium|116|livermorium
+117|Tennessine|117|tennessine
+*118|Oganesson|118|oganesson,element 118,ununoctium
+x|Fictional|Real elements only!|vibranium,adamantium,kryptonite,unobtanium,mithril,element 115 from call of duty,element zero
+x|Not an element|That's not an element! Try again.|water,salt,bronze,brass,neutronium,uranium 235
+77|Iridium|77|iridium
+95|Americium|95|americium
+98|Californium|98|californium
+100|Fermium|100|fermium
+104|Rutherfordium|104|rutherfordium
+109|Meitnerium|109|meitnerium
+112|Copernicium|112|copernicium
+x|Not an element|That's a compound or alloy!|granite,titanium dioxide
+x|Fictional|Real elements only!|unobtainium,element 115 conspiracy,element x
+110|Darmstadtium|atomic number 110|darmstadtium
+108|Hassium|atomic number 108|hassium
+107|Bohrium|atomic number 107|bohrium
+105|Dubnium|atomic number 105|dubnium
+103|Lawrencium|atomic number 103|lawrencium
+102|Nobelium|atomic number 102|nobelium
+97|Berkelium|atomic number 97|berkelium
+96|Curium|atomic number 96|curium
+93|Neptunium|atomic number 93|neptunium
+91|Protactinium|atomic number 91|protactinium
+90|Thorium|atomic number 90|thorium
+89|Actinium|atomic number 89|actinium
+87|Francium|atomic number 87|francium
+85|Astatine|atomic number 85|astatine
+84|Polonium|atomic number 84|polonium
+83|Bismuth|atomic number 83|bismuth
+81|Thallium|atomic number 81|thallium
+75|Rhenium|atomic number 75|rhenium
+73|Tantalum|atomic number 73|tantalum
+72|Hafnium|atomic number 72|hafnium
+71|Lutetium|atomic number 71|lutetium
+70|Ytterbium|atomic number 70|ytterbium
+69|Thulium|atomic number 69|thulium
+68|Erbium|atomic number 68|erbium
+67|Holmium|atomic number 67|holmium
+66|Dysprosium|atomic number 66|dysprosium
+65|Terbium|atomic number 65|terbium
+64|Gadolinium|atomic number 64|gadolinium
+63|Europium|atomic number 63|europium
+62|Samarium|atomic number 62|samarium
+61|Promethium|atomic number 61|promethium
+60|Neodymium|atomic number 60|neodymium
+59|Praseodymium|atomic number 59|praseodymium
+58|Cerium|atomic number 58|cerium
+57|Lanthanum|atomic number 57|lanthanum
+56|Barium|atomic number 56|barium
+55|Caesium|atomic number 55|caesium
+54|Xenon|atomic number 54|xenon
+52|Tellurium|atomic number 52|tellurium
+51|Antimony|atomic number 51|antimony
+49|Indium|atomic number 49|indium
+48|Cadmium|atomic number 48|cadmium
+46|Palladium|atomic number 46|palladium
+45|Rhodium|atomic number 45|rhodium
+44|Ruthenium|atomic number 44|ruthenium
+43|Technetium|atomic number 43|technetium
+42|Molybdenum|atomic number 42|molybdenum
+41|Niobium|atomic number 41|niobium
+40|Zirconium|atomic number 40|zirconium
+39|Yttrium|atomic number 39|yttrium
+38|Strontium|atomic number 38|strontium
+37|Rubidium|atomic number 37|rubidium
+36|Krypton|atomic number 36|krypton
+35|Bromine|atomic number 35|bromine
+34|Selenium|atomic number 34|selenium
+33|Arsenic|atomic number 33|arsenic
+32|Germanium|atomic number 32|germanium
+31|Gallium|atomic number 31|gallium
+27|Cobalt|atomic number 27|cobalt
+25|Manganese|atomic number 25|manganese
+24|Chromium|atomic number 24|chromium
+23|Vanadium|atomic number 23|vanadium
+21|Scandium|atomic number 21|scandium
+19|Potassium|atomic number 19|potassium
+18|Argon|atomic number 18|argon
+16|Sulfur|atomic number 16|sulfur
+15|Phosphorus|atomic number 15|phosphorus
+12|Magnesium|atomic number 12|magnesium
+9|Fluorine|atomic number 9|fluorine
+5|Boron|atomic number 5|boron
+4|Beryllium|atomic number 4|beryllium`},
+{q:"A long-serving US president",u:"days in office",f:v=>100*(v/4422)**1,d:`
+*4422|Franklin Delano Roosevelt|12.1 years|franklin delano roosevelt,fdr,roosevelt,franklin roosevelt
+*2922|George W. Bush|8.0 years|george w. bush,bush,george bush
+*2922|Barack Obama|8.0 years|barack obama,obama
+2922|Bill Clinton|8.0 years|bill clinton,clinton
+2922|Dwight D. Eisenhower|8.0 years|dwight d. eisenhower,eisenhower,dwight eisenhower
+2922|James Madison|8.0 years|james madison,madison
+2922|Ronald Reagan|8.0 years|ronald reagan,reagan
+*2922|Thomas Jefferson|8.0 years|thomas jefferson,jefferson
+2922|James Monroe|8.0 years|james monroe,monroe
+2922|Ulysses S. Grant|8.0 years|ulysses s. grant,grant,ulysses grant
+2922|Andrew Jackson|8.0 years|andrew jackson,jackson
+2922|Grover Cleveland|8.0 years|grover cleveland,cleveland
+2922|Woodrow Wilson|8.0 years|woodrow wilson,wilson
+2865|George Washington|7.8 years|george washington,washington
+*2840|Harry S. Truman|7.8 years|harry s. truman,truman,harry truman
+2728|Theodore Roosevelt|7.5 years|theodore roosevelt
+2154|Donald Trump|5.9 years|donald trump,trump
+2041|Calvin Coolidge|5.6 years|calvin coolidge,coolidge
+2027|Richard Nixon|5.5 years|richard nixon,nixon
+1886|Lyndon B. Johnson|5.2 years|lyndon b. johnson,johnson,lyndon johnson
+1654|William McKinley|4.5 years|william mckinley,mckinley
+*1503|Abraham Lincoln|4.1 years|abraham lincoln,lincoln
+1461|Joe Biden|4.0 years|joe biden,biden
+1461|James K. Polk|4.0 years|james k. polk,polk,james polk
+1461|John Quincy Adams|4.0 years|john quincy adams,adams,john adams
+1461|Franklin Pierce|4.0 years|franklin pierce,pierce
+1461|Jimmy Carter|4.0 years|jimmy carter,carter
+1461|James Buchanan|4.0 years|james buchanan,buchanan
+*1461|Benjamin Harrison|4.0 years|benjamin harrison,harrison
+1461|Martin Van Buren|4.0 years|martin van buren,buren,martin buren
+1461|Rutherford B. Hayes|4.0 years|rutherford b. hayes,hayes,rutherford hayes
+1461|George H. W. Bush|4.0 years|george h. w. bush
+1461|Herbert Hoover|4.0 years|herbert hoover,hoover
+1461|William Howard Taft|4.0 years|william howard taft,taft,william taft
+1460|John Adams|4.0 years|
+*1430|John Tyler|3.9 years|john tyler,tyler
+1419|Andrew Johnson|3.9 years|andrew johnson
+1262|Chester A. Arthur|3.5 years|chester a. arthur,arthur,chester arthur
+1036|John F. Kennedy|2.8 years|john f. kennedy,kennedy,john kennedy
+969|Millard Fillmore|2.7 years|millard fillmore,fillmore
+895|Gerald Ford|2.5 years|gerald ford,ford
+881|Warren G. Harding|2.4 years|warren g. harding,harding,warren harding
+*492|Zachary Taylor|1.3 years|zachary taylor,taylor
+199|James Abram Garfield|199 days|james abram garfield,garfield,james garfield
+*31|William Henry Harrison|31 days|william henry harrison,william harrison
+x|Not a president|US presidents only!|king charles,queen elizabeth`},
+{q:"A country with lots of World Cup wins",u:"men's World Cups won",f:v=>100*(v/5)**0.8,d:`
+*5|Brazil|5 wins|brazil
+*4|Germany|4 wins|germany,west germany
+*4|Italy|4 wins|italy
+*3|Argentina|3 wins|argentina
+*2|France|2 wins|france
+*2|Uruguay|2 wins|uruguay
+*1|England|1 wins|england
+*1|Spain|1 wins|spain
+*0.3|Netherlands|0 wins|netherlands,holland
+*0.3|Portugal|0 wins|portugal
+*0.3|Croatia|0 wins|croatia`},
+{q:"A big country",u:"area",f:v=>100*Math.sqrt(v/17.1),d:`
+*17.1|Russia|17.1M km²|russia,russian federation,russland
+*9.98|Canada|9.98M km²|canada
+*9.83|United States|9.83M km²|united states,usa,us,u s,u s a,america,united states of america,the us,the usa,the states
+9.6|China|9.6M km²|china,prc,peoples republic of china
+8.5|Brazil|8.5M km²|brazil
+*7.7|Australia|7.7M km²|australia
+*3.29|India|3.29M km²|india
+2.78|Argentina|2.78M km²|argentina
+2.72|Kazakhstan|2.72M km²|kazakhstan
+2.38|Algeria|2.38M km²|algeria
+2.34|DR Congo|2.34M km²|dr congo,drc
+2.17|Greenland|2.17M km² (Danish territory)|greenland
+2.15|Saudi Arabia|2.15M km²|saudi arabia,saudi
+1.96|Mexico|1.96M km²|mexico
+1.9|Indonesia|1.9M km²|indonesia
+1.88|Sudan|1.88M km²|sudan
+1.65|Iran|1.65M km²|iran
+1.56|Mongolia|1.56M km²|mongolia
+1.29|Peru|1.29M km²|peru
+1.22|South Africa|1.22M km²|south africa
+1.14|Colombia|1.14M km²|colombia
+1.1|Ethiopia|1.1M km²|ethiopia
+*1.0|Egypt|1.0M km²|egypt
+0.92|Nigeria|0.92M km²|nigeria
+0.88|Pakistan|0.88M km²|pakistan
+0.78|Turkey|0.78M km²|turkey,turkiye
+0.64|France|0.64M km²|france
+0.6|Ukraine|0.6M km²|ukraine
+0.5|Spain|0.5M km²|spain
+0.45|Sweden|0.45M km²|sweden
+0.38|Japan|0.38M km²|japan
+0.36|Germany|0.36M km²|germany,deutschland
+0.3|Italy|0.3M km²|italy
+0.27|New Zealand|0.27M km²|new zealand,nz
+*0.244|United Kingdom|0.24M km²|united kingdom,uk,britain,great britain
+0.13|England|130,000 km²|england
+0.1|South Korea|100,000 km²|south korea,korea
+0.07|Ireland|70,000 km²|ireland,scotland
+0.043|Denmark|43,000 km²|denmark
+0.03|Belgium|30,000 km²|belgium,wales
+0.022|Israel|22,000 km²|israel
+0.011|Jamaica|11,000 km²|jamaica
+0.0007|Singapore|734 km²|singapore
+0.000002|Monaco|2 km²|monaco
+*0.00000044|Vatican City|0.44 km²|vatican,vatican city,holy see,the vatican,smallest country
+x|Not a country|That's not a country. Try again.|antarctica,africa,asia,europe,north america,south america,earth,world,soviet union,ussr,mongol empire,british empire
+0.04|Netherlands|~0.04M km²|holland
+x|Not a country|That's a continent!|oceania,the americas
+x|Not a country|Countries only!|the world,the moon,siberia,texas,alaska,california,eu,european union
+11.4182|Taiwan|11.42M km²|taiwan
+2.34541|Democratic Republic of the Congo|2.35M km²|democratic republic of the congo
+1.75954|Libya|1.76M km²|libya
+1.284|Chad|1.28M km²|chad
+1.267|Niger|1.27M km²|niger
+1.2467|Angola|1.25M km²|angola
+1.24123|Mali|1.24M km²|mali
+1.09858|Bolivia|1.10M km²|bolivia
+1.0307|Mauritania|1.03M km²|mauritania
+0.947303|Tanzania|947,303 km²|tanzania
+0.91205|Venezuela|912,050 km²|venezuela
+0.825615|Namibia|825,615 km²|namibia
+0.80159|Mozambique|801,590 km²|mozambique
+0.756102|Chile|756,102 km²|chile
+0.752618|Zambia|752,618 km²|zambia
+0.71085|Morocco|710,850 km²|morocco
+0.676577|Myanmar|676,577 km²|myanmar
+0.65223|Afghanistan|652,230 km²|afghanistan
+0.644329|South Sudan|644,329 km²|south sudan
+0.637657|Somalia|637,657 km²|somalia
+0.622984|Central African Republic|622,984 km²|central african republic
+0.587295|Madagascar|587,295 km²|madagascar
+0.581737|Botswana|581,737 km²|botswana
+0.581309|Kenya|581,309 km²|kenya
+0.555|Yemen|555,000 km²|yemen
+0.513119|Thailand|513,120 km²|thailand
+0.49121|Turkmenistan|491,210 km²|turkmenistan
+0.475442|Cameroon|475,442 km²|cameroon
+0.46284|Papua New Guinea|462,840 km²|papua new guinea
+0.448978|Uzbekistan|448,978 km²|uzbekistan
+0.437072|Iraq|437,072 km²|iraq
+0.406756|Paraguay|406,756 km²|paraguay
+0.390905|Finland|390,905 km²|finland
+0.390757|Zimbabwe|390,757 km²|zimbabwe
+0.385207|Norway|385,207 km²|norway
+0.343448|Philippines|343,448 km²|philippines
+0.342|Congo|342,000 km²|congo,republic of the congo
+0.33169|Vietnam|331,690 km²|vietnam
+0.330803|Malaysia|330,803 km²|malaysia
+0.322463|Ivory Coast|322,463 km²|ivory coast
+0.312683|Poland|312,683 km²|poland
+0.3095|Oman|309,500 km²|oman
+0.2742|Burkina Faso|274,200 km²|burkina faso
+0.267667|Gabon|267,667 km²|gabon
+0.257204|Ecuador|257,204 km²|ecuador
+0.245857|Guinea|245,857 km²|guinea
+0.241038|Uganda|241,038 km²|uganda
+0.238535|Ghana|238,535 km²|ghana
+0.238397|Romania|238,397 km²|romania
+0.2368|Laos|236,800 km²|laos
+0.21497|Guyana|214,970 km²|guyana
+0.2076|Belarus|207,600 km²|belarus
+0.199951|Kyrgyzstan|199,951 km²|kyrgyzstan
+0.196722|Senegal|196,722 km²|senegal
+0.18518|Syria|185,180 km²|syria
+0.181035|Cambodia|181,035 km²|cambodia
+0.176215|Uruguay|176,215 km²|uruguay
+0.16361|Tunisia|163,610 km²|tunisia
+0.16327|Suriname|163,270 km²|suriname
+0.14757|Bangladesh|147,570 km²|bangladesh
+0.147181|Nepal|147,181 km²|nepal
+0.1431|Tajikistan|143,100 km²|tajikistan
+0.131957|Greece|131,957 km²|greece
+0.12054|North Korea|120,540 km²|north korea
+0.12034|Nicaragua|120,340 km²|nicaragua
+0.118484|Malawi|118,484 km²|malawi
+0.1176|Eritrea|117,600 km²|eritrea
+0.114763|Benin|114,763 km²|benin
+0.112492|Honduras|112,492 km²|honduras
+0.111369|Liberia|111,369 km²|liberia
+0.110994|Bulgaria|110,994 km²|bulgaria
+0.109884|Cuba|109,884 km²|cuba
+0.108889|Guatemala|108,889 km²|guatemala
+0.103004|Iceland|103,004 km²|iceland
+0.093036|Hungary|93,036 km²|hungary
+0.092225|Portugal|92,225 km²|portugal
+0.089341|Jordan|89,341 km²|jordan
+0.088499|Serbia|88,499 km²|serbia
+0.0866|Azerbaijan|86,600 km²|azerbaijan
+0.083879|Austria|83,879 km²|austria
+0.0836|United Arab Emirates|83,600 km²|united arab emirates
+0.078871|Czech Republic|78,871 km²|czech republic
+0.0741773|Panama|74,177 km²|panama
+0.07174|Sierra Leone|71,740 km²|sierra leone
+0.0697|Georgia|69,700 km²|georgia
+0.06561|Sri Lanka|65,610 km²|sri lanka
+0.0653|Lithuania|65,300 km²|lithuania
+0.0645938|Latvia|64,594 km²|latvia
+0.056785|Togo|56,785 km²|togo
+0.056594|Croatia|56,594 km²|croatia
+0.0512092|Bosnia and Herzegovina|51,209 km²|bosnia and herzegovina
+0.0511799|Costa Rica|51,180 km²|costa rica
+0.049035|Slovakia|49,035 km²|slovakia
+0.0486708|Dominican Republic|48,671 km²|dominican republic
+0.045339|Estonia|45,339 km²|estonia
+0.041291|Switzerland|41,291 km²|switzerland
+0.038394|Bhutan|38,394 km²|bhutan
+0.036125|Guinea-Bissau|36,125 km²|guinea-bissau
+0.0338435|Moldova|33,844 km²|moldova
+0.0329628|Lesotho|32,963 km²|lesotho
+0.0297434|Armenia|29,743 km²|armenia
+0.028748|Albania|28,748 km²|albania
+0.0284|Solomon Islands|28,400 km²|solomon islands
+0.028051|Equatorial Guinea|28,051 km²|equatorial guinea
+0.027834|Burundi|27,834 km²|burundi
+0.02775|Haiti|27,750 km²|haiti
+0.026338|Rwanda|26,338 km²|rwanda
+0.025713|North Macedonia|25,713 km²|north macedonia
+0.0232|Djibouti|23,200 km²|djibouti
+0.022966|Belize|22,966 km²|belize
+0.021041|El Salvador|21,041 km²|el salvador
+0.020271|Slovenia|20,271 km²|slovenia
+0.018274|Fiji|18,274 km²|fiji
+0.017818|Kuwait|17,818 km²|kuwait
+0.017364|Eswatini|17,364 km²|eswatini
+0.0149187|Timor-Leste|14,919 km²|timor-leste
+0.013883|Montenegro|13,883 km²|montenegro
+0.013878|The Bahamas|13,878 km²|the bahamas
+0.01219|Vanuatu|12,190 km²|vanuatu
+0.011437|Qatar|11,437 km²|qatar
+0.0113|The Gambia|11,300 km²|the gambia
+0.010909|Kosovo|10,909 km²|kosovo
+0.010452|Lebanon|10,452 km²|lebanon
+0.00924245|Cyprus|9,242 km²|cyprus
+0.00602|Palestine|6,020 km²|palestine
+0.00576531|Brunei|5,765 km²|brunei
+0.005128|Trinidad and Tobago|5,128 km²|trinidad and tobago
+0.004033|Cape Verde|4,033 km²|cape verde
+0.002842|Samoa|2,842 km²|samoa
+0.00259305|Luxembourg|2,593 km²|luxembourg
+0.00204|Mauritius|2,040 km²|mauritius
+0.002034|Comoros|2,034 km²|comoros
+0.001001|São Tomé and Príncipe|1,001 km²|são tomé and príncipe
+0.000811|Kiribati|811 km²|kiribati
+0.0007865|Bahrain|786 km²|bahrain
+0.000751097|Dominica|751 km²|dominica
+0.000748507|Tonga|749 km²|tonga
+0.000702|Federated States of Micronesia|702 km²|federated states of micronesia
+0.000617013|Saint Lucia|617 km²|saint lucia
+0.000468|Andorra|468 km²|andorra
+0.00046555|Palau|466 km²|palau
+0.000459|Seychelles|459 km²|seychelles
+0.00044029|Antigua and Barbuda|440 km²|antigua and barbuda
+0.000439|Barbados|439 km²|barbados
+0.000389|Saint Vincent and the Grenadines|389 km²|saint vincent and the grenadines
+0.0003485|Grenada|348 km²|grenada
+0.000316|Malta|316 km²|malta
+0.000298|Maldives|298 km²|maldives
+0.00027195|Saint Kitts and Nevis|272 km²|saint kitts and nevis
+0.000181|Marshall Islands|181 km²|marshall islands
+0.0001605|Liechtenstein|160 km²|liechtenstein
+6.12e-05|San Marino|61 km²|san marino
+2.563e-05|Tuvalu|26 km²|tuvalu
+2.12e-05|Nauru|21 km²|nauru`},
+{q:"A populous US state",u:"population",f:v=>100*(v/39)**0.6,d:`
+*39|California|~39 million|california
+*31|Texas|~31 million|texas
+*23|Florida|~23 million|florida
+*20|New York|~20 million|new york
+*13|Pennsylvania|~13 million|pennsylvania
+*12.7|Illinois|~12.7 million|illinois
+*11.8|Ohio|~11.8 million|ohio
+*11|Georgia|~11 million|georgia
+*10|Michigan|~10 million|michigan
+*7.8|Washington|~8 million|washington
+*5.9|Colorado|~6 million|colorado
+*1.4|Hawaii|~1.4 million|hawaii
+*0.58|Wyoming|~580,000|wyoming
+10.4394|North Carolina|~10.4 million|north carolina
+9.28899|New Jersey|~9.3 million|new jersey
+8.63139|Virginia|~8.6 million|virginia
+7.1515|Arizona|~7.2 million|arizona
+7.02992|Massachusetts|~7.0 million|massachusetts
+6.91084|Tennessee|~6.9 million|tennessee
+6.78553|Indiana|~6.8 million|indiana
+6.17722|Maryland|~6.2 million|maryland
+6.15491|Missouri|~6.2 million|missouri
+5.89372|Wisconsin|~5.9 million|wisconsin
+5.70649|Minnesota|~5.7 million|minnesota
+5.11843|South Carolina|~5.1 million|south carolina
+5.02428|Alabama|~5.0 million|alabama
+4.65776|Louisiana|~4.7 million|louisiana
+4.50584|Kentucky|~4.5 million|kentucky
+4.23726|Oregon|~4.2 million|oregon
+3.95935|Oklahoma|~4.0 million|oklahoma
+3.60594|Connecticut|~3.6 million|connecticut
+3.27162|Utah|~3.3 million|utah
+3.19037|Iowa|~3.2 million|iowa
+3.10461|Nevada|~3.1 million|nevada
+3.01152|Arkansas|~3.0 million|arkansas
+2.96128|Mississippi|~3.0 million|mississippi
+2.93788|Kansas|~2.9 million|kansas
+2.11752|New Mexico|~2.1 million|new mexico
+1.9615|Nebraska|~2.0 million|nebraska
+1.83911|Idaho|~1.8 million|idaho
+1.79372|West Virginia|~1.8 million|west virginia
+1.37753|New Hampshire|~1.4 million|new hampshire
+1.36236|Maine|~1.4 million|maine
+1.09738|Rhode Island|~1.1 million|rhode island
+1.08422|Montana|~1.1 million|montana
+0.989948|Delaware|~990,000|delaware
+0.886667|South Dakota|~887,000|south dakota
+0.779094|North Dakota|~779,000|north dakota
+0.733391|Alaska|~733,000|alaska
+0.643077|Vermont|~643,000|vermont`},
+{q:"A long Harry Potter book",u:"pages (UK first edition)",f:v=>100*(v/766)**1.3,d:`
+*766|Order of the Phoenix|766 pages|order of the phoenix,harry potter and the order of the phoenix
+*636|Goblet of Fire|636 pages|goblet of fire,harry potter and the goblet of fire
+*607.1|Half-Blood Prince|607 pages|half-blood prince,harry potter and the half-blood prince
+*607|Deathly Hallows|607 pages|deathly hallows,harry potter and the deathly hallows
+*317|Prisoner of Azkaban|317 pages|prisoner of azkaban,harry potter and the prisoner of azkaban
+*251|Chamber of Secrets|251 pages|chamber of secrets,harry potter and the chamber of secrets
+*223|Philosopher's Stone|223 pages|philosopher's stone,harry potter and the philosopher's stone,sorcerers stone`},
+{q:"A high mountain on Earth",u:"height above sea level",f:v=>100*(v/8849)**1.5,d:`
+*8849|Mount Everest|8,849 m|everest,mount everest,mt everest,sagarmatha,chomolungma
+*8611|K2|8,611 m|k2,k 2,godwin austen,mount k2
+8586|Kangchenjunga|8,586 m|kangchenjunga
+8516|Lhotse|8,516 m|lhotse
+8485|Makalu|8,485 m|makalu
+8188|Cho Oyu|8,188 m|cho oyu
+8167|Dhaulagiri|8,167 m|dhaulagiri
+8163|Manaslu|8,163 m|manaslu
+8126|Nanga Parbat|8,126 m|nanga parbat
+8091|Annapurna|8,091 m|annapurna
+*6961|Aconcagua|6,961 m|aconcagua
+6768|Huascarán|6,768 m|huascaran
+6263|Chimborazo|6,263 m|chimborazo
+*6190|Denali|6,190 m|denali,mount mckinley,mckinley
+5895|Kilimanjaro|5,895 m|kilimanjaro,mount kilimanjaro,kili
+5642|Mount Elbrus|5,642 m|elbrus,mount elbrus
+5199|Mount Kenya|5,199 m|mount kenya
+5137|Mount Ararat|5,137 m|ararat,mount ararat
+4892|Mount Vinson|4,892 m|vinson,mount vinson,vinson massif
+*4806|Mont Blanc|4,806 m|mont blanc,monte bianco
+4478|Matterhorn|4,478 m|matterhorn
+4421|Mount Whitney|4,421 m|whitney,mount whitney
+4392|Mount Rainier|4,392 m|rainier,mount rainier
+4207|Mauna Kea|4,207 m above sea level|mauna kea
+*3776|Mount Fuji|3,776 m|fuji,mount fuji,fujiyama,fuji san,fujisan
+3724|Aoraki / Mount Cook|3,724 m|aoraki,mount cook
+3357|Mount Etna|3,357 m|etna,mount etna
+2917|Mount Olympus|2,917 m|olympus,mount olympus
+2228|Mount Kosciuszko|2,228 m|kosciuszko
+*1345|Ben Nevis|1,345 m|ben nevis
+1085|Snowdon|1,085 m|snowdon,yr wyddfa,scafell pike
+x|Not on Earth|That's on Mars. Earth only!|olympus mons
+x|Not on Earth|Earth only!|maxwell montes,rheasilvia
+4884|Puncak Jaya|4,884 m|puncak jaya,carstensz pyramid
+2228|Kosciuszko|2,228 m|mount kosciuszko
+x|Not on Earth|Earth only!|mons huygens
+x|Not one mountain|That's a whole range! Name one peak.|himalayas,the himalayas,alps,the alps,andes,rocky mountains,rockies
+8586|Kanchenjunga|8,586 m|kanchenjunga
+8383|Lhotse Shar|8,383 m|lhotse shar
+8091|Annapurna I|8,091 m|annapurna i
+8080|Gasherbrum|8,080 m|gasherbrum
+8051|Broad Peak|8,051 m|broad peak
+8034|Gasherbrum II|8,034 m|gasherbrum ii
+8027|Shishapangma|8,027 m|shishapangma
+7952|Gyachung Kang|7,952 m|gyachung kang
+7946|Gasherbrum III|7,946 m|gasherbrum iii
+7937|Annapurna II|7,937 m|annapurna ii
+7932|Gasherbrum IV|7,932 m|gasherbrum iv
+7916|Tenzing Peak|7,916 m|tenzing peak
+7902|Kangbachen|7,902 m|kangbachen
+7893|Himalchuli|7,893 m|himalchuli
+7885|Distaghil Sar|7,885 m|distaghil sar
+7871|Ngadi Chuli|7,871 m|ngadi chuli
+7861|Nuptse|7,861 m|nuptse
+7852|Khunyang Chhish|7,852 m|khunyang chhish
+7821|Masherbrum|7,821 m|masherbrum
+7816|Nanda Devi|7,816 m|nanda devi
+7804|Chomo Lonzo|7,804 m|chomo lonzo
+7795|Batura Sar|7,795 m|batura sar
+7788|Rakaposhi|7,788 m|rakaposhi
+7782|Namcha Barwa|7,782 m|namcha barwa
+7780|Zemu Gap Peak|7,780 m|zemu gap peak
+7760|Kanjut Sar|7,760 m|kanjut sar
+7758|Gasherbrum II East|7,758 m|gasherbrum ii east
+7756|Kamet|7,756 m|kamet
+7751|Dhaulagiri II|7,751 m|dhaulagiri ii
+7742|Saltoro Kangri|7,742 m|saltoro kangri
+7711|Jannu|7,711 m|jannu
+7708|Terich Mir|7,708 m|terich mir
+7694|Gurla Mandhata|7,694 m|gurla mandhata
+7678|Kangchungtse|7,678 m|kangchungtse
+7672|Saser Kangri|7,672 m|saser kangri
+7668|Chogolisa|7,668 m|chogolisa
+7661|Molamenqing|7,661 m|molamenqing
+7649|Kongur Tagh|7,649 m|kongur tagh
+7647|Varaha Shikhar|7,647 m|varaha shikhar
+7619|Shispare|7,619 m|shispare
+7597|Silberzacken|7,597 m|silberzacken
+7590|Peak 38|7,590 m|peak 38
+7577|Trivor|7,577 m|trivor
+7570|Gangkhar Puensum|7,570 m|gangkhar puensum
+7556|Mount Gongga|7,556 m|mount gongga
+7555|Annapurna III|7,555 m|annapurna iii
+7546|Muztagh Ata|7,546 m|muztagh ata
+7545|Skyang Kangri|7,545 m|skyang kangri
+7543|Changtse|7,543 m|changtse
+7538|Kula Kangri|7,538 m|kula kangri
+7534|Liankang Kangri|7,534 m|liankang kangri
+7530|Yukshin Gardan Sar|7,530 m|yukshin gardan sar
+7530|Kongur Tiube|7,530 m|kongur tiube
+7525|Annapurna IV|7,525 m|annapurna iv
+7518|Saser Kangri II|7,518 m|saser kangri ii
+7516|Mamostong Kangri|7,516 m|mamostong kangri
+7510|Terich Mir West II|7,510 m|terich mir west ii
+7495|Ismoil Somoni Peak|7,495 m|ismoil somoni peak
+7495|Saser Kangri III|7,495 m|saser kangri iii
+7492|Noshaq|7,492 m|noshaq
+7492|Pumari Chhish|7,492 m|pumari chhish
+7478|Passu Sar|7,478 m|passu sar
+7462|Teram Kangri|7,462 m|teram kangri
+7462|Jongsong Peak|7,462 m|jongsong peak
+7458|Malubiting|7,458 m|malubiting
+7457|Shar Tse|7,457 m|shar tse
+7455|Gangapurna|7,455 m|gangapurna
+7445|Pungpa Ri|7,445 m|pungpa ri
+7439|Jengish Chokusu|7,439 m|jengish chokusu
+7434|Sunanda Devi|7,434 m|sunanda devi
+7428|K12|7,428 m|k12
+7422|Sia Kangri|7,422 m|sia kangri
+7422|Yangra|7,422 m|yangra
+7414|Momhil Sar|7,414 m|momhil sar
+7412|Kabru|7,412 m|kabru
+7410|Skil Brum|7,410 m|skil brum
+7406|Haramosh Peak|7,406 m|haramosh peak
+7403|Istor-o-Nal|7,403 m|istor-o-nal
+7401|Ghent Kangri|7,401 m|ghent kangri
+7400|Kunyang Chhish east|7,400 m|kunyang chhish east
+7400|Terich Mir West III|7,400 m|terich mir west iii
+7388|Ultar|7,388 m|ultar
+7385|Rimo I|7,385 m|rimo i
+7380|Sherpi Kangri|7,380 m|sherpi kangri
+7371|Churen Himal|7,371 m|churen himal
+7367|Labuche Kang|7,367 m|labuche kang
+7365|Kirat Chuli|7,365 m|kirat chuli
+7365|Yebokangal Ri|7,365 m|yebokangal ri
+7355|Abi Gamin|7,355 m|abi gamin
+7350|Nangpai Gosum|7,350 m|nangpai gosum
+7350|Gimmigela Chuli|7,350 m|gimmigela chuli
+7350|Kunyang Chhish West|7,350 m|kunyang chhish west
+7349|Talung|7,349 m|talung
+7338|Saraghrar|7,338 m|saraghrar
+7338|Terich Mir West IV|7,338 m|terich mir west iv
+7330|Yutmaru Sar|7,330 m|yutmaru sar
+7329|Bojohagur Duanasir|7,329 m|bojohagur duanasir
+7326|Chomolhari|7,326 m|chomolhari
+7321|Nangpai Gosum II|7,321 m|nangpai gosum ii
+7319|Chamlang|7,319 m|chamlang
+7315|Chongtar Kangri|7,315 m|chongtar kangri
+7312|Baltoro Kangri|7,312 m|baltoro kangri
+7308|Siguang Ri|7,308 m|siguang ri
+7299|Kangpenqing|7,299 m|kangpenqing
+7295|The Crown|7,295 m|the crown
+7294|Gyala Peri|7,294 m|gyala peri
+7292|Porong Ri|7,292 m|porong ri
+7291|Shingeik Zom|7,291 m|shingeik zom
+7286|Summa Ri|7,286 m|summa ri
+7285|Baintha Brakk|7,285 m|baintha brakk
+7282|K6|7,282 m|k6
+7273|Muztagh Tower|7,273 m|muztagh tower
+7272|Mana|7,272 m|mana
+7266|Diran|7,266 m|diran
+7250|Urdok Kangri|7,250 m|urdok kangri
+7246|Putha Hiunchuli|7,246 m|putha hiunchuli
+7245|Apsarasas Kangri|7,245 m|apsarasas kangri
+7242|Mukut Parbat|7,242 m|mukut parbat
+7233|Rimo Kangri III|7,233 m|rimo kangri iii
+7227|Langtang Lirung|7,227 m|langtang lirung
+7227|Khartaphu|7,227 m|khartaphu
+7220|Kangphu Kang|7,220 m|kangphu kang
+7219|Annapurna South|7,219 m|annapurna south
+7206|Noijin Kangsang|7,206 m|noijin kangsang
+7205|Langtang Ri|7,205 m|langtang ri
+7202|Singhi Kangri|7,202 m|singhi kangri
+7202|Malangutti Sar|7,202 m|malangutti sar`},
+{q:"A James Bond actor with lots of films",u:"official Bond films",f:v=>100*(v/7)**1,d:`
+*7|Roger Moore|7 films|roger moore,moore
+*6|Sean Connery|6 films|sean connery,connery
+*5|Daniel Craig|5 films|daniel craig,craig
+*4|Pierce Brosnan|4 films|pierce brosnan,brosnan
+*2|Timothy Dalton|2 films|timothy dalton,dalton
+*1|George Lazenby|1 films|george lazenby,lazenby`},
+{q:"A long river",u:"length",f:v=>100*(v/6650)**1.3,d:`
+*6650|Nile|6,650 km|nile,river nile
+*6400|Amazon|~6,400 km|amazon
+*6300|Yangtze|6,300 km|yangtze,chang jiang,changjiang
+6275|Mississippi–Missouri|6,275 km|mississippi missouri,missouri mississippi
+5539|Yenisei|5,539 km|yenisei,yenisei river
+5464|Yellow River|5,464 km|yellow river,huang he
+5410|Ob–Irtysh|5,410 km|ob irtysh
+4880|Paraná|4,880 km|parana,rio de la plata
+*4700|Congo|4,700 km|congo,zaire
+4444|Amur|4,444 km|amur
+4400|Lena|4,400 km|lena
+4350|Mekong|4,350 km|mekong
+4241|Mackenzie|4,241 km|mackenzie
+4180|Niger|4,180 km|niger
+3767|Missouri|3,767 km|missouri
+*3730|Mississippi|3,730 km|mississippi
+3530|Volga|3,530 km|volga,volga river
+3190|Yukon|3,190 km|yukon
+3180|Indus|3,180 km|indus
+3058|St. Lawrence|3,058 km|st lawrence,saint lawrence
+3051|Rio Grande|3,051 km|rio grande,rio grande river
+2900|Brahmaputra|~2,900 km|brahmaputra
+*2850|Danube|2,850 km|danube,danube river,the danube,blue danube
+2800|Euphrates|2,800 km|euphrates
+2574|Zambezi|2,574 km|zambezi,zambezi river
+2525|Ganges|2,525 km|ganges,ganga,ganges river
+2508|Murray|2,508 km|murray
+2330|Colorado|2,330 km|colorado,grand canyon river
+2140|Orinoco|2,140 km|orinoco
+1850|Tigris|1,850 km|tigris
+*1230|Rhine|1,230 km|rhine,rhine river
+1094|Elbe|1,094 km|elbe,vistula,oder,ebro,tagus,douro,po,rhone,garonne
+1012|Loire|1,012 km|loire
+777|Seine|777 km|seine
+507|Hudson|507 km|hudson
+406|Tiber|406 km|tiber
+*346|Thames|346 km|thames,river thames,the thames
+2000|Columbia|2,000 km|tennessee river
+354|Severn|354 km|river severn,shannon
+5|Stream|a few km|stream,creek,brook
+x|Not a river|That's not a river!|amazon rainforest,gulf stream,ocean current,river song,river phoenix
+x|Fictional|Real rivers only!|river styx,styx,the river styx,anduin
+4248|Irtysh|~4,248 km|irtysh
+3650|Ob|~3,650 km|ob
+3200|Salween River|~3,200 km|salween river,salween
+3100|Juruá River|~3,100 km|juruá river,juruá
+2989|Nizhnyaya Tunguska|~2,989 km|nizhnyaya tunguska
+2960|Purus River|~2,960 km|purus river,purus
+2840|Yarlung Tsangpo River|~2,840 km|yarlung tsangpo river,yarlung tsangpo
+2820|Japurá River|~2,820 km|japurá river,japurá
+2814|São Francisco River|~2,814 km|são francisco river,são francisco
+2657|Fraser River|~2,657 km|fraser river,fraser
+2650|Vilyuy|~2,650 km|vilyuy
+2621|Paraguay River|~2,621 km|paraguay river,paraguay
+2620|Amu Darya|~2,620 km|amu darya
+2620|White Nile|~2,620 km|white nile
+2450|Tocantins River|~2,450 km|tocantins river,tocantins
+2450|Ishim|~2,450 km|ishim
+2428|Ural|~2,428 km|ural
+2400|Pearl River|~2,400 km|pearl river,pearl
+2364|Arkansas River|~2,364 km|arkansas river,arkansas
+2285|Dnieper|~2,285 km|dnieper
+2273|Aldan|~2,273 km|aldan
+2272|Kasai River|~2,272 km|kasai river,kasai
+2270|Olenyok|~2,270 km|olenyok
+2250|Rio Negro|~2,250 km|rio negro
+2212|Syr Darya|~2,212 km|syr darya
+2200|Orange River|~2,200 km|orange river,orange
+2197|Xi River|~2,197 km|xi river,xi
+2189|Red River|~2,189 km|red river,red
+2170|Irrawaddy River|~2,170 km|irrawaddy river,irrawaddy
+2129|Kolyma|~2,129 km|kolyma
+2030|Tarim River|~2,030 km|tarim river,tarim
+1974|Chenab River|~1,974 km|chenab river,chenab
+1930|Mamoré River|~1,930 km|mamoré river,mamoré
+1930|Tapajós River|~1,930 km|tapajós river,tapajós
+1923|Peace River|~1,923 km|peace river,peace
+1910|Araguaia River|~1,910 km|araguaia river,araguaia
+1870|Don|~1,870 km|don
+1870|Songhua River|~1,870 km|songhua river,songhua
+1865|Podkamennaya Tunguska|~1,865 km|podkamennaya tunguska
+1837|Vitim|~1,837 km|vitim
+1809|Pechora|~1,809 km|pechora
+1805|Kama|~1,805 km|kama
+1800|Lualaba River|~1,800 km|lualaba river,lualaba
+1799|Chulym|~1,799 km|chulym
+1790|Uruguay River|~1,790 km|uruguay river,uruguay
+1783|Blue Nile|~1,783 km|blue nile
+1779|Angara|~1,779 km|angara
+1770|Kwango River|~1,770 km|kwango river,kwango
+1750|Limpopo River|~1,750 km|limpopo river,limpopo
+1737|Marañón River|~1,737 km|marañón river,marañón
+1735|Snake River|~1,735 km|snake river,snake
+1726|Indigirka|~1,726 km|indigirka
+1700|Itonomas River|~1,700 km|itonomas river,itonomas
+1658|Jubba River|~1,658 km|jubba river,jubba
+1640|Xingu River|~1,640 km|xingu river,xingu
+1621|Ket|~1,621 km|ket
+1620|Argun River|~1,620 km|argun river,argun
+1610|Putumayo River|~1,610 km|putumayo river,putumayo
+1609|Churchill River|~1,609 km|churchill river,churchill
+1600|Solimões|~1,600 km|solimões
+1600|Okavango River|~1,600 km|okavango river,okavango
+1591|Tobol|~1,591 km|tobol
+1590|Alazeya|~1,590 km|alazeya
+1580|Apure River|~1,580 km|apure river,apure
+1579|Ohio River|~1,579 km|ohio river,ohio
+1577|Kafue River|~1,577 km|kafue river,kafue
+1540|Nu River|~1,540 km|nu river,nu
+1532|Han River|~1,532 km|han river,han
+1528|Magdalena River|~1,528 km|magdalena river,magdalena
+1515|Desaguadero River|~1,515 km|desaguadero river,desaguadero`},
+{q:"A big US state",u:"area",f:v=>100*(v/1723)**0.6,d:`
+*1723|Alaska|1,723,000 km²|alaska
+*696|Texas|696,000 km²|texas
+*424|California|424,000 km²|california
+*381|Montana|381,000 km²|montana
+*315|New Mexico|315,000 km²|new mexico
+*295|Arizona|295,000 km²|arizona
+286|Nevada|286,000 km²|nevada
+269|Colorado|269,000 km²|colorado
+254|Oregon|254,000 km²|oregon
+253|Wyoming|253,000 km²|wyoming
+250|Michigan|250,000 km²|michigan
+225|Minnesota|225,000 km²|minnesota
+*170|Florida|170,000 km²|florida
+*141|New York|141,000 km²|new york
+*27|Massachusetts|27,000 km²|massachusetts
+*4|Rhode Island|4,000 km²|rhode island
+219.653|Utah|219,653 km²|utah
+216.699|Idaho|216,699 km²|idaho
+213.1|Kansas|213,100 km²|kansas
+200.52|Nebraska|200,520 km²|nebraska
+199.729|South Dakota|199,729 km²|south dakota
+184.827|Washington|184,827 km²|washington
+183.108|North Dakota|183,108 km²|north dakota
+181.195|Oklahoma|181,195 km²|oklahoma
+180.533|Missouri|180,533 km²|missouri
+169.64|Wisconsin|169,640 km²|wisconsin
+153.909|Georgia|153,909 km²|georgia
+149.998|Illinois|149,998 km²|illinois
+145.746|Iowa|145,746 km²|iowa
+139.39|North Carolina|139,390 km²|north carolina
+137.733|Arkansas|137,733 km²|arkansas
+135.765|Alabama|135,765 km²|alabama
+135.382|Louisiana|135,382 km²|louisiana
+125.443|Mississippi|125,443 km²|mississippi
+119.283|Pennsylvania|119,283 km²|pennsylvania
+116.096|Ohio|116,096 km²|ohio
+110.862|Virginia|110,862 km²|virginia
+109.247|Tennessee|109,247 km²|tennessee
+104.659|Kentucky|104,659 km²|kentucky
+94.321|Indiana|94,321 km²|indiana
+91.646|Maine|91,646 km²|maine
+82.931|South Carolina|82,931 km²|south carolina
+62.755|West Virginia|62,755 km²|west virginia
+32.134|Maryland|32,134 km²|maryland
+28.311|Hawaii|28,311 km²|hawaii
+24.923|Vermont|24,923 km²|vermont
+24.214|New Hampshire|24,214 km²|new hampshire
+22.5914|New Jersey|22,591 km²|new jersey
+14.357|Connecticut|14,357 km²|connecticut
+6.452|Delaware|6,452 km²|delaware`},
+{q:"A long-serving UK prime minister",u:"days in office",f:v=>100*(v/8693)**1,d:`
+*8693|William Pitt the Younger|23.8 years|william pitt the younger,younger,william younger
+*7607|Robert Walpole|20.8 years|robert walpole,walpole
+*5418|Robert Jenkinson, 2nd Earl of Liverpool|14.8 years|robert jenkinson, 2nd earl of liverpool,robert jenkinson,jenkinson,lord liverpool,liverpool
+5000|Robert Gascoyne-Cecil, 3rd Marquess of Salisbury|13.7 years|robert gascoyne-cecil, 3rd marquess of salisbury,robert gascoyne-cecil,gascoyne-cecil,lord salisbury,salisbury
+4508|William Ewart Gladstone|12.3 years|william ewart gladstone,gladstone,william gladstone
+4436|Frederick North, 2nd Earl of Guilford|12.1 years|frederick north, 2nd earl of guilford,frederick north,north,lord guilford,guilford
+4226|Margaret Thatcher|11.6 years|margaret thatcher,thatcher
+3844|Henry Pelham|10.5 years|henry pelham,pelham
+3708|Tony Blair|10.2 years|tony blair,blair
+*3429|Henry Temple, 3rd Viscount Palmerston|9.4 years|henry temple, 3rd viscount palmerston,henry temple,temple,lord 3rd viscount palmerston,3rd viscount palmerston
+3163|H. H. Asquith|8.7 years|h. h. asquith,asquith,h. asquith
+3160|Winston Churchill|8.7 years|winston churchill,churchill
+2835|Harold Wilson|7.8 years|harold wilson,wilson
+2765|Thomas Pelham-Holles, 1st Duke of Newcastle-upon-Tyne|7.6 years|thomas pelham-holles, 1st duke of newcastle-upon-tyne,thomas pelham-holles,pelham-holles,lord newcastle-upon-tyne,newcastle-upon-tyne
+2633|Stanley Baldwin|7.2 years|stanley baldwin,baldwin
+2530|Benjamin Disraeli|6.9 years|benjamin disraeli,disraeli
+2480|Ramsay MacDonald|6.8 years|ramsay macdonald,macdonald
+2473|Harold Macmillan|6.8 years|harold macmillan,macmillan
+*2447|William Lamb, 2nd Viscount Melbourne|6.7 years|william lamb, 2nd viscount melbourne,william lamb,lamb,lord 2nd viscount melbourne,2nd viscount melbourne
+2347|John Major|6.4 years|john major,major
+2306|John Russell, 1st Earl Russell|6.3 years|john russell, 1st earl russell,john russell,russell,lord 1st earl russell,1st earl russell
+2283|Clement Attlee|6.3 years|clement attlee,attlee
+2255|David Cameron|6.2 years|david cameron,cameron
+2143|David Lloyd George|5.9 years|david lloyd george,george,david george
+1883|Robert Peel|5.2 years|robert peel,peel
+1385|Edward Smith-Stanley, 14th Earl of Derby|3.8 years|edward smith-stanley, 14th earl of derby,edward smith-stanley,smith-stanley,lord derby,derby
+1354|Edward Heath|3.7 years|edward heath,heath
+*1332|Charles Grey, 2nd Earl Grey|3.6 years|charles grey, 2nd earl grey,charles grey,grey,lord 2nd earl grey,2nd earl grey
+1243|Arthur Balfour|3.4 years|arthur balfour,balfour
+1179|William Cavendish-Bentinck, 3rd Duke of Portland|3.2 years|william cavendish-bentinck, 3rd duke of portland,william cavendish-bentinck,cavendish-bentinck,lord portland,portland
+1153|Henry Addington, 1st Viscount Sidmouth|3.2 years|henry addington, 1st viscount sidmouth,henry addington,addington,lord 1st viscount sidmouth,1st viscount sidmouth
+1140|Boris Johnson|3.1 years|boris johnson,johnson
+1124|James Callaghan|3.1 years|james callaghan,callaghan
+1106|Theresa May|3.0 years|theresa may,may
+1078|Neville Chamberlain|3.0 years|neville chamberlain,chamberlain
+1051|Arthur Wellesley, 1st Duke of Wellington|2.9 years|arthur wellesley, 1st duke of wellington,arthur wellesley,wellesley,lord wellington,wellington
+*1049|Gordon Brown|2.9 years|gordon brown,brown
+950|Spencer Perceval|2.6 years|spencer perceval,perceval
+850|Henry Campbell-Bannerman|2.3 years|henry campbell-bannerman,campbell-bannerman
+819|George Grenville|2.2 years|george grenville,grenville
+807|William Pitt, 1st Earl of Chatham|2.2 years|william pitt, 1st earl of chatham,william pitt,pitt,lord chatham,chatham
+772|George Hamilton-Gordon, 4th Earl of Aberdeen|2.1 years|george hamilton-gordon, 4th earl of aberdeen,george hamilton-gordon,hamilton-gordon,lord aberdeen,aberdeen
+745|Keir Starmer|2.0 years|keir starmer,starmer
+644|Anthony Eden|1.8 years|anthony eden,eden
+619|Rishi Sunak|1.7 years|rishi sunak,sunak
+*501|Spencer Compton, 1st Earl of Wilmington|1.4 years|spencer compton, 1st earl of wilmington,spencer compton,compton,lord wilmington,wilmington
+478|Charles Watson-Wentworth, 2nd Marquess of Rockingham|1.3 years|charles watson-wentworth, 2nd marquess of rockingham,charles watson-wentworth,watson-wentworth,lord rockingham,rockingham
+474|Archibald Primrose, 5th Earl of Rosebery|1.3 years|archibald primrose, 5th earl of rosebery,archibald primrose,primrose,lord rosebery,rosebery
+471|Augustus FitzRoy, 3rd Duke of Grafton|1.3 years|augustus fitzroy, 3rd duke of grafton,augustus fitzroy,fitzroy,lord grafton,grafton
+413|William Wyndham Grenville, 1st Baron Grenville|1.1 years|william wyndham grenville, 1st baron grenville,william wyndham grenville,lord 1st baron grenville,1st baron grenville
+363|Alec Douglas-Home|363 days|alec douglas-home,douglas-home
+317|John Stuart, 3rd Earl of Bute|317 days|john stuart, 3rd earl of bute,john stuart,stuart,lord bute,bute
+272|William Petty, 2nd Earl of Shelburne|272 days|william petty, 2nd earl of shelburne,william petty,petty,lord shelburne,shelburne
+221|William Cavendish, 4th Duke of Devonshire|221 days|william cavendish, 4th duke of devonshire,william cavendish,cavendish,lord devonshire,devonshire
+*211|Bonar Law|211 days|bonar law,law
+147|Andy Burnham|147 days|andy burnham,burnham
+143|F. J. Robinson, 1st Viscount Goderich|143 days|f. j. robinson, 1st viscount goderich,f. j. robinson,robinson,lord 1st viscount goderich,1st viscount goderich
+120|George Canning|120 days|george canning,canning
+*49|Liz Truss|49 days|liz truss,truss
+x|Not a prime minister|UK prime ministers only!|king charles,queen elizabeth`},
+{q:"A high capital city",u:"altitude",f:v=>100*(v/3640)**1,d:`
+*3640|La Paz|~3,640 m|la paz
+*2850|Quito|~2,850 m|quito
+*2640|Bogotá|~2,640 m|bogota
+*2355|Addis Ababa|~2,355 m|addis ababa,addis
+*2325|Asmara|~2,325 m|asmara
+*2320|Thimphu|~2,320 m|thimphu
+*2250|Sanaa|~2,250 m|sanaa,sana a
+*2240|Mexico City|~2,240 m|mexico city
+*1800|Kabul|~1,800 m|kabul
+*1700|Nairobi|~1,700 m|nairobi
+*1400|Kathmandu|~1,400 m|kathmandu
+*667|Madrid|~650 m|madrid
+*10|London|~10 m|london
+2810|Sucre|~2,810 m|sucre
+1650|Windhoek|~1,650 m|windhoek
+1600|Maseru|~1,600 m|maseru
+1567|Kigali|~1,567 m|kigali
+1504|Gitega|~1,504 m|gitega
+1500|Guatemala City|~1,500 m|guatemala city
+1494|Harare|~1,494 m|harare
+1395|Bloemfontein|~1,395 m|bloemfontein
+1350|Ulaanbaatar|~1,350 m|ulaanbaatar
+1339|Pretoria|~1,339 m|pretoria
+1279|Lusaka|~1,279 m|lusaka
+1276|Antananarivo|~1,276 m|antananarivo
+1243|Mbabane|~1,243 m|mbabane
+1190|Kampala|~1,190 m|kampala
+1179|Tehran|~1,179 m|tehran
+1171|Brasília|~1,171 m|brasília
+1161|San José|~1,161 m|san josé
+1120|Dodoma|~1,120 m|dodoma
+1050|Lilongwe|~1,050 m|lilongwe
+1022|Andorra la Vella|~1,022 m|andorra la vella
+1014|Gaborone|~1,014 m|gaborone
+990|Tegucigalpa|~990 m|tegucigalpa
+987|Yerevan|~987 m|yerevan
+938|Ankara|~938 m|ankara
+920|Caracas|~920 m|caracas
+847|Ramallah|~847 m|ramallah
+776|Amman|~776 m|amman
+764|Yaoundé|~764 m|yaoundé
+760|East Jerusalem|~760 m|east jerusalem
+754|Jerusalem|~754 m|jerusalem
+750|Bishkek|~750 m|bishkek
+706|Dushanbe|~706 m|dushanbe
+694|Lobamba|~694 m|lobamba
+680|Damascus|~680 m|damascus
+675|San Marino|~675 m|san marino
+670|San Salvador|~670 m|san salvador
+652|Pristina|~652 m|pristina
+620|Islamabad|~620 m|islamabad
+612|Riyadh|~612 m|riyadh
+578|Canberra|~578 m|canberra
+575|Tbilisi|~575 m|tbilisi
+575|Santiago|~575 m|santiago
+560|Sofia|~560 m|sofia
+550|Juba|~550 m|juba
+542|Bern|~542 m|bern
+542|Vienna|~542 m|vienna
+527|Sarajevo|~527 m|sarajevo
+455|Tashkent|~455 m|tashkent
+455|Vaduz|~455 m|vaduz
+454|Ciudad de la Paz|~454 m|ciudad de la paz
+382|Khartoum|~382 m|khartoum
+369|Bangui|~369 m|bangui
+360|Abuja|~360 m|abuja
+350|Bamako|~350 m|bamako
+347|Astana|~347 m|astana
+320|Brazzaville|~320 m|brazzaville
+309|Ljubljana|~309 m|ljubljana
+305|Ouagadougou|~305 m|ouagadougou
+300|Luxembourg|~300 m|luxembourg
+298|N'Djamena|~298 m|n'djamena
+280|Minsk|~280 m|minsk
+251|Skopje|~251 m|skopje
+240|Kinshasa|~240 m|kinshasa
+235|Prague|~235 m|prague
+220|Nicosia|~220 m|nicosia
+219|Ashgabat|~219 m|ashgabat
+216|New Delhi|~216 m|new delhi
+214|Yamoussoukro|~214 m|yamoussoukro
+207|Niamey|~207 m|niamey
+179|Kyiv|~179 m|kyiv
+174|Vientiane|~174 m|vientiane
+156|Moscow|~156 m|moscow
+154|Lima|~154 m|lima
+152|Bratislava|~152 m|bratislava
+137|São Tomé|~137 m|são tomé
+135|Rabat|~135 m|rabat
+134|Port Louis|~134 m|port louis
+127|Paris|~127 m|paris
+127|Zagreb|~127 m|zagreb
+118|Warsaw|~118 m|warsaw
+117|Belgrade|~117 m|belgrade
+117|Budapest|~117 m|budapest
+115|Naypyidaw|~115 m|naypyidaw
+112|Vilnius|~112 m|vilnius
+110|Tirana|~110 m|tirana
+100|Lisbon|~100 m|lisbon
+98|Port-au-Prince|~98 m|port-au-prince
+91|Jakarta|~91 m|jakarta
+85|Chișinău|~85 m|chișinău
+81|Tripoli|~81 m|tripoli
+80|Palikir|~80 m|palikir
+76|Belmopan|~76 m|belmopan
+74|Athens|~74 m|athens
+74|Port Moresby|~74 m|port moresby
+72|Washington, D.C.|~72 m|washington, d.c.
+70|Brussels|~70 m|brussels
+70|Ottawa|~70 m|ottawa
+70|Bucharest|~70 m|bucharest
+69|Muscat|~69 m|muscat
+66|Kuala Lumpur|~66 m|kuala lumpur
+61|Accra|~61 m|accra
+59|Havana|~59 m|havana
+59|Port Vila|~59 m|port vila
+56|Valletta|~56 m|valletta
+49|Podgorica|~49 m|podgorica
+43|Beijing|~43 m|beijing
+43|Asunción|~43 m|asunción
+43|Roseau|~43 m|roseau
+41|Montevideo|~41 m|montevideo
+38|Seoul|~38 m|seoul
+38|Pyongyang|~38 m|pyongyang
+38|Porto-Novo|~38 m|porto-novo
+34|Berlin|~34 m|berlin
+34|Baghdad|~34 m|baghdad
+34|Nassau|~34 m|nassau
+31|Maputo|~31 m|maputo
+30|St. George's|~30 m|st. george's
+29|Moroni|~29 m|moroni
+29|Honiara|~29 m|honiara
+28|Tallinn|~28 m|tallinn
+27|Sri Jayawardenepura Kotte|~27 m|sri jayawardenepura kotte
+26|Freetown|~26 m|freetown
+25|Buenos Aires|~25 m|buenos aires
+25|Yaren District|~25 m|yaren district
+23|Cairo|~23 m|cairo
+21|Rome|~21 m|rome
+20|Panama City|~20 m|panama city
+20|Dublin|~20 m|dublin
+17|Helsinki|~17 m|helsinki
+16|Hanoi|~16 m|hanoi
+16|Kuwait City|~16 m|kuwait city
+15|Basseterre|~15 m|basseterre
+14|Copenhagen|~14 m|copenhagen
+14|Abu Dhabi|~14 m|abu dhabi
+14|Djibouti|~14 m|djibouti
+14|Bandar Seri Begawan|~14 m|bandar seri begawan
+14|Santo Domingo|~14 m|santo domingo
+13|Conakry|~13 m|conakry
+13|Libreville|~13 m|libreville
+11|Phnom Penh|~11 m|phnom penh
+11|Dili|~11 m|dili
+11|Kingstown|~11 m|kingstown
+10|Taipei|~10 m|taipei
+10|Lomé|~10 m|lomé
+10|Dakar|~10 m|dakar
+9|Manila|~9 m|manila
+9|Mogadishu|~9 m|mogadishu
+9|Kingston|~9 m|kingston
+8|Reykjavík|~8 m|reykjavík
+7|Nouakchott|~7 m|nouakchott
+6|Aden|~6 m|aden
+6|Tokyo|~6 m|tokyo
+6|Riga|~6 m|riga
+6|Luanda|~6 m|luanda
+5|Cape Town|~5 m|cape town
+4|Dhaka|~4 m|dhaka
+4|Tunis|~4 m|tunis
+3|Paramaribo|~3 m|paramaribo
+3|Georgetown|~3 m|georgetown
+3|Majuro|~3 m|majuro
+3|Nukuʻalofa|~3 m|nukuʻalofa
+3|Port of Spain|~3 m|port of spain
+3|South Tarawa|~3 m|south tarawa
+2|Bangkok|~2 m|bangkok
+2|Malé|~2 m|malé
+2|Apia|~2 m|apia
+2|Castries|~2 m|castries
+1|Bridgetown|~1 m|bridgetown
+1|Praia|~1 m|praia
+1|Colombo|~1 m|colombo
+0|Algiers|~0 m|algiers
+0|Beirut|~0 m|beirut
+0|Doha|~0 m|doha
+0|Wellington|~0 m|wellington
+0|Suva|~0 m|suva
+0|Banjul|~0 m|banjul
+0|Bissau|~0 m|bissau
+0|St. John's|~0 m|st. john's
+-2|Amsterdam|~-2 m|amsterdam
+-28|Baku|~-28 m|baku`},
+{q:"A big lake",u:"area",f:v=>100*(v/371000)**0.5,d:`
+*371000|Caspian Sea|371,000 km²|caspian,caspian sea
+*82100|Lake Superior|82,100 km²|superior,lake superior
+*68870|Lake Victoria|68,870 km²|victoria,lake victoria
+59600|Lake Huron|59,600 km²|huron,lake huron
+58000|Lake Michigan|58,000 km²|michigan,lake michigan
+32600|Lake Tanganyika|32,600 km²|tanganyika
+*31500|Lake Baikal|31,500 km²|baikal,lake baikal
+31153|Great Bear Lake|31,153 km²|great bear lake,great bear
+29600|Lake Malawi|29,600 km²|malawi,lake malawi,lake nyasa,nyasa
+28568|Great Slave Lake|28,568 km²|great slave
+25700|Lake Erie|25,700 km²|erie,lake erie
+19000|Lake Ontario|19,000 km²|ontario,lake ontario
+18130|Lake Ladoga|18,130 km²|ladoga
+12500|Lake Vostok (under ice)|12,500 km²|vostok,lake vostok
+*8372|Lake Titicaca|8,372 km²|
+8502|Lake Volta (reservoir)|8,502 km²|volta,lake volta
+605|Dead Sea|605 km²|dead sea
+*581|Lake Geneva|581 km²|geneva,lake geneva,lac leman,lake constance,constance,garda,lake garda
+496|Lake Tahoe|496 km²|tahoe,lake tahoe
+146|Lake Como|146 km²|como,lake como
+*56|Loch Ness|56 km²|loch ness,loch,lake,lough neagh
+*14.7|Windermere|14.7 km²|windermere,lake district
+*0.001|Pond|~1,000 m²|pond,duck pond,puddle
+x|Not a lake|That's an ocean! Lakes only.|pacific,atlantic,indian ocean,arctic ocean,ocean,mediterranean
+24400|Lake Winnipeg|24,400 km²|winnipeg
+8264|Lake Nicaragua|8,264 km²|nicaragua
+4400|Great Salt Lake|~4,400 km²|great salt lake
+x|Not a lake|That's an ocean!|sea
+x|Fictional|Real lakes only!|lake hylia,lake town,black lake
+30750|Lake Ptolemy|30,750 km²|lake ptolemy
+18740|Lake Balkhash|18,740 km²|lake balkhash
+13210|Lake Maracaibo|13,210 km²|lake maracaibo
+10000|Lagoa dos Patos|10,000 km²|lagoa dos patos
+10000|Juyan Lake|10,000 km²|juyan lake
+9840|Lake Bangweulu|9,840 km²|lake bangweulu
+9800|Lake Onega|9,800 km²|lake onega
+9300|Kati Thanda–Lake Eyre|9,300 km²|kati thanda–lake eyre
+8598.7|Devils Lake|8,599 km²|devils lake
+8562|Titicaca|8,562 km²|titicaca
+7850|Lake Athabasca|7,850 km²|lake athabasca
+6500|Reindeer Lake|6,500 km²|reindeer lake
+6236|Issyk-Kul|6,236 km²|issyk-kul
+5650|Vänern|5,650 km²|vänern
+5270|Lake Albert|5,270 km²|lake albert
+5164|Lake Winnipegosis|5,164 km²|lake winnipegosis
+5100|Poyang Lake|5,100 km²|poyang lake
+5051|Nettilling Lake|5,051 km²|nettilling lake
+5000|Lake Ağgöl|5,000 km²|lake ağgöl
+4737|Lake Mackay|4,737 km²|lake mackay
+4650|Lake Mweru|4,650 km²|lake mweru
+4624|Lake Manitoba|4,624 km²|lake manitoba
+4560|Taymyr|4,560 km²|taymyr
+4400|Saimaa|4,400 km²|saimaa
+4400|Qinghai Lake|4,400 km²|qinghai lake
+4350|Dongting Lake|4,350 km²|dongting lake
+4350|Lake of the Woods|4,350 km²|lake of the woods
+4350|Lake Gairdner|4,350 km²|lake gairdner
+4220|Sobradinho Reservoir|4,220 km²|sobradinho reservoir
+4190|Khanka|4,190 km²|khanka
+4000|Arnasai Lakes|4,000 km²|arnasai lakes
+3994|Lagoa Mirim|3,994 km²|lagoa mirim
+3955|Sarygamysh Lake|3,955 km²|sarygamysh lake
+3833|Dubawnt Lake|3,833 km²|dubawnt lake
+3600|Lake Tana|3,600 km²|lake tana
+3543|Lake Peipus|3,543 km²|lake peipus
+3300|North Aral Sea|3,300 km²|north aral sea
+3115|Amadjuak Lake|3,115 km²|amadjuak lake
+3069|Lake Melville|3,069 km²|lake melville`},
+{q:"A planet in the solar system",u:"width",f:v=>100*(v/139820)**0.6,d:`
+*139820|Jupiter|139,820 km|jupiter
+*116460|Saturn|116,460 km|saturn
+*50724|Uranus|50,724 km|uranus
+49244|Neptune|49,244 km|neptune
+*12742|Earth|12,742 km|earth,the earth,world,planet earth,our planet
+12104|Venus|12,104 km|venus
+*6779|Mars|6,779 km|mars,red planet
+*4879|Mercury|4,879 km|mercury
+*2377|Pluto (dwarf planet)|2,377 km|pluto
+2326|Eris (dwarf planet)|2,326 km|eris
+1632|Haumea (dwarf planet)|~1,600 km|haumea
+1430|Makemake (dwarf planet)|~1,430 km|makemake
+939|Ceres (dwarf planet)|939 km|ceres
+x|Not a planet|That's a moon! Planets only.|moon,the moon,ganymede,titan,europa,io,callisto
+x|Not a planet|That's a star! Planets only.|sun,the sun
+x|Not found|Not discovered yet! Try again.|planet nine,planet x,nibiru,theia
+x|Not a planet|That's a dwarf planet!|sedna
+x|Not in the solar system|Solar system only!|kepler 22b,proxima b,trappist 1e,tatooine,pandora,arrakis,krypton`},
+{q:"A populous EU country",u:"population",f:v=>100*(v/8.34671e+07)**0.6,d:`
+*8.34671e+07|Germany|~83.5 million|germany
+*6.86056e+07|France|~68.6 million|france
+*6.73266e+07|United Kingdom|~67.3 million|united kingdom
+5.88507e+07|Italy|~58.9 million|italy
+*4.85929e+07|Spain|~48.6 million|spain
+3.75631e+07|Poland|~37.6 million|poland
+1.90538e+07|Romania|~19.1 million|romania
+1.18256e+07|Belgium|~11.8 million|belgium
+*1.09095e+07|Czech Republic|~10.9 million|czech republic
+1.06095e+07|Sweden|~10.6 million|sweden
+1.04825e+07|Greece|~10.5 million|greece
+1.03479e+07|Portugal|~10.3 million|portugal
+*9.60363e+06|Hungary|~9.6 million|hungary
+8.97989e+06|Austria|~9.0 million|austria
+6.42321e+06|Bulgaria|~6.4 million|bulgaria
+5.65288e+06|Finland|~5.7 million|finland
+*5.40941e+06|Slovakia|~5.4 million|slovakia
+5.14914e+06|Ireland|~5.1 million|ireland
+3.87183e+06|Croatia|~3.9 million|croatia
+2.86e+06|Lithuania|~2.9 million|lithuania
+*2.06688e+06|Slovenia|~2.1 million|slovenia
+1.8451e+06|Latvia|~1.8 million|latvia
+1.37e+06|Estonia|~1.4 million|estonia
+1.34498e+06|Cyprus|~1.3 million|cyprus
+*690959|Luxembourg|~691,000|luxembourg
+*553214|Malta|~553,000|malta
+x|Not in the EU|The UK left the EU in 2020!|uk,united kingdom,britain,england
+x|Not in the EU|Not an EU member!|switzerland,norway,russia,turkey,ukraine`},
+{q:"A valuable chess piece",u:"points",f:v=>100*(v/100)**0.8,d:`
+*100|King|priceless|king
+*9|Queen|9|queen
+*5|Rook|5|castle
+*3.2|Bishop|3|bishop
+*3|Knight|3|horse
+*1|Pawn|1|pawn`},
+{q:"A big country in Africa",u:"area",f:v=>100*(v/2382)**0.7,d:`
+*2382|Algeria|2.38M km²|algeria
+*2345|DR Congo|2.35M km²|
+*1886|Sudan|1.89M km²|sudan
+*1760|Libya|1.76M km²|libya
+*1284|Chad|1.28M km²|chad
+*1267|Niger|1.27M km²|niger
+*1221|South Africa|1.22M km²|south africa
+*1002|Egypt|1.0M km²|egypt
+*924|Nigeria|924,000 km²|nigeria
+*580|Kenya|580,000 km²|kenya
+*447|Morocco|447,000 km²|morocco
+*26|Rwanda|26,000 km²|rwanda
+*0.46|Seychelles|459 km²|seychelles
+2345.41|Democratic Republic of the Congo|2.35M km²|democratic republic of the congo
+1246.7|Angola|1.25M km²|angola
+1241.23|Mali|1.24M km²|mali
+1129.82|Ethiopia|1.13M km²|ethiopia
+1030.7|Mauritania|1.03M km²|mauritania
+947.303|Tanzania|947,303 km²|tanzania
+825.615|Namibia|825,615 km²|namibia
+801.59|Mozambique|801,590 km²|mozambique
+752.618|Zambia|752,618 km²|zambia
+644.329|South Sudan|644,329 km²|south sudan
+637.657|Somalia|637,657 km²|somalia
+622.984|Central African Republic|622,984 km²|central african republic
+587.295|Madagascar|587,295 km²|madagascar
+581.737|Botswana|581,737 km²|botswana
+475.442|Cameroon|475,442 km²|cameroon
+390.757|Zimbabwe|390,757 km²|zimbabwe
+342|Congo|342,000 km²|congo,republic of the congo
+322.463|Ivory Coast|322,463 km²|ivory coast
+274.2|Burkina Faso|274,200 km²|burkina faso
+267.667|Gabon|267,667 km²|gabon
+245.857|Guinea|245,857 km²|guinea
+241.038|Uganda|241,038 km²|uganda
+238.535|Ghana|238,535 km²|ghana
+196.722|Senegal|196,722 km²|senegal
+163.61|Tunisia|163,610 km²|tunisia
+118.484|Malawi|118,484 km²|malawi
+117.6|Eritrea|117,600 km²|eritrea
+114.763|Benin|114,763 km²|benin
+111.369|Liberia|111,369 km²|liberia
+71.74|Sierra Leone|71,740 km²|sierra leone
+56.785|Togo|56,785 km²|togo
+36.125|Guinea-Bissau|36,125 km²|guinea-bissau
+32.9628|Lesotho|32,963 km²|lesotho
+28.051|Equatorial Guinea|28,051 km²|equatorial guinea
+27.834|Burundi|27,834 km²|burundi
+23.2|Djibouti|23,200 km²|djibouti
+17.364|Eswatini|17,364 km²|eswatini
+11.3|The Gambia|11,300 km²|the gambia
+4.033|Cape Verde|4,033 km²|cape verde
+2.04|Mauritius|2,040 km²|mauritius
+2.034|Comoros|2,034 km²|comoros
+1.001|São Tomé and Príncipe|1,001 km²|são tomé and príncipe`},
+{q:"A high-scoring dart",u:"points",f:v=>100*(v/60)**1,d:`
+*60|Treble 20|60|treble twenty,t20
+*57|Treble 19|57|treble 19
+*54|Treble 18|54|treble 18
+*50|Bullseye|50|bull,inner bull
+*40|Double 20|40|double 20
+*25|Outer bull|25|outer bull
+*20|Single 20|20|20,twenty
+*1|Single 1|1|1,one`},
+{q:"A big country in Europe",u:"area",f:v=>100*(v/603)**0.7,d:`
+*603|Ukraine|604,000 km²|ukraine
+*552|France|552,000 km² (mainland)|france
+*506|Spain|506,000 km²|spain
+*450|Sweden|450,000 km²|sweden
+*357|Germany|357,000 km²|germany
+*338|Finland|338,000 km²|finland
+*324|Norway|324,000 km²|norway
+*313|Poland|313,000 km²|poland
+*301|Italy|301,000 km²|italy
+*244|United Kingdom|244,000 km²|uk,britain,great britain
+*92|Portugal|92,000 km²|portugal
+*41|Switzerland|41,000 km²|switzerland
+*0.3|Malta|316 km²|malta
+17125.2|Russia|17.13M km²|russia
+2724.91|Kazakhstan|2.72M km²|kazakhstan
+2220.93|Denmark|2.22M km²|denmark,kingdom of denmark
+783.562|Turkey|783,562 km²|turkey
+238.397|Romania|238,397 km²|romania
+207.6|Belarus|207,600 km²|belarus
+131.957|Greece|131,957 km²|greece
+110.994|Bulgaria|110,994 km²|bulgaria
+103.004|Iceland|103,004 km²|iceland
+93.036|Hungary|93,036 km²|hungary
+88.499|Serbia|88,499 km²|serbia
+83.879|Austria|83,879 km²|austria
+78.871|Czech Republic|78,871 km²|czech republic
+69.797|Ireland|69,797 km²|ireland
+69.7|Georgia|69,700 km²|georgia
+65.3|Lithuania|65,300 km²|lithuania
+64.5938|Latvia|64,594 km²|latvia
+56.594|Croatia|56,594 km²|croatia
+51.2092|Bosnia and Herzegovina|51,209 km²|bosnia and herzegovina
+49.035|Slovakia|49,035 km²|slovakia
+45.339|Estonia|45,339 km²|estonia
+42.201|Netherlands|42,201 km²|netherlands,kingdom of the netherlands
+33.8435|Moldova|33,844 km²|moldova
+30.688|Belgium|30,688 km²|belgium
+28.748|Albania|28,748 km²|albania
+25.713|North Macedonia|25,713 km²|north macedonia
+20.271|Slovenia|20,271 km²|slovenia
+13.883|Montenegro|13,883 km²|montenegro
+10.909|Kosovo|10,909 km²|kosovo
+9.24245|Cyprus|9,242 km²|cyprus
+2.59305|Luxembourg|2,593 km²|luxembourg
+0.468|Andorra|468 km²|andorra
+0.1605|Liechtenstein|160 km²|liechtenstein
+0.0612|San Marino|61 km²|san marino
+0.00208|Monaco|2 km²|monaco
+0.00044|Vatican City|0 km²|vatican city`},
+{q:"A dice with lots of sides",u:"sides",f:v=>100*(v/120)**0.45,d:`
+*120|d120|120|disdyakis triacontahedron
+*100|d100|100|d100
+*20|d20|20|icosahedron
+*12|d12|12|dodecahedron
+*10|d10|10|d10
+*8|d8|8|octahedron
+*6|d6|6|cube,normal dice,dice
+*4|d4|4|tetrahedron
+*2|Coin|2|coin flip`},
+{q:"A big country in Asia",u:"area",f:v=>100*(v/9600)**0.6,d:`
+*9600|China|9.6M km²|china
+*3287|India|3.29M km²|india
+*2725|Kazakhstan|2.72M km²|kazakhstan
+*2150|Saudi Arabia|2.15M km²|saudi arabia
+*1905|Indonesia|1.9M km²|indonesia
+*1648|Iran|1.65M km²|iran
+*1564|Mongolia|1.56M km²|mongolia
+*881|Pakistan|881,000 km²|pakistan
+*784|Turkey|784,000 km²|turkiye
+*513|Thailand|513,000 km²|thailand
+*378|Japan|378,000 km²|japan
+*100|South Korea|100,000 km²|korea
+*0.73|Singapore|730 km²|singapore
+17125.2|Russia|17.13M km²|russia
+11418.2|Taiwan|11.42M km²|taiwan
+676.577|Myanmar|676,577 km²|myanmar
+652.23|Afghanistan|652,230 km²|afghanistan
+555|Yemen|555,000 km²|yemen
+491.21|Turkmenistan|491,210 km²|turkmenistan
+448.978|Uzbekistan|448,978 km²|uzbekistan
+437.072|Iraq|437,072 km²|iraq
+343.448|Philippines|343,448 km²|philippines
+331.69|Vietnam|331,690 km²|vietnam
+330.803|Malaysia|330,803 km²|malaysia
+309.5|Oman|309,500 km²|oman
+236.8|Laos|236,800 km²|laos
+199.951|Kyrgyzstan|199,951 km²|kyrgyzstan
+185.18|Syria|185,180 km²|syria
+181.035|Cambodia|181,035 km²|cambodia
+147.57|Bangladesh|147,570 km²|bangladesh
+147.181|Nepal|147,181 km²|nepal
+143.1|Tajikistan|143,100 km²|tajikistan
+120.54|North Korea|120,540 km²|north korea
+89.341|Jordan|89,341 km²|jordan
+86.6|Azerbaijan|86,600 km²|azerbaijan
+83.6|United Arab Emirates|83,600 km²|united arab emirates
+65.61|Sri Lanka|65,610 km²|sri lanka
+38.394|Bhutan|38,394 km²|bhutan
+29.7434|Armenia|29,743 km²|armenia
+20.77|Israel|20,770 km²|israel
+17.818|Kuwait|17,818 km²|kuwait
+14.9187|Timor-Leste|14,919 km²|timor-leste
+11.437|Qatar|11,437 km²|qatar
+10.452|Lebanon|10,452 km²|lebanon
+6.02|Palestine|6,020 km²|palestine
+5.76531|Brunei|5,765 km²|brunei
+0.7865|Bahrain|786 km²|bahrain
+0.298|Maldives|298 km²|maldives`},
+{q:"A big continent",u:"area",f:v=>100*(v/44.6)**0.8,d:`
+*44.6|Asia|44.6 million km²|asia
+*30.4|Africa|30.4 million km²|africa
+*24.7|North America|24.7 million km²|north america
+*17.8|South America|17.8 million km²|south america
+*14.2|Antarctica|14.2 million km²|antarctica
+*10.2|Europe|10.2 million km²|europe
+*8.6|Australia|8.6 million km²|australia,oceania`},
+{q:"A big country in South America",u:"area",f:v=>100*(v/8515)**0.6,d:`
+*8515|Brazil|8.5M km²|brazil
+*2780|Argentina|2.78M km²|argentina
+*1285|Peru|1.29M km²|peru
+*1141|Colombia|1.14M km²|colombia
+*1099|Bolivia|1.1M km²|bolivia
+*916|Venezuela|916,000 km²|venezuela
+*756|Chile|756,000 km²|chile
+*407|Paraguay|407,000 km²|paraguay
+*283|Ecuador|283,000 km²|ecuador
+*215|Guyana|215,000 km²|guyana
+*176|Uruguay|176,000 km²|uruguay
+*164|Suriname|164,000 km²|suriname`},
+{q:"A high-value Monopoly space",u:"price",f:v=>100*(v/400)**1,d:`
+*400|Mayfair|£400|mayfair,boardwalk
+*350|Park Lane|£350|park lane,park place
+*320|Bond Street|£320|bond street
+*300|Oxford or Regent Street|£300|oxford street,regent street
+*260|Leicester Square|£260|leicester square,piccadilly
+*220|Trafalgar Square|£220|trafalgar square,strand,fleet street
+*200|A station|£200|station,kings cross
+*150|Utility|£150|water works,electric company
+*100|The Angel Islington|£100|angel islington,euston road
+*60|Old Kent Road|£60|old kent road,whitechapel`},
+{q:"A tiny country",u:"area",f:v=>Math.max(1,100-100*Math.log(v/0.49)/Math.log(20000)),d:`
+*0.49|Vatican City|0.49 km²|vatican,vatican city,holy see
+*2.1|Monaco|2.1 km²|monaco
+*21|Nauru|21 km²|nauru
+*26|Tuvalu|26 km²|tuvalu
+*61|San Marino|61 km²|san marino
+*160|Liechtenstein|160 km²|liechtenstein
+181|Marshall Islands|181 km²|marshall islands
+261|Saint Kitts and Nevis|261 km²|saint kitts,st kitts and nevis
+*300|Maldives|~300 km²|maldives
+316|Malta|316 km²|malta
+*730|Singapore|~730 km²|singapore
+2586|Luxembourg|2,586 km²|luxembourg
+*5765|Brunei|~5,765 km²|brunei
+*9251|Cyprus|9,251 km²|cyprus`},
+{q:"A high playing card",u:"rank",f:v=>100*(v/14)**1,d:`
+*14|Ace|the top card|ace,ace of spades
+*13|King|second only to the ace|king
+*12|Queen|third|queen
+*11|Jack|fourth|jack
+*10|Ten|10|ten,10
+*9|Nine|9|nine,9
+*8|Eight|8|eight,8
+*7|Seven|7|seven,7
+*5|Five|5|five,5
+*2|Two|the lowest|two,2`},
+{q:"A best-selling games console",u:"units sold",f:v=>100*(v/160)**0.8,d:`
+*160|PlayStation 2|~160 million|ps2,playstation 2
+*155|Nintendo Switch|~155 million|switch
+*154|Nintendo DS|~154 million|ds
+*119|Game Boy|~119 million|gameboy,game boy
+*117|PlayStation 4|~117 million|ps4,playstation,playstation 4
+*102|PlayStation 1|~102 million|ps1
+*101|Wii|~101 million|wii
+*87|PlayStation 3|~87 million|ps3
+*84|Xbox 360|~84 million|360,xbox
+*80|PlayStation 5|~80 million|ps5
+*58|Xbox One|~58 million|xbox one
+*33|Nintendo 64|~33 million|n64
+*13|Wii U|~13 million|wii u`},
 {q:"A long war or conflict",u:"length",f:v=>100*(v/781)**0.35,d:`
 *781|Reconquista|~781 years|reconquista
 *335|Dutch–Scilly war|335 years on paper|three hundred and thirty five years war,scilly war
@@ -3513,58 +5762,6 @@ x|Fictional|Real bridges only!|bifrost,rainbow bridge,bridge of khazad dum
 3.9|Akashi Kaikyō Bridge|3.9 km|akashi kaikyo,akashi bridge
 x|Not a bridge|That's a tunnel!|gotthard
 x|Fictional|Real bridges only!|bridge to terabithia`},
-{q:"A heavy element",u:"atomic number",f:v=>100*(v/118)**1.5,d:`
-*1|Hydrogen|1|hydrogen
-2|Helium|2|helium
-3|Lithium|3|lithium
-*6|Carbon|6|carbon,diamond,graphite,beryllium,boron
-7|Nitrogen|7|nitrogen
-8|Oxygen|8|oxygen
-10|Neon|10|neon
-11|Sodium|11|sodium
-13|Aluminium|13|aluminium,aluminum
-14|Silicon|14|silicon
-17|Chlorine|17|chlorine
-20|Calcium|20|calcium
-22|Titanium|22|titanium
-*26|Iron|26|iron,steel,fe,cobalt
-28|Nickel|28|nickel
-29|Copper|29|copper
-30|Zinc|30|zinc
-47|Silver|47|silver,ag
-50|Tin|50|tin
-53|Iodine|53|iodine
-74|Tungsten|74|tungsten,wolfram
-76|Osmium|76 (densest)|osmium
-78|Platinum|78|platinum
-*79|Gold|79|gold,au
-80|Mercury|80|mercury,quicksilver,hg
-*82|Lead|82|lead,pb
-86|Radon|86|radon
-88|Radium|88|radium
-*92|Uranium|92|uranium,u
-94|Plutonium|94|plutonium,pu
-99|Einsteinium|99|einsteinium
-101|Mendelevium|101|mendelevium,nobelium,lawrencium
-106|Seaborgium|106|seaborgium
-111|Roentgenium|111|roentgenium
-113|Nihonium|113|nihonium
-114|Flerovium|114|flerovium
-115|Moscovium|115|moscovium
-116|Livermorium|116|livermorium
-117|Tennessine|117|tennessine
-*118|Oganesson|118|oganesson,element 118,ununoctium
-x|Fictional|Real elements only!|vibranium,adamantium,kryptonite,unobtanium,mithril,element 115 from call of duty,element zero
-x|Not an element|That's not an element! Try again.|water,salt,bronze,brass,neutronium,uranium 235
-77|Iridium|77|iridium
-95|Americium|95|americium
-98|Californium|98|californium
-100|Fermium|100|fermium
-104|Rutherfordium|104|rutherfordium,dubnium,bohrium,hassium
-109|Meitnerium|109|meitnerium,darmstadtium
-112|Copernicium|112|copernicium
-x|Not an element|That's a compound or alloy!|granite,titanium dioxide
-x|Fictional|Real elements only!|unobtainium,element 115 conspiracy,element x`},
 {q:"An old website or app",u:"years since launch",f:v=>100*(v/32)**1,d:`
 *32|Amazon / Yahoo|1994|amazon,yahoo
 *31|eBay|1995|ebay
@@ -3578,31 +5775,6 @@ x|Fictional|Real elements only!|unobtainium,element 115 conspiracy,element x`},
 *15|Snapchat|2011|snapchat
 *10|TikTok|2016|tik tok
 *3|Threads|2023|threads`},
-{q:"A big wave",u:"height",d:`
-*1|Ripple|cm|ripple,splash,puddle
-*3|Wave pool|~2 m|wave pool
-*10|Ocean wave|~2–5 m|wave,ocean wave,sea wave,storm wave
-*20|Big surf wave|~10–15 m|big wave,pipeline,jaws,mavericks,teahupoo,peahi
-33|Draupner rogue wave|25.6 m|draupner,rogue wave,freak wave
-*35|Nazaré record wave|~26 m surfed|nazare,biggest wave surfed
-40|2004 Indian Ocean tsunami|~30 m (51 m run-up)|2004 tsunami,boxing day tsunami,indian ocean tsunami,tsunami
-42|Tōhoku tsunami (2011)|~40 m run-up|tohoku,japan tsunami,2011 tsunami,fukushima
-*90|Lituya Bay megatsunami (1958)|524 m run-up|lituya bay,lituya,megatsunami
-*100|Chicxulub impact tsunami|~1.5 km|chicxulub,chicxulub tsunami,dinosaur tsunami,asteroid tsunami
-x|Not a water wave|Water waves only!|sound wave,radio wave,microwave,mexican wave,heat wave,gravitational wave,new wave
-2|Boat wake|~1 m|boat wake,wake,bath wave,cannonball
-8|Storm surf|~5 m|storm,swell
-15|Big wave surfing|~15–20 m|surfing wave
-22|Tsunami (typical)|~10 m|tidal wave
-30|Rogue wave|~25 m|monster wave
-36|Hurricane wave|~30 m|hurricane wave,typhoon wave
-38|Krakatoa tsunami (1883)|~30–40 m|krakatoa,krakatoa tsunami
-30|Storegga Slide tsunami|~20 m (prehistoric)|storegga,storegga slide
-50|Lake Vajont (1963)|~250 m|vajont,vajont dam
-55|Hunga Tonga tsunami|~90 m locally|hunga tonga,tonga
-60|Taan Fjord (2015)|193 m|taan fjord
-65|Greenland fjord (2023)|~200 m (seiche)|dickson fjord,greenland tsunami
-x|Not a water wave|That's not an ocean wave!|wave hello`},
 {q:"A very followed Instagram account",u:"followers",f:v=>100*(v/684)**0.8,d:`
 *684|Instagram|~684 million|instagram
 *679|Cristiano Ronaldo|~679 million|ronaldo,cristiano,cristiano ronaldo,cr7
@@ -3671,18 +5843,6 @@ x|Fictional|Real ships only!|black pearl,millennium falcon,going merry,thousand 
 180|Azzam (superyacht)|180 m|azzam,yacht,superyacht
 150|Ferry|~150 m|ferry,cross channel ferry
 x|Fictional|Real ships only!|enterprise,ark,noahs ark`},
-{q:"A long post or message limit",u:"characters",f:v=>100*Math.log(v/30)/Math.log(63206/30),d:`
-*63206|Facebook post|63,206|facebook
-*40000|Reddit post|40,000|reddit
-*4000|TikTok caption|~4,000|tiktok,tik tok
-*3000|LinkedIn post|3,000|linkedin
-*2200|Instagram caption|2,200|instagram,insta
-*2000|Discord message|2,000|discord
-*500|Threads post|500|threads
-*300|Bluesky post|300|bluesky
-*280|Tweet|280|tweet,twitter,x
-*160|Text message|160|sms,text,text message
-*80|TikTok bio|80|bio`},
 {q:"A very followed TikTok account",u:"followers",f:v=>100*(v/163)**0.8,d:`
 *163|Khaby Lame|~163 million|khaby lame,khaby
 *160|Charli D'Amelio|~160 million|charli damelio,charli
@@ -3715,19 +5875,6 @@ x|Fictional|Real ships only!|enterprise,ark,noahs ark`},
 *0.0000001|Sandpit|~10 m²|sandbox,sandpit,beach,sand pit
 x|Fictional|Real deserts only!|tatooine,arrakis,dune,jakku
 x|Fictional|Real deserts only!|desert of the real`},
-{q:"Someone from long ago",u:"years since born",f:v=>100*Math.log(v/30)/Math.log(4700/30),d:`
-*4700|Imhotep|born ~4,700 years ago|imhotep
-*3360|Tutankhamun|~3,350 years|king tut
-*2600|Buddha|~2,500 years|buddha
-*2400|Socrates / Plato|~2,400 years|socrates,plato,aristotle
-*2100|Julius Caesar|~2,100 years|caesar,cleopatra
-*2030|Jesus|~2,030 years|jesus christ
-*1280|Charlemagne|~1,280 years|charlemagne
-*860|Genghis Khan|~860 years|genghis khan
-*570|Leonardo da Vinci|~575 years|da vinci
-*460|Shakespeare|~460 years|shakespeare
-*250|Mozart / Jane Austen|~250-270 years|mozart,beethoven,jane austen,napoleon
-*147|Einstein|~147 years|einstein`},
 {q:"A long snake",u:"length",f:v=>100*(v/13)**1.2,d:`
 *13|Titanoboa (extinct)|~13 m|titanoboa
 12|Vasuki indicus (extinct)|~11–15 m (estimate)|vasuki,vasuki indicus
@@ -3782,18 +5929,6 @@ x|Fictional|Real planes only!|air force one movie,helicarrier,quinjet`},
 *130|Like Nastya|~130 million|like nastya,nastya
 *110|PewDiePie|~110 million|pewdiepie
 *40|Dude Perfect / Sidemen|~25-60 million|dude perfect,sidemen,ksi,markiplier,dream`},
-{q:"An old internet meme",u:"years ago",f:v=>100*(v/30)**0.6,d:`
-*30|Dancing Baby|1996|dancing baby
-*25|All your base|~2001|all your base are belong to us
-*19|Rickroll|2007|rickrolling,rick roll,keyboard cat
-*15|Nyan Cat|2011|nyan cat,trollface
-*13|Doge / Harlem Shake|2013|doge,harlem shake
-*12|Ice Bucket Challenge|2014|ice bucket
-*11|The Dress|2015|the dress
-*9|Distracted boyfriend|2017|distracted boyfriend
-*7|Baby Yoda|2019|baby yoda,grogu
-*3|Skibidi Toilet|2023|skibidi
-*1|6 7|2025|67,six seven`},
 {q:"An instrument with lots of keys or buttons",u:"number",f:v=>100*(v/300)**0.6,d:`
 *300|Pipe organ|hundreds|organ,church organ
 *120|Accordion|up to 120 bass buttons|accordion
@@ -3803,43 +5938,6 @@ x|Fictional|Real planes only!|air force one movie,helicarrier,quinjet`},
 *23|Clarinet or saxophone|~17-24 keys|clarinet,saxophone,sax,oboe,flute,bassoon
 *10|Ocarina|~10 holes|recorder,tin whistle,harmonica
 *3|Trumpet|3 valves|tuba,cornet`},
-{q:"A populous country",u:"population",f:v=>100*(v/1440)**0.5,d:`
-*1440|India|~1.44 billion|india,bharat
-*1410|China|~1.41 billion|china,prc
-*340|United States|~340 million|united states,usa,us,u s,u s a,america
-280|Indonesia|~280 million|indonesia
-245|Pakistan|~245 million|pakistan
-230|Nigeria|~230 million|nigeria
-*215|Brazil|~215 million|brazil
-175|Bangladesh|~175 million|bangladesh
-*145|Russia|~145 million|russia
-130|Mexico|~130 million|mexico
-128|Ethiopia|~128 million|ethiopia
-*124|Japan|~124 million|japan
-115|Philippines|~115 million|philippines
-115|Egypt|~115 million|egypt
-105|DR Congo|~105 million|dr congo,drc,congo
-100|Vietnam|~100 million|vietnam
-90|Iran|~90 million|iran
-85|Turkey|~85 million|turkey,turkiye
-*84|Germany|~84 million|germany
-72|Thailand|~72 million|thailand
-*69|United Kingdom|~69 million|united kingdom,uk,britain,great britain
-68|France|~68 million|france
-59|Italy|~59 million|italy
-52|South Korea|~52 million|south korea,korea
-48|Spain|~48 million|spain
-46|Argentina|~46 million|argentina
-41|Canada|~41 million|canada,poland,ukraine
-*27|Australia|~27 million|australia
-10|Sweden|~10 million|sweden,portugal,greece
-5.3|New Zealand|~5.3 million|new zealand,nz,ireland,norway
-*0.38|Iceland|~380,000|iceland
-*0.0008|Vatican City|~800|vatican,vatican city,monaco,tuvalu,nauru
-x|Not a country|That's not a country! Try again.|earth,world,asia,africa,europe,eu,european union,london,tokyo,ussr,soviet union
-57|England|~57 million|england,south africa,colombia
-5|Ireland|~5 million|denmark,finland,scotland,singapore
-x|Not a country|That's a continent!|north america,south america`},
 {q:"A widely spoken language",u:"total speakers",f:v=>100*(v/1500)**0.5,d:`
 *1500|English|~1.5 billion|english
 *1100|Mandarin Chinese|~1.1 billion|mandarin,chinese
@@ -3912,18 +6010,6 @@ x|Fictional|Real cats only!|garfield,simba,mufasa,scar,tigger,tony the tiger,che
 400|Smilodon populator|~400 kg (extinct)|saber tooth,sabertooth tiger
 2|Rusty-spotted cat|~1.5 kg|rusty spotted cat,black footed cat
 x|Fictional|Real cats only!|thundercats,catdog,nyan cat`},
-{q:"A long sporting event",u:"how long it lasts",f:v=>100*Math.log(v/0.05)/Math.log(2160/0.05),d:`
-*2160|Round-the-world yacht race|~3 months or more|vendee globe,ocean race,round the world yacht race,sailing race
-*504|Tour de France|3 weeks|giro d italia,vuelta,cycling grand tour
-*384|Olympic Games|~16 days|olympics,world cup
-*336|Wimbledon|2 weeks|tennis grand slam,tennis tournament
-*120|Test match|up to 5 days|cricket,test cricket
-*96|Golf major|4 days|golf,golf tournament,the masters
-*24|Le Mans 24 Hours|24 h|le mans
-*6|Ironman|~8-17 h|triathlon
-*2|Marathon|~2-6 h|marathon
-*1.5|Football match|90 min|football,soccer,rugby
-*0.0028|100 m sprint|~10 s|100m,sprint`},
 {q:"A tall waterfall",u:"height",f:v=>100*(v/3505)**0.5,d:`
 *3505|Denmark Strait cataract (underwater)|~3,500 m|denmark strait,underwater waterfall,denmark strait cataract
 *979|Angel Falls|979 m|angel falls,kerepakupai meru,salto angel
@@ -4024,17 +6110,6 @@ x|Not finished|Still being built! Name a working telescope.|giant magellan teles
 55|IceCube|1 km³ of ice|icecube,neutrino telescope
 65|LIGO|4 km arms|ligo,virgo,gravitational wave detector
 x|Not a telescope|That's a microscope!|microscope,electron microscope`},
-{q:"Something high you aim at in sport",u:"height",f:v=>100*(v/16)**0.6,d:`
-*16|Rugby posts|often 10-16 m+|rugby,goal posts
-*6.2|Pole vault bar|~6 m|pole vault
-*3.05|Basketball hoop|3.05 m|basketball,netball,hoop,netball post
-*2.45|High jump bar|~2.45 m record|high jump
-*2.44|Football crossbar|2.44 m|football goal,crossbar,soccer,football
-*2.43|Volleyball net|2.43 m|volleyball
-*1.73|Dartboard bullseye|1.73 m|darts,dartboard
-*1.55|Badminton net|1.55 m|badminton
-*0.91|Tennis net|~0.9 m|tennis
-*0.15|Table tennis net|15 cm|ping pong,table tennis`},
 {q:"A fast land animal",u:"top speed",f:v=>100*(v/112)**1.5,d:`
 *112|Cheetah|~112 km/h|cheetah
 *88|Pronghorn|~88 km/h|pronghorn,pronghorn antelope,antelope
@@ -4072,48 +6147,6 @@ x|Fictional|Real animals only!|sonic,road runner cartoon,the flash,shadowfax`},
 *3|Jaws|3|jaws,black panther,whiplash
 *2|Frozen|2|toy story 3,up
 *1|Shrek|1|shrek,barbie`},
-{q:"A vehicle that carries lots of people",u:"passengers",f:v=>100*Math.log(v/0.8)/Math.log(7600/0.8),d:`
-*7600|Cruise ship|up to ~7,600|ship
-*2000|Ferry|~2,000|ferry
-*1300|Commuter train|1,000+|train,tube,metro,subway
-*853|Airbus A380|up to 853|a380,plane,aeroplane,airplane,jumbo jet
-*250|Tram|~250|tram
-*90|Double-decker bus|~90|bus,coach
-*16|Minibus|~16|van
-*7|People carrier|7|mpv,limo
-*5|Car|5|taxi
-*2|Tandem bike|2|tandem,motorbike
-*1|Unicycle|1|bicycle,bike`},
-{q:"A big lake",u:"area",f:v=>100*(v/371000)**0.5,d:`
-*371000|Caspian Sea|371,000 km²|caspian,caspian sea
-*82100|Lake Superior|82,100 km²|superior,lake superior
-*68870|Lake Victoria|68,870 km²|victoria,lake victoria
-59600|Lake Huron|59,600 km²|huron,lake huron
-58000|Lake Michigan|58,000 km²|michigan,lake michigan
-32600|Lake Tanganyika|32,600 km²|tanganyika
-*31500|Lake Baikal|31,500 km²|baikal,lake baikal
-31153|Great Bear Lake|31,153 km²|great bear lake,great bear
-29600|Lake Malawi|29,600 km²|malawi,lake malawi,lake nyasa,nyasa
-28568|Great Slave Lake|28,568 km²|great slave
-25700|Lake Erie|25,700 km²|erie,lake erie
-19000|Lake Ontario|19,000 km²|ontario,lake ontario
-18130|Lake Ladoga|18,130 km²|ladoga
-12500|Lake Vostok (under ice)|12,500 km²|vostok,lake vostok
-*8372|Lake Titicaca|8,372 km²|titicaca
-8502|Lake Volta (reservoir)|8,502 km²|volta,lake volta
-605|Dead Sea|605 km²|dead sea
-*581|Lake Geneva|581 km²|geneva,lake geneva,lac leman,lake constance,constance,garda,lake garda
-496|Lake Tahoe|496 km²|tahoe,lake tahoe
-146|Lake Como|146 km²|como,lake como
-*56|Loch Ness|56 km²|loch ness,loch,lake,lough neagh
-*14.7|Windermere|14.7 km²|windermere,lake district
-*0.001|Pond|~1,000 m²|pond,duck pond,puddle
-x|Not a lake|That's an ocean! Lakes only.|pacific,atlantic,indian ocean,arctic ocean,ocean,mediterranean
-24400|Lake Winnipeg|24,400 km²|winnipeg
-8264|Lake Nicaragua|8,264 km²|nicaragua
-4400|Great Salt Lake|~4,400 km²|great salt lake
-x|Not a lake|That's an ocean!|sea
-x|Fictional|Real lakes only!|lake hylia,lake town,black lake`},
 {q:"An expensive painting",u:"sale price",f:v=>100*(v/450)**0.8,d:`
 *450|Salvator Mundi (da Vinci)|$450M|salvator mundi,da vinci,leonardo
 300|Interchange (de Kooning)|$300M|interchange,de kooning
@@ -4139,17 +6172,6 @@ x|Never sold|That's never been sold! Name a painting that sold.|mona lisa,starry
 110|Monet Haystacks|$110M|monet,haystacks,meules
 180|Rembrandt portraits (pair)|~$180M|rembrandt
 x|Priceless|Never sold! Name a painting that's been bought.|the kiss,birth of venus`},
-{q:"A long piece of sports equipment",u:"length",f:v=>100*(v/500)**0.5,d:`
-*500|Pole vault pole|~5 m|pole vault,pole
-*365|Rowing oar / sweep|~3.7 m|oar,rowing,surfboard,paddle
-*270|Javelin|~2.7 m|javelin
-*200|Skis|~2 m|ski
-*145|Snooker cue|~1.45 m|cue,pool cue
-*120|Golf club|~1.2 m|golf,driver,hockey stick
-*96|Cricket bat|~96 cm|cricket
-*107|Baseball bat|up to ~107 cm|baseball
-*68|Tennis racket|~68 cm|tennis,racket,badminton racket
-*26|Table tennis bat|~26 cm|ping pong bat,table tennis`},
 {q:"A big family from film or TV",u:"number of children",f:v=>100*(v/19)**0.6,d:`
 *19|The Duggars|19|duggars,19 kids and counting
 *12|Cheaper by the Dozen|12|the bakers,cheaper by the dozen
@@ -4191,29 +6213,6 @@ x|Fictional|Real asteroids only!|armageddon asteroid,b 612,asteroid from armaged
 *120|Small double|120 cm|queen
 *90|Single|90 cm|twin,bunk bed
 *70|Cot|~60-70 cm|crib`},
-{q:"A big storm",u:"size",d:`
-*2|Tornado|~0.5 km|tornado,twister,waterspout,dust devil
-*8|Thunderstorm|~20 km|thunderstorm,storm,rainstorm,hailstorm,blizzard,snowstorm
-*25|Hurricane|~500 km|hurricane,cyclone,typhoon,katrina,sandy,hurricane katrina
-*40|Typhoon Tip (1979)|2,220 km|typhoon tip,tip
-45|Dust storm|~1,000s km|dust storm,sandstorm,haboob
-*70|Neptune's Great Dark Spot|~13,000 km|great dark spot,neptune storm
-*75|Jupiter's Great Red Spot|~16,000 km|great red spot,red spot,jupiter storm,jupiter
-82|Mars global dust storm|whole planet|mars dust storm,martian dust storm,global dust storm,mars
-88|Saturn's hexagon|~29,000 km|saturn hexagon,hexagon
-*92|Saturn's Great White Spot (2010)|wrapped round Saturn|great white spot,saturn storm,saturn
-*100|Coronal mass ejection|millions of km|coronal mass ejection,cme,solar storm,geomagnetic storm,solar wind
-x|Not a storm|That's not a storm! Try again.|brainstorm,storm from x men,perfect storm movie
-3|Supercell|~20 km|supercell,lightning storm
-5|Blizzard|hundreds of km|winter storm,ice storm
-10|Monsoon|regional|monsoon,derecho
-15|Nor'easter|~1,000 km|noreaster,bomb cyclone,extratropical cyclone
-25|Hurricane Katrina|~650 km wide|hurricane sandy,hurricane andrew,hurricane harvey,hurricane maria,haiyan
-30|Superstorm Sandy|~1,800 km wide|superstorm sandy
-45|Haboob|huge dust storm|sahara dust storm
-60|Uranus storms|thousands of km|uranus storm,uranus
-95|Solar storm|huge|carrington event,solar flare
-x|Fictional|Real storms only!|the storm,sharknado`},
 {q:"A big rocket",u:"liftoff mass",f:v=>100*(v/5000)**0.7,d:`
 *5000|Starship|~5,000 t|starship,super heavy,spacex starship,bfr
 *2970|Saturn V|2,970 t|saturn v,saturn 5
@@ -4230,25 +6229,6 @@ x|Fictional|Real storms only!|the storm,sharknado`},
 *12.5|V-2|12.5 t|v2,v 2
 *0.001|Model rocket|~1 kg|model rocket,firework,bottle rocket,firework rocket
 x|Fictional|Real rockets only!|tintin rocket,destination moon,rocket raccoon`},
-{q:"A big movie monster or giant",u:"height",f:v=>100*(v/120)**0.5,d:`
-*120|Godzilla|~120 m|godzilla
-*102|King Kong|~100 m|kong,king kong
-*80|Pacific Rim Jaeger|~80 m|jaeger,pacific rim
-*34|Stay Puft Marshmallow Man|~34 m|stay puft,marshmallow man
-*15|The Iron Giant|~15 m|iron giant
-*9|Optimus Prime|~9 m|optimus,transformer
-*6|T. rex (Jurassic Park)|~6 m|t rex,jurassic park
-*4|Hagrid|~3.5-7 m|hagrid,bfg
-*2.4|Shrek / Hulk|~2.5 m|shrek,hulk`},
-{q:"A high-scoring dart",u:"points",f:v=>100*(v/60)**1,d:`
-*60|Treble 20|60|treble twenty,t20
-*57|Treble 19|57|treble 19
-*54|Treble 18|54|treble 18
-*50|Bullseye|50|bull,inner bull
-*40|Double 20|40|double 20
-*25|Outer bull|25|outer bull
-*20|Single 20|20|20,twenty
-*1|Single 1|1|1,one`},
 {q:"A long-lived animal",u:"lifespan",f:v=>100*(v/11000)**0.3,d:`
 *11000|Glass sponge|~11,000 years|glass sponge,sponge,monorhaphis
 9000|Immortal jellyfish|biologically immortal (in theory)|immortal jellyfish,turritopsis,hydra,jellyfish
@@ -4310,38 +6290,6 @@ x|Not a volcano|That's not a volcano!|mount everest,everest,k2,matterhorn,mont b
 *58|Super Mario Bros.|~58 million|super mario,mario
 *45|Animal Crossing|~48 million|animal crossing
 *15|Zelda: Tears of the Kingdom|~20 million|zelda`},
-{q:"A big diamond",u:"size",d:`
-*1|Engagement ring|~1 carat|ring,engagement ring,diamond ring,wedding ring,diamond
-*10|Hope Diamond|45.5 carats|hope,hope diamond
-15|Koh-i-Noor|105.6 carats|koh i noor,kohinoor
-24|Cullinan I (Great Star of Africa)|530 carats|cullinan i,great star of africa,star of africa
-*25|Golden Jubilee|545.7 carats|golden jubilee
-35|Lesedi La Rona|1,109 carats|lesedi la rona
-40|Sewelô|1,758 carats|sewelo
-*45|Cullinan (rough)|3,106 carats|cullinan,cullinan diamond
-*80|55 Cancri e ("diamond planet")|maybe ⅓ carbon (disputed)|55 cancri e,diamond planet,janssen
-*100|Lucy (BPM 37093)|~10³⁴ carats|lucy,bpm 37093,diamond star,crystallized white dwarf,white dwarf
-x|Fake|Real diamonds only!|cubic zirconia,moissanite,glass,crystal,rhinestone
-2|Big engagement ring|~5 carats|big diamond ring,5 carat diamond
-11|Pink Star|59.6 carats|pink star,pink diamond
-5|Oppenheimer Blue|14.6 carats|oppenheimer blue,blue diamond
-16|Regent Diamond|141 carats|regent,regent diamond
-18|Orlov|189 carats|orlov,orlov diamond
-18|Great Mogul|~280 carats|great mogul
-19|Millennium Star|203 carats|millennium star
-22|Centenary Diamond|273 carats|centenary diamond
-34|Excelsior|995 carats (rough)|excelsior,excelsior diamond
-42|Lucara (2024)|2,492 carats|lucara,karowe diamond,botswana diamond 2024
-46|Sergio (carbonado)|3,167 carats|sergio,carbonado,black diamond
-90|White dwarf core|a crystallised star core|crystallized star
-x|Fictional|Real diamonds only!|heart of the ocean,the heart of the ocean,pink panther,arkenstone,diamond pickaxe,minecraft diamond`},
-{q:"A valuable chess piece",u:"points",f:v=>100*(v/100)**0.8,d:`
-*100|King|priceless|king
-*9|Queen|9|queen
-*5|Rook|5|castle
-*3.2|Bishop|3|bishop
-*3|Knight|3|horse
-*1|Pawn|1|pawn`},
 {q:"A long tunnel",u:"length",f:v=>100*(v/137)**0.5,d:`
 *137|Delaware Aqueduct|137 km (water)|delaware aqueduct
 *57.1|Gotthard Base Tunnel|57.1 km|gotthard,gotthard base,gotthard base tunnel
@@ -4373,56 +6321,6 @@ x|Fictional|Real tunnels only!|tunnel of love,shawshank tunnel,the boring compan
 *0.1|10p|10p|ten pence
 *0.05|5p|5p|five pence
 *0.01|Penny|1p|1p,one penny`},
-{q:"A best-selling games console",u:"units sold",f:v=>100*(v/160)**0.8,d:`
-*160|PlayStation 2|~160 million|ps2,playstation 2
-*155|Nintendo Switch|~155 million|switch
-*154|Nintendo DS|~154 million|ds
-*119|Game Boy|~119 million|gameboy,game boy
-*117|PlayStation 4|~117 million|ps4,playstation,playstation 4
-*102|PlayStation 1|~102 million|ps1
-*101|Wii|~101 million|wii
-*87|PlayStation 3|~87 million|ps3
-*84|Xbox 360|~84 million|360,xbox
-*80|PlayStation 5|~80 million|ps5
-*58|Xbox One|~58 million|xbox one
-*33|Nintendo 64|~33 million|n64
-*13|Wii U|~13 million|wii u`},
-{q:"Something wide",u:"width",d:`
-*1|Football pitch|~100 m|football pitch,soccer field,field,pitch
-3|City|~50 km|city,london,new york,tokyo
-8|Country|~1,000s km|country,russia,usa,canada,australia,continent
-*12|Earth|12,742 km|earth,the earth,world,planet,planet earth,the world
-20|Jupiter|140,000 km|jupiter,saturn,saturns rings
-*25|The Sun|1.4 million km|sun,the sun
-30|Betelgeuse|~1 billion km|betelgeuse
-32|Stephenson 2-18|~3 billion km|stephenson 2 18,biggest star,uy scuti,vy canis majoris
-40|Solar system|~300 AU (heliosphere)|solar system,heliosphere,our solar system,kuiper belt
-45|Oort cloud|~3 light-years|oort cloud
-55|Nebula|~25 light-years|nebula,orion nebula
-*65|Milky Way|~100,000 ly|milky way,galaxy,andromeda,our galaxy
-70|Local Group|~10 million ly|local group
-75|Porphyrion jets|~23 million ly|porphyrion
-*80|Laniakea Supercluster|~520 million ly|laniakea,supercluster,virgo supercluster
-85|Sloan Great Wall|~1.4 billion ly|sloan great wall
-88|Giant Arc|~3.3 billion ly|giant arc,big ring
-90|Huge-LQG|~4 billion ly|huge lqg,large quasar group
-*93|Hercules–Corona Borealis Great Wall|~10 billion ly|hercules corona borealis great wall,hercules corona borealis,great wall
-*100|Observable universe|~93 billion ly|universe,observable universe,the universe,cosmos
-2|Great Wall of China|21,000 km long (but thin!)|great wall of china
-1|Road|~10 m|road,motorway,highway,river,football field,soccer pitch,house
-3|London|~50 km|mexico city
-5|Grand Canyon|~29 km|grand canyon,mountain,everest
-8|USA|~4,500 km|us,america,china,brazil
-10|Pacific Ocean|~19,000 km|pacific,pacific ocean,ocean,atlantic
-14|The Moon's orbit|~770,000 km|moons orbit,the moon,moon
-18|Neptune|~49,000 km|neptune,uranus
-50|Orion Nebula|~24 light-years|crab nebula,pillars of creation,eagle nebula
-58|Tarantula Nebula|~1,800 ly|tarantula nebula
-68|IC 1101|~4 million ly|ic 1101,alcyoneus
-72|Virgo Cluster|~15 million ly|virgo cluster,galaxy cluster,coma cluster
-85|Big Ring|~1.3 billion ly|the big ring
-100|The universe|~93 billion ly|everything
-x|Not a thing|Name a real thing!|my mom,your mom,yo mama,my waist,wide awake`},
 {q:"A big bird",u:"wingspan",f:v=>100*(v/7.4)**1.2,d:`
 *7.4|Pelagornis sandersi (extinct)|~7.4 m|pelagornis,pelagornis sandersi
 7|Argentavis (extinct)|~7 m|argentavis
@@ -4505,114 +6403,6 @@ x|Not a dinosaur|That's not a dinosaur!|crocodile,komodo dragon,lizard,woolly ma
 *20|Port or sherry|~20%|port,sherry,liqueur,baileys
 *13|Wine|~13%|champagne,prosecco
 *5|Beer|~5%|lager,cider,ale`},
-{q:"A loud sound",u:"loudness",d:`
-*1|Whisper|30 dB|whisper,breathing,leaves,rustling,mouse
-*5|Conversation|60 dB|talking,conversation,voice,laugh,laughing
-8|Lawnmower|90 dB|lawnmower,blender,hairdryer,vacuum,vacuum cleaner,traffic,motorbike
-*12|Rock concert|~115 dB|concert,rock concert,speaker,nightclub,stadium crowd,crowd,scream,screaming,baby crying
-15|Chainsaw|~120 dB|chainsaw
-18|Thunder|~120 dB|thunder,lightning,thunderclap
-*25|Jet engine|~140 dB|jet engine,jet,plane,airplane,fighter jet
-30|Gunshot|~150 dB|gun,gunshot,firework,fireworks,cannon
-33|Blue whale call|~188 dB (in water)|blue whale,whale call,whale
-35|Pistol shrimp snap|~200 dB (in water)|pistol shrimp,snapping shrimp
-*60|Saturn V launch|~204 dB|saturn v,rocket launch,rocket,starship launch,space shuttle launch
-45|Sperm whale click|~230 dB (in water)|sperm whale
-*70|Tsar Bomba|~224 dB (estimate)|tsar bomba,nuke,nuclear bomb,atomic bomb,h bomb
-*100|Krakatoa eruption (1883)|heard 4,800 km away|krakatoa,krakatau
-x|No sound|There's no sound in space! Try again.|big bang,supernova,black hole,space
-5|Normal talking|~60 dB|speech,dog bark,barking
-10|Train|~100 dB|train,subway,motorcycle,car horn,horn,crying baby
-12|Concert|~110 dB|club,headphones,stereo
-14|Siren|~120 dB|siren,ambulance,police siren,air horn,vuvuzela
-25|Fighter jet|~140 dB|f 35
-22|Stadium crowd|~142 dB (record)|arrowhead stadium
-28|Shotgun|~160 dB|shotgun,rifle
-50|Volcanic eruption|~200 dB+|volcano,volcanic eruption,eruption
-55|Rocket launch|~170–200 dB|space shuttle,starship
-90|Hunga Tonga eruption (2022)|heard 10,000 km away|hunga tonga,tonga,tonga eruption
-55|Chelyabinsk meteor|shockwave|chelyabinsk,meteor,sonic boom
-65|Nuclear bomb|~250 dB|hiroshima,hydrogen bomb
-75|Tunguska event|~300 dB|tunguska
-100|Chicxulub impact|beyond any scale|chicxulub,asteroid impact,dinosaur asteroid
-x|Not a sound|Sound can't travel through space!|the sun,black hole merger
-x|Fictional|Real sounds only!|the wilhelm scream,godzilla roar,dragon roar,the end of the world`},
-{q:"A planet in the solar system",u:"width",f:v=>100*(v/139820)**0.6,d:`
-*139820|Jupiter|139,820 km|jupiter
-*116460|Saturn|116,460 km|saturn
-*50724|Uranus|50,724 km|uranus
-49244|Neptune|49,244 km|neptune
-*12742|Earth|12,742 km|earth,the earth,world,planet earth,our planet
-12104|Venus|12,104 km|venus
-*6779|Mars|6,779 km|mars,red planet
-*4879|Mercury|4,879 km|mercury
-*2377|Pluto (dwarf planet)|2,377 km|pluto
-2326|Eris (dwarf planet)|2,326 km|eris
-1632|Haumea (dwarf planet)|~1,600 km|haumea
-1430|Makemake (dwarf planet)|~1,430 km|makemake
-939|Ceres (dwarf planet)|939 km|ceres
-x|Not a planet|That's a moon! Planets only.|moon,the moon,ganymede,titan,europa,io,callisto
-x|Not a planet|That's a star! Planets only.|sun,the sun
-x|Not found|Not discovered yet! Try again.|planet nine,planet x,nibiru,theia
-x|Not a planet|That's a dwarf planet!|sedna
-x|Not in the solar system|Solar system only!|kepler 22b,proxima b,trappist 1e,tatooine,pandora,arrakis,krypton`},
-{q:"A dice with lots of sides",u:"sides",f:v=>100*(v/120)**0.45,d:`
-*120|d120|120|disdyakis triacontahedron
-*100|d100|100|d100
-*20|d20|20|icosahedron
-*12|d12|12|dodecahedron
-*10|d10|10|d10
-*8|d8|8|octahedron
-*6|d6|6|cube,normal dice,dice
-*4|d4|4|tetrahedron
-*2|Coin|2|coin flip`},
-{q:"A big sheet of ice",u:"area",f:v=>100*(v/14)**0.5,d:`
-*14|Antarctic ice sheet|~14M km²|antarctic ice sheet,antarctica,south pole,antarctic,east antarctic ice sheet
-*1.71|Greenland ice sheet|1.71M km²|greenland,greenland ice sheet
-0.0164|Southern Patagonian Ice Field|16,400 km²|patagonian ice field,southern patagonian ice field
-*0.0077|Vatnajökull|7,700 km²|vatnajokull,iceland,iceland glacier
-0.0007|Fedchenko Glacier|~700 km²|fedchenko
-0.0003|Columbia Icefield|~325 km²|columbia icefield
-*0.00025|Perito Moreno Glacier|250 km²|perito moreno
-0.00008|Aletsch Glacier|80 km²|aletsch,aletsch glacier
-*0.0000001|Small glacier|~0.1 km²|glacier
-*0.0000000018|Ice rink|~1,800 m²|ice rink,skating rink,frozen pond,frozen lake,ice cube
-x|Not land ice|Sea ice doesn't count! Land ice only.|sea ice,arctic sea ice,arctic,north pole,iceberg,ice shelf
-x|Long gone|Present-day ice only!|laurentide,laurentide ice sheet,snowball earth,ice age
-14.5|Arctic sea ice (winter)|~14–15M km²|arctic ice
-0.48|Ross Ice Shelf|487,000 km²|ross ice shelf
-0.43|Ronne Ice Shelf|430,000 km²|ronne,filchner ronne,ronne ice shelf
-0.0003|Thwaites Glacier|192,000 km² (basin)|thwaites,doomsday glacier
-0.00003|Big glacier|~30 km²|mer de glace,franz josef
-x|Not on Earth|Earth only!|europa,enceladus,pluto,sputnik planitia,mars polar cap,mars ice cap
-x|Fictional|Real ice only!|the wall,hoth,elsas castle,arendelle`},
-{q:"A strong wind",u:"wind speed",d:`
-*2|Breeze|~10 km/h|breeze,wind,draft,draught
-*10|Gale|~75 km/h|gale,storm,windstorm
-*25|Category 5 hurricane|250+ km/h|hurricane,cyclone,typhoon,category 5,cat 5
-*32|Cyclone Olivia (record gust)|408 km/h|olivia,cyclone olivia,barrow island
-*35|Bridge Creek tornado (1999)|~484 km/h|tornado,bridge creek,twister,moore tornado,el reno
-40|Jupiter's winds|~600 km/h|jupiter,great red spot
-50|Saturn's winds|~1,800 km/h|saturn
-*52|Neptune's winds|~2,100 km/h|neptune
-75|HD 189733b|~8,700 km/h|hd 189733b
-*90|WASP-127b|~33,000 km/h|wasp 127b
-*100|Solar wind|~1.4 million km/h|solar wind,the sun,sun,coronal mass ejection,cme
-x|Not wind|Real wind only!|fart,blowing,the flash
-1|Light breeze|~5 km/h|light breeze,air,fan,desk fan,hair dryer,hairdryer,sneeze,cough
-4|Strong wind|~50 km/h|strong wind,windy day,mistral,sirocco,chinook
-15|Storm|~100 km/h|thunderstorm,blizzard,nor'easter,derecho,downburst,microburst
-22|Hurricane|~150 km/h|hurricane katrina,katrina,hurricane andrew,haiyan,typhoon haiyan
-28|Mount Washington gust (1934)|372 km/h|mount washington
-22|Jet stream|~400 km/h|jet stream
-33|Tornado|~300–480 km/h|f5 tornado,ef5,ef5 tornado,el reno tornado,joplin tornado
-30|Venus upper winds|~360 km/h|venus
-45|Uranus winds|~900 km/h|uranus
-8|Mars dust storm|~100 km/h (thin air)|mars
-100|Stellar wind|~2,000+ km/s|stellar wind,wolf rayet wind
-100|Pulsar wind|near light speed|pulsar wind,pulsar,crab nebula wind
-x|Not wind|Real wind only!|the wind beneath my wings,wind of change,second wind
-x|Not real|Real wind only!|gust of wind spell,wind from avatar`},
 {q:"A tall statue",u:"height",f:v=>100*(v/182)**1.2,d:`
 *182|Statue of Unity|182 m|statue of unity,sardar patel
 *128|Spring Temple Buddha|128 m|spring temple buddha
@@ -4668,52 +6458,6 @@ x|Not real|Real statues only!|argonath,colossus of braavos,titan of braavos,stat
 x|Not a true spider|Not a true spider!|camel spider,sun spider,solifuge,scorpion,harvestman
 x|Fictional|Real spiders only!|shelob,aragog,charlotte,spider man,spiderman
 x|Extinct|That's not a spider!|megarachne`},
-{q:"A long cooking time",u:"time needed",f:v=>100*Math.log(v/1)/Math.log(43200/1),d:`
-*43200|Century egg|weeks to months|century egg
-*2880|72-hour sous vide|3 days|sous vide
-*720|Brisket|~12 h|brisket
-*480|Slow-cooker stew|~8 h|stew,pulled pork
-*270|Turkey|~4 h|turkey
-*90|Roast chicken|~90 min|chicken
-*60|Jacket potato|~1 h|baked potato
-*25|Pizza or cake|~25 min|cake,pizza
-*10|Pasta|~10 min|pasta
-*4|Boiled egg|~4-6 min|egg
-*2|Microwave popcorn|~2 min|popcorn,toast`},
-{q:"Something far away",u:"distance from Earth",d:`
-*2|The Moon|384,000 km|moon,the moon,moon landing
-5|Mars|~225 million km|mars,venus
-*8|The Sun|150 million km|sun,the sun
-11|Neptune|~4.5 billion km|neptune,uranus
-12|Pluto|~5.9 billion km|pluto
-13|New Horizons|~9 billion km|new horizons
-19|Voyager 2|~21 billion km|voyager 2
-*20|Voyager 1|~25 billion km|voyager 1,voyager,farthest spacecraft
-*30|Proxima Centauri|4.24 light-years|proxima,proxima centauri,alpha centauri,nearest star,star
-32|Sirius|8.6 light-years|sirius
-40|Betelgeuse|~550 light-years|betelgeuse,rigel,polaris
-*50|Centre of the Milky Way|~26,000 light-years|galactic center,center of the galaxy,centre of the galaxy,sagittarius a,sgr a,milky way
-*60|Andromeda|2.5 million light-years|andromeda,m31
-70|M87|~53 million light-years|m87,virgo cluster
-75|A quasar|billions of light-years|quasar,ton 618,3c 273
-85|GN-z11|~32 billion light-years (now)|gn z11
-*90|MoM-z14 (most distant galaxy)|~33+ billion light-years (now)|mom z14,jades gs z14 0,most distant galaxy
-*100|Cosmic microwave background|~46 billion light-years (oldest light)|edge of the universe,observable universe,cosmic microwave background,cmb,universe
-x|Not real|Real places only!|heaven,narnia,a galaxy far far away,tatooine,hogwarts,mordor
-1|Next town|~10 km|next town,the shops,school,work,australia,the other side of the world,new zealand
-1|ISS|~400 km up|iss,international space station,space,space station
-4|Venus|~40 million km|mercury
-9|Jupiter|~600 million km|jupiter,saturn,asteroid belt
-14|Kuiper Belt|~5–8 billion km|kuiper belt,eris,sedna,arrokoth
-22|Oort Cloud|~1–2 light-years|oort cloud
-33|Barnard's Star|6 light-years|barnards star,wolf 359,trappist 1,trappist,exoplanet
-39|Pleiades|444 light-years|pleiades,seven sisters,north star,deneb
-42|Orion Nebula|1,344 light-years|orion nebula,pillars of creation,crab nebula,nebula
-55|Large Magellanic Cloud|160,000 light-years|large magellanic cloud,lmc,magellanic clouds
-62|Triangulum|2.7 million light-years|triangulum
-72|Laniakea|~250 million light-years|laniakea,great attractor
-89|JADES-GS-z14-0|~34 billion light-years (now)|jades
-x|Fictional|Real places only!|neverland,oz,wonderland,far far away`},
 {q:"A hot pepper",u:"Scoville heat",f:v=>100*Math.log10(v/100)/Math.log10(26900),d:`
 *2690000|Pepper X|~2.69M SHU|pepper x
 *1640000|Carolina Reaper|~1.64M SHU|carolina reaper,reaper
@@ -4753,16 +6497,6 @@ x|Not a pepper|That's not a chili pepper!|pepper spray,capsaicin,resiniferatoxin
 *77000|Harry Potter and the Philosopher's Stone|~77,000 words|philosophers stone,sorcerers stone
 *1600|The Cat in the Hat|~1,600 words|the cat in the hat,cat in the hat,picture book,the very hungry caterpillar,gruffalo
 x|Not a book|That's not a book!|wikipedia,the internet,internet,encyclopedia britannica online`},
-{q:"A big coffee or drink size",u:"volume",f:v=>100*(v/2000)**0.5,d:`
-*2000|Two-litre bottle|2 L|2 litre bottle
-*1000|Stein|~1 L|beer stein
-*890|Trenta|~890 ml|trenta
-*590|Venti|~590 ml|venti
-*568|Pint|568 ml|pint
-*470|Grande|~470 ml|grande
-*350|Tall / can|~330-350 ml|tall,can
-*250|Mug|~250 ml|cup
-*30|Espresso shot|30 ml|espresso,shot`},
 {q:"A big egg",u:"weight",f:v=>100*(v/10)**0.4,d:`
 *10|Elephant bird egg|~10 kg|elephant bird,aepyornis,elephant bird egg
 4|Giant moa egg|~4 kg|moa
@@ -4777,20 +6511,6 @@ x|Not a book|That's not a book!|wikipedia,the internet,internet,encyclopedia bri
 *0.0005|Hummingbird egg|~0.5 g|hummingbird
 0.000003|Fish egg|~3 mg|caviar,fish egg,roe,frog spawn
 x|Not a real egg|Easter eggs and Fabergé don't count!|easter egg,chocolate egg,faberge,faberge egg,kinder egg`},
-{q:"A long-distance migration",u:"distance per year",f:v=>100*(v/90000)**0.5,d:`
-*90000|Arctic tern|~70,000–90,000 km|arctic tern,tern
-*64000|Sooty shearwater|~64,000 km|sooty shearwater,shearwater
-*20000|Grey whale|~20,000 km|grey whale,gray whale
-16000|Humpback whale|~16,000 km|humpback,humpback whale,whale
-16000|Leatherback turtle|~16,000 km|leatherback,turtle,sea turtle
-*13560|Bar-tailed godwit (nonstop)|13,560 km nonstop|bar tailed godwit,godwit
-10000|Swallow|~10,000 km|swallow,barn swallow,stork
-6000|European eel|~6,000 km|eel,european eel
-5000|Caribou|~5,000 km|caribou,reindeer,goose
-*4800|Monarch butterfly|~4,800 km|monarch,monarch butterfly,butterfly
-3000|Salmon|~3,000 km|salmon
-*1600|Wildebeest|~1,600 km|wildebeest,great migration,zebra
-*1|Commute|~1 km|commute,me,human`},
 {q:"A long book series",u:"number of books",f:v=>100*Math.log(v/0.8)/Math.log(200/0.8),d:`
 *200|Nancy Drew / Goosebumps|100s of books|nancy drew,hardy boys,goosebumps,babysitters club
 *100|Magic Tree House / Beast Quest|100+|beast quest,rainbow magic
@@ -4861,20 +6581,6 @@ x|Fictional|Real people only!|hagrid,bfg,shrek,groot,gandalf,goliath,giant`},
 x|Not a fish|Whales are mammals! Fish only.|blue whale,whale,dolphin,orca,killer whale,sperm whale,seal
 x|Fictional|Real fish only!|kraken,leviathan,big mouth billy bass
 x|Not a fish|That's a reptile!|mosasaurus,plesiosaur,ichthyosaur,liopleurodon`},
-{q:"An old invention",u:"how long ago",f:v=>100*Math.log(v/10)/Math.log(1000000/10),d:`
-*1000000|Controlled fire|~1 million years|fire
-*70000|Bow and arrow|~70,000 years|bow and arrow
-*12000|Farming|~12,000 years|agriculture
-*9000|Pottery, bread and beer|~9,000+ years|beer,bread,pottery
-*5500|Wheel|~5,500 years|wheel
-*5200|Writing|~5,200 years|writing
-*2000|Paper|~2,000 years|paper
-*600|Printing press|~575 years|printing press
-*200|Photography|~200 years|camera
-*150|Telephone|~150 years|phone
-*100|Television|~100 years|tv
-*35|World Wide Web|~35 years|internet,web
-*19|Smartphone|~19-30 years|iphone`},
 {q:"A big pyramid",u:"volume",f:v=>100*(v/4.45)**0.5,d:`
 *4.45|Great Pyramid of Cholula|~4.45M m³|cholula,great pyramid of cholula
 *2.58|Great Pyramid of Giza|~2.6M m³|great pyramid,giza,pyramid of giza,khufu,pyramid of khufu,cheops,pyramid
@@ -4944,36 +6650,6 @@ x|Not a world|Days belong to planets and moons!|friday,tuesday,wednesday,thursda
 x|Not a bear|Not actually a bear!|koala,red panda,bearcat,binturong,water bear,tardigrade
 x|Fictional|Real bears only!|paddington,winnie the pooh,pooh,baloo,yogi bear,teddy bear,care bear,fozzie
 x|Extinct|Not a real bear!|bear grylls,care bears,pooh bear`},
-{q:"An expensive thing",u:"price",d:`
-*1|Cup of coffee|~$3|coffee,candy,chocolate,sandwich,pizza
-*5|Smartphone|~$1,000|iphone,phone,smartphone,laptop,computer,tv
-*10|Car|~$30,000|car,tesla
-*15|House|~$400,000|house,home,apartment,flat
-*35|La Voiture Noire (Bugatti)|~$19 million|la voiture noire,bugatti,supercar
-37|Rolls-Royce Boat Tail|~$28 million|boat tail,rolls royce
-40|Private jet|~$70 million|private jet,gulfstream
-*50|Salvator Mundi|$450 million|salvator mundi,painting
-55|Superyacht (Azzam)|~$600 million|yacht,superyacht,azzam
-58|Burj Khalifa|~$1.5 billion|burj khalifa,skyscraper
-60|Antilia (house)|~$2 billion|antilia,mansion,most expensive house
-62|B-2 Spirit bomber|~$2 billion|b 2,b2,stealth bomber
-68|Large Hadron Collider|~$5 billion|lhc,large hadron collider
-72|James Webb Space Telescope|~$10 billion|james webb,jwst,webb
-*75|USS Gerald R. Ford|~$13 billion|aircraft carrier,carrier,gerald ford
-*100|International Space Station|~$150 billion|iss,international space station,space station
-x|Priceless|Name something with a price tag!|love,friendship,happiness,time,life,earth,the moon,the sun,mona lisa,my family,family
-6|Designer handbag|~$5,000|handbag,designer bag,birkin,rolex,watch,diamond ring,ring,engagement ring,gold
-12|Gold bar|~$100,000+|gold bar,gaming pc,pc
-14|Lamborghini|~$400,000|lamborghini,ferrari,bentley,mclaren
-30|Mansion|~$10 million|castle,penthouse,island,private island
-40|Pink Star diamond|$71 million|pink star,diamond,hope diamond,koh i noor
-60|Sports team|~$1–7 billion|football club,sports team,dallas cowboys,real madrid,man utd,manchester united
-50|Hollywood blockbuster|~$400 million|movie,avengers endgame,star wars movie
-60|Cruise ship|~$2 billion|cruise ship,icon of the seas
-68|Stadium|~$5 billion|stadium,sofi stadium
-100|Apollo program|~$25 billion ($250B today)|apollo,apollo program,moon landing,space shuttle,space shuttle program
-100|A big company|~$1 trillion+|apple,microsoft,nvidia,google,amazon,company
-x|Not for sale|Name something with a price tag!|the universe,a planet`},
 {q:"A deep lake",u:"depth",f:v=>100*(v/1642)**0.8,d:`
 *1642|Lake Baikal|1,642 m|baikal,lake baikal
 *1470|Lake Tanganyika|1,470 m|tanganyika
@@ -5190,73 +6866,6 @@ x|Not real|Real quakes only!|san andreas movie,the big one
 54|Assam–Tibet (1950)|8.6|assam,tibet
 62|Kamchatka (1952)|9.0|kamchatka 1952
 x|Not an earthquake|That's not an earthquake!|tsunami,volcano,eruption,landslide`},
-{q:"Something that spins fast",u:"spins per minute",f:v=>100*Math.log10(v)/Math.log10(6e10),d:`
-*6e10|Spinning nanoparticle (lab record)|~60 billion rpm|nanoparticle,nanorotor,fastest spinning object
-*400000|Dental drill|~400,000 rpm|dental drill,dentist drill,drill
-*150000|Ultracentrifuge|~150,000 rpm|ultracentrifuge,centrifuge
-*43000|Fastest pulsar|~43,000 rpm|pulsar,psr j1748 2446ad,neutron star
-20000|Blender|~20,000 rpm|blender
-*15000|F1 engine|~15,000 rpm|f1 engine,formula 1 engine
-10000|Jet engine|~10,000 rpm|jet engine,turbine
-7200|Hard drive|7,200 rpm|hard drive,hdd
-6000|Car engine|~6,000 rpm|car engine,engine
-3000|Fidget spinner|~3,000 rpm|fidget spinner,spinning top,beyblade
-1400|Washing machine|1,400 rpm|washing machine
-500|CD|~500 rpm|cd,dvd,compact disc
-200|Ceiling fan|~200 rpm|ceiling fan,fan
-*33|Vinyl record|33 rpm|record,vinyl,record player,turntable
-5|Merry-go-round|~5 rpm|merry go round,carousel,ferris wheel
-*0.0007|Earth|1 turn a day|earth,the earth,planet
-x|Fictional|Real things only!|tardis,the flash,sonic,taz
-x|Not real|Real things only!|my head,my room,dizzy,the room`},
-{q:"Something sweet",u:"sweetness vs sugar",f:v=>100*Math.log10(v*10)/Math.log10(3000000),d:`
-*300000|Lugduname|~300,000× sugar|lugduname
-*20000|Advantame|~20,000× sugar|advantame
-*8000|Neotame|~8,000× sugar|neotame
-3000|Thaumatin|~2,000–3,000× sugar|thaumatin,katemfe
-*600|Sucralose|~600× sugar|sucralose,splenda
-400|Saccharin|~400× sugar|saccharin,sweet n low
-300|Stevia|~300× sugar|stevia
-*200|Aspartame|~200× sugar|aspartame,diet coke,diet soda,coke zero,nutrasweet
-1.7|Fructose|1.7× sugar|fructose,fruit sugar
-1.4|Agave syrup|~1.4× sugar|agave
-1.1|Honey|~1.1× sugar|honey
-*1|Sugar|1× (the baseline)|sugar,sucrose,candy,cake,chocolate,sweets,cotton candy,syrup,maple syrup
-*0.3|Lactose|~0.3× sugar|lactose,milk
-*0.05|Carrot|a little|carrot,apple,fruit,vegetable
-x|Not food|That's not edible!|antifreeze,ethylene glycol,lead acetate
-x|Not sweet|That's not sweet!|salt,lemon,coffee,bitter,vinegar,my girlfriend,my boyfriend,you,cute`},
-{q:"Something acidic",u:"acidity",d:`
-*1|Pure water|pH 7|water,pure water
-3|Milk|pH 6.7|milk
-5|Rain|pH 5.6|rain
-*8|Coffee|pH 5|coffee,beer,tomato
-15|Orange juice|pH 3.5|orange,orange juice
-*22|Cola|pH 2.5|cola,coke,pepsi,soda,fizzy drink
-24|Vinegar|pH 2.5|vinegar
-*28|Lemon juice|pH 2|lemon,lemon juice,lime
-*35|Stomach acid|pH 1–2|stomach acid,gastric acid
-45|Battery acid|pH ~0.8|battery acid,car battery acid,sulfuric acid,sulphuric acid
-55|Concentrated hydrochloric acid|pH ~−1|hydrochloric acid,hcl,muriatic acid
-60|Richmond Mine water|pH −3.6|richmond mine,iron mountain mine,acid mine drainage
-*70|Triflic acid|H₀ ≈ −14|triflic acid,trifluoromethanesulfonic acid,superacid
-80|Magic acid|H₀ ≈ −19|magic acid
-*100|Fluoroantimonic acid|H₀ ≈ −28|fluoroantimonic acid,fluoroantimonic
-x|Not acidic|That's a base (alkaline)!|bleach,soap,baking soda,ammonia,lye
-x|Fictional|Real acids only!|xenomorph blood,alien blood
-8|Black coffee|pH ~5|black coffee,tea,wine,tomato juice
-15|Apple|pH ~3.5|apple,grapes,strawberry,pineapple,sour candy,sour sweets,warheads
-20|Sprite|pH ~3|sprite,7up,energy drink,red bull,monster
-28|Lime juice|pH ~2|lime juice,citric acid,vitamin c
-35|Gastric acid|pH ~1|stomach
-66|Sulfuric acid (100%)|H₀ ≈ −12|concentrated sulfuric acid,acid,acid rain
-52|Nitric acid|very strong|nitric acid,aqua regia
-40|Hydrofluoric acid|weak but deadly|hydrofluoric acid,hf
-68|Perchloric acid|very strong|perchloric acid
-78|Carborane acid|H₀ ≈ −18|carborane acid,carborane
-72|Fluorosulfuric acid|H₀ ≈ −15|fluorosulfuric acid
-x|Not acidic|That's a base (alkaline)!|sodium hydroxide,milk of magnesia
-x|Fictional|Real acids only!|acid from alien`},
 {q:"A big tooth or tusk",u:"length",f:v=>100*(v/4.2)**0.7,d:`
 *4.2|Columbian mammoth tusk|~4.2 m|mammoth,mammoth tusk,columbian mammoth
 3.5|Woolly mammoth tusk|~3.5 m|woolly mammoth
@@ -5351,30 +6960,6 @@ x|Not a real heart|Real hearts only!|big heart,kind heart,my heart,my mom,your m
 x|Lost|That one's lost! Name a bell that exists.|great bell of dhammazedi,dhammazedi
 x|Not a bell|Not that kind of bell!|tinkerbell,tinker bell,taco bell,bluebell,belle
 x|Not a bell|Not that kind of bell!|bell pepper,barbell,dumbbell,kettlebell`},
-{q:"A big ring",u:"width",d:`
-*1|Finger ring|~2 cm|ring,wedding ring,engagement ring
-*3|Hula hoop|~1 m|hula hoop,hoop
-10|Stonehenge|~33 m|stonehenge
-*25|LHC ring|~8.6 km|lhc,large hadron collider,cern
-*45|Jupiter's rings|~250,000 km|jupiter rings,jupiter
-50|Uranus's rings|~100,000 km|uranus
-*55|Saturn's main rings|~280,000 km|saturn,saturns rings,saturn rings
-*70|Saturn's Phoebe ring|~25 million km|phoebe ring
-*80|J1407b's rings|~180 million km|j1407b,j1407,super saturn
-95|Giant Arc (almost a ring)|~3.3 billion ly long|giant arc
-*100|The Big Ring|~1.3 billion ly|big ring,the big ring
-x|Fictional|Real rings only!|the one ring,one ring,ringworld,halo,halo ring
-1|Bracelet|~6 cm|bracelet,bangle,necklace,donut,doughnut,bagel,tyre,tire
-5|Ferris wheel|~100 m+|ferris wheel,london eye,ring road,circle line
-8|Stadium bowl|~250 m|stadium,colosseum
-10|Fairy ring|up to ~600 m|fairy ring,mushroom ring
-22|Particle accelerator|several km|particle accelerator,synchrotron,tevatron
-30|Crater ring|hundreds of km|crater,meteor crater
-48|Neptune's rings|~100,000 km|neptune
-60|Saturn's E ring|~1 million km|e ring
-85|Einstein ring|light bent in a ring|einstein ring
-88|Hoag's Object|~100,000 ly|hoags object,ring galaxy,cartwheel galaxy
-x|Fictional|Real rings only!|lord of the rings,ring of power,green lantern ring,sonic ring,the ring film`},
 {q:"A big penguin",u:"weight",f:v=>100*(v/150)**0.6,d:`
 *150|Kumimanu fordycei (extinct)|~150 kg|kumimanu,kumimanu fordycei
 *115|Palaeeudyptes klekowskii (extinct)|~115 kg|palaeeudyptes
@@ -5441,21 +7026,6 @@ x|Not water|Bodies of water only!|salt,crisps,chips,soy sauce,bacon,salt mine`},
 x|Landlocked|That country has no coast!|switzerland,austria,mongolia,bolivia,paraguay,nepal,hungary,czechia,czech republic,kazakhstan,chad
 x|Not a country|Countries only!|antarctica,africa,asia,europe,earth,world
 x|Not a country|Countries only!|california,florida,scotland,texas,hawaii`},
-{q:"A big volcanic eruption",u:"material blasted out",f:v=>100*(v/5000)**0.3,d:`
-*5000|La Garita Caldera|~5,000 km³|la garita,fish canyon tuff
-*2800|Toba (74,000 years ago)|~2,800 km³|toba,lake toba
-*2450|Yellowstone (Huckleberry Ridge)|~2,450 km³|yellowstone,huckleberry ridge,supervolcano
-1170|Taupō (Oruanui)|~1,170 km³|taupo,oruanui
-*160|Tambora (1815)|~160 km³|tambora
-*20|Krakatoa (1883)|~20 km³|krakatoa,krakatau
-10|Pinatubo (1991)|~10 km³|pinatubo
-6.5|Hunga Tonga (2022)|~6.5 km³|hunga tonga,tonga
-*4|Vesuvius (79 AD)|~4 km³|vesuvius,pompeii
-*1|Mount St. Helens (1980)|~1 km³|st helens,mount st helens
-0.25|Eyjafjallajökull (2010)|~0.25 km³|eyjafjallajokull,iceland volcano
-*0.00001|Small lava fountain|tiny|lava,volcano,eruption,lava fountain
-x|Not on Earth|Earth only!|olympus mons,io,loki patera
-x|Fictional|Real eruptions only!|dantes peak,volcano movie,mount doom`},
 {q:"A long insect",u:"length",f:v=>100*(v/64)**0.8,d:`
 *64|Phryganistria chinensis (stick insect)|64 cm|phryganistria,chinese stick insect,longest stick insect
 *57|Phobaeticus chani|57 cm|phobaeticus chani,chans megastick,stick insect,walking stick,stick bug
@@ -5489,21 +7059,6 @@ x|Fictional|Real insects only!|mothra,bee movie,jiminy cricket,the hungry caterp
 *25|Golf cart|~25 km/h|golf cart
 x|Fictional|Real cars only!|lightning mcqueen,batmobile,delorean,kitt,general lee
 x|Not a car|That's a train or plane!|train,bullet train,maglev,jet,plane,rocket,motorbike,motorcycle,bike,bicycle`},
-{q:"A heavy fruit or vegetable",u:"weight",f:v=>100*(v/1247)**0.4,d:`
-*1247|Record giant pumpkin|1,247 kg|giant pumpkin,record pumpkin,atlantic giant
-*159|Record watermelon|159 kg|record watermelon,giant watermelon
-113|Record marrow|113 kg|record marrow,giant marrow
-*62.7|Record cabbage|62.7 kg|record cabbage,giant cabbage
-*50|Jackfruit|up to ~50 kg|jackfruit
-10|Watermelon|~10 kg|watermelon
-5|Pumpkin|~5 kg|pumpkin,squash,marrow
-3|Durian|~3 kg|durian
-1.4|Coconut|~1.4 kg|coconut
-1|Pineapple|~1 kg|pineapple,melon,cantaloupe,cabbage
-*0.2|Apple|~200 g|apple,orange,banana,potato,tomato,pear,carrot
-*0.005|Grape|~5 g|grape,blueberry,cherry,pea,raspberry,strawberry
-x|Not a fruit or veg|Plants we eat only!|egg,cake,pizza,steak
-x|Fictional|Real produce only!|giant peach,james and the giant peach,forbidden fruit`},
 {q:"A big crab",u:"leg span",f:v=>100*(v/3.7)**0.7,d:`
 *3.7|Japanese spider crab|~3.7 m|japanese spider crab,spider crab
 *1.8|Red king crab|~1.8 m|king crab,red king crab,alaskan king crab
@@ -5629,23 +7184,6 @@ x|Fictional|Real insects only!|mothra`},
 *0.3|Earthworm|~30 cm|earthworm,worm
 *0.05|Silkworm|~5 cm|silkworm,caterpillar
 x|Fictional|Real worms only!|sandworm,lambton worm`},
-{q:"A big seed",u:"weight",f:v=>100*Math.log(v/1e-06)/Math.log(25/1e-06),d:`
-*25|Coco de mer|~25 kg|coco de mer
-*1.4|Coconut|~1.4 kg|coconut
-*0.2|Avocado stone|~100-200 g|avocado,avocado seed,avocado pit
-*0.025|Brazil nut / conker|~25 g|brazil nut,conker,horse chestnut,chestnut,mango seed,walnut
-*0.001|Peanut / almond|~1 g|peanut,almond,bean,pumpkin seed,cashew
-*0.0001|Sunflower seed|~0.1 g|sunflower seed,apple seed,rice,corn
-*0.000002|Poppy / mustard seed|~1-2 mg|mustard seed,poppy seed,sesame seed,orchid seed
-x|Not a seed|That's not a seed!|egg,potato`},
-{q:"A big leaf",u:"length",f:v=>100*(v/25)**0.5,d:`
-*25|Raffia palm|~25 m|raffia palm,raffia
-*3|Giant water lily|~3 m pad|giant water lily,victoria amazonica,water lily,victoria boliviana
-*2.5|Gunnera|~2.5 m|gunnera,banana,banana leaf,elephant ear
-*1|Fern frond|~1 m|fern frond,fern
-*0.3|Maple leaf|~15-30 cm|maple,maple leaf,sycamore,fig leaf
-*0.1|Oak leaf|~10 cm|oak,oak leaf,leaf,birch
-*0.005|Duckweed|~5 mm|duckweed`},
 {q:"A fast train",u:"top speed",f:v=>100*(v/603)**1.5,d:`
 *603|L0 maglev (test)|603 km/h|l0,scmaglev,l0 series,japanese maglev,maglev
 *574.8|TGV (record run)|574.8 km/h|tgv
@@ -5738,60 +7276,6 @@ x|Not a star|That's not a star!|venus,jupiter,mars,moon,the moon,sun,the sun`},
 *3|Copper coin|~3|copper,coin,calcite,gold,silver
 *2.5|Fingernail|~2.5|fingernail,nail
 *1|Talc|1|talc,chalk,graphite`},
-{q:"A big US state",u:"area",f:v=>100*(v/1723)**0.6,d:`
-*1723|Alaska|1,723,000 km²|alaska
-*696|Texas|696,000 km²|texas
-*424|California|424,000 km²|california
-*381|Montana|381,000 km²|montana
-*315|New Mexico|315,000 km²|new mexico
-*295|Arizona|295,000 km²|arizona
-286|Nevada|286,000 km²|nevada
-269|Colorado|269,000 km²|colorado
-254|Oregon|254,000 km²|oregon
-253|Wyoming|253,000 km²|wyoming
-250|Michigan|250,000 km²|michigan
-225|Minnesota|225,000 km²|minnesota
-*170|Florida|170,000 km²|florida,washington,georgia,utah,idaho,kansas
-*141|New York|141,000 km²|new york,illinois,ohio,virginia,pennsylvania
-*27|Massachusetts|27,000 km²|massachusetts,new jersey,hawaii,vermont,new hampshire
-*4|Rhode Island|4,000 km²|rhode island,delaware,connecticut`},
-{q:"A big continent",u:"area",f:v=>100*(v/44.6)**0.8,d:`
-*44.6|Asia|44.6 million km²|asia
-*30.4|Africa|30.4 million km²|africa
-*24.7|North America|24.7 million km²|north america
-*17.8|South America|17.8 million km²|south america
-*14.2|Antarctica|14.2 million km²|antarctica
-*10.2|Europe|10.2 million km²|europe
-*8.6|Australia|8.6 million km²|australia,oceania`},
-{q:"A tiny country",u:"area",f:v=>Math.max(1,100-100*Math.log(v/0.49)/Math.log(20000)),d:`
-*0.49|Vatican City|0.49 km²|vatican,vatican city,holy see
-*2.1|Monaco|2.1 km²|monaco
-*21|Nauru|21 km²|nauru
-*26|Tuvalu|26 km²|tuvalu
-*61|San Marino|61 km²|san marino
-*160|Liechtenstein|160 km²|liechtenstein
-181|Marshall Islands|181 km²|marshall islands
-261|Saint Kitts and Nevis|261 km²|saint kitts,st kitts and nevis
-*300|Maldives|~300 km²|maldives
-316|Malta|316 km²|malta
-*730|Singapore|~730 km²|singapore
-2586|Luxembourg|2,586 km²|luxembourg
-*5765|Brunei|~5,765 km²|brunei
-*9251|Cyprus|9,251 km²|cyprus`},
-{q:"A high capital city",u:"altitude",f:v=>100*(v/3640)**1,d:`
-*3640|La Paz|~3,640 m|la paz
-*2850|Quito|~2,850 m|quito
-*2640|Bogotá|~2,640 m|bogota
-*2355|Addis Ababa|~2,355 m|addis ababa,addis
-*2325|Asmara|~2,325 m|asmara
-*2320|Thimphu|~2,320 m|thimphu
-*2250|Sanaa|~2,250 m|sanaa,sana a
-*2240|Mexico City|~2,240 m|mexico city
-*1800|Kabul|~1,800 m|kabul
-*1700|Nairobi|~1,700 m|nairobi,windhoek
-*1400|Kathmandu|~1,400 m|kathmandu
-*667|Madrid|~650 m|madrid,ankara
-*10|London|~10 m|london,paris,tokyo`},
 {q:"A long road",u:"length",f:v=>100*Math.log(v/1)/Math.log(30000/1),d:`
 *30000|Pan-American Highway|~30,000 km|pan american highway,pan american
 *14500|Highway 1 (Australia)|~14,500 km|highway 1,australia highway 1
@@ -5803,18 +7287,6 @@ x|Not a star|That's not a star!|venus,jupiter,mars,moon,the moon,sun,the sun`},
 *640|A1 (Great North Road)|~660 km|a1,great north road
 *310|M1|~310 km|m1
 *188|M25|188 km|m25`},
-{q:"An old monument",u:"age",f:v=>100*Math.log(v/100)/Math.log(11500/100),d:`
-*11500|Göbekli Tepe|~11,500 years|gobekli tepe,gobekli
-*10000|Tower of Jericho|~10,000 years|tower of jericho,jericho
-*5200|Newgrange|~5,200 years|newgrange
-*5000|Stonehenge|~5,000 years|stonehenge
-*4600|Great Pyramid of Giza|~4,600 years|great pyramid,pyramid,pyramids,pyramid of giza
-*4500|Sphinx|~4,500 years|sphinx
-*2470|Parthenon|~2,470 years|parthenon,acropolis
-*1945|Colosseum|~1,950 years|colosseum,coliseum
-600|Machu Picchu|~575 years|machu picchu
-*375|Taj Mahal|~375 years|taj mahal
-*137|Eiffel Tower|~137 years|eiffel tower`},
 {q:"A high-grossing film",u:"worldwide box office",f:v=>100*(v/2.92)**1.5,d:`
 *2.92|Avatar|~$2.9 bn|avatar
 *2.8|Avengers: Endgame|~$2.8 bn|endgame,avengers endgame
@@ -5923,17 +7395,6 @@ x|Fictional|Real animals only!|beholder,argus`},
 *3000|Golden eagle|~3,000+ m|eagle,golden eagle
 *3000|Bat|~3,000 m|bat
 *10|Chicken|barely off the ground|chicken`},
-{q:"A high-value Monopoly space",u:"price",f:v=>100*(v/400)**1,d:`
-*400|Mayfair|£400|mayfair,boardwalk
-*350|Park Lane|£350|park lane,park place
-*320|Bond Street|£320|bond street
-*300|Oxford or Regent Street|£300|oxford street,regent street
-*260|Leicester Square|£260|leicester square,piccadilly
-*220|Trafalgar Square|£220|trafalgar square,strand,fleet street
-*200|A station|£200|station,kings cross
-*150|Utility|£150|water works,electric company
-*100|The Angel Islington|£100|angel islington,euston road
-*60|Old Kent Road|£60|old kent road,whitechapel`},
 {q:"A best-selling album",u:"copies sold",f:v=>100*(v/70)**0.6,d:`
 *70|Thriller|~70 million|thriller
 *50|Back in Black|~50 million|back in black
@@ -5945,17 +7406,6 @@ x|Fictional|Real animals only!|beholder,argus`},
 *30|ABBA Gold|~30 million|abba gold,gold
 *20|Nevermind|~30 million|nevermind
 *15|1989|~14 million+|1989`},
-{q:"A high playing card",u:"rank",f:v=>100*(v/14)**1,d:`
-*14|Ace|the top card|ace,ace of spades
-*13|King|second only to the ace|king
-*12|Queen|third|queen
-*11|Jack|fourth|jack
-*10|Ten|10|ten,10
-*9|Nine|9|nine,9
-*8|Eight|8|eight,8
-*7|Seven|7|seven,7
-*5|Five|5|five,5
-*2|Two|the lowest|two,2`},
 {q:"A big world tour",u:"ticket sales",f:v=>100*(v/2000)**0.6,d:`
 *2000|Taylor Swift: Eras Tour|~$2 billion|eras tour,taylor swift
 *1500|Coldplay: Music of the Spheres|~$1.5 billion|coldplay
@@ -5996,16 +7446,6 @@ x|Fictional|Real animals only!|beholder,argus`},
 *3|Manchester United|3|man united,manchester united,man utd,inter milan
 *2|Chelsea|2|chelsea,juventus,benfica,porto,psg,nottingham forest
 *1|Manchester City|1|man city,manchester city,aston villa,celtic,dortmund`},
-{q:"A high school year or stage",u:"age",f:v=>100*(v/22)**1,d:`
-*22|University final year|~21+|university,uni,degree
-*18|Year 13|17-18|year 13,sixth form,12th grade
-*16|Year 11|15-16|year 11,gcse
-*14|Year 9|13-14|year 9
-*12|Year 7|11-12|year 7,secondary school
-*11|Year 6|10-11|year 6
-*7|Year 2|6-7|year 2,primary school
-*5|Reception|4-5|reception,kindergarten
-*3|Nursery|3|nursery,preschool`},
 {q:"A long song",u:"length",f:v=>100*(v/23)**0.4,d:`
 *23|Echoes (Pink Floyd)|~23 min|echoes,pink floyd
 *17|In-A-Gadda-Da-Vida|~17 min|in a gadda da vida
@@ -6016,17 +7456,6 @@ x|Fictional|Real animals only!|beholder,argus`},
 *6|Bohemian Rhapsody|~6 min|bohemian rhapsody
 *4|A typical pop song|~3-4 min|pop song,shape of you
 *2|Old Town Road|under 2 min|old town road`},
-{q:"A big ball",u:"size",f:v=>100*(v/100)**0.6,d:`
-*100|Zorb or gym giant ball|1-3 m|zorb,zorb ball
-*65|Exercise ball|~65 cm|exercise ball,yoga ball,gym ball,space hopper
-*40|Beach ball|~40 cm|beach ball
-*24|Basketball|~24 cm|basketball
-*22|Football|~22 cm|football,soccer ball,bowling ball
-*21|Volleyball|~21 cm|volleyball,netball,rugby ball
-*10|Softball|~10 cm|softball
-*7|Tennis ball|~7 cm|tennis ball,baseball,cricket ball
-*4|Golf ball|~4 cm|golf ball,table tennis ball,ping pong ball
-*1.6|Marble|~1.6 cm|marble`},
 {q:"A big number of players in a team game",u:"players a side",f:v=>100*(v/18)**1,d:`
 *18|Australian rules|18|aussie rules,australian rules
 *15|Rugby union|15|rugby,rugby union,gaelic football,hurling
@@ -6069,26 +7498,5 @@ x|Fictional|Real animals only!|beholder,argus`},
 *120|Llama|~1.2 m|llama,alpaca,emu
 *100|Sheep|~1 m|sheep,goat
 *50|Pig|~80 cm|pig
-*20|Chicken|~30 cm|chicken,duck,goose`},
-{q:"A big pet or farm egg",u:"size",f:v=>100*(v/1500)**0.6,d:`
-*1500|Ostrich egg|~1.4 kg|ostrich
-*700|Emu egg|~700 g|emu
-*150|Goose egg|~150 g|goose
-*90|Turkey egg|~90 g|turkey
-*80|Duck egg|~80 g|duck
-*60|Chicken egg|~60 g|chicken,hen
-*20|Pigeon egg|~15 g|pigeon
-*10|Quail egg|~10 g|quail
-*3|Budgie egg|~2 g|budgie,canary,hummingbird`},
-{q:"A long walk or run",u:"distance",f:v=>100*(v/5000)**0.4,d:`
-*5000|Walk across a continent|thousands of km|across america,across australia,across europe,walk across america
-*1400|Land's End to John o' Groats|~1,400 km|lands end to john o groats
-*800|Camino de Santiago|~800 km|camino,camino de santiago
-*300|Coast to Coast walk|~300 km|coast to coast
-*100|Ultramarathon|100 km|ultramarathon,ultra
-*42|Marathon|42 km|marathon,london marathon
-*21|Half marathon|21 km|half marathon
-*10|10K|10 km|10k
-*5|Parkrun|5 km|parkrun,5k
-*1|Stroll|~1 km|stroll,dog walk,walk`}
+*20|Chicken|~30 cm|chicken,duck,goose`}
 ]};
