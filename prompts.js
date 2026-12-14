@@ -305,7 +305,6 @@ x|Not a speed|That's not a speed!|time,internet,5g,wifi,my internet`},
 14|A nonillion|10³⁰|nonillion,octillion
 15|A decillion|10³³|decillion
 18|A vigintillion|10⁶³|vigintillion
-*22|Atoms in the universe|~10⁸⁰|atoms in the universe,eddington number,number of atoms
 *30|Googol|10¹⁰⁰|googol,google
 36|Centillion|10³⁰³|centillion
 40|Millinillion|10³⁰⁰³|millinillion
@@ -328,7 +327,6 @@ x|Infinity|Infinity isn't a number here. Name a real one.|infinity,infinite,alep
 12|Stars in the universe|~10²²–10²⁴|stars in the sky
 16|Undecillion|10³⁶|undecillion,duodecillion,tredecillion,quattuordecillion
 17|Novemdecillion|10⁶⁰|novemdecillion,quindecillion,sexdecillion,septendecillion,octodecillion
-22|Eddington number|~10⁸⁰|particles in the universe
 32|Shannon number|~10¹²⁰ chess games|shannon number,chess games,possible chess games,chess positions
 33|Planck volumes in the universe|~10¹⁸⁵|planck volumes
 50|Googolduplex|10^10^googol|googolduplex
